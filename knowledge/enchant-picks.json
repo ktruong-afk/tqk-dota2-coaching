@@ -1,0 +1,14 @@
+{
+  "notes": "Ngọc (enchantment) nên chọn theo hero và tier — từ 7.42 mỗi hero có bộ ngọc CỐ ĐỊNH tier 1–4 (neutral.json: global + theo thuộc tính chính). Soạn tay ưu tiên hơn luật tự động trong src-tauri/src/neutral_plan.rs. Giá trị: tên ngọc không cần tiền tố enhancement_. 'replaceable': nhóm tác dụng của ngọc → các món mua có thể BỎ khi đã định chọn ngọc đó (key món không có tiền tố item_). Xem docs/GOI-Y-NEUTRAL.md.",
+  "heroes": {
+    "viper": { "4": "vampiric" },
+    "drow_ranger": { "4": "audacious" },
+    "sniper": { "4": "audacious" },
+    "axe": { "4": "hulking" },
+    "crystal_maiden": { "4": "feverish" }
+  },
+  "replaceable": {
+    "lifesteal": ["lifesteal", "mask_of_madness", "satanic", "vladmir"],
+    "spell_lifesteal": ["voodoo_mask"]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "source": "https://midwaymadness.org",
+  "crawledAt": "2026-12-12T08:15:54.076Z",
+  "sitePatch": "7.42a",
+  "pageBadge": null,
+  "pageDescription": "Pick from all 31 Dota 2 Midway of Madness heroes (Patch 7.42b), inspect 184 Souvenirs &amp; 855 Augments, and plan all 8 Strange Exchange paths &amp; 117 items.",
+  "clientVersion": {
+    "patch": "7.42a",
+    "client": 7004,
+    "commit": "5ae898f3af826e44ad611e9c3dcc2edc646a566e"
+  },
+  "files": [
+    {
+      "name": "heroes-detail",
+      "file": "heroes-detail.json",
+      "url": "https://midwaymadness.org/_d/midway/heroes-detail-7004",
+      "bytes": 147207,
+      "sha256": "d4fc375d251f7395a77494e3325635fb58b1b66d1e40d80b281d2330169f18ee",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "heroes"
+        ],
+        "counts": {
+          "version": 3,
+          "heroes": 29
+        }
+      }
+    },
+    {
+      "name": "heroes-rules",
+      "file": "heroes-rules.json",
+      "url": "https://midwaymadness.org/_d/midway/heroes-rules-7004",
+      "bytes": 5462,
+      "sha256": "b67185a8a252eb73304eb7103ebe71467bef683b4c1aff33f43868f3dabb2a31",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "heroes",
+          "ascensions",
+          "ascensionRules",
+          "cogs",
+          "chapterTwo"
+        ],
+        "counts": {
+          "version": 3,
+          "heroes": 29,
+          "ascensions": 6,
+          "ascensionRules": 9,
+          "cogs": 8,
+          "chapterTwo": 3
+        }
+      }
+    },
+    {
+      "name": "augments",
+      "file": "augments.json",
+      "url": "https://midwaymadness.org/_d/midway/augments-v01-7004",
+      "bytes": 232140,
+      "sha256": "5cbf7aac1116c62c3967aaae1fc2bca07a288194462d2870fa14e249530b4430",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "cdnBase",
+          "coverage",
+          "heroes",
+          "items",
+          "detailsKey",
+          "categoryLabels"
+        ],
+        "counts": {
+          "version": 3,
+          "coverage": 5,
+          "heroes": 29,
+          "items": 578,
+          "categoryLabels": 6
+        }
+      }
+    },
+    {
+      "name": "augment-icons",
+      "file": "augment-icons.json",
+      "url": "https://midwaymadness.org/_d/midway/augments-icons-7004",
+      "bytes": 248966,
+      "sha256": "bb38dbb96345f4986b6f8ec169cec48c7158c14d49c6ea8f5a10d1d995ed1d51",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "cdnBase",
+          "byId",
+          "searchAliases"
+        ],
+        "counts": {
+          "version": 3,
+          "byId": 578,
+          "searchAliases": 536
+        }
+      }
+    },
+    {
+      "name": "augment-art-1",
+      "file": "augment-art-1.json",
+      "url": "https://midwaymadness.org/_d/midway/augments-art-7004-p1",
+      "bytes": 41459,
+      "sha256": "1fd23e9d0863ee6497e8924343039ba4c8e24f6f3f247b69147eae6b27438bfa",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "augmentArt",
+          "originalAugmentIcons"
+        ],
+        "counts": {
+          "augmentArt": 4,
+          "originalAugmentIcons": 45
+        }
+      }
+    },
+    {
+      "name": "augment-art-2",
+      "file": "augment-art-2.json",
+      "url": "https://midwaymadness.org/_d/midway/augments-art-7004-p2",
+      "bytes": 12261,
+      "sha256": "e82aa3d180f0a8eb7402083c5738e42832967c337e304652be2b8b07e6460a98",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "exclusiveSouvenirs",
+          "souvenirNames"
+        ],
+        "counts": {
+          "exclusiveSouvenirs": 116,
+          "souvenirNames": 175
+        }
+      }
+    },
+    {
+      "name": "souvenirs",
+      "file": "souvenirs.json",
+      "url": "https://midwaymadness.org/_d/midway/souvenirs-7004",
+      "bytes": 165801,
+      "sha256": "ab776e9374e629a6b6d9feec1684e9c59fea8a1c35eb4c9f926e57a3e14457fe",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "heroes",
+          "items"
+        ],
+        "counts": {
+          "version": 3,
+          "heroes": 29,
+          "items": 176
+        }
+      }
+    },
+    {
+      "name": "souvenir-augments",
+      "file": "souvenir-augments.json",
+      "url": "https://midwaymadness.org/_d/midway/souvenir-augments-7004",
+      "bytes": 68268,
+      "sha256": "9ba4963091c5c831d684e758b6702549c2f9d8933d6d2ef43a7d32d147be5546",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "byId"
+        ],
+        "counts": {
+          "version": 3,
+          "byId": 228
+        }
+      }
+    },
+    {
+      "name": "antiques",
+      "file": "antiques.json",
+      "url": "https://midwaymadness.org/_d/midway/antiques-7004",
+      "bytes": 125166,
+      "sha256": "126a7fa1ff861433c09d13e3b116bb36cdbc0daa604bb3c36eb708caf32e4bdd",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "items",
+          "locale",
+          "materials",
+          "recipeIconUrl",
+          "summary",
+          "topIngredients"
+        ],
+        "counts": {
+          "items": 27,
+          "materials": 108,
+          "summary": 12,
+          "topIngredients": 53
+        }
+      }
+    },
+    {
+      "name": "upgrades",
+      "file": "upgrades.json",
+      "url": "https://midwaymadness.org/_d/midway/upgrades-7004",
+      "bytes": 36438,
+      "sha256": "7ca76983a4ff1b43c8e9dbd3af64fc09420cf3441fdadde708241eb1ddf9ecf2",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "version",
+          "meta",
+          "branches",
+          "nodes",
+          "statGlossary"
+        ],
+        "counts": {
+          "version": 4,
+          "meta": 5,
+          "branches": 8,
+          "nodes": 64,
+          "statGlossary": 36
+        }
+      }
+    },
+    {
+      "name": "items",
+      "file": "items.json",
+      "url": "https://midwaymadness.org/_d/midway/dota-final-items-7004",
+      "bytes": 61546,
+      "sha256": "47c7c280ffd1f840b8e97753ffc036ad6794b2a3048f33be790f9ddc36d83e8c",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "items",
+          "mats",
+          "pfx",
+          "version"
+        ],
+        "counts": {
+          "items": 41,
+          "mats": 122,
+          "version": 2
+        }
+      }
+    },
+    {
+      "name": "lookup-en",
+      "file": "lookup-en.json",
+      "url": "https://midwaymadness.org/data/game/lookup-en.json",
+      "bytes": 109855,
+      "sha256": "ecdd2a52057bfea0974be12aa1e8ce1950cdf976e321474b68ee5490c7bc9ca1",
+      "shape": {
+        "type": "object",
+        "keys": [
+          "v",
+          "lang",
+          "terms",
+          "groups"
+        ],
+        "counts": {
+          "terms": 170,
+          "groups": 7
+        }
+      }
+    }
+  ]
+}

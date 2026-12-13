@@ -1,0 +1,1473 @@
+{
+ "schema": 1,
+ "note": "Sinh bằng tools/tips/gen-traits.js từ dữ liệu game build 6980 + bảng tay. `review` = máy đoán từ mô tả kỹ năng, cần người xem lại. Sửa bảng tay trong script rồi chạy lại.",
+ "build": "6980",
+ "traitLabels": {
+  "invis": "Tàng hình (cần Dust / Sentry / Gem)",
+  "illusion": "Tạo ảo ảnh (đồ đánh lan, skill diện rộng)",
+  "heal": "Hồi máu mạnh (Spirit Vessel, Shiva's, Skadi giảm hồi máu)",
+  "bkb_pierce": "Khống chế xuyên BKB",
+  "magic_burst": "Dồn sát thương phép",
+  "physical_burst": "Dồn sát thương vật lý",
+  "summons": "Gọi quân / triệu hồi",
+  "global": "Skill toàn bản đồ",
+  "evasion": "Né đòn (cần MKB / Bloodthorn)",
+  "silence": "Câm (silence)",
+  "big_aoe_ult": "Ultimate diện rộng mở giao tranh (đứng tản ra)",
+  "ganker": "Đi gank sớm (ward + TP)",
+  "mana_burn": "Đốt / hút mana",
+  "split_push": "Đẩy lẻ / đẩy trụ nhanh"
+ },
+ "heroes": {
+  "abaddon": {
+   "name": "Abaddon",
+   "traits": [
+    "heal",
+    "role_carry",
+    "role_durable",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "abyssal_underlord": {
+   "name": "Underlord",
+   "traits": [
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "alchemist": {
+   "name": "Alchemist",
+   "traits": [
+    "heal",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "ancient_apparition": {
+   "name": "Ancient Apparition",
+   "traits": [
+    "global",
+    "role_disabler",
+    "role_nuker",
+    "role_support",
+    "silence"
+   ],
+   "review": [
+    "silence"
+   ]
+  },
+  "antimage": {
+   "name": "Anti-Mage",
+   "traits": [
+    "mana_burn",
+    "role_carry",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "arc_warden": {
+   "name": "Arc Warden",
+   "traits": [
+    "role_carry",
+    "role_escape",
+    "role_nuker",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "axe": {
+   "name": "Axe",
+   "traits": [
+    "bkb_pierce",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator"
+   ]
+  },
+  "bane": {
+   "name": "Bane",
+   "traits": [
+    "bkb_pierce",
+    "role_disabler",
+    "role_durable",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "batrider": {
+   "name": "Batrider",
+   "traits": [
+    "bkb_pierce",
+    "role_disabler",
+    "role_escape",
+    "role_initiator"
+   ]
+  },
+  "beastmaster": {
+   "name": "Beastmaster",
+   "traits": [
+    "bkb_pierce",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "summons"
+   ]
+  },
+  "bloodseeker": {
+   "name": "Bloodseeker",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "silence"
+   ],
+   "review": [
+    "silence"
+   ]
+  },
+  "bounty_hunter": {
+   "name": "Bounty Hunter",
+   "traits": [
+    "ganker",
+    "invis",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "brewmaster": {
+   "name": "Brewmaster",
+   "traits": [
+    "evasion",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "bristleback": {
+   "name": "Bristleback",
+   "traits": [
+    "role_carry",
+    "role_durable",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "broodmother": {
+   "name": "Broodmother",
+   "traits": [
+    "invis",
+    "role_carry",
+    "role_escape",
+    "role_nuker",
+    "role_pusher",
+    "split_push",
+    "summons"
+   ]
+  },
+  "centaur": {
+   "name": "Centaur Warrunner",
+   "traits": [
+    "big_aoe_ult",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "chaos_knight": {
+   "name": "Chaos Knight",
+   "traits": [
+    "illusion",
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_pusher",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "chen": {
+   "name": "Chen",
+   "traits": [
+    "heal",
+    "role_pusher",
+    "role_support",
+    "summons"
+   ]
+  },
+  "clinkz": {
+   "name": "Clinkz",
+   "traits": [
+    "ganker",
+    "invis",
+    "role_carry",
+    "role_escape",
+    "role_pusher",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "crystal_maiden": {
+   "name": "Crystal Maiden",
+   "traits": [
+    "role_disabler",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "dark_seer": {
+   "name": "Dark Seer",
+   "traits": [
+    "big_aoe_ult",
+    "illusion",
+    "role_disabler",
+    "role_escape",
+    "role_initiator"
+   ]
+  },
+  "dark_willow": {
+   "name": "Dark Willow",
+   "traits": [
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "dawnbreaker": {
+   "name": "Dawnbreaker",
+   "traits": [
+    "bkb_pierce",
+    "global",
+    "role_carry",
+    "role_durable"
+   ],
+   "review": [
+    "bkb_pierce",
+    "global"
+   ]
+  },
+  "dazzle": {
+   "name": "Dazzle",
+   "traits": [
+    "heal",
+    "role_disabler",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "death_prophet": {
+   "name": "Death Prophet",
+   "traits": [
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_nuker",
+    "role_pusher",
+    "silence",
+    "split_push"
+   ]
+  },
+  "disruptor": {
+   "name": "Disruptor",
+   "traits": [
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_support",
+    "silence"
+   ],
+   "review": [
+    "silence"
+   ]
+  },
+  "doom_bringer": {
+   "name": "Doom",
+   "traits": [
+    "bkb_pierce",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "silence"
+   ]
+  },
+  "dragon_knight": {
+   "name": "Dragon Knight",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "role_pusher"
+   ]
+  },
+  "drow_ranger": {
+   "name": "Drow Ranger",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_pusher",
+    "silence"
+   ]
+  },
+  "earth_spirit": {
+   "name": "Earth Spirit",
+   "traits": [
+    "ganker",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator",
+    "role_nuker",
+    "silence"
+   ]
+  },
+  "earthshaker": {
+   "name": "Earthshaker",
+   "traits": [
+    "big_aoe_ult",
+    "magic_burst",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "elder_titan": {
+   "name": "Elder Titan",
+   "traits": [
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "ember_spirit": {
+   "name": "Ember Spirit",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "enchantress": {
+   "name": "Enchantress",
+   "traits": [
+    "heal",
+    "role_disabler",
+    "role_durable",
+    "role_pusher",
+    "role_support",
+    "summons"
+   ]
+  },
+  "enigma": {
+   "name": "Enigma",
+   "traits": [
+    "big_aoe_ult",
+    "bkb_pierce",
+    "role_disabler",
+    "role_initiator",
+    "role_pusher",
+    "summons"
+   ]
+  },
+  "faceless_void": {
+   "name": "Faceless Void",
+   "traits": [
+    "big_aoe_ult",
+    "bkb_pierce",
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator"
+   ]
+  },
+  "furion": {
+   "name": "Nature's Prophet",
+   "traits": [
+    "global",
+    "role_carry",
+    "role_escape",
+    "role_nuker",
+    "role_pusher",
+    "split_push",
+    "summons"
+   ]
+  },
+  "grimstroke": {
+   "name": "Grimstroke",
+   "traits": [
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support",
+    "silence",
+    "summons"
+   ],
+   "review": [
+    "silence",
+    "summons"
+   ]
+  },
+  "gyrocopter": {
+   "name": "Gyrocopter",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_nuker"
+   ]
+  },
+  "hoodwink": {
+   "name": "Hoodwink",
+   "traits": [
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "huskar": {
+   "name": "Huskar",
+   "traits": [
+    "heal",
+    "role_carry",
+    "role_durable",
+    "role_initiator",
+    "silence"
+   ],
+   "review": [
+    "silence"
+   ]
+  },
+  "invoker": {
+   "name": "Invoker",
+   "traits": [
+    "global",
+    "invis",
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_pusher",
+    "summons"
+   ]
+  },
+  "jakiro": {
+   "name": "Jakiro",
+   "traits": [
+    "big_aoe_ult",
+    "magic_burst",
+    "role_disabler",
+    "role_nuker",
+    "role_pusher",
+    "role_support"
+   ]
+  },
+  "juggernaut": {
+   "name": "Juggernaut",
+   "traits": [
+    "heal",
+    "physical_burst",
+    "role_carry",
+    "role_escape",
+    "role_pusher",
+    "split_push",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "keeper_of_the_light": {
+   "name": "Keeper of the Light",
+   "traits": [
+    "role_disabler",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "kez": {
+   "name": "Kez",
+   "traits": [
+    "invis",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "silence"
+   ],
+   "review": [
+    "invis",
+    "silence"
+   ]
+  },
+  "kunkka": {
+   "name": "Kunkka",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "largo": {
+   "name": "Largo",
+   "traits": [
+    "role_disabler",
+    "role_durable",
+    "role_support"
+   ]
+  },
+  "legion_commander": {
+   "name": "Legion Commander",
+   "traits": [
+    "bkb_pierce",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "leshrac": {
+   "name": "Leshrac",
+   "traits": [
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_nuker",
+    "role_pusher",
+    "role_support",
+    "split_push",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "lich": {
+   "name": "Lich",
+   "traits": [
+    "magic_burst",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "life_stealer": {
+   "name": "Lifestealer",
+   "traits": [
+    "heal",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_escape"
+   ]
+  },
+  "lina": {
+   "name": "Lina",
+   "traits": [
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "lion": {
+   "name": "Lion",
+   "traits": [
+    "magic_burst",
+    "mana_burn",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "lone_druid": {
+   "name": "Lone Druid",
+   "traits": [
+    "role_carry",
+    "role_durable",
+    "role_pusher",
+    "split_push",
+    "summons"
+   ]
+  },
+  "luna": {
+   "name": "Luna",
+   "traits": [
+    "global",
+    "role_carry",
+    "role_nuker",
+    "role_pusher"
+   ],
+   "review": [
+    "global"
+   ]
+  },
+  "lycan": {
+   "name": "Lycan",
+   "traits": [
+    "global",
+    "physical_burst",
+    "role_carry",
+    "role_durable",
+    "role_escape",
+    "role_pusher",
+    "split_push",
+    "summons"
+   ],
+   "review": [
+    "global"
+   ]
+  },
+  "magnataur": {
+   "name": "Magnus",
+   "traits": [
+    "big_aoe_ult",
+    "bkb_pierce",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "marci": {
+   "name": "Marci",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "mars": {
+   "name": "Mars",
+   "traits": [
+    "big_aoe_ult",
+    "bkb_pierce",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "medusa": {
+   "name": "Medusa",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_durable"
+   ]
+  },
+  "meepo": {
+   "name": "Meepo",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker",
+    "role_pusher",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "mirana": {
+   "name": "Mirana",
+   "traits": [
+    "ganker",
+    "invis",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "monkey_king": {
+   "name": "Monkey King",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_initiator"
+   ]
+  },
+  "morphling": {
+   "name": "Morphling",
+   "traits": [
+    "heal",
+    "illusion",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "muerta": {
+   "name": "Muerta",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_nuker",
+    "silence",
+    "summons"
+   ],
+   "review": [
+    "silence",
+    "summons"
+   ]
+  },
+  "naga_siren": {
+   "name": "Naga Siren",
+   "traits": [
+    "illusion",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_pusher",
+    "role_support",
+    "split_push"
+   ]
+  },
+  "necrolyte": {
+   "name": "Necrophos",
+   "traits": [
+    "heal",
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_nuker"
+   ]
+  },
+  "nevermore": {
+   "name": "Shadow Fiend",
+   "traits": [
+    "role_carry",
+    "role_nuker"
+   ]
+  },
+  "night_stalker": {
+   "name": "Night Stalker",
+   "traits": [
+    "ganker",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "silence",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "nyx_assassin": {
+   "name": "Nyx Assassin",
+   "traits": [
+    "ganker",
+    "invis",
+    "magic_burst",
+    "mana_burn",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "obsidian_destroyer": {
+   "name": "Outworld Devourer",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_nuker"
+   ]
+  },
+  "ogre_magi": {
+   "name": "Ogre Magi",
+   "traits": [
+    "magic_burst",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "omniknight": {
+   "name": "Omniknight",
+   "traits": [
+    "heal",
+    "role_durable",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "oracle": {
+   "name": "Oracle",
+   "traits": [
+    "heal",
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "pangolier": {
+   "name": "Pangolier",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "phantom_assassin": {
+   "name": "Phantom Assassin",
+   "traits": [
+    "evasion",
+    "physical_burst",
+    "role_carry",
+    "role_escape"
+   ]
+  },
+  "phantom_lancer": {
+   "name": "Phantom Lancer",
+   "traits": [
+    "illusion",
+    "role_carry",
+    "role_escape",
+    "role_nuker",
+    "role_pusher",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "phoenix": {
+   "name": "Phoenix",
+   "traits": [
+    "bkb_pierce",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "bkb_pierce",
+    "summons"
+   ]
+  },
+  "primal_beast": {
+   "name": "Primal Beast",
+   "traits": [
+    "bkb_pierce",
+    "role_disabler",
+    "role_durable",
+    "role_initiator"
+   ],
+   "review": [
+    "bkb_pierce"
+   ]
+  },
+  "puck": {
+   "name": "Puck",
+   "traits": [
+    "big_aoe_ult",
+    "magic_burst",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker",
+    "silence"
+   ]
+  },
+  "pudge": {
+   "name": "Pudge",
+   "traits": [
+    "bkb_pierce",
+    "ganker",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker"
+   ],
+   "review": [
+    "bkb_pierce"
+   ]
+  },
+  "pugna": {
+   "name": "Pugna",
+   "traits": [
+    "heal",
+    "magic_burst",
+    "role_nuker",
+    "role_pusher"
+   ]
+  },
+  "queenofpain": {
+   "name": "Queen of Pain",
+   "traits": [
+    "ganker",
+    "magic_burst",
+    "role_carry",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "rattletrap": {
+   "name": "Clockwerk",
+   "traits": [
+    "global",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker"
+   ],
+   "review": [
+    "global"
+   ]
+  },
+  "razor": {
+   "name": "Razor",
+   "traits": [
+    "role_carry",
+    "role_durable",
+    "role_nuker",
+    "role_pusher"
+   ]
+  },
+  "riki": {
+   "name": "Riki",
+   "traits": [
+    "ganker",
+    "invis",
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "silence"
+   ]
+  },
+  "ringmaster": {
+   "name": "Ring Master",
+   "traits": [
+    "illusion",
+    "invis",
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support",
+    "silence",
+    "summons"
+   ],
+   "review": [
+    "illusion",
+    "invis",
+    "silence",
+    "summons"
+   ]
+  },
+  "rubick": {
+   "name": "Rubick",
+   "traits": [
+    "role_disabler",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "sand_king": {
+   "name": "Sand King",
+   "traits": [
+    "big_aoe_ult",
+    "invis",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "shadow_demon": {
+   "name": "Shadow Demon",
+   "traits": [
+    "illusion",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "shadow_shaman": {
+   "name": "Shadow Shaman",
+   "traits": [
+    "magic_burst",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_pusher",
+    "role_support",
+    "summons"
+   ]
+  },
+  "shredder": {
+   "name": "Timbersaw",
+   "traits": [
+    "role_durable",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "silencer": {
+   "name": "Silencer",
+   "traits": [
+    "global",
+    "role_carry",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_support",
+    "silence"
+   ]
+  },
+  "skeleton_king": {
+   "name": "Wraith King",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "skywrath_mage": {
+   "name": "Skywrath Mage",
+   "traits": [
+    "magic_burst",
+    "role_disabler",
+    "role_nuker",
+    "role_support",
+    "silence"
+   ]
+  },
+  "slardar": {
+   "name": "Slardar",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator"
+   ]
+  },
+  "slark": {
+   "name": "Slark",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "snapfire": {
+   "name": "Snapfire",
+   "traits": [
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "sniper": {
+   "name": "Sniper",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_nuker"
+   ]
+  },
+  "spectre": {
+   "name": "Spectre",
+   "traits": [
+    "global",
+    "illusion",
+    "role_carry",
+    "role_durable",
+    "role_escape"
+   ]
+  },
+  "spirit_breaker": {
+   "name": "Spirit Breaker",
+   "traits": [
+    "ganker",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator"
+   ]
+  },
+  "storm_spirit": {
+   "name": "Storm Spirit",
+   "traits": [
+    "ganker",
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "sven": {
+   "name": "Sven",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "techies": {
+   "name": "Techies",
+   "traits": [
+    "role_disabler",
+    "role_nuker"
+   ]
+  },
+  "templar_assassin": {
+   "name": "Templar Assassin",
+   "traits": [
+    "invis",
+    "physical_burst",
+    "role_carry",
+    "role_escape"
+   ]
+  },
+  "terrorblade": {
+   "name": "Terrorblade",
+   "traits": [
+    "illusion",
+    "role_carry",
+    "role_nuker",
+    "role_pusher",
+    "split_push"
+   ]
+  },
+  "tidehunter": {
+   "name": "Tidehunter",
+   "traits": [
+    "big_aoe_ult",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "tinker": {
+   "name": "Tinker",
+   "traits": [
+    "magic_burst",
+    "role_carry",
+    "role_nuker",
+    "role_pusher",
+    "split_push"
+   ]
+  },
+  "tiny": {
+   "name": "Tiny",
+   "traits": [
+    "magic_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator",
+    "role_nuker",
+    "role_pusher"
+   ]
+  },
+  "treant": {
+   "name": "Treant Protector",
+   "traits": [
+    "global",
+    "heal",
+    "invis",
+    "role_disabler",
+    "role_durable",
+    "role_escape",
+    "role_initiator",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "troll_warlord": {
+   "name": "Troll Warlord",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_pusher"
+   ]
+  },
+  "tusk": {
+   "name": "Tusk",
+   "traits": [
+    "ganker",
+    "role_disabler",
+    "role_initiator",
+    "role_nuker"
+   ]
+  },
+  "undying": {
+   "name": "Undying",
+   "traits": [
+    "heal",
+    "role_disabler",
+    "role_durable",
+    "role_nuker",
+    "role_support",
+    "silence",
+    "summons"
+   ],
+   "review": [
+    "silence"
+   ]
+  },
+  "ursa": {
+   "name": "Ursa",
+   "traits": [
+    "physical_burst",
+    "role_carry",
+    "role_disabler",
+    "role_durable"
+   ]
+  },
+  "vengefulspirit": {
+   "name": "Vengeful Spirit",
+   "traits": [
+    "role_disabler",
+    "role_escape",
+    "role_initiator",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "venomancer": {
+   "name": "Venomancer",
+   "traits": [
+    "role_disabler",
+    "role_initiator",
+    "role_nuker",
+    "role_pusher",
+    "role_support",
+    "summons"
+   ]
+  },
+  "viper": {
+   "name": "Viper",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_durable",
+    "role_initiator"
+   ]
+  },
+  "visage": {
+   "name": "Visage",
+   "traits": [
+    "role_disabler",
+    "role_durable",
+    "role_nuker",
+    "role_pusher",
+    "role_support",
+    "summons"
+   ]
+  },
+  "void_spirit": {
+   "name": "Void Spirit",
+   "traits": [
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_nuker"
+   ]
+  },
+  "warlock": {
+   "name": "Warlock",
+   "traits": [
+    "big_aoe_ult",
+    "bkb_pierce",
+    "heal",
+    "role_disabler",
+    "role_initiator",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "bkb_pierce"
+   ]
+  },
+  "weaver": {
+   "name": "Weaver",
+   "traits": [
+    "invis",
+    "role_carry",
+    "role_escape"
+   ]
+  },
+  "windrunner": {
+   "name": "Windranger",
+   "traits": [
+    "evasion",
+    "role_carry",
+    "role_disabler",
+    "role_escape",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "winter_wyvern": {
+   "name": "Winter Wyvern",
+   "traits": [
+    "heal",
+    "role_disabler",
+    "role_nuker",
+    "role_support"
+   ]
+  },
+  "wisp": {
+   "name": "Io",
+   "traits": [
+    "global",
+    "heal",
+    "role_escape",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "witch_doctor": {
+   "name": "Witch Doctor",
+   "traits": [
+    "heal",
+    "magic_burst",
+    "role_disabler",
+    "role_nuker",
+    "role_support",
+    "summons"
+   ],
+   "review": [
+    "summons"
+   ]
+  },
+  "zuus": {
+   "name": "Zeus",
+   "traits": [
+    "global",
+    "magic_burst",
+    "role_carry",
+    "role_nuker"
+   ]
+  }
+ }
+}

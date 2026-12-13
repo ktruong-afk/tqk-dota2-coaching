@@ -1,0 +1,2394 @@
+{
+ "_note": "Tag đồ viết tay; giá / cd / components tự lấy từ constants. Claude gắn, cần anh duyệt. usable_when_*: đồ không bị câm chặn, nhưng hex / choáng chặn.",
+ "items": {
+  "orchid": {
+   "key": "orchid",
+   "name": "Orchid Malevolence",
+   "cost": 3275,
+   "cd": 18,
+   "components": [
+    "oblivion_staff",
+    "claymore"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:silence",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 5
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "bloodthorn": {
+   "key": "bloodthorn",
+   "name": "Bloodthorn",
+   "cost": 6400,
+   "cd": 15,
+   "components": [
+    "orchid",
+    "oblivion_staff"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:silence",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 5
+    },
+    {
+     "t": "cap:true_strike"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "note": "30%→60% sát thương nhận trong câm"
+    }
+   ]
+  },
+  "sheepstick": {
+   "key": "sheepstick",
+   "name": "Scythe of Vyse",
+   "cost": 5200,
+   "cd": 20,
+   "components": [
+    "mystic_staff",
+    "tiara_of_selemene"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:hex",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 2.8
+    }
+   ]
+  },
+  "abyssal_blade": {
+   "key": "abyssal_blade",
+   "name": "Abyssal Blade",
+   "cost": 6250,
+   "cd": 35,
+   "components": [
+    "basher",
+    "dragon_lance"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:stun",
+     "delivery": "targeted",
+     "bkb": "pierces",
+     "dur": 1.6
+    },
+    {
+     "t": "cap:stun",
+     "delivery": "attack",
+     "bkb": "n/a",
+     "dur": 1.2,
+     "note": "bash nội tại (theo xác suất)",
+     "rel": 0.3
+    }
+   ]
+  },
+  "heavens_halberd": {
+   "key": "heavens_halberd",
+   "name": "Heaven's Halberd",
+   "cost": 3400,
+   "cd": 16,
+   "components": [
+    "ogre_axe",
+    "helm_of_iron_will"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:disarm",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 3,
+     "note": "tầm dùng 500, chỉ giải được bằng strong dispel"
+    },
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:armor"
+    }
+   ]
+  },
+  "nullifier": {
+   "key": "nullifier",
+   "name": "Nullifier",
+   "cost": 4350,
+   "cd": 10,
+   "components": [
+    "relic",
+    "splintmail"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:dispel_buffs",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 4
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 4
+    }
+   ]
+  },
+  "spirit_vessel": {
+   "key": "spirit_vessel",
+   "name": "Spirit Vessel",
+   "cost": 2725,
+   "cd": 10,
+   "components": [
+    "urn_of_shadows",
+    "diadem"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:heal_reduce",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 8
+    },
+    {
+     "t": "cap:burst_pure",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "note": "trừ 4% máu hiện tại mỗi giây"
+    }
+   ]
+  },
+  "urn_of_shadows": {
+   "key": "urn_of_shadows",
+   "name": "Urn of Shadows",
+   "cost": 825,
+   "cd": 10,
+   "components": [
+    "sobi_mask",
+    "ring_of_protection",
+    "circlet",
+    ""
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:heal_reduce",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "note": "yếu hơn Vessel, có số lần dùng giới hạn"
+    }
+   ]
+  },
+  "silver_edge": {
+   "key": "silver_edge",
+   "name": "Silver Edge",
+   "cost": 5700,
+   "cd": 20,
+   "components": [
+    "invis_sword",
+    "demon_edge"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:break",
+     "delivery": "attack_after_invis",
+     "bkb": "n/a",
+     "dur": 4
+    },
+    {
+     "t": "def:invis"
+    }
+   ]
+  },
+  "diffusal_blade": {
+   "key": "diffusal_blade",
+   "name": "Diffusal Blade",
+   "cost": 2500,
+   "cd": 15,
+   "components": [
+    "blade_of_alacrity",
+    "robe"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:mana_burn",
+     "delivery": "attack",
+     "bkb": "n/a"
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 4
+    }
+   ]
+  },
+  "monkey_king_bar": {
+   "key": "monkey_king_bar",
+   "name": "Monkey King Bar",
+   "cost": 5000,
+   "cd": false,
+   "components": [
+    "demon_edge",
+    "blitz_knuckles",
+    "quarterstaff"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:true_strike"
+    }
+   ]
+  },
+  "dust": {
+   "key": "dust",
+   "name": "Dust of Appearance",
+   "cost": 80,
+   "cd": 30,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:true_sight",
+     "delivery": "area",
+     "bkb": "n/a",
+     "dur": 12
+    }
+   ]
+  },
+  "ward_sentry": {
+   "key": "ward_sentry",
+   "name": "Sentry Ward",
+   "cost": 50,
+   "cd": 1,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:true_sight",
+     "delivery": "area",
+     "bkb": "n/a"
+    }
+   ]
+  },
+  "gem": {
+   "key": "gem",
+   "name": "Gem of True Sight",
+   "cost": 900,
+   "cd": 12,
+   "components": [],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:true_sight",
+     "delivery": "area",
+     "bkb": "n/a",
+     "note": "người mang bị lộ cho địch"
+    }
+   ]
+  },
+  "manta": {
+   "key": "manta",
+   "name": "Manta Style",
+   "cost": 4650,
+   "cd": 34,
+   "components": [
+    "yasha",
+    "diadem"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:cleanse_basic",
+     "usable_when_silenced": true,
+     "usable_when_stunned": false,
+     "usable_when_hexed": false
+    },
+    {
+     "t": "def:illusions"
+    },
+    {
+     "t": "def:disjoint"
+    }
+   ]
+  },
+  "sphere": {
+   "key": "sphere",
+   "name": "Linken's Sphere",
+   "cost": 4800,
+   "cd": 14,
+   "components": [
+    "pers",
+    "ultimate_orb",
+    ""
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:absorb_targeted",
+     "count": 1
+    }
+   ]
+  },
+  "lotus_orb": {
+   "key": "lotus_orb",
+   "name": "Lotus Orb",
+   "cost": 3850,
+   "cd": 15,
+   "components": [
+    "pers",
+    "platemail",
+    "energy_booster"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:reflect_targeted",
+     "dur": 5
+    },
+    {
+     "t": "def:cleanse_basic"
+    }
+   ]
+  },
+  "black_king_bar": {
+   "key": "black_king_bar",
+   "name": "Black King Bar",
+   "cost": 4050,
+   "cd": 95,
+   "components": [
+    "mithril_hammer",
+    "ogre_axe"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:spell_immune",
+     "dur": 9
+    },
+    {
+     "t": "def:cleanse_basic",
+     "note": "bật là gỡ cơ bản"
+    },
+    {
+     "t": "def:damage_reduction",
+     "note": "giảm phép 60%"
+    }
+   ]
+  },
+  "aeon_disk": {
+   "key": "aeon_disk",
+   "name": "Aeon Disk",
+   "cost": 3000,
+   "cd": 105,
+   "components": [
+    "vitality_booster",
+    "energy_booster"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:anti_death",
+     "dur": 2.5
+    },
+    {
+     "t": "def:cleanse_strong"
+    }
+   ]
+  },
+  "blink": {
+   "key": "blink",
+   "name": "Blink Dagger",
+   "cost": 2250,
+   "cd": 15,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_blink",
+     "note": "là ĐỒ nên câm không chặn; hex / choáng chặn; 3 giây sau khi bị hero đánh thì không dùng được"
+    }
+   ]
+  },
+  "cyclone": {
+   "key": "cyclone",
+   "name": "Eul's Scepter of Divinity",
+   "cost": 2600,
+   "cd": 23,
+   "components": [
+    "staff_of_wizardry",
+    "void_stone",
+    "wind_lace"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:invuln",
+     "dur": 2.5,
+     "note": "tự dùng: né phép nhắm mục tiêu"
+    },
+    {
+     "t": "cap:invuln_lift",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 2.5,
+     "rel": 0.6
+    },
+    {
+     "t": "def:cleanse_basic"
+    }
+   ]
+  },
+  "ghost": {
+   "key": "ghost",
+   "name": "Ghost Scepter",
+   "cost": 1500,
+   "cd": 22,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:ethereal",
+     "dur": 4
+    }
+   ]
+  },
+  "force_staff": {
+   "key": "force_staff",
+   "name": "Force Staff",
+   "cost": 2200,
+   "cd": 19,
+   "components": [
+    "staff_of_wizardry",
+    "fluffy_hat"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_push",
+     "note": "cú đẩy không thể bị dispel"
+    },
+    {
+     "t": "cap:pull_push",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "glimmer_cape": {
+   "key": "glimmer_cape",
+   "name": "Glimmer Cape",
+   "cost": 2150,
+   "cd": 15,
+   "components": [
+    "shadow_amulet",
+    "shawl"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:invis"
+    },
+    {
+     "t": "def:damage_reduction",
+     "note": "kháng phép"
+    }
+   ]
+  },
+  "blade_mail": {
+   "key": "blade_mail",
+   "name": "Blade Mail",
+   "cost": 2400,
+   "cd": 25,
+   "components": [
+    "broadsword",
+    "splintmail"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:reflect_damage",
+     "dur": 4.5
+    }
+   ]
+  },
+  "crimson_guard": {
+   "key": "crimson_guard",
+   "name": "Crimson Guard",
+   "cost": 3725,
+   "cd": 40,
+   "components": [
+    "vanguard",
+    "buckler",
+    "helm_of_iron_will"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:damage_reduction",
+     "note": "chặn sát thương vật lý cho cả nhóm (Guard có thể bị dispel), kèm Buckler Aura +2 giáp"
+    }
+   ]
+  },
+  "shivas_guard": {
+   "key": "shivas_guard",
+   "name": "Shiva's Guard",
+   "cost": 4500,
+   "cd": 27,
+   "components": [
+    "platemail",
+    "splintmail",
+    "chasm_stone"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:slow",
+     "delivery": "aoe",
+     "bkb": "blocked"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "aoe",
+     "bkb": "blocked"
+    },
+    {
+     "t": "cap:armor_reduce",
+     "note": "giảm tốc đánh"
+    }
+   ]
+  },
+  "pipe": {
+   "key": "pipe",
+   "name": "Pipe of Insight",
+   "cost": 3725,
+   "cd": 50,
+   "components": [
+    "ring_of_tarrasque",
+    "cloak",
+    "shawl",
+    ""
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:shield",
+     "dur": 12,
+     "note": "chặn sát thương phép cho đội (Barrier có thể bị dispel)"
+    }
+   ]
+  },
+  "armlet": {
+   "key": "armlet",
+   "name": "Armlet of Mordiggian",
+   "cost": 2500,
+   "cd": false,
+   "components": [
+    "helm_of_iron_will",
+    "gloves",
+    "blades_of_attack"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "def:self_heal",
+     "note": "Armlet tăng sát thương và hồi máu nhưng hao máu"
+    }
+   ]
+  },
+  "bfury": {
+   "key": "bfury",
+   "name": "Battle Fury",
+   "cost": 3900,
+   "cd": 4,
+   "components": [
+    "pers",
+    "broadsword",
+    "broadsword",
+    "quelling_blade"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:damage"
+    },
+    {
+     "t": "use:cleave"
+    },
+    {
+     "t": "note:farm_tool"
+    }
+   ]
+  },
+  "desolator": {
+   "key": "desolator",
+   "name": "Desolator",
+   "cost": 3500,
+   "cd": false,
+   "components": [
+    "mithril_hammer",
+    "mithril_hammer",
+    "blight_stone"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:armor_reduce",
+     "delivery": "attack",
+     "bkb": "n/a"
+    }
+   ]
+  },
+  "basher": {
+   "key": "basher",
+   "name": "Skull Basher",
+   "cost": 2875,
+   "cd": 2,
+   "components": [
+    "mithril_hammer",
+    "belt_of_strength"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:stun",
+     "delivery": "attack",
+     "bkb": "n/a",
+     "dur": 1.2,
+     "note": "theo xác suất",
+     "rel": 0.3
+    }
+   ]
+  },
+  "mjollnir": {
+   "key": "mjollnir",
+   "name": "Mjollnir",
+   "cost": 5500,
+   "cd": 35,
+   "components": [
+    "maelstrom",
+    "hyperstone"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:shield",
+     "note": "khiên tĩnh điện"
+    },
+    {
+     "t": "use:chain_lightning"
+    }
+   ]
+  },
+  "radiance": {
+   "key": "radiance",
+   "name": "Radiance",
+   "cost": 4700,
+   "cd": false,
+   "components": [
+    "relic",
+    "talisman_of_evasion"
+   ],
+   "use": "aura",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "aoe",
+     "bkb": "n/a",
+     "note": "đốt quanh người"
+    }
+   ]
+  },
+  "satanic": {
+   "key": "satanic",
+   "name": "Satanic",
+   "cost": 5050,
+   "cd": 30,
+   "components": [
+    "reaver",
+    "claymore",
+    "lifesteal"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:lifesteal"
+    }
+   ]
+  },
+  "butterfly": {
+   "key": "butterfly",
+   "name": "Butterfly",
+   "cost": 5450,
+   "cd": false,
+   "components": [
+    "eagle",
+    "quarterstaff",
+    "talisman_of_evasion"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:evasion"
+    }
+   ]
+  },
+  "ultimate_scepter": {
+   "key": "ultimate_scepter",
+   "name": "Aghanim's Scepter",
+   "cost": 4200,
+   "cd": false,
+   "components": [
+    "point_booster",
+    "staff_of_wizardry",
+    "ogre_axe",
+    "blade_of_alacrity"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:all"
+    }
+   ]
+  },
+  "kaya": {
+   "key": "kaya",
+   "name": "Kaya",
+   "cost": 2100,
+   "cd": false,
+   "components": [
+    "staff_of_wizardry",
+    "robe"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:magic_amp"
+    }
+   ]
+  },
+  "aether_lens": {
+   "key": "aether_lens",
+   "name": "Aether Lens",
+   "cost": 2275,
+   "cd": false,
+   "components": [
+    "energy_booster",
+    "void_stone"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:cast_range"
+    }
+   ]
+  },
+  "mekansm": {
+   "key": "mekansm",
+   "name": "Mekansm",
+   "cost": 1775,
+   "cd": 50,
+   "components": [
+    "headdress",
+    "chainmail"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:self_heal",
+     "note": "hồi máu cho đội"
+    }
+   ]
+  },
+  "guardian_greaves": {
+   "key": "guardian_greaves",
+   "name": "Guardian Greaves",
+   "cost": 4450,
+   "cd": 45,
+   "components": [
+    "arcane_boots",
+    "mekansm"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:self_heal",
+     "note": "hồi máu / mana cho đội"
+    },
+    {
+     "t": "def:cleanse_basic"
+    }
+   ]
+  },
+  "veil_of_discord": {
+   "key": "veil_of_discord",
+   "name": "Veil of Discord",
+   "cost": 1700,
+   "cd": 16,
+   "components": [
+    "voodoo_mask",
+    "robe",
+    "fluffy_hat"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:magic_amp",
+     "delivery": "aoe",
+     "bkb": "blocked",
+     "dur": 16
+    }
+   ]
+  },
+  "ethereal_blade": {
+   "key": "ethereal_blade",
+   "name": "Ethereal Blade",
+   "cost": 5200,
+   "cd": 22,
+   "components": [
+    "ultimate_orb",
+    "ghost"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:magic_amp",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 4
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    },
+    {
+     "t": "def:ethereal",
+     "note": "dùng lên mình"
+    }
+   ]
+  },
+  "vanguard": {
+   "key": "vanguard",
+   "name": "Vanguard",
+   "cost": 1700,
+   "cd": false,
+   "components": [
+    "vitality_booster",
+    "ring_of_health"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:damage_reduction"
+    }
+   ]
+  },
+  "overwhelming_blink": {
+   "key": "overwhelming_blink",
+   "name": "Overwhelming Blink",
+   "cost": 6800,
+   "cd": 15,
+   "components": [
+    "blink",
+    "reaver"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_blink"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "aoe",
+     "bkb": "n/a",
+     "note": "sát thương sau khi nhảy"
+    }
+   ]
+  },
+  "swift_blink": {
+   "key": "swift_blink",
+   "name": "Swift Blink",
+   "cost": 6800,
+   "cd": 15,
+   "components": [
+    "blink",
+    "eagle"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_blink"
+    },
+    {
+     "t": "stat:agi"
+    }
+   ]
+  },
+  "arcane_blink": {
+   "key": "arcane_blink",
+   "name": "Arcane Blink",
+   "cost": 6800,
+   "cd": 9,
+   "components": [
+    "blink",
+    "mystic_staff"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_blink"
+    },
+    {
+     "t": "def:self_heal"
+    }
+   ]
+  },
+  "wind_waker": {
+   "key": "wind_waker",
+   "name": "Wind Waker",
+   "cost": 6800,
+   "cd": 19,
+   "components": [
+    "cyclone",
+    "mystic_staff"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:invuln",
+     "dur": 2.5
+    },
+    {
+     "t": "cap:invuln_lift",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 2.5,
+     "rel": 0.6
+    },
+    {
+     "t": "def:cleanse_basic"
+    },
+    {
+     "t": "def:escape_push"
+    }
+   ]
+  },
+  "hurricane_pike": {
+   "key": "hurricane_pike",
+   "name": "Hurricane Pike",
+   "cost": 4450,
+   "cd": 19,
+   "components": [
+    "force_staff",
+    "dragon_lance"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_push",
+     "note": "cú đẩy không thể bị dispel (4 đòn đánh cộng thêm vẫn dispel được)"
+    },
+    {
+     "t": "cap:pull_push",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "dagon": {
+   "key": "dagon",
+   "name": "Dagon",
+   "cost": 3050,
+   "cd": 27,
+   "components": [
+    "point_booster",
+    "crown",
+    "wizard_hat"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "dagon_2": {
+   "key": "dagon_2",
+   "name": "Dagon",
+   "cost": 4200,
+   "cd": 27,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "dagon_3": {
+   "key": "dagon_3",
+   "name": "Dagon",
+   "cost": 5350,
+   "cd": 27,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "dagon_4": {
+   "key": "dagon_4",
+   "name": "Dagon",
+   "cost": 6500,
+   "cd": 27,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "dagon_5": {
+   "key": "dagon_5",
+   "name": "Dagon",
+   "cost": 7650,
+   "cd": 27,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "necronomicon": {
+   "key": "necronomicon",
+   "name": "Necronomicon",
+   "cost": 2050,
+   "cd": 80,
+   "components": [
+    "sobi_mask",
+    "sobi_mask",
+    "belt_of_strength"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:summons"
+    },
+    {
+     "t": "cap:mana_burn",
+     "delivery": "attack",
+     "bkb": "n/a"
+    }
+   ]
+  },
+  "necronomicon_2": {
+   "key": "necronomicon_2",
+   "name": "Necronomicon",
+   "cost": 3300,
+   "cd": 80,
+   "components": [
+    "necronomicon",
+    "recipe_necronomicon"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:summons"
+    },
+    {
+     "t": "cap:mana_burn",
+     "delivery": "attack",
+     "bkb": "n/a"
+    }
+   ]
+  },
+  "necronomicon_3": {
+   "key": "necronomicon_3",
+   "name": "Necronomicon",
+   "cost": 4550,
+   "cd": 80,
+   "components": [
+    "necronomicon_2",
+    "recipe_necronomicon"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:summons"
+    },
+    {
+     "t": "cap:mana_burn",
+     "delivery": "attack",
+     "bkb": "n/a"
+    },
+    {
+     "t": "cap:true_sight",
+     "delivery": "aura",
+     "bkb": "n/a"
+    }
+   ]
+  },
+  "refresher": {
+   "key": "refresher",
+   "name": "Refresher Orb",
+   "cost": 5000,
+   "cd": 180,
+   "components": [
+    "ring_of_tarrasque",
+    "tiara_of_selemene"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "note:reset_cooldowns"
+    }
+   ]
+  },
+  "bloodstone": {
+   "key": "bloodstone",
+   "name": "Bloodstone",
+   "cost": 4700,
+   "cd": 30,
+   "components": [
+    "veil_of_discord",
+    "soul_booster"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:lifesteal",
+     "note": "spell lifesteal"
+    },
+    {
+     "t": "def:anti_death",
+     "note": "hồi sinh nhanh"
+    }
+   ]
+  },
+  "meteor_hammer": {
+   "key": "meteor_hammer",
+   "name": "Meteor Hammer",
+   "cost": 2850,
+   "cd": 24,
+   "components": [
+    "kaya",
+    "crown"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:stun",
+     "delivery": "aoe",
+     "bkb": "blocked",
+     "dur": 0.75,
+     "note": "phải channel, ngắt được"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "aoe",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "crellas_crozier": {
+   "key": "crellas_crozier",
+   "name": "Crella's Crozier",
+   "cost": 4800,
+   "cd": 20,
+   "components": [
+    "ghost",
+    "soul_booster"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:ethereal",
+     "dur": 4
+    }
+   ]
+  },
+  "invis_sword": {
+   "key": "invis_sword",
+   "name": "Shadow Blade",
+   "cost": 3250,
+   "cd": 25,
+   "components": [
+    "claymore",
+    "blitz_knuckles",
+    "shadow_amulet"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:invis"
+    }
+   ]
+  },
+  "gungir": {
+   "key": "gungir",
+   "name": "Gleipnir",
+   "cost": 4650,
+   "cd": 18,
+   "components": [
+    "rod_of_atos",
+    "point_booster",
+    "chasm_stone"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:root",
+     "delivery": "aoe",
+     "bkb": "blocked",
+     "dur": 2
+    }
+   ]
+  },
+  "rod_of_atos": {
+   "key": "rod_of_atos",
+   "name": "Rod of Atos",
+   "cost": 2250,
+   "cd": 18,
+   "components": [
+    "staff_of_wizardry",
+    "vitality_booster"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:root",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 2
+    }
+   ]
+  },
+  "mask_of_madness": {
+   "key": "mask_of_madness",
+   "name": "Mask of Madness",
+   "cost": 1900,
+   "cd": 16,
+   "components": [
+    "quarterstaff",
+    "lifesteal"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "note:self_silence"
+    }
+   ]
+  },
+  "disperser": {
+   "key": "disperser",
+   "name": "Disperser",
+   "cost": 6100,
+   "cd": 15,
+   "components": [
+    "diffusal_blade",
+    "eagle"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:dispel_buffs",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 5
+    },
+    {
+     "t": "def:cleanse_basic"
+    }
+   ]
+  },
+  "harpoon": {
+   "key": "harpoon",
+   "name": "Harpoon",
+   "cost": 4700,
+   "cd": 19,
+   "components": [
+    "echo_sabre",
+    "dragon_lance"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:pull_push",
+     "delivery": "targeted",
+     "bkb": "blocked"
+    }
+   ]
+  },
+  "pavise": {
+   "key": "pavise",
+   "name": "Pavise",
+   "cost": 1350,
+   "cd": 16,
+   "components": [
+    "wizard_hat",
+    "fluffy_hat",
+    "ring_of_protection"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:shield",
+     "note": "chặn sát thương vật lý cho đồng đội"
+    }
+   ]
+  },
+  "solar_crest": {
+   "key": "solar_crest",
+   "name": "Solar Crest",
+   "cost": 2575,
+   "cd": 16,
+   "components": [
+    "pavise",
+    "chainmail",
+    "wind_lace"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:shield",
+     "note": "chặn vật lý cho đồng đội"
+    },
+    {
+     "t": "cap:armor_reduce",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "note": "giảm giáp địch khi dùng lên địch"
+    }
+   ]
+  },
+  "shadow_amulet": {
+   "key": "shadow_amulet",
+   "name": "Shadow Amulet",
+   "cost": 900,
+   "cd": 18,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:invis",
+     "dur": 3.5
+    }
+   ]
+  },
+  "holy_locket": {
+   "key": "holy_locket",
+   "name": "Holy Locket",
+   "cost": 2250,
+   "cd": false,
+   "components": [
+    "magic_wand",
+    "crown"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:self_heal",
+     "note": "hồi cho đồng đội"
+    }
+   ]
+  },
+  "boots_of_bearing": {
+   "key": "boots_of_bearing",
+   "name": "Boots of Bearing",
+   "cost": 4225,
+   "cd": 30,
+   "components": [
+    "tranquil_boots",
+    "ancient_janggo",
+    "ring_of_tarrasque"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:aura_team"
+    }
+   ]
+  },
+  "ancient_janggo": {
+   "key": "ancient_janggo",
+   "name": "Drum of Endurance",
+   "cost": 1625,
+   "cd": 45,
+   "components": [
+    "headdress",
+    "belt_of_strength",
+    "wind_lace"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:aura_team"
+    }
+   ]
+  },
+  "phase_boots": {
+   "key": "phase_boots",
+   "name": "Phase Boots",
+   "cost": 1450,
+   "cd": 8,
+   "components": [
+    "boots",
+    "chainmail",
+    "blades_of_attack"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "note:mobility"
+    }
+   ]
+  },
+  "infused_raindrop": {
+   "key": "infused_raindrop",
+   "name": "Infused Raindrops",
+   "cost": 225,
+   "cd": 7,
+   "components": [],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:shield",
+     "note": "hấp thụ sát thương phép khi nhận đòn phép lớn"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "yasha": {
+   "key": "yasha",
+   "name": "Yasha",
+   "cost": 2100,
+   "cd": false,
+   "components": [
+    "blade_of_alacrity",
+    "boots_of_elves"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:agi"
+    },
+    {
+     "t": "stat:attack_speed"
+    },
+    {
+     "t": "stat:movement_speed"
+    }
+   ]
+  },
+  "headdress": {
+   "key": "headdress",
+   "name": "Headdress",
+   "cost": 425,
+   "cd": false,
+   "components": [
+    "ring_of_regen"
+   ],
+   "use": "aura",
+   "tags": [
+    {
+     "t": "def:self_heal",
+     "note": "aura hồi máu đồng minh"
+    }
+   ]
+  },
+  "maelstrom": {
+   "key": "maelstrom",
+   "name": "Maelstrom",
+   "cost": 2950,
+   "cd": false,
+   "components": [
+    "mithril_hammer",
+    "gloves"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "note": "chain lightning khi tấn công (tỉ lệ theo Item Potency)"
+    },
+    {
+     "t": "use:chain_lightning"
+    },
+    {
+     "t": "stat:damage"
+    }
+   ]
+  },
+  "dragon_lance": {
+   "key": "dragon_lance",
+   "name": "Dragon Lance",
+   "cost": 1900,
+   "cd": false,
+   "components": [
+    "blade_of_alacrity",
+    "belt_of_strength"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:attack_range",
+     "note": "tăng tầm đánh (+150 đánh xa, +25 cận chiến)"
+    },
+    {
+     "t": "stat:agi"
+    },
+    {
+     "t": "stat:str"
+    }
+   ]
+  },
+  "echo_sabre": {
+   "key": "echo_sabre",
+   "name": "Echo Sabre",
+   "cost": 2700,
+   "cd": 5,
+   "components": [
+    "ogre_axe",
+    "broadsword",
+    "void_stone"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:slow",
+     "delivery": "attack",
+     "bkb": "pierces",
+     "dur": 0.8,
+     "note": "đòn đánh kép làm chậm mạnh"
+    },
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "lesser_crit": {
+   "key": "lesser_crit",
+   "name": "Crystalys",
+   "cost": 2000,
+   "cd": false,
+   "components": [
+    "claymore",
+    "blades_of_attack"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:burst_phys",
+     "delivery": "attack",
+     "bkb": "pierces",
+     "note": "chí mạng vật lý (Crystalys)"
+    },
+    {
+     "t": "stat:damage"
+    }
+   ]
+  },
+  "falcon_blade": {
+   "key": "falcon_blade",
+   "name": "Falcon Blade",
+   "cost": 1125,
+   "cd": false,
+   "components": [
+    "blades_of_attack",
+    "fluffy_hat",
+    "sobi_mask"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:health"
+    },
+    {
+     "t": "stat:mana_regen"
+    },
+    {
+     "t": "stat:damage"
+    }
+   ]
+  },
+  "greater_crit": {
+   "key": "greater_crit",
+   "name": "Daedalus",
+   "cost": 5100,
+   "cd": false,
+   "components": [
+    "lesser_crit",
+    "demon_edge"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:burst_phys",
+     "delivery": "attack",
+     "bkb": "pierces",
+     "note": "chí mạng vật lý lớn (Daedalus)"
+    },
+    {
+     "t": "stat:damage"
+    }
+   ]
+  },
+  "soul_booster": {
+   "key": "soul_booster",
+   "name": "Soul Booster",
+   "cost": 3000,
+   "cd": false,
+   "components": [
+    "point_booster",
+    "vitality_booster",
+    "energy_booster"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:health"
+    },
+    {
+     "t": "stat:mana"
+    }
+   ]
+  },
+  "assault": {
+   "key": "assault",
+   "name": "Assault Cuirass",
+   "cost": 5125,
+   "cd": false,
+   "components": [
+    "buckler",
+    "hyperstone",
+    "platemail"
+   ],
+   "use": "aura",
+   "tags": [
+    {
+     "t": "cap:armor_reduce",
+     "delivery": "aoe",
+     "bkb": "pierces",
+     "note": "aura trừ giáp địch"
+    },
+    {
+     "t": "cap:aura_team",
+     "note": "aura tăng giáp và tốc đánh cho đồng minh"
+    },
+    {
+     "t": "stat:armor"
+    },
+    {
+     "t": "stat:attack_speed"
+    }
+   ]
+  },
+  "sange": {
+   "key": "sange",
+   "name": "Sange",
+   "cost": 2100,
+   "cd": false,
+   "components": [
+    "ogre_axe",
+    "belt_of_strength"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:status_resistance"
+    },
+    {
+     "t": "stat:hp_regen_amp"
+    }
+   ]
+  },
+  "heart": {
+   "key": "heart",
+   "name": "Heart of Tarrasque",
+   "cost": 5100,
+   "cd": false,
+   "components": [
+    "reaver",
+    "ring_of_tarrasque"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:self_heal",
+     "note": "hồi máu mạnh theo % máu tối đa ngoài giao tranh"
+    },
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:health"
+    }
+   ]
+  },
+  "skadi": {
+   "key": "skadi",
+   "name": "Eye of Skadi",
+   "cost": 5900,
+   "cd": false,
+   "components": [
+    "ultimate_orb",
+    "ultimate_orb",
+    "orb_of_frost"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:slow",
+     "delivery": "attack",
+     "bkb": "pierces",
+     "dur": 3,
+     "note": "làm chậm 20/40% xuyên BKB, áp dụng cả trên ảo ảnh theo Item Potency"
+    },
+    {
+     "t": "cap:heal_reduce",
+     "delivery": "attack",
+     "bkb": "pierces",
+     "dur": 3,
+     "note": "giảm 40% hồi máu và hút máu mục tiêu xuyên BKB (theo Item Potency)"
+    },
+    {
+     "t": "stat:all"
+    }
+   ]
+  },
+  "aghanims_shard": {
+   "key": "aghanims_shard",
+   "name": "Aghanim's Shard",
+   "cost": 1400,
+   "cd": false,
+   "components": [],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "note:upgrade_ability",
+     "note": "nâng cấp hoặc mở khoá kỹ năng đặc thù hero"
+    }
+   ]
+  },
+  "yasha_and_kaya": {
+   "key": "yasha_and_kaya",
+   "name": "Yasha and Kaya",
+   "cost": 4200,
+   "cd": false,
+   "components": [
+    "yasha",
+    "kaya"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:magic_amp"
+    },
+    {
+     "t": "stat:agi"
+    },
+    {
+     "t": "stat:int"
+    },
+    {
+     "t": "stat:movement_speed"
+    }
+   ]
+  },
+  "hand_of_midas": {
+   "key": "hand_of_midas",
+   "name": "Hand of Midas",
+   "cost": 2200,
+   "cd": false,
+   "components": [
+    "gloves"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "note:farm_tool",
+     "note": "ăn quái nhận vàng và kinh nghiệm thưởng"
+    },
+    {
+     "t": "stat:attack_speed"
+    }
+   ]
+  },
+  "consecrated_wraps": {
+   "key": "consecrated_wraps",
+   "name": "Consecrated Wraps",
+   "cost": 2600,
+   "cd": false,
+   "components": [
+    "vitality_booster",
+    "shawl",
+    "crown"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "def:shield",
+     "note": "tích luỹ lớp khiên chặn sát thương"
+    },
+    {
+     "t": "def:damage_reduction",
+     "note": "kháng phép cộng thêm"
+    },
+    {
+     "t": "stat:all"
+    },
+    {
+     "t": "stat:health"
+    }
+   ]
+  },
+  "helm_of_the_dominator": {
+   "key": "helm_of_the_dominator",
+   "name": "Helm of the Dominator",
+   "cost": 2550,
+   "cd": 45,
+   "components": [
+    "helm_of_iron_will",
+    "crown"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "cap:summons",
+     "delivery": "targeted",
+     "note": "thu phục 1 lính tăng máu và tốc chạy"
+    },
+    {
+     "t": "cap:aura_team"
+    }
+   ]
+  },
+  "mage_slayer": {
+   "key": "mage_slayer",
+   "name": "Mage Slayer",
+   "cost": 3100,
+   "cd": false,
+   "components": [
+    "pers",
+    "cloak",
+    "blades_of_attack",
+    "orb_of_venom"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:magic_amp",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "dur": 6,
+     "note": "đòn đánh giảm sát thương phép mục tiêu gây ra (ảo ảnh áp dụng theo Item Potency)"
+    },
+    {
+     "t": "def:damage_reduction",
+     "note": "kháng phép bản thân"
+    },
+    {
+     "t": "stat:damage"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "kaya_and_sange": {
+   "key": "kaya_and_sange",
+   "name": "Kaya and Sange",
+   "cost": 4200,
+   "cd": false,
+   "components": [
+    "kaya",
+    "sange"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:magic_amp"
+    },
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:int"
+    },
+    {
+     "t": "stat:status_resistance"
+    },
+    {
+     "t": "stat:hp_regen_amp"
+    }
+   ]
+  },
+  "phylactery": {
+   "key": "phylactery",
+   "name": "Phylactery",
+   "cost": 2600,
+   "cd": 9,
+   "components": [
+    "pers",
+    "diadem"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:burst_magic",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "note": "sát thương phép cộng thêm khi dùng phép đơn mục tiêu"
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "targeted",
+     "bkb": "blocked",
+     "dur": 1.5
+    },
+    {
+     "t": "stat:all"
+    }
+   ]
+  },
+  "essence_distiller": {
+   "key": "essence_distiller",
+   "name": "Essence Distiller",
+   "cost": 1775,
+   "cd": 10,
+   "components": [
+    "urn_of_shadows",
+    "chainmail",
+    "wizard_hat"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:self_heal",
+     "note": "thu hồi linh hồn để hồi máu"
+    },
+    {
+     "t": "stat:armor"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "octarine_core": {
+   "key": "octarine_core",
+   "name": "Octarine Core",
+   "cost": 4900,
+   "cd": false,
+   "components": [
+    "soul_booster",
+    "tiara_of_selemene",
+    ""
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:cooldown_reduction",
+     "note": "giảm 20% hồi chiêu mọi skill và trang bị"
+    },
+    {
+     "t": "stat:health"
+    },
+    {
+     "t": "stat:mana"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "vladmir": {
+   "key": "vladmir",
+   "name": "Vladmir's Offering",
+   "cost": 2200,
+   "cd": false,
+   "components": [
+    "buckler",
+    "ring_of_basilius",
+    "lifesteal",
+    "blades_of_attack"
+   ],
+   "use": "aura",
+   "tags": [
+    {
+     "t": "def:lifesteal",
+     "delivery": "aoe",
+     "note": "aura hút máu cho đồng minh xung quanh"
+    },
+    {
+     "t": "cap:aura_team",
+     "note": "aura sát thương, giáp và hồi mana"
+    },
+    {
+     "t": "stat:damage"
+    },
+    {
+     "t": "stat:armor"
+    }
+   ]
+  },
+  "devastator": {
+   "key": "devastator",
+   "name": "Parasma",
+   "cost": 5975,
+   "cd": 7,
+   "components": [
+    "witch_blade",
+    "mystic_staff"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:magic_amp",
+     "delivery": "attack",
+     "bkb": "pierces",
+     "dur": 4,
+     "note": "giảm 15% kháng phép mục tiêu và công trình (Parasma, theo Item Potency)"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "dur": 4
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "dur": 1
+    },
+    {
+     "t": "stat:int"
+    },
+    {
+     "t": "stat:attack_speed"
+    }
+   ]
+  },
+  "witch_blade": {
+   "key": "witch_blade",
+   "name": "Witch Blade",
+   "cost": 2775,
+   "cd": 9,
+   "components": [
+    "oblivion_staff",
+    "chainmail"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "cap:true_strike",
+     "note": "đòn đánh kích hoạt không trượt"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "dur": 4
+    },
+    {
+     "t": "cap:slow",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "dur": 1,
+     "note": "làm chậm theo Item Potency"
+    },
+    {
+     "t": "stat:int"
+    },
+    {
+     "t": "stat:attack_speed"
+    }
+   ]
+  },
+  "specialists_array": {
+   "key": "specialists_array",
+   "name": "Specialist's Array",
+   "cost": 2550,
+   "cd": false,
+   "components": [
+    "blade_of_alacrity",
+    "broadsword"
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "use:split_shot",
+     "note": "bắn thêm mục tiêu phụ"
+    },
+    {
+     "t": "stat:agi"
+    },
+    {
+     "t": "stat:damage"
+    }
+   ]
+  },
+  "hydras_breath": {
+   "key": "hydras_breath",
+   "name": "Hydra's Breath",
+   "cost": 5900,
+   "cd": false,
+   "components": [
+    "specialists_array",
+    "dragon_lance",
+    "orb_of_venom",
+    ""
+   ],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:attack_range",
+     "note": "tăng tầm bắn cho tướng tầm xa"
+    },
+    {
+     "t": "cap:burst_magic",
+     "delivery": "attack",
+     "bkb": "blocked",
+     "dur": 3,
+     "note": "đòn đánh gây độc theo giây và nảy nhiều mục tiêu"
+    },
+    {
+     "t": "stat:agi"
+    },
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:damage"
+    }
+   ]
+  },
+  "horn_of_battle_greater": {
+   "key": "horn_of_battle_greater",
+   "name": "Greater Horn of Battle",
+   "cost": 0,
+   "cd": false,
+   "components": [],
+   "use": "active",
+   "tags": [
+    {
+     "t": "note:tormentor_drop",
+     "note": "rơi từ Tormentor mỗi lần chết: gọi 1 đợt Mega creep kèm ít nhất 1 xe bắn đá và 1 Flagbearer ở cả 3 lane, dùng được từ backpack"
+    }
+   ]
+  },
+  "quarterstaff": {
+   "key": "quarterstaff",
+   "name": "Quarterstaff",
+   "cost": 900,
+   "cd": false,
+   "components": [],
+   "use": "passive",
+   "tags": [
+    {
+     "t": "stat:damage",
+     "note": "+10 sát thương, +10 tốc đánh"
+    },
+    {
+     "t": "stat:attack_speed"
+    }
+   ]
+  },
+  "bloodslinger": {
+   "key": "bloodslinger",
+   "name": "Bloodslinger",
+   "cost": 925,
+   "cd": 30,
+   "components": [
+    "sobi_mask",
+    "mantle",
+    "mantle",
+    "blood_grenade"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "stat:health",
+     "note": "Sling Grenade tầm 1200 (tốn 75 máu, dùng chung hồi chiêu Blood Grenade): gây 50 sát thương nổ + 15 sát thương phép/s và làm chậm 30% giảm dần về 15% trong 5s"
+    },
+    {
+     "t": "stat:int"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "caduceus": {
+   "key": "caduceus",
+   "name": "Caduceus",
+   "cost": 5400,
+   "cd": 19,
+   "components": [
+    "force_staff",
+    "phylactery"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:escape_push",
+     "note": "đẩy Force (không thể dispel) và luôn áp hiệu ứng Empower Spell (lên địch: 175 sát thương + chậm 40% trong 2s; lên đồng đội: hồi 200 máu + tăng 20% tốc chạy trong 2s)"
+    },
+    {
+     "t": "def:self_heal",
+     "note": "phép đơn mục tiêu lên đồng đội hồi 200 máu và tăng 20% tốc chạy (hồi chiêu 8s riêng với hiệu ứng lên địch)"
+    },
+    {
+     "t": "stat:all"
+    }
+   ]
+  },
+  "ristuls_devotion": {
+   "key": "ristuls_devotion",
+   "name": "Ristul's Devotion",
+   "cost": 3800,
+   "cd": false,
+   "components": [
+    "vladmir",
+    "splintmail",
+    "voodoo_mask"
+   ],
+   "use": "aura",
+   "tags": [
+    {
+     "t": "def:lifesteal",
+     "delivery": "aoe",
+     "note": "Ristul's Aura (bán kính 1200): cho đồng đội 20% hút máu, 18% hút máu phép, 18% sát thương, +1 hồi mana và +2 giáp (không cộng dồn Buckler Aura)"
+    },
+    {
+     "t": "stat:armor"
+    },
+    {
+     "t": "stat:mana_regen"
+    }
+   ]
+  },
+  "berserkers_sabatons": {
+   "key": "berserkers_sabatons",
+   "name": "Berserker's Sabatons",
+   "cost": 5950,
+   "cd": false,
+   "components": [
+    "phase_boots",
+    "armlet"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "stat:str",
+     "note": "Mordiggian's Oath (bật/tắt, rút 45 máu/s, bật được khi tàng hình): +40 sát thương, +30 Strength, +5 giáp, đi xuyên vật thể, +20/10% tốc chạy (cận chiến/đánh xa) và tới 40% kháng làm chậm theo % máu hiện tại"
+    },
+    {
+     "t": "stat:damage"
+    },
+    {
+     "t": "stat:armor"
+    },
+    {
+     "t": "note:mobility"
+    }
+   ]
+  },
+  "skypiercer": {
+   "key": "skypiercer",
+   "name": "Skypiercer",
+   "cost": 6000,
+   "cd": 15,
+   "components": [
+    "heavens_halberd",
+    "sange",
+    "talisman_of_evasion"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "def:evasion",
+     "note": "+25% né đòn, +25% kháng làm chậm, +20% hồi phục; kích hoạt Disarm 3s tầm 500 (chỉ giải bằng strong dispel) và nội tại Riposte giảm hồi chiêu Disarm nhanh hơn 125% khi có hero địch trong tầm 500"
+    },
+    {
+     "t": "stat:str"
+    },
+    {
+     "t": "stat:armor"
+    }
+   ]
+  },
+  "starforge": {
+   "key": "starforge",
+   "name": "Starforge",
+   "cost": 6000,
+   "cd": 24,
+   "components": [
+    "meteor_hammer",
+    "ultimate_orb"
+   ],
+   "use": "active",
+   "tags": [
+    {
+     "t": "stat:all",
+     "note": "kích hoạt Meteor Hammer gây thêm sát thương bằng 15% máu tối đa (không tác dụng lên công trình); nội tại Celestial Flare đốt 60 sát thương/s và làm chậm 15% trong 3s sau mỗi khi hiệu ứng khống chế của người mang trên kẻ địch kết thúc"
+    },
+    {
+     "t": "stat:int"
+    }
+   ]
+  }
+ }
+}

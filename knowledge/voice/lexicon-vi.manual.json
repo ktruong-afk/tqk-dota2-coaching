@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "notes": "Sua tay cach doc (uu tien hon lexicon-vi.json, khong bi ghi de khi chay lai tools/voice/gen-lexicon.js). Moi muc: { match, say, kind: hero|item|ability|term, caseSensitive? }. 'say' viet bang am tiet tieng Viet, cach nhau bang dau cach.",
+ "entries": [
+  { "match": "Rosh", "say": "rốt", "kind": "term" },
+  { "match": "Deso", "say": "đê xô", "kind": "item" },
+  { "match": "Midas", "say": "mai đát", "kind": "item" },
+  { "match": "Skadi", "say": "xờ ca đi", "kind": "item" },
+  { "match": "Linken", "say": "linh cần", "kind": "item" },
+  { "match": "Eul", "say": "du", "kind": "item" },
+  { "match": "Euls", "say": "du", "kind": "item" },
+  { "match": "Blink", "say": "bờ linh", "kind": "item" },
+  { "match": "Hex", "say": "hếch", "kind": "item" }
+ ]
+}

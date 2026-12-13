@@ -1,0 +1,19 @@
+{
+  "source": "https://api.opendota.com/api/explorer",
+  "crawledAt": "2026-12-12T08:19:02.295Z",
+  "windowDays": 90,
+  "patches": [
+    {
+      "patch": "7.41",
+      "file": "patch_7.41.json",
+      "matches": 1352,
+      "heroes": 127
+    },
+    {
+      "patch": "7.42",
+      "file": "patch_7.42.json",
+      "matches": 363,
+      "heroes": 124
+    }
+  ]
+}

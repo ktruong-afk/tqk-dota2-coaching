@@ -1,0 +1,50 @@
+{
+ "dota_bounty_rune_spawn_time": {
+  "value": 240,
+  "label": "Bounty rune: chu kỳ"
+ },
+ "dota_lotus_respawn_time": {
+  "value": 180,
+  "label": "Lotus: chu kỳ"
+ },
+ "dota_lotuses_max": {
+  "value": 6,
+  "label": "Lotus: tối đa trong hồ"
+ },
+ "dota_neutral_spawn_interval": {
+  "value": 60,
+  "label": "Quái rừng: chu kỳ hồi"
+ },
+ "dota_powerup_rune_spawn_time": {
+  "value": 120,
+  "label": "Power rune: chu kỳ"
+ },
+ "dota_powerup_rune_spawn_time_initial": {
+  "value": 360,
+  "label": "Power rune: lần đầu"
+ },
+ "dota_roshan_initial_move_timer": {
+  "value": 899,
+  "label": "Roshan: bắt đầu đổi hang"
+ },
+ "dota_time_of_day_rate": {
+  "value": 0.001667,
+  "label": "Ngày/đêm: tốc độ (vòng / giây)"
+ },
+ "dota_tormentor_respawn_time_base": {
+  "value": 600,
+  "label": "Tormentor: thời gian hồi"
+ },
+ "dota_tormentor_spawn_time": {
+  "value": 900,
+  "label": "Tormentor: lần đầu"
+ },
+ "dota_water_rune_spawn_time_initial": {
+  "value": 120,
+  "label": "Water rune: lần đầu"
+ },
+ "dota_xp_rune_spawn_time": {
+  "value": 420,
+  "label": "Shrine of Wisdom: chu kỳ"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-13",
+  "community": {
+    "base": "http://127.0.0.1:8787",
+    "enabled": true,
+    "servers": [
+      {
+        "base": "http://127.0.0.1:8787",
+        "priority": 1,
+        "authGroup": "main"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://127.0.0.1:8787",
+    "account": "http://127.0.0.1:8787/account.html",
+    "forgot": "http://127.0.0.1:8787/account.html#forgot",
+    "support": "http://127.0.0.1:8787"
+  },
+  "notices": [],
+  "mirrors": [],
+  "voice": {
+    "voiceId": "vi-coach-1",
+    "modelVersion": "vieneu-v3-turbo-1",
+    "ext": "wav"
+  }
+}

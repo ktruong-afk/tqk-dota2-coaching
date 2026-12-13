@@ -1,0 +1,649 @@
+{
+  "meta": {
+    "source": "opendota-explorer",
+    "patch": "7.41",
+    "fetchedAt": "2026-12-12T08:19:02.291Z",
+    "windowDays": 90,
+    "matches": 1352,
+    "firstMatchAt": "2026-09-13T08:39:13.000Z",
+    "lastMatchAt": "2026-11-18T19:40:30.000Z",
+    "notes": "OpenDota chỉ công bố một phần trận công khai đã phân tích, nên số trận ở đây nhỏ hơn thực tế; dùng để so xu hướng giữa các patch, không dùng làm tỉ lệ tuyệt đối."
+  },
+  "heroes": [
+    {
+      "hero_id": 1,
+      "picks": 141,
+      "wins": 67
+    },
+    {
+      "hero_id": 2,
+      "picks": 116,
+      "wins": 48
+    },
+    {
+      "hero_id": 3,
+      "picks": 133,
+      "wins": 59
+    },
+    {
+      "hero_id": 4,
+      "picks": 9,
+      "wins": 6
+    },
+    {
+      "hero_id": 5,
+      "picks": 35,
+      "wins": 13
+    },
+    {
+      "hero_id": 6,
+      "picks": 19,
+      "wins": 8
+    },
+    {
+      "hero_id": 7,
+      "picks": 188,
+      "wins": 95
+    },
+    {
+      "hero_id": 8,
+      "picks": 51,
+      "wins": 29
+    },
+    {
+      "hero_id": 9,
+      "picks": 267,
+      "wins": 132
+    },
+    {
+      "hero_id": 10,
+      "picks": 31,
+      "wins": 18
+    },
+    {
+      "hero_id": 11,
+      "picks": 37,
+      "wins": 12
+    },
+    {
+      "hero_id": 12,
+      "picks": 64,
+      "wins": 31
+    },
+    {
+      "hero_id": 13,
+      "picks": 107,
+      "wins": 54
+    },
+    {
+      "hero_id": 14,
+      "picks": 74,
+      "wins": 36
+    },
+    {
+      "hero_id": 15,
+      "picks": 11,
+      "wins": 2
+    },
+    {
+      "hero_id": 16,
+      "picks": 98,
+      "wins": 44
+    },
+    {
+      "hero_id": 17,
+      "picks": 128,
+      "wins": 61
+    },
+    {
+      "hero_id": 18,
+      "picks": 212,
+      "wins": 117
+    },
+    {
+      "hero_id": 19,
+      "picks": 147,
+      "wins": 63
+    },
+    {
+      "hero_id": 20,
+      "picks": 10,
+      "wins": 3
+    },
+    {
+      "hero_id": 21,
+      "picks": 501,
+      "wins": 254
+    },
+    {
+      "hero_id": 22,
+      "picks": 12,
+      "wins": 5
+    },
+    {
+      "hero_id": 23,
+      "picks": 21,
+      "wins": 9
+    },
+    {
+      "hero_id": 25,
+      "picks": 90,
+      "wins": 36
+    },
+    {
+      "hero_id": 26,
+      "picks": 73,
+      "wins": 33
+    },
+    {
+      "hero_id": 27,
+      "picks": 21,
+      "wins": 13
+    },
+    {
+      "hero_id": 28,
+      "picks": 89,
+      "wins": 40
+    },
+    {
+      "hero_id": 29,
+      "picks": 74,
+      "wins": 40
+    },
+    {
+      "hero_id": 30,
+      "picks": 383,
+      "wins": 202
+    },
+    {
+      "hero_id": 31,
+      "picks": 85,
+      "wins": 43
+    },
+    {
+      "hero_id": 32,
+      "picks": 4,
+      "wins": 2
+    },
+    {
+      "hero_id": 33,
+      "picks": 148,
+      "wins": 88
+    },
+    {
+      "hero_id": 34,
+      "picks": 3,
+      "wins": 1
+    },
+    {
+      "hero_id": 35,
+      "picks": 18,
+      "wins": 8
+    },
+    {
+      "hero_id": 36,
+      "picks": 202,
+      "wins": 87
+    },
+    {
+      "hero_id": 37,
+      "picks": 48,
+      "wins": 23
+    },
+    {
+      "hero_id": 38,
+      "picks": 125,
+      "wins": 57
+    },
+    {
+      "hero_id": 39,
+      "picks": 35,
+      "wins": 19
+    },
+    {
+      "hero_id": 40,
+      "picks": 22,
+      "wins": 13
+    },
+    {
+      "hero_id": 41,
+      "picks": 10,
+      "wins": 5
+    },
+    {
+      "hero_id": 42,
+      "picks": 18,
+      "wins": 6
+    },
+    {
+      "hero_id": 43,
+      "picks": 89,
+      "wins": 48
+    },
+    {
+      "hero_id": 44,
+      "picks": 12,
+      "wins": 3
+    },
+    {
+      "hero_id": 45,
+      "picks": 18,
+      "wins": 14
+    },
+    {
+      "hero_id": 46,
+      "picks": 38,
+      "wins": 18
+    },
+    {
+      "hero_id": 47,
+      "picks": 117,
+      "wins": 61
+    },
+    {
+      "hero_id": 48,
+      "picks": 104,
+      "wins": 46
+    },
+    {
+      "hero_id": 49,
+      "picks": 407,
+      "wins": 224
+    },
+    {
+      "hero_id": 50,
+      "picks": 287,
+      "wins": 136
+    },
+    {
+      "hero_id": 51,
+      "picks": 143,
+      "wins": 66
+    },
+    {
+      "hero_id": 52,
+      "picks": 19,
+      "wins": 14
+    },
+    {
+      "hero_id": 53,
+      "picks": 259,
+      "wins": 130
+    },
+    {
+      "hero_id": 54,
+      "picks": 145,
+      "wins": 72
+    },
+    {
+      "hero_id": 55,
+      "picks": 185,
+      "wins": 80
+    },
+    {
+      "hero_id": 56,
+      "picks": 74,
+      "wins": 36
+    },
+    {
+      "hero_id": 57,
+      "picks": 8,
+      "wins": 6
+    },
+    {
+      "hero_id": 58,
+      "picks": 56,
+      "wins": 30
+    },
+    {
+      "hero_id": 59,
+      "picks": 28,
+      "wins": 18
+    },
+    {
+      "hero_id": 60,
+      "picks": 52,
+      "wins": 33
+    },
+    {
+      "hero_id": 61,
+      "picks": 15,
+      "wins": 7
+    },
+    {
+      "hero_id": 62,
+      "picks": 114,
+      "wins": 66
+    },
+    {
+      "hero_id": 63,
+      "picks": 18,
+      "wins": 7
+    },
+    {
+      "hero_id": 64,
+      "picks": 35,
+      "wins": 15
+    },
+    {
+      "hero_id": 65,
+      "picks": 43,
+      "wins": 18
+    },
+    {
+      "hero_id": 66,
+      "picks": 1,
+      "wins": 0
+    },
+    {
+      "hero_id": 67,
+      "picks": 22,
+      "wins": 5
+    },
+    {
+      "hero_id": 68,
+      "picks": 32,
+      "wins": 18
+    },
+    {
+      "hero_id": 69,
+      "picks": 268,
+      "wins": 136
+    },
+    {
+      "hero_id": 70,
+      "picks": 111,
+      "wins": 57
+    },
+    {
+      "hero_id": 71,
+      "picks": 94,
+      "wins": 47
+    },
+    {
+      "hero_id": 72,
+      "picks": 88,
+      "wins": 45
+    },
+    {
+      "hero_id": 73,
+      "picks": 23,
+      "wins": 9
+    },
+    {
+      "hero_id": 74,
+      "picks": 156,
+      "wins": 92
+    },
+    {
+      "hero_id": 75,
+      "picks": 32,
+      "wins": 18
+    },
+    {
+      "hero_id": 76,
+      "picks": 179,
+      "wins": 87
+    },
+    {
+      "hero_id": 77,
+      "picks": 126,
+      "wins": 78
+    },
+    {
+      "hero_id": 78,
+      "picks": 252,
+      "wins": 136
+    },
+    {
+      "hero_id": 79,
+      "picks": 68,
+      "wins": 40
+    },
+    {
+      "hero_id": 80,
+      "picks": 158,
+      "wins": 89
+    },
+    {
+      "hero_id": 81,
+      "picks": 15,
+      "wins": 6
+    },
+    {
+      "hero_id": 82,
+      "picks": 3,
+      "wins": 3
+    },
+    {
+      "hero_id": 83,
+      "picks": 3,
+      "wins": 2
+    },
+    {
+      "hero_id": 84,
+      "picks": 34,
+      "wins": 17
+    },
+    {
+      "hero_id": 85,
+      "picks": 76,
+      "wins": 29
+    },
+    {
+      "hero_id": 86,
+      "picks": 293,
+      "wins": 133
+    },
+    {
+      "hero_id": 87,
+      "picks": 101,
+      "wins": 45
+    },
+    {
+      "hero_id": 88,
+      "picks": 139,
+      "wins": 72
+    },
+    {
+      "hero_id": 89,
+      "picks": 31,
+      "wins": 18
+    },
+    {
+      "hero_id": 90,
+      "picks": 108,
+      "wins": 56
+    },
+    {
+      "hero_id": 91,
+      "picks": 84,
+      "wins": 49
+    },
+    {
+      "hero_id": 92,
+      "picks": 7,
+      "wins": 3
+    },
+    {
+      "hero_id": 93,
+      "picks": 211,
+      "wins": 116
+    },
+    {
+      "hero_id": 94,
+      "picks": 6,
+      "wins": 6
+    },
+    {
+      "hero_id": 95,
+      "picks": 11,
+      "wins": 5
+    },
+    {
+      "hero_id": 96,
+      "picks": 140,
+      "wins": 67
+    },
+    {
+      "hero_id": 97,
+      "picks": 32,
+      "wins": 16
+    },
+    {
+      "hero_id": 98,
+      "picks": 227,
+      "wins": 111
+    },
+    {
+      "hero_id": 99,
+      "picks": 26,
+      "wins": 12
+    },
+    {
+      "hero_id": 100,
+      "picks": 93,
+      "wins": 44
+    },
+    {
+      "hero_id": 101,
+      "picks": 41,
+      "wins": 16
+    },
+    {
+      "hero_id": 102,
+      "picks": 9,
+      "wins": 5
+    },
+    {
+      "hero_id": 103,
+      "picks": 3,
+      "wins": 3
+    },
+    {
+      "hero_id": 104,
+      "picks": 13,
+      "wins": 5
+    },
+    {
+      "hero_id": 105,
+      "picks": 396,
+      "wins": 209
+    },
+    {
+      "hero_id": 106,
+      "picks": 280,
+      "wins": 141
+    },
+    {
+      "hero_id": 107,
+      "picks": 274,
+      "wins": 141
+    },
+    {
+      "hero_id": 108,
+      "picks": 46,
+      "wins": 16
+    },
+    {
+      "hero_id": 109,
+      "picks": 164,
+      "wins": 85
+    },
+    {
+      "hero_id": 110,
+      "picks": 31,
+      "wins": 13
+    },
+    {
+      "hero_id": 111,
+      "picks": 15,
+      "wins": 7
+    },
+    {
+      "hero_id": 112,
+      "picks": 371,
+      "wins": 195
+    },
+    {
+      "hero_id": 113,
+      "picks": 10,
+      "wins": 8
+    },
+    {
+      "hero_id": 114,
+      "picks": 41,
+      "wins": 23
+    },
+    {
+      "hero_id": 119,
+      "picks": 568,
+      "wins": 290
+    },
+    {
+      "hero_id": 120,
+      "picks": 327,
+      "wins": 156
+    },
+    {
+      "hero_id": 121,
+      "picks": 91,
+      "wins": 53
+    },
+    {
+      "hero_id": 123,
+      "picks": 563,
+      "wins": 271
+    },
+    {
+      "hero_id": 126,
+      "picks": 68,
+      "wins": 30
+    },
+    {
+      "hero_id": 128,
+      "picks": 80,
+      "wins": 32
+    },
+    {
+      "hero_id": 129,
+      "picks": 33,
+      "wins": 16
+    },
+    {
+      "hero_id": 131,
+      "picks": 119,
+      "wins": 59
+    },
+    {
+      "hero_id": 135,
+      "picks": 136,
+      "wins": 63
+    },
+    {
+      "hero_id": 136,
+      "picks": 22,
+      "wins": 6
+    },
+    {
+      "hero_id": 137,
+      "picks": 50,
+      "wins": 21
+    },
+    {
+      "hero_id": 138,
+      "picks": 15,
+      "wins": 4
+    },
+    {
+      "hero_id": 145,
+      "picks": 189,
+      "wins": 93
+    },
+    {
+      "hero_id": 155,
+      "picks": 189,
+      "wins": 102
+    }
+  ]
+}

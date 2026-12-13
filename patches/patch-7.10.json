@@ -1,0 +1,490 @@
+{
+  "patch": "7.10",
+  "id": 29,
+  "date": "2018-03-01T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_10",
+  "general": [
+    "Enabled Dark Willow in Captain's Mode",
+    "<br>",
+    "Bounty Rune base gold bounty increased from 50 to 60 ",
+    "affects runes after the first one",
+    "Bounty Rune no longer gives XP. Previously gave 0 at the start and increased by 7 per minute.",
+    "Tome of Knowledge XP bonus increased from 500 to 700",
+    "<br>",
+    "Melee Creeps gold bounty reduced by 1 ",
+    "reduced from 41 to 40",
+    "<br>",
+    "Randoming now gives a Faerie Fire instead of a branch",
+    "Bonus hero count increased from 10 to 12"
+  ],
+  "items": {
+    "aeon_disk": [
+      "Cooldown reduced from 100 to 90"
+    ],
+    "boots": [
+      "Cost increased from 400 to 500",
+      "Movement bonus increased from 40 to 50"
+    ],
+    "phase_boots": [
+      "Movement bonus increased from 45 to 50"
+    ],
+    "power_treads": [
+      "Movement bonus increased from 45 to 50"
+    ],
+    "courier": [
+      "Flying Courier movement speed increased from 450 to 460"
+    ],
+    "monkey_king_bar": [
+      "Added a sound effect for successful procs"
+    ],
+    "soul_ring": [
+      "Health cost increased from 150 to 170"
+    ]
+  },
+  "heroes": {
+    "abaddon": {
+      "talents": [
+        "Level 15 Talent increased from +50 Mist Coil Heal/Damage to +60",
+        "Level 20 Talent increased from +15% Cooldown Reduction to +20%",
+        "Level 25 Talent reduced from +250 Aphotic Shield Health to +225"
+      ]
+    },
+    "alchemist": {
+      "talents": [
+        "Level 20 Talent increased from +25% Cleave to +30%"
+      ]
+    },
+    "ancient_apparition": {
+      "talents": [
+        "Level 15 Talent increased from -1.5s Ice Vortex Cooldown to -2.5s",
+        "Level 25 Talent changed from 4 Charges of Cold Feet to 900 AoE Cold Feet"
+      ]
+    },
+    "antimage": {
+      "talents": [
+        "Level 10 Talent changed from +175 Health to +10 Strength",
+        "Level 15 Talent changed from -2s Blink Cooldown to +400 Blink Cast Range",
+        "Level 20 Talent increased from +300 Blink Cast Range to -2.5s Blink Cooldown"
+      ]
+    },
+    "arc_warden": {
+      "talents": [
+        "Level 10 Talent changed from +5 Armor to 8% Cooldown Reduction",
+        "Level 15 Talent increased from +2s Flux Duration to +3s",
+        "Level 20 Talent increased from +100 Attack Range to +125",
+        "Level 20 Talent changed from +10% Cooldown Reduction to -1.5s Spark Wraith Cooldown"
+      ]
+    },
+    "axe": {
+      "talents": [
+        "Level 15 Talent increased from +30 Movement Speed to +40"
+      ]
+    },
+    "bloodseeker": {
+      "bloodseeker_bloodrage": [
+        "Now heals you for 50% of its value if you do not get the last hit but are within 300 AoE of a dying hero."
+      ]
+    },
+    "centaur": {
+      "talents": [
+        "Level 20 Talent increased from +250 Double Edge Damage to +300"
+      ]
+    },
+    "clinkz": {
+      "clinkz_strafe": [
+        "Projectile dodge count increased from 3 to 4"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +15% Evasion to +20%"
+      ]
+    },
+    "crystal_maiden": {
+      "talents": [
+        "Level 10 Talent increased from +200 Health to +250",
+        "Level 15 Talent increased from +90 Gold/Min to +120"
+      ]
+    },
+    "dark_seer": {
+      "talents": [
+        "Level 20 Talent increased from +300 AoE Surge to +400"
+      ]
+    },
+    "dazzle": {
+      "general": [
+        "Base movement speed increased from 305 to 310"
+      ],
+      "talents": [
+        "Level 20 Talent increased from +30 Poison Touch DPS to +45"
+      ]
+    },
+    "doom_bringer": {
+      "general": [
+        "Base Intelligence increased by 2"
+      ],
+      "talents": [
+        "Level 10 Talent changed from +25 Movement Speed to +16% Scorched Earth Movement Speed"
+      ]
+    },
+    "dragon_knight": {
+      "talents": [
+        "Level 10 Talent changed from +30 Attack Speed to -20% Breathe Fire Damage Reduction"
+      ],
+      "general": [
+        "Agility gain reduced from 2.2 to 2.0"
+      ]
+    },
+    "drow_ranger": {
+      "talents": [
+        "Level 15 Talent increased from +400 Gust Distance/Knockback to +550",
+        "Level 20 Talent increased from +2s Gust Duration to +3s"
+      ]
+    },
+    "ember_spirit": {
+      "ember_spirit_sleight_of_fist": [
+        "Bonus hero damage increased from 25/50/75/100 to 30/60/90/120"
+      ]
+    },
+    "enchantress": {
+      "enchantress_natures_attendants": [
+        "Manacost increased from 125 to 140"
+      ]
+    },
+    "gyrocopter": {
+      "general": [
+        "Improved visual effect for Flak Cannon projectiles"
+      ],
+      "gyrocopter_homing_missile": [
+        "Bounty increased from 25 to 50",
+        "Cooldown increased from 20/17/14/11 to 26/21/16/11"
+      ]
+    },
+    "invoker": {
+      "talents": [
+        "Level 10 Talent from +0.3s Tornado Lift Time to +0.5s",
+        "Level 15 Talent from +1.5s Cold Snap Duration to +2.5s",
+        "Cataclysm Sunstrikes spawn distance is now slightly closer to each target (from 175-250 distance away to 160-220)"
+      ]
+    },
+    "wisp": {
+      "wisp_tether": [
+        "Duration increased from 12 to 14"
+      ]
+    },
+    "jakiro": {
+      "talents": [
+        "Level 10 Talent increased from +25% XP to +30%",
+        "Level 15 Talent increased from +250 Attack Range to +300"
+      ]
+    },
+    "kunkka": {
+      "kunkka_tidebringer": [
+        "Damage increased from 25/45/65/85 to 25/50/75/100"
+      ]
+    },
+    "leshrac": {
+      "leshrac_lightning_storm": [
+        "Manacost rescaled from 90/100/110/120 to 75/90/105/120"
+      ]
+    },
+    "lich": {
+      "talents": [
+        "Level 25 Talent from Attacks Apply 30% MS and AS Slow to 40%"
+      ]
+    },
+    "lina": {
+      "talents": [
+        "Level 10 Talent increased from +100 Cast Range to +125",
+        "Level 10 Talent increased from +25 Damage to +30",
+        "Level 15 Talent increased from +300 Health to +350",
+        "Level 20 Talent increased from +10% Spell Amplification to +12%"
+      ]
+    },
+    "lion": {
+      "lion_mana_drain": [
+        "Slow increased from 14/16/18/20 to 16/19/22/25%"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +75 Damage to +90",
+        "Level 15 Talent increased from +90 Gold/Min to +120"
+      ]
+    },
+    "lone_druid": {
+      "general": [
+        "Spirit Bear health regeneration increased from 4/5/6/7 to 5/6/7/8"
+      ],
+      "talents": [
+        "Level 15 Talent increased from -8s Savage Roar Cooldown to -12s"
+      ]
+    },
+    "luna": {
+      "talents": [
+        "Level 15 Talent from -3s Lucent Beam Cooldown to -4s"
+      ]
+    },
+    "lycan": {
+      "general": [
+        "Base damage reduced by 3"
+      ]
+    },
+    "magnataur": {
+      "general": [
+        "Base strength increased by 1"
+      ],
+      "talents": [
+        "Level 25 Talent increased from +0.75s Reverse Polarity to +1s"
+      ]
+    },
+    "mirana": {
+      "general": [
+        "Starfall manacost from 100/120/140/160 to 80/105/130/155"
+      ],
+      "talents": [
+        "Level 25 Talent increased from -70 Moonlight Shadow Cooldown to -80"
+      ]
+    },
+    "monkey_king": {
+      "general": [
+        "Base damage increased by 2",
+        "Fixed Mischief not showing the right particles for the first bounty rune"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +150 Tree Dance Vision AoE to +300",
+        "Level 15 Talent increased from +300 Tree Dance Cast Range to +600",
+        "Level 20 Talent increased from +300 Primal Spring Damage to +400"
+      ]
+    },
+    "morphling": {
+      "morphling_replicate": [
+        "Can now be toggled to go back and forth from the original target until the duration runs out. Has a 1 second toggle cooldown."
+      ]
+    },
+    "naga_siren": {
+      "general": [
+        "Sleep buff linger time reduced from 0.5 to 0.4"
+      ],
+      "naga_siren_song_of_the_siren": [
+        "Manacost increased from 100 to 100/150/200"
+      ]
+    },
+    "furion": {
+      "furion_wrath_of_nature": [
+        "Cooldown reduced from 70/65/60 to 60"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +30 Movement Speed to +40",
+        "Level 15 Talent increased from +8 Armor to 10"
+      ]
+    },
+    "necrolyte": {
+      "talents": [
+        "Level 15 Talent changed from +30 Movement Speed to +16% Ghost Shroud Slow",
+        "Level 15 Talent changed from +300 Health to +40 Death Pulse Heal"
+      ]
+    },
+    "ogre_magi": {
+      "talents": [
+        "Level 20 Talent increased from +30 Strength to +40"
+      ]
+    },
+    "omniknight": {
+      "omniknight_purification": [
+        "Cooldown increased from 11/10/9/8 to 11"
+      ]
+    },
+    "oracle": {
+      "general": [
+        "Turn rate improved from 0.5 to 0.7",
+        "Intelligence growth increased from 2.9 to 3.2"
+      ]
+    },
+    "obsidian_destroyer": {
+      "obsidian_destroyer_astral_imprisonment": [
+        "Manacost increased from 120/140/160/180 to 140/160/180/200"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +200 Health to +250"
+      ]
+    },
+    "phantom_assassin": {
+      "general": [
+        "Stifiling Dagger Talent now has a 300 cast range buffer for the secondary target"
+      ]
+    },
+    "phantom_lancer": {
+      "talents": [
+        "Level 25 Talent increased from -5s Doppelganger Cooldown to -7s"
+      ]
+    },
+    "phoenix": {
+      "talents": [
+        "Level 15 Talent changed from +40% XP Gain to +500 Health",
+        "Level 20 Talent increased from +1s Supernova Stun Duration to +1.25s"
+      ]
+    },
+    "pudge": {
+      "pudge_rot": [
+        "Slow reduced from 20/24/28/32% to 17/22/27/32%"
+      ]
+    },
+    "razor": {
+      "razor_static_link": [
+        "Manacost increased from 50 to 65"
+      ]
+    },
+    "riki": {
+      "talents": [
+        "Level 15 Talent increased from -5s Smokescreen Cooldown to -7s"
+      ]
+    },
+    "rubick": {
+      "talents": [
+        "Level 15 Talent increased from -35 Fade Bolt Hero Attack to -45"
+      ]
+    },
+    "shadow_demon": {
+      "talents": [
+        "Level 10 Talent increased from +25% XP Gain to 30%",
+        "Level 25 Talent changed from +5s Disruption Banish Duration to 2 Charges of Disruption"
+      ]
+    },
+    "nevermore": {
+      "general": [
+        "Shadow Raze damage increase per stack reduced from 80 to 50/60/70/80"
+      ]
+    },
+    "skywrath_mage": {
+      "talents": [
+        "Level 15 Talent increased from -6s Ancient Seal Cooldown to -8s"
+      ]
+    },
+    "slardar": {
+      "talents": [
+        "Level 10 Talent increased from +20 to +25 Damage"
+      ]
+    },
+    "slark": {
+      "talents": [
+        "Level 10 Talent increased from +8 Strength to +10"
+      ]
+    },
+    "spectre": {
+      "talents": [
+        "Level 25 Talent increased from +20% Haunt Illusion Damage to +40%"
+      ]
+    },
+    "sven": {
+      "talents": [
+        "Level 15 Talent changed from +30 Damage to Storm Hammer Dispels Enemies",
+        "Level 20 Talent changed from Storm Hammer Dispels Enemies to -5s Storm Hammer Cooldown",
+        "Level 25 Talent changed from -9s Storm Hammer Cooldown to +0.75s Storm Hammer Stun Duration"
+      ]
+    },
+    "terrorblade": {
+      "general": [
+        "Base HP regen reduced from 3.25 to 3.0"
+      ],
+      "terrorblade_reflection": [
+        "No longer reduces attack speed"
+      ]
+    },
+    "tinker": {
+      "tinker_laser": [
+        "Scepter bounce radius reduced from 650 to 400",
+        "Manacost increased from 95/120/145/170 to 110/130/150/170"
+      ],
+      "talents": [
+        "Level 20 Talent from +100 Damage to +10 Armor"
+      ]
+    },
+    "tiny": {
+      "tiny_tree_grab": [
+        "Cooldown increased from 18/16/14/12 to 24/20/16/12"
+      ]
+    },
+    "treant": {
+      "talents": [
+        "Level 10 Talent changed from +35% XP Gain to +2 Living Armor Block Instances",
+        "Level 15 Talent improved from 3s Tree Respawn Time to 2s",
+        "Level 25 Talent changed from +6 Living Armor Block Instances to 700 AoE Living Armor (heroes and buildings)"
+      ]
+    },
+    "troll_warlord": {
+      "talents": [
+        "Level 10 Talent increased from +200 Health to +250",
+        "Level 15 Talent increased from +50 Whirling Axes Damage to +75"
+      ]
+    },
+    "undying": {
+      "talents": [
+        "Level 10 Talent increased from +100 Cast Range to +150",
+        "Level 15 Talent increased from +20 Decay Duration to +30",
+        "Level 20 Talent increased from +3 Tombstone Attacks to +4"
+      ]
+    },
+    "ursa": {
+      "ursa_fury_swipes": [
+        "Roshan duration increased from 6 to 10"
+      ]
+    },
+    "venomancer": {
+      "talents": [
+        "Level 15 Talent increased from +150 Cast Range to +200",
+        "Level 20 Talent increased from +6s Poison Nova Duration to +7s",
+        "Level 25 Talent increased from +600 Poison Nova AoE to +800"
+      ]
+    },
+    "visage": {
+      "visage_soul_assumption": [
+        "Talent now has a 300 cast range buffer for the secondary targets"
+      ],
+      "general": [
+        "Added secondary ability on Visage to make the nearest Familiar land each time it is clicked."
+      ]
+    },
+    "warlock": {
+      "talents": [
+        "Level 10 Talent increased from +125 Cast Range to +150",
+        "Level 15 Talent increased from +40% XP Gain to +60%",
+        "Level 20 Talent increased from +250 Shadow Word AoE to +300"
+      ]
+    },
+    "weaver": {
+      "talents": [
+        "Level 10 Talent increased from +25% XP Gain to +35%"
+      ]
+    },
+    "windrunner": {
+      "windrunner_shackleshot": [
+        "Manacost reduced from 90/100/110/120 to 70/85/100/115"
+      ],
+      "talents": [
+        "Level 20 Talent increased from +0.5s Shackleshot Duration to +1s"
+      ]
+    },
+    "winter_wyvern": {
+      "winter_wyvern_arctic_burn": [
+        "Manacost reduced from 120/110/100/90 to 90"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +50 Damage to +60"
+      ]
+    },
+    "skeleton_king": {
+      "talents": [
+        "Level 15 Talent changed from +5 Max Skeletons to +25 Skeletons Attack Damage",
+        "Level 20 Talent changed from +30 Skeletons Attack Damage to 2x Skeletons Spawned"
+      ]
+    },
+    "zuus": {
+      "talents": [
+        "Level 25 Talent increased from +200 Cast Range to +275"
+      ]
+    }
+  },
+  "counts": {
+    "general": 12,
+    "items": 7,
+    "heroes": 69,
+    "heroNotes": 126
+  }
+}

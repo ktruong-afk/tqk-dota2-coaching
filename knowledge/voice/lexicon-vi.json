@@ -1,0 +1,8970 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-13T08:20:51.920Z",
+ "source": "tools/voice/gen-lexicon.js",
+ "notes": "Tu dien phien am cho giong doc (voice_text.rs). review:true = sinh theo quy tac, can nghe lai. Sua tay o lexicon-vi.manual.json (uu tien hon).",
+ "entries": [
+  {
+   "match": "Abaddon",
+   "say": "A ba đơn",
+   "kind": "hero"
+  },
+  {
+   "match": "Alchemist",
+   "say": "An kê mít",
+   "kind": "hero"
+  },
+  {
+   "match": "Ancient Apparition",
+   "say": "Ên sần A pa ri sần",
+   "kind": "hero"
+  },
+  {
+   "match": "Anti-Mage",
+   "say": "An ti mây",
+   "kind": "hero"
+  },
+  {
+   "match": "Arc Warden",
+   "say": "Ác quo đần",
+   "kind": "hero"
+  },
+  {
+   "match": "Axe",
+   "say": "Ắc",
+   "kind": "hero"
+  },
+  {
+   "match": "Bane",
+   "say": "Bên",
+   "kind": "hero"
+  },
+  {
+   "match": "Batrider",
+   "say": "Bát rai đơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Beastmaster",
+   "say": "Bít mát tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Bloodseeker",
+   "say": "Bờ lớt xi cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Bounty Hunter",
+   "say": "Bao ti hăn tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Brewmaster",
+   "say": "Bờ ru mát tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Bristleback",
+   "say": "Bờ rít xồ béc",
+   "kind": "hero"
+  },
+  {
+   "match": "Broodmother",
+   "say": "Bờ rút ma đơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Centaur Warrunner",
+   "say": "Xen to quo ra nơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Chaos Knight",
+   "say": "Kê ốt nai",
+   "kind": "hero"
+  },
+  {
+   "match": "Chen",
+   "say": "Chen",
+   "kind": "hero",
+   "caseSensitive": true
+  },
+  {
+   "match": "Clinkz",
+   "say": "Cờ linh",
+   "kind": "hero"
+  },
+  {
+   "match": "Clockwerk",
+   "say": "Cờ lóc guốc",
+   "kind": "hero"
+  },
+  {
+   "match": "Crystal Maiden",
+   "say": "Cờ ri xồ mây đần",
+   "kind": "hero"
+  },
+  {
+   "match": "Dark Seer",
+   "say": "Đác xia",
+   "kind": "hero"
+  },
+  {
+   "match": "Dark Willow",
+   "say": "Đác guy lâu",
+   "kind": "hero"
+  },
+  {
+   "match": "Dawnbreaker",
+   "say": "Đon bờ rây cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Dazzle",
+   "say": "Đa dồ",
+   "kind": "hero"
+  },
+  {
+   "match": "Death Prophet",
+   "say": "Đét pờ rô phét",
+   "kind": "hero"
+  },
+  {
+   "match": "Disruptor",
+   "say": "Đít ráp tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Doom",
+   "say": "Đum",
+   "kind": "hero",
+   "caseSensitive": true
+  },
+  {
+   "match": "Dragon Knight",
+   "say": "Đờ ra gần nai",
+   "kind": "hero"
+  },
+  {
+   "match": "Drow Ranger",
+   "say": "Đờ rao rên giơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Earth Spirit",
+   "say": "Ớt xờ pi rít",
+   "kind": "hero"
+  },
+  {
+   "match": "Earthshaker",
+   "say": "Ớt sây cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Elder Titan",
+   "say": "En đơ tai tần",
+   "kind": "hero"
+  },
+  {
+   "match": "Ember Spirit",
+   "say": "Em bơ xờ pi rít",
+   "kind": "hero"
+  },
+  {
+   "match": "Enchantress",
+   "say": "En chan trét",
+   "kind": "hero"
+  },
+  {
+   "match": "Enigma",
+   "say": "Ê ních ma",
+   "kind": "hero"
+  },
+  {
+   "match": "Faceless Void",
+   "say": "Phây xơ lét voi",
+   "kind": "hero"
+  },
+  {
+   "match": "Grimstroke",
+   "say": "Gờ rim xờ trốc",
+   "kind": "hero"
+  },
+  {
+   "match": "Gyrocopter",
+   "say": "Gai rô cóp tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Hoodwink",
+   "say": "Hút guynh",
+   "kind": "hero"
+  },
+  {
+   "match": "Huskar",
+   "say": "Hớt ca",
+   "kind": "hero"
+  },
+  {
+   "match": "Invoker",
+   "say": "In vô cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Io",
+   "say": "I ô",
+   "kind": "hero",
+   "caseSensitive": true
+  },
+  {
+   "match": "Jakiro",
+   "say": "Gia ki rô",
+   "kind": "hero"
+  },
+  {
+   "match": "Juggernaut",
+   "say": "Giắc gơ nốt",
+   "kind": "hero"
+  },
+  {
+   "match": "Keeper of the Light",
+   "say": "Ki pơ ộp đờ lai",
+   "kind": "hero"
+  },
+  {
+   "match": "Kez",
+   "say": "Két",
+   "kind": "hero"
+  },
+  {
+   "match": "Kunkka",
+   "say": "Cun ca",
+   "kind": "hero"
+  },
+  {
+   "match": "Largo",
+   "say": "Lác gô",
+   "kind": "hero"
+  },
+  {
+   "match": "Legion Commander",
+   "say": "Li giần com man đơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Leshrac",
+   "say": "Lét sờ rác",
+   "kind": "hero"
+  },
+  {
+   "match": "Lich",
+   "say": "Lích",
+   "kind": "hero",
+   "caseSensitive": true
+  },
+  {
+   "match": "Lifestealer",
+   "say": "Lai xờ ti lơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Lina",
+   "say": "Li na",
+   "kind": "hero"
+  },
+  {
+   "match": "Lion",
+   "say": "Lai ơn",
+   "kind": "hero"
+  },
+  {
+   "match": "Lone Druid",
+   "say": "Lôn đờ ru ít",
+   "kind": "hero"
+  },
+  {
+   "match": "Luna",
+   "say": "Lu na",
+   "kind": "hero"
+  },
+  {
+   "match": "Lycan",
+   "say": "Lai cần",
+   "kind": "hero"
+  },
+  {
+   "match": "Magnus",
+   "say": "Mác nớt",
+   "kind": "hero"
+  },
+  {
+   "match": "Marci",
+   "say": "Mác xi",
+   "kind": "hero"
+  },
+  {
+   "match": "Mars",
+   "say": "Mác",
+   "kind": "hero",
+   "caseSensitive": true
+  },
+  {
+   "match": "Medusa",
+   "say": "Mê đu xa",
+   "kind": "hero"
+  },
+  {
+   "match": "Meepo",
+   "say": "Mi pô",
+   "kind": "hero"
+  },
+  {
+   "match": "Mirana",
+   "say": "Mi ra na",
+   "kind": "hero"
+  },
+  {
+   "match": "Monkey King",
+   "say": "Măng ki kinh",
+   "kind": "hero"
+  },
+  {
+   "match": "Morphling",
+   "say": "Mo phờ linh",
+   "kind": "hero"
+  },
+  {
+   "match": "Muerta",
+   "say": "Mu ơ ta",
+   "kind": "hero"
+  },
+  {
+   "match": "Naga Siren",
+   "say": "Na ga xai rần",
+   "kind": "hero"
+  },
+  {
+   "match": "Nature's Prophet",
+   "say": "Nây chơ pờ rô phét",
+   "kind": "hero"
+  },
+  {
+   "match": "Necrophos",
+   "say": "Nê cờ rô phốt",
+   "kind": "hero"
+  },
+  {
+   "match": "Night Stalker",
+   "say": "Nai xờ tô cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Nyx Assassin",
+   "say": "Ních a xa xin",
+   "kind": "hero"
+  },
+  {
+   "match": "Ogre Magi",
+   "say": "Ô gơ ma gi",
+   "kind": "hero"
+  },
+  {
+   "match": "Omniknight",
+   "say": "Om ni nai",
+   "kind": "hero"
+  },
+  {
+   "match": "Oracle",
+   "say": "O ra cồ",
+   "kind": "hero"
+  },
+  {
+   "match": "Outworld Devourer",
+   "say": "Ao guơn đi vao rơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Pangolier",
+   "say": "Pan gô li ê",
+   "kind": "hero"
+  },
+  {
+   "match": "Phantom Assassin",
+   "say": "Phan tơm a xa xin",
+   "kind": "hero"
+  },
+  {
+   "match": "Phantom Lancer",
+   "say": "Phan tơm lan xơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Phoenix",
+   "say": "Phi ních",
+   "kind": "hero"
+  },
+  {
+   "match": "Primal Beast",
+   "say": "Pờ rai mồ bít",
+   "kind": "hero"
+  },
+  {
+   "match": "Puck",
+   "say": "Pắc",
+   "kind": "hero"
+  },
+  {
+   "match": "Pudge",
+   "say": "Pớt",
+   "kind": "hero"
+  },
+  {
+   "match": "Pugna",
+   "say": "Púc na",
+   "kind": "hero"
+  },
+  {
+   "match": "Queen of Pain",
+   "say": "Quin ộp pên",
+   "kind": "hero"
+  },
+  {
+   "match": "Razor",
+   "say": "Rây dơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Riki",
+   "say": "Ri ki",
+   "kind": "hero"
+  },
+  {
+   "match": "Ring Master",
+   "say": "Rinh mát tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Ringmaster",
+   "say": "Rinh mát tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Rubick",
+   "say": "Ru bích",
+   "kind": "hero"
+  },
+  {
+   "match": "Sand King",
+   "say": "Xen kinh",
+   "kind": "hero"
+  },
+  {
+   "match": "Shadow Demon",
+   "say": "Sa đô đi mần",
+   "kind": "hero"
+  },
+  {
+   "match": "Shadow Fiend",
+   "say": "Sa đô phin",
+   "kind": "hero"
+  },
+  {
+   "match": "Shadow Shaman",
+   "say": "Sa đô sa man",
+   "kind": "hero"
+  },
+  {
+   "match": "Silencer",
+   "say": "Xai lần xơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Skywrath Mage",
+   "say": "Xờ cai rát mây",
+   "kind": "hero"
+  },
+  {
+   "match": "Slardar",
+   "say": "Xờ la đa",
+   "kind": "hero"
+  },
+  {
+   "match": "Slark",
+   "say": "Xờ lác",
+   "kind": "hero"
+  },
+  {
+   "match": "Snapfire",
+   "say": "Xờ náp phai ơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Sniper",
+   "say": "Xờ nai pơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Spectre",
+   "say": "Xờ péc tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Spirit Breaker",
+   "say": "Xờ pi rít bờ rây cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Storm Spirit",
+   "say": "Xờ tom xờ pi rít",
+   "kind": "hero"
+  },
+  {
+   "match": "Sven",
+   "say": "Xờ ven",
+   "kind": "hero"
+  },
+  {
+   "match": "Techies",
+   "say": "Téc ki",
+   "kind": "hero"
+  },
+  {
+   "match": "Templar Assassin",
+   "say": "Tem pờ la a xa xin",
+   "kind": "hero"
+  },
+  {
+   "match": "Terrorblade",
+   "say": "Te rơ bờ lây",
+   "kind": "hero"
+  },
+  {
+   "match": "Tidehunter",
+   "say": "Tai hăn tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Timbersaw",
+   "say": "Tim bơ xo",
+   "kind": "hero"
+  },
+  {
+   "match": "Tinker",
+   "say": "Tinh cơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Tiny",
+   "say": "Tai ni",
+   "kind": "hero",
+   "caseSensitive": true
+  },
+  {
+   "match": "Treant Protector",
+   "say": "Tờ ri ần pờ rô téc tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Troll Warlord",
+   "say": "Tờ rôn quo lớt",
+   "kind": "hero"
+  },
+  {
+   "match": "Tusk",
+   "say": "Tớt",
+   "kind": "hero"
+  },
+  {
+   "match": "Underlord",
+   "say": "Ăn đơ lớt",
+   "kind": "hero"
+  },
+  {
+   "match": "Undying",
+   "say": "Ăn đai inh",
+   "kind": "hero"
+  },
+  {
+   "match": "Ursa",
+   "say": "Ơ xa",
+   "kind": "hero"
+  },
+  {
+   "match": "Vengeful Spirit",
+   "say": "Ven giơ phun xờ pi rít",
+   "kind": "hero"
+  },
+  {
+   "match": "Venomancer",
+   "say": "Ve nô man xơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Viper",
+   "say": "Vai pơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Visage",
+   "say": "Vi dát",
+   "kind": "hero"
+  },
+  {
+   "match": "Void Spirit",
+   "say": "Voi xờ pi rít",
+   "kind": "hero"
+  },
+  {
+   "match": "Warlock",
+   "say": "Quo lóc",
+   "kind": "hero"
+  },
+  {
+   "match": "Weaver",
+   "say": "Uy vơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Windranger",
+   "say": "Uyn rên giơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Winter Wyvern",
+   "say": "Uyn tơ uy vơn",
+   "kind": "hero"
+  },
+  {
+   "match": "Witch Doctor",
+   "say": "Uých đóc tơ",
+   "kind": "hero"
+  },
+  {
+   "match": "Wraith King",
+   "say": "Rết kinh",
+   "kind": "hero"
+  },
+  {
+   "match": "Zeus",
+   "say": "Dớt",
+   "kind": "hero"
+  },
+  {
+   "match": "Black King Bar",
+   "say": "bê ca bê",
+   "kind": "item"
+  },
+  {
+   "match": "Blink Dagger",
+   "say": "bờ linh",
+   "kind": "item"
+  },
+  {
+   "match": "Town Portal Scroll",
+   "say": "tê pê",
+   "kind": "item"
+  },
+  {
+   "match": "Boots of Travel",
+   "say": "bốt tra vồ",
+   "kind": "item"
+  },
+  {
+   "match": "Aghanim's Scepter",
+   "say": "a ga nim",
+   "kind": "item"
+  },
+  {
+   "match": "Aghanim's Shard",
+   "say": "sát",
+   "kind": "item"
+  },
+  {
+   "match": "Aghanim's Blessing",
+   "say": "a ga nim",
+   "kind": "item"
+  },
+  {
+   "match": "Observer Ward",
+   "say": "mắt vàng",
+   "kind": "item"
+  },
+  {
+   "match": "Sentry Ward",
+   "say": "mắt xanh",
+   "kind": "item"
+  },
+  {
+   "match": "Dust of Appearance",
+   "say": "đớt",
+   "kind": "item"
+  },
+  {
+   "match": "Smoke of Deceit",
+   "say": "xờ mốc",
+   "kind": "item"
+  },
+  {
+   "match": "Healing Salve",
+   "say": "xan",
+   "kind": "item"
+  },
+  {
+   "match": "Tango",
+   "say": "tan gô",
+   "kind": "item"
+  },
+  {
+   "match": "Clarity",
+   "say": "cờ la ri ti",
+   "kind": "item"
+  },
+  {
+   "match": "Magic Wand",
+   "say": "ma gích quan",
+   "kind": "item"
+  },
+  {
+   "match": "Magic Stick",
+   "say": "ma gích xờ tích",
+   "kind": "item"
+  },
+  {
+   "match": "Battle Fury",
+   "say": "ba tồ phiu ri",
+   "kind": "item"
+  },
+  {
+   "match": "Desolator",
+   "say": "đét xô lây tơ",
+   "kind": "item"
+  },
+  {
+   "match": "Daedalus",
+   "say": "đê đa lớt",
+   "kind": "item"
+  },
+  {
+   "match": "Butterfly",
+   "say": "bát tơ phờ lai",
+   "kind": "item"
+  },
+  {
+   "match": "Satanic",
+   "say": "xa ta ních",
+   "kind": "item"
+  },
+  {
+   "match": "Monkey King Bar",
+   "say": "em ca bê",
+   "kind": "item"
+  },
+  {
+   "match": "Eye of Skadi",
+   "say": "xờ ca đi",
+   "kind": "item"
+  },
+  {
+   "match": "Abyssal Blade",
+   "say": "a bít xồ",
+   "kind": "item"
+  },
+  {
+   "match": "Assault Cuirass",
+   "say": "a xôn",
+   "kind": "item"
+  },
+  {
+   "match": "Shiva's Guard",
+   "say": "si va",
+   "kind": "item"
+  },
+  {
+   "match": "Heaven's Halberd",
+   "say": "hê vần ha bớt",
+   "kind": "item"
+  },
+  {
+   "match": "Linken's Sphere",
+   "say": "linh cần",
+   "kind": "item"
+  },
+  {
+   "match": "Lotus Orb",
+   "say": "lô tớt",
+   "kind": "item"
+  },
+  {
+   "match": "Force Staff",
+   "say": "pho xờ táp",
+   "kind": "item"
+  },
+  {
+   "match": "Glimmer Cape",
+   "say": "gờ lim mơ",
+   "kind": "item"
+  },
+  {
+   "match": "Eul's Scepter of Divinity",
+   "say": "du",
+   "kind": "item"
+  },
+  {
+   "match": "Eul's Scepter",
+   "say": "du",
+   "kind": "item"
+  },
+  {
+   "match": "Scythe of Vyse",
+   "say": "hếch",
+   "kind": "item"
+  },
+  {
+   "match": "Orchid Malevolence",
+   "say": "o kít",
+   "kind": "item"
+  },
+  {
+   "match": "Bloodthorn",
+   "say": "bờ lớt thon",
+   "kind": "item"
+  },
+  {
+   "match": "Manta Style",
+   "say": "man ta",
+   "kind": "item"
+  },
+  {
+   "match": "Diffusal Blade",
+   "say": "đi phiu xồ",
+   "kind": "item"
+  },
+  {
+   "match": "Radiance",
+   "say": "rây đi ần",
+   "kind": "item"
+  },
+  {
+   "match": "Mjollnir",
+   "say": "mi ô nia",
+   "kind": "item"
+  },
+  {
+   "match": "Maelstrom",
+   "say": "mên xờ trom",
+   "kind": "item"
+  },
+  {
+   "match": "Echo Sabre",
+   "say": "ê cô",
+   "kind": "item"
+  },
+  {
+   "match": "Silver Edge",
+   "say": "xin vơ ét",
+   "kind": "item"
+  },
+  {
+   "match": "Shadow Blade",
+   "say": "sa đô bờ lây",
+   "kind": "item"
+  },
+  {
+   "match": "Mekansm",
+   "say": "mê can xờ",
+   "kind": "item"
+  },
+  {
+   "match": "Guardian Greaves",
+   "say": "ghi vơ",
+   "kind": "item"
+  },
+  {
+   "match": "Pipe of Insight",
+   "say": "pai",
+   "kind": "item"
+  },
+  {
+   "match": "Crimson Guard",
+   "say": "cờ rim xần",
+   "kind": "item"
+  },
+  {
+   "match": "Vladmir's Offering",
+   "say": "vờ lát",
+   "kind": "item"
+  },
+  {
+   "match": "Spirit Vessel",
+   "say": "ve xồ",
+   "kind": "item"
+  },
+  {
+   "match": "Urn of Shadows",
+   "say": "ơn",
+   "kind": "item"
+  },
+  {
+   "match": "Hand of Midas",
+   "say": "mai đát",
+   "kind": "item"
+  },
+  {
+   "match": "Power Treads",
+   "say": "pao ơ tờ rét",
+   "kind": "item"
+  },
+  {
+   "match": "Phase Boots",
+   "say": "phây bốt",
+   "kind": "item"
+  },
+  {
+   "match": "Arcane Boots",
+   "say": "a kên bốt",
+   "kind": "item"
+  },
+  {
+   "match": "Tranquil Boots",
+   "say": "tờ ran quyn bốt",
+   "kind": "item"
+  },
+  {
+   "match": "Ethereal Blade",
+   "say": "ê thê ri ồ",
+   "kind": "item"
+  },
+  {
+   "match": "Dagon",
+   "say": "đa gôn",
+   "kind": "item"
+  },
+  {
+   "match": "Refresher Orb",
+   "say": "ri phờ re sơ",
+   "kind": "item"
+  },
+  {
+   "match": "Octarine Core",
+   "say": "óc ta rin",
+   "kind": "item"
+  },
+  {
+   "match": "Aether Lens",
+   "say": "ê thơ len",
+   "kind": "item"
+  },
+  {
+   "match": "Kaya",
+   "say": "ca da",
+   "kind": "item"
+  },
+  {
+   "match": "Sange",
+   "say": "xan",
+   "kind": "item"
+  },
+  {
+   "match": "Yasha",
+   "say": "da sa",
+   "kind": "item"
+  },
+  {
+   "match": "Sange and Yasha",
+   "say": "xan da sa",
+   "kind": "item"
+  },
+  {
+   "match": "Kaya and Sange",
+   "say": "ca da xan",
+   "kind": "item"
+  },
+  {
+   "match": "Yasha and Kaya",
+   "say": "da sa ca da",
+   "kind": "item"
+  },
+  {
+   "match": "Nullifier",
+   "say": "nu li phai ơ",
+   "kind": "item"
+  },
+  {
+   "match": "Bloodstone",
+   "say": "bờ lớt xờ tôn",
+   "kind": "item"
+  },
+  {
+   "match": "Heart of Tarrasque",
+   "say": "hát",
+   "kind": "item"
+  },
+  {
+   "match": "Skull Basher",
+   "say": "ba sơ",
+   "kind": "item"
+  },
+  {
+   "match": "Hurricane Pike",
+   "say": "hơ ri kên pai",
+   "kind": "item"
+  },
+  {
+   "match": "Aeon Disk",
+   "say": "ê ôn đít",
+   "kind": "item"
+  },
+  {
+   "match": "Wind Waker",
+   "say": "uyn uây cơ",
+   "kind": "item"
+  },
+  {
+   "match": "Gleipnir",
+   "say": "gờ lép nia",
+   "kind": "item"
+  },
+  {
+   "match": "Harpoon",
+   "say": "ha pun",
+   "kind": "item"
+  },
+  {
+   "match": "Parasma",
+   "say": "pa rát ma",
+   "kind": "item"
+  },
+  {
+   "match": "Khanda",
+   "say": "khan đa",
+   "kind": "item"
+  },
+  {
+   "match": "Disperser",
+   "say": "đi xờ pơ xơ",
+   "kind": "item"
+  },
+  {
+   "match": "Phylactery",
+   "say": "phi lác tơ ri",
+   "kind": "item"
+  },
+  {
+   "match": "Pavise",
+   "say": "pa vít",
+   "kind": "item"
+  },
+  {
+   "match": "Solar Crest",
+   "say": "xô la cờ rét",
+   "kind": "item"
+  },
+  {
+   "match": "Divine Rapier",
+   "say": "ra pi ơ",
+   "kind": "item"
+  },
+  {
+   "match": "Gem of True Sight",
+   "say": "giem",
+   "kind": "item"
+  },
+  {
+   "match": "Aegis of the Immortal",
+   "say": "ê gít",
+   "kind": "item"
+  },
+  {
+   "match": "Cheese",
+   "say": "chi",
+   "kind": "item"
+  },
+  {
+   "match": "Refresher Shard",
+   "say": "ri phờ re sơ sát",
+   "kind": "item"
+  },
+  {
+   "match": "Bottle",
+   "say": "bốt tồ",
+   "kind": "item"
+  },
+  {
+   "match": "Soul Ring",
+   "say": "xôn rinh",
+   "kind": "item"
+  },
+  {
+   "match": "Wraith Band",
+   "say": "rết ben",
+   "kind": "item"
+  },
+  {
+   "match": "Null Talisman",
+   "say": "nun ta li xờ man",
+   "kind": "item"
+  },
+  {
+   "match": "Bracer",
+   "say": "bờ rây xơ",
+   "kind": "item"
+  },
+  {
+   "match": "Drum of Endurance",
+   "say": "đờ ram",
+   "kind": "item"
+  },
+  {
+   "match": "Boots of Speed",
+   "say": "bốt",
+   "kind": "item"
+  },
+  {
+   "match": "Faerie Fire",
+   "say": "phe ri phai ơ",
+   "kind": "item"
+  },
+  {
+   "match": "Enchanted Mango",
+   "say": "man gô",
+   "kind": "item"
+  },
+  {
+   "match": "Blood Grenade",
+   "say": "bờ lớt gờ ri nết",
+   "kind": "item"
+  },
+  {
+   "match": "Infused Raindrops",
+   "say": "rên đờ róp",
+   "kind": "item"
+  },
+  {
+   "match": "Orb of Corrosion",
+   "say": "óp",
+   "kind": "item"
+  },
+  {
+   "match": "Falcon Blade",
+   "say": "phan côn bờ lây",
+   "kind": "item"
+  },
+  {
+   "match": "Mage Slayer",
+   "say": "mây xờ lây ơ",
+   "kind": "item"
+  },
+  {
+   "match": "Witch Blade",
+   "say": "uých bờ lây",
+   "kind": "item"
+  },
+  {
+   "match": "Overwhelming Blink",
+   "say": "ô vơ uen minh bờ linh",
+   "kind": "item"
+  },
+  {
+   "match": "Swift Blink",
+   "say": "xờ uýp bờ linh",
+   "kind": "item"
+  },
+  {
+   "match": "Arcane Blink",
+   "say": "a kên bờ linh",
+   "kind": "item"
+  },
+  {
+   "match": "Holy Locket",
+   "say": "hô li lóc kết",
+   "kind": "item"
+  },
+  {
+   "match": "Helm of the Dominator",
+   "say": "đô mi na tơ",
+   "kind": "item"
+  },
+  {
+   "match": "Armlet of Mordiggian",
+   "say": "am lét",
+   "kind": "item"
+  },
+  {
+   "match": "Moon Shard",
+   "say": "mun sát",
+   "kind": "item"
+  },
+  {
+   "match": "Lotus",
+   "say": "lô tớt",
+   "kind": "item"
+  },
+  {
+   "match": "Blades of Attack",
+   "say": "bờ la đét ộp át tác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Broadsword",
+   "say": "bờ roát xờ quót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Chainmail",
+   "say": "chên mên",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Splintmail",
+   "say": "xờ pờ lin tờ mên",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Claymore",
+   "say": "cờ lây mô",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Helm of Iron Will",
+   "say": "hen ộp i ron quin",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Javelin",
+   "say": "gia ve lin",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mithril Hammer",
+   "say": "mít hờ rin ham mơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Platemail",
+   "say": "pờ la te mên",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Quarterstaff",
+   "say": "quơ tơ xờ táp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Quelling Blade",
+   "say": "quin linh bờ lây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Wind Lace",
+   "say": "quin lây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ring of Protection",
+   "say": "rinh ộp pờ ro téc ti ôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Stout Shield",
+   "say": "xờ tao sin",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Gauntlets of Strength",
+   "say": "gon tờ lét ộp xờ treng",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Slippers of Agility",
+   "say": "xờ líp pớt ộp a gi li ti",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mantle of Intelligence",
+   "say": "man ộp in ten li gien",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Iron Branch",
+   "say": "i ron bờ ran",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Belt of Strength",
+   "say": "ben ộp xờ treng",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Band of Elvenskin",
+   "say": "ban ộp en ven xờ kin",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Robe of the Magi",
+   "say": "rốp ộp đờ ma gi",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Circlet",
+   "say": "cơ cờ lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Crown",
+   "say": "cờ rao",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Diadem",
+   "say": "đi a đem",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ogre Axe",
+   "say": "óc ác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Blade of Alacrity",
+   "say": "bờ lây ộp a lác ri ti",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Staff of Wizardry",
+   "say": "xờ táp ộp qui da đờ ri",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ultimate Orb",
+   "say": "un ti mây óp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Gloves of Haste",
+   "say": "gờ lo vét ộp hát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Blitz Knuckles",
+   "say": "bờ lít núc lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Morbid Mask",
+   "say": "mo bít mát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Voodoo Mask",
+   "say": "vu đu mát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ring of Regen",
+   "say": "rinh ộp re gien",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Sage's Mask",
+   "say": "xây mát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Shawl",
+   "say": "son",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Cloak",
+   "say": "cờ loác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Talisman of Evasion",
+   "say": "ta lít man ộp e va xi ôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ghost Scepter",
+   "say": "gót xờ xép tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Healing Lotus",
+   "say": "hi linh lo tút",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Great Healing Lotus",
+   "say": "gờ rít hi linh lo tút",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Greater Healing Lotus",
+   "say": "gờ ri tơ hi linh lo tút",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Bloodslinger",
+   "say": "bờ lút xờ lin gơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Block of Cheese",
+   "say": "bờ lóc ộp chít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Observer and Sentry Wards",
+   "say": "óp xơ vơ en xen tri quát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Animal Courier",
+   "say": "a ni man cao rơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Flying Courier",
+   "say": "phờ li inh cao rơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Boots of Travel 2",
+   "say": "bút ộp tra ven",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Demon Edge",
+   "say": "đe mon ét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Eaglesong",
+   "say": "ích le xong",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Reaver",
+   "say": "ri vơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Sacred Relic",
+   "say": "xác rét re lích",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Hyperstone",
+   "say": "hi pơ xờ tôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ring of Health",
+   "say": "rinh ộp hin",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ring of Tarrasque",
+   "say": "rinh ộp ta rát qui",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Void Stone",
+   "say": "voi xờ tôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tiara of Selemene",
+   "say": "ti a ra ộp xe le min",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mystic Staff",
+   "say": "mít tích xờ táp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Energy Booster",
+   "say": "e nơ gi bút tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Point Booster",
+   "say": "poi bút tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vitality Booster",
+   "say": "vi ta li ti bút tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Fluffy Hat",
+   "say": "phờ lúp phi hát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Wizard Hat",
+   "say": "qui dát hát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Caduceus",
+   "say": "ca đu xiu",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Oblivion Staff",
+   "say": "óp li vi ôn xờ táp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Perseverance",
+   "say": "pơ xe ve ran",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Cornucopia",
+   "say": "co nu co pi a",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ristul's Devotion",
+   "say": "rít tun đe vo ti ôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Wraith Pact",
+   "say": "rây pác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Buckler",
+   "say": "búc lơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ring of Basilius",
+   "say": "rinh ộp ba xi liu",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Headdress",
+   "say": "hít đờ rét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Necronomicon",
+   "say": "néc ro no mi con",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Aghanim's Blessing - Roshan",
+   "say": "ác ha nim bờ lét xinh ro san",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Aghanim's Shard - Consumable",
+   "say": "ác ha nim sát con xu máp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Eldwurm's Edda",
+   "say": "en đờ quơm ét đa",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Meteor Hammer",
+   "say": "me tơ ham mơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Starforge",
+   "say": "xờ ta phóc",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Trident",
+   "say": "tri đen",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Essence Distiller",
+   "say": "ét xen đít tin lơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vanguard",
+   "say": "van gớt",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Blade Mail",
+   "say": "bờ lây mên",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Soul Booster",
+   "say": "xao bút tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Hood of Defiance",
+   "say": "hút ộp đe phi an",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Eternal Shroud",
+   "say": "e tơ nan xờ hờ rao",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Consecrated Wraps",
+   "say": "con xéc ra tét ráp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Crella's Crozier",
+   "say": "cờ ren la cờ ro dơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Crystalys",
+   "say": "cờ rít ta lít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Dragon Lance",
+   "say": "đờ ra gon lan",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Helm of the Overlord",
+   "say": "hen ộp đờ o vơ lót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mask of Madness",
+   "say": "mát ộp mát nét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Orb of Venom",
+   "say": "óp ộp ve nom",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Orb of Blight",
+   "say": "óp ộp bờ lây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Orb of Frost",
+   "say": "óp ộp phờ rót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Boots of Bearing",
+   "say": "bút ộp bi rinh",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tome of Knowledge",
+   "say": "tôm ộp nao lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Veil of Discord",
+   "say": "vên ộp đít cót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Rod of Atos",
+   "say": "rót ộp a tót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Skypiercer",
+   "say": "xờ ki pơ cơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ring of Aquila",
+   "say": "rinh ộp a qui la",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Shadow Amulet",
+   "say": "sa đao a mu lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tombstone",
+   "say": "tom bờ xờ tôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Pocket Tower",
+   "say": "po két tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Pocket Roshan",
+   "say": "po két ro san",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Keen Optic",
+   "say": "kin óp tích",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Grove Bow",
+   "say": "gờ rốp bao",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Quickening Charm",
+   "say": "qui ke ninh cham",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Philosopher's Stone",
+   "say": "phi lo xo phơ xờ tôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Force Boots",
+   "say": "phóc bút",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Phoenix Ash",
+   "say": "phô ních át",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Seer Stone",
+   "say": "xơ xờ tôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Elixir",
+   "say": "e lích xơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vampire Fangs",
+   "say": "vam pai phang",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Arcanist's Armor",
+   "say": "a ca nít a mo",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Blast Rig",
+   "say": "bờ lát rích",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Craggy Coat",
+   "say": "cờ rác gi coát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Greater Faerie Fire",
+   "say": "gờ ri tơ phe ri phai",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Timeless Relic",
+   "say": "ti me lét re lích",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mirror Shield",
+   "say": "mơ ro sin",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ironwood Tree",
+   "say": "i ron quút tri",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mango Tree",
+   "say": "man go tri",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Royal Jelly",
+   "say": "ro in gien li",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Pupil's Gift",
+   "say": "pu pin gíp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tome of Aghanim",
+   "say": "tôm ộp ác ha nim",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Repair Kit",
+   "say": "re pơ kít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Third Eye",
+   "say": "thớt e i",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Spell Prism",
+   "say": "xờ pen pờ rít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Prince's Knife",
+   "say": "pờ rin nai",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Witless Shako",
+   "say": "quít lét sa co",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Imp Claw",
+   "say": "im cờ lo",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Flicker",
+   "say": "phờ li cơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Telescope",
+   "say": "te lét cốp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vambrace",
+   "say": "vam bờ rây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Fusion Rune",
+   "say": "phu xi ôn riu",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ocean Heart",
+   "say": "o xin hớt",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Broom Handle",
+   "say": "bờ rum han",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Nether Shawl",
+   "say": "ne thơ son",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Dragon Scale",
+   "say": "đờ ra gon xờ kên",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Clumsy Net",
+   "say": "cờ lum xi nét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Enchanted Quiver",
+   "say": "en chan tét qui vơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Illusionist's Cape",
+   "say": "in lu xi ô nít cây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Havoc Hammer",
+   "say": "ha vóc ham mơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Apex",
+   "say": "a péc",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ballista",
+   "say": "ban lít ta",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Woodland Striders",
+   "say": "quút lan xờ tri đớt",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ex Machina",
+   "say": "éc ma chi na",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Faded Broach",
+   "say": "pha đét bờ roác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Paladin Sword",
+   "say": "pa la đin xờ quót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "The Leveller",
+   "say": "đờ le ven lơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Arcane Ring",
+   "say": "a kên rinh",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Titan Sliver",
+   "say": "ti tan xờ li vơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Elven Tunic",
+   "say": "en ven tu ních",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Cloak of Flames",
+   "say": "cờ loác ộp phờ la mét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Trickster Cloak",
+   "say": "trích xờ tơ cờ loác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Possessed Mask",
+   "say": "pót xét xét mát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Penta-Edged Sword",
+   "say": "pen ta ét giét xờ quót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Bullwhip",
+   "say": "bun lờ quíp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Quicksilver Amulet",
+   "say": "qui xin vơ a mu lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Book of Shadows",
+   "say": "búc ộp sa đao",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Giant's Ring",
+   "say": "gi an rinh",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Stormcrafter",
+   "say": "xờ to mờ cờ ráp tơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Fairy's Trinket",
+   "say": "phây ri trin két",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ascetic's Cap",
+   "say": "át xe tích cáp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Witchbane",
+   "say": "quít cờ hờ bên",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Fae Grenade",
+   "say": "phe gờ re nây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Seeds of Serenity",
+   "say": "xít ộp xe re ni ti",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Lance of Pursuit",
+   "say": "lan ộp pơ xui",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Eye of the Vizier",
+   "say": "e i ộp đờ vi dơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Beloved Memory",
+   "say": "be lo vét me mo ri",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Scrying Shovel",
+   "say": "xờ cờ ri inh so ven",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Forebearer's Fortune",
+   "say": "pho re bi rơ pho tiu",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mercy & Grace",
+   "say": "mơ xi gờ rây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tier 1 Token",
+   "say": "tơ to ken",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tier 2 Token",
+   "say": "tơ to ken",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tier 3 Token",
+   "say": "tơ to ken",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tier 4 Token",
+   "say": "tơ to ken",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tier 5 Token",
+   "say": "tơ to ken",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vindicator's Axe",
+   "say": "vin đi ca to ác",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ancient Guardian",
+   "say": "an xin gơ đi an",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Safety Bubble",
+   "say": "xa phe ti búp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Aviana's Feather",
+   "say": "a vi a na phi thơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Unwavering Condition",
+   "say": "un qua ve rinh con đi ti ôn",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Dandelion Amulet",
+   "say": "đan đe li ôn a mu lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Martyr's Plate",
+   "say": "ma tơ pờ lây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Light Collector",
+   "say": "lây con léc to",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Doubloon",
+   "say": "đao lun",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Roshan's Banner",
+   "say": "ro san ban nơ",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Stone of Recall",
+   "say": "xờ tôn ộp re can",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Horn of Battle",
+   "say": "hon ộp bát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Greater Horn of Battle",
+   "say": "gờ ri tơ hon ộp bát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Gris-Gris",
+   "say": "gờ rít gờ rít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vast",
+   "say": "vát",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Quickened",
+   "say": "qui ke nét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Audacious",
+   "say": "o đa xi ót",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Mystical",
+   "say": "mít ti can",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Alert",
+   "say": "a lớt",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Brawny",
+   "say": "bờ ro ni",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tough",
+   "say": "tao",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Feverish",
+   "say": "phe ve rít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Fleetfooted",
+   "say": "phờ lít phu tét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Crude",
+   "say": "cờ riu",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Boundless",
+   "say": "bao đờ lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Wise",
+   "say": "quai",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Timeless",
+   "say": "ti me lét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Greedy",
+   "say": "gờ ri đi",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vampiric",
+   "say": "vam pi rích",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Keen-eyed",
+   "say": "kin e ít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Evolved",
+   "say": "e von vét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Titanic",
+   "say": "ti ta ních",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Madstone Bundle",
+   "say": "mát xờ tôn bun",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Fierce",
+   "say": "phớc",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Dominant",
+   "say": "đo mi nan",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Restorative",
+   "say": "rét to ra tai",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Thick",
+   "say": "thích",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Unleashed",
+   "say": "un li sét",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Bag of Gold",
+   "say": "bác ộp gon",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Specialist's Array",
+   "say": "xờ pe xi a lít a rây",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Hydra's Breath",
+   "say": "hít ra bờ rít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vital",
+   "say": "vi tan",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Hulking",
+   "say": "hun kinh",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Manic",
+   "say": "ma ních",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Vital Toadstool",
+   "say": "vi tan toát xờ tun",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Ironwood Nut",
+   "say": "i ron quút nút",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Tomo'kan Ringcap",
+   "say": "to mo can rinh cáp",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Nimble",
+   "say": "nim",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Leviathan's Fish",
+   "say": "le vi a than phít",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Sabatons of Mordiggian",
+   "say": "xa ba ton ộp mo đích gi an",
+   "kind": "item",
+   "review": true
+  },
+  {
+   "match": "Roshan",
+   "say": "Rô san",
+   "kind": "term"
+  },
+  {
+   "match": "Aegis",
+   "say": "ê gít",
+   "kind": "term"
+  },
+  {
+   "match": "Tormentor",
+   "say": "to men tơ",
+   "kind": "term"
+  },
+  {
+   "match": "rune",
+   "say": "run",
+   "kind": "term"
+  },
+  {
+   "match": "runes",
+   "say": "run",
+   "kind": "term"
+  },
+  {
+   "match": "Bounty",
+   "say": "bao ti",
+   "kind": "term"
+  },
+  {
+   "match": "ward",
+   "say": "mắt",
+   "kind": "term"
+  },
+  {
+   "match": "wards",
+   "say": "mắt",
+   "kind": "term"
+  },
+  {
+   "match": "buyback",
+   "say": "bai bách",
+   "kind": "term"
+  },
+  {
+   "match": "glyph",
+   "say": "gờ líp",
+   "kind": "term"
+  },
+  {
+   "match": "gank",
+   "say": "ghen",
+   "kind": "term"
+  },
+  {
+   "match": "ganks",
+   "say": "ghen",
+   "kind": "term"
+  },
+  {
+   "match": "farm",
+   "say": "phom",
+   "kind": "term"
+  },
+  {
+   "match": "stack",
+   "say": "xờ tác",
+   "kind": "term"
+  },
+  {
+   "match": "pull",
+   "say": "pun",
+   "kind": "term"
+  },
+  {
+   "match": "creep",
+   "say": "cờ ríp",
+   "kind": "term"
+  },
+  {
+   "match": "creeps",
+   "say": "cờ ríp",
+   "kind": "term"
+  },
+  {
+   "match": "lane",
+   "say": "len",
+   "kind": "term"
+  },
+  {
+   "match": "mid",
+   "say": "mít",
+   "kind": "term"
+  },
+  {
+   "match": "carry",
+   "say": "ca ri",
+   "kind": "term"
+  },
+  {
+   "match": "support",
+   "say": "xa pót",
+   "kind": "term"
+  },
+  {
+   "match": "offlane",
+   "say": "óp len",
+   "kind": "term"
+  },
+  {
+   "match": "safelane",
+   "say": "xêp len",
+   "kind": "term"
+  },
+  {
+   "match": "jungle",
+   "say": "giăng gồ",
+   "kind": "term"
+  },
+  {
+   "match": "tower",
+   "say": "trụ",
+   "kind": "term"
+  },
+  {
+   "match": "mana",
+   "say": "ma na",
+   "kind": "term"
+  },
+  {
+   "match": "cooldown",
+   "say": "cun đao",
+   "kind": "term"
+  },
+  {
+   "match": "ulti",
+   "say": "un ti",
+   "kind": "term"
+  },
+  {
+   "match": "ultimate",
+   "say": "un ti",
+   "kind": "term"
+  },
+  {
+   "match": "skill",
+   "say": "xờ kiu",
+   "kind": "term"
+  },
+  {
+   "match": "item",
+   "say": "ai tem",
+   "kind": "term"
+  },
+  {
+   "match": "items",
+   "say": "ai tem",
+   "kind": "term"
+  },
+  {
+   "match": "Shrine of Wisdom",
+   "say": "xờ rai ộp uýt đờm",
+   "kind": "term"
+  },
+  {
+   "match": "Wisdom",
+   "say": "uýt đờm",
+   "kind": "term"
+  },
+  {
+   "match": "Madstone",
+   "say": "mát xờ tôn",
+   "kind": "term"
+  },
+  {
+   "match": "neutral",
+   "say": "niu trồ",
+   "kind": "term"
+  },
+  {
+   "match": "Power rune",
+   "say": "pao ơ run",
+   "kind": "term"
+  },
+  {
+   "match": "Water rune",
+   "say": "quo tơ run",
+   "kind": "term"
+  },
+  {
+   "match": "Bounty rune",
+   "say": "bao ti run",
+   "kind": "term"
+  },
+  {
+   "match": "Radiant",
+   "say": "rây đi ần",
+   "kind": "term"
+  },
+  {
+   "match": "Dire",
+   "say": "đai ơ",
+   "kind": "term"
+  },
+  {
+   "match": "smoke",
+   "say": "xờ mốc",
+   "kind": "term"
+  },
+  {
+   "match": "dust",
+   "say": "đớt",
+   "kind": "term"
+  },
+  {
+   "match": "shard",
+   "say": "sát",
+   "kind": "term"
+  },
+  {
+   "match": "Aghs",
+   "say": "ác",
+   "kind": "term"
+  },
+  {
+   "match": "Scepter",
+   "say": "xép tơ",
+   "kind": "term"
+  },
+  {
+   "match": "Turbo",
+   "say": "tơ bô",
+   "kind": "term"
+  },
+  {
+   "match": "Ranked",
+   "say": "ren",
+   "kind": "term"
+  },
+  {
+   "match": "All Pick",
+   "say": "on pích",
+   "kind": "term"
+  },
+  {
+   "match": "Dota",
+   "say": "Đô ta",
+   "kind": "term"
+  },
+  {
+   "match": "Steam",
+   "say": "xờ tim",
+   "kind": "term"
+  },
+  {
+   "match": "Hero Demo",
+   "say": "hi rô đê mô",
+   "kind": "term"
+  },
+  {
+   "match": "hero",
+   "say": "hi rô",
+   "kind": "term"
+  },
+  {
+   "match": "heroes",
+   "say": "hi rô",
+   "kind": "term"
+  },
+  {
+   "match": "teamfight",
+   "say": "tim phai",
+   "kind": "term"
+  },
+  {
+   "match": "push",
+   "say": "pút",
+   "kind": "term"
+  },
+  {
+   "match": "split push",
+   "say": "xờ plít pút",
+   "kind": "term"
+  },
+  {
+   "match": "rotate",
+   "say": "rô tết",
+   "kind": "term"
+  },
+  {
+   "match": "rotation",
+   "say": "rô tết",
+   "kind": "term"
+  },
+  {
+   "match": "stun",
+   "say": "xờ tăn",
+   "kind": "term"
+  },
+  {
+   "match": "silence",
+   "say": "xai lần",
+   "kind": "term"
+  },
+  {
+   "match": "hex",
+   "say": "hếch",
+   "kind": "term"
+  },
+  {
+   "match": "root",
+   "say": "rút",
+   "kind": "term"
+  },
+  {
+   "match": "slow",
+   "say": "xờ lâu",
+   "kind": "term"
+  },
+  {
+   "match": "nuke",
+   "say": "niu",
+   "kind": "term"
+  },
+  {
+   "match": "combo",
+   "say": "com bô",
+   "kind": "term"
+  },
+  {
+   "match": "last hit",
+   "say": "lát hít",
+   "kind": "term"
+  },
+  {
+   "match": "deny",
+   "say": "đi nai",
+   "kind": "term"
+  },
+  {
+   "match": "pick",
+   "say": "pích",
+   "kind": "term"
+  },
+  {
+   "match": "draft",
+   "say": "đờ ráp",
+   "kind": "term"
+  },
+  {
+   "match": "ban",
+   "say": "ban",
+   "kind": "term"
+  },
+  {
+   "match": "counter",
+   "say": "cao tơ",
+   "kind": "term"
+  },
+  {
+   "match": "tip",
+   "say": "típ",
+   "kind": "term"
+  },
+  {
+   "match": "tips",
+   "say": "típ",
+   "kind": "term"
+  },
+  {
+   "match": "True Sight",
+   "say": "tru xai",
+   "kind": "term"
+  },
+  {
+   "match": "Invisibility",
+   "say": "in vi xi bi li ti",
+   "kind": "term"
+  },
+  {
+   "match": "Disguise",
+   "say": "đít gai",
+   "kind": "term"
+  },
+  {
+   "match": "Illusion",
+   "say": "i lu sần",
+   "kind": "term"
+  },
+  {
+   "match": "Lotus Pool",
+   "say": "lô tớt",
+   "kind": "term"
+  },
+  {
+   "match": "Twin Gate",
+   "say": "tuyn ghết",
+   "kind": "term"
+  },
+  {
+   "match": "Outpost",
+   "say": "ao pốt",
+   "kind": "term"
+  },
+  {
+   "match": "Watcher",
+   "say": "quót chơ",
+   "kind": "term"
+  },
+  {
+   "match": "enchantment",
+   "say": "en chan mần",
+   "kind": "term"
+  },
+  {
+   "match": "artifact",
+   "say": "a ti phác",
+   "kind": "term"
+  },
+  {
+   "match": "tier",
+   "say": "tia",
+   "kind": "term"
+  },
+  {
+   "match": "GPM",
+   "say": "giê pê em",
+   "kind": "term"
+  },
+  {
+   "match": "XPM",
+   "say": "ích pê em",
+   "kind": "term"
+  },
+  {
+   "match": "KDA",
+   "say": "ca đê a",
+   "kind": "term"
+  },
+  {
+   "match": "Mist Coil",
+   "say": "mít coi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Aphotic Shield",
+   "say": "a pho tích sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Withering Mist",
+   "say": "qui the rinh mít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Curse of Avernus",
+   "say": "cớt ộp a vơ nút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Borrowed Time",
+   "say": "bo ra ót tai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Firestorm",
+   "say": "phi rét tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pit of Malice",
+   "say": "pít ộp ma lai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Atrophy Aura",
+   "say": "át ro phi o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fiend's Gate",
+   "say": "phin gây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Invading Force",
+   "say": "in va đinh phóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Abyssal Horde",
+   "say": "a bít xan hót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Last Will",
+   "say": "lát quin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mana Break",
+   "say": "ma na bờ rích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Archer Aura",
+   "say": "a chơ o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Berserk Potion",
+   "say": "bơ xớc po ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Acid Spray",
+   "say": "a xít xờ pờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unstable Concoction",
+   "say": "un xờ táp con cóc ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unstable Concoction Throw",
+   "say": "un xờ táp con cóc ti ôn tờ hờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Greevil's Greed",
+   "say": "gờ ri vin gờ rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chemical Rage",
+   "say": "che mi can rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Corrosive Weaponry",
+   "say": "co ro xai qui pon ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cold Feet",
+   "say": "con phít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Vortex",
+   "say": "ai vo téc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chilling Touch",
+   "say": "chin linh tao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Blast",
+   "say": "ai bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bone Chill",
+   "say": "bôn chin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Release",
+   "say": "re lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Persecutor",
+   "say": "pơ xe cu to",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blink",
+   "say": "bờ linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Counterspell",
+   "say": "cao tơ xờ pen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Counterspell Ally",
+   "say": "cao tơ xờ pen an li",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mana Void",
+   "say": "ma na voi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flux",
+   "say": "phờ lúc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Magnetic Field",
+   "say": "mác ne tích phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spark Wraith",
+   "say": "xờ pác rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tempest Double",
+   "say": "tem pét đao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Runic Infusion",
+   "say": "ru ních in phu xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Berserker's Call",
+   "say": "bơ xơ cơ can",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Battle Hunger",
+   "say": "bát hun gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Counter Helix",
+   "say": "cao tơ he lích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Culling Blade",
+   "say": "cun linh bờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "One Man Army",
+   "say": "ôn man a mi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Enfeeble",
+   "say": "en phíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Brain Sap",
+   "say": "bờ rên xáp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fiend's Grip",
+   "say": "phin gờ ríp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nightmare",
+   "say": "nây mây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nightmare End",
+   "say": "nây mây en",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ichor of Nyctasha",
+   "say": "i cho ộp ních ta sa",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sticky Napalm",
+   "say": "xờ ti ki na pan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Smoldering Resin",
+   "say": "xờ mon đe rinh re xin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flamebreak",
+   "say": "phờ la mép rích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Firefly",
+   "say": "phi rép li",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flaming Lasso",
+   "say": "phờ la minh lát xo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wild Axes",
+   "say": "quin ác xét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Razorback",
+   "say": "xum mon ra do bác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Ancient Thunderhide",
+   "say": "xum mon an xin thun đơ hai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Thunderhide Drum",
+   "say": "thun đơ hai đờ rum",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dive Bomb",
+   "say": "đai bom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Raptors",
+   "say": "xum mon ráp tót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Poison",
+   "say": "poi xon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Inner Beast",
+   "say": "in nơ bít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Primal Roar",
+   "say": "pờ ri man rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Drums of Slom",
+   "say": "đờ rum ộp xờ lom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rugged",
+   "say": "rúc giét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bloodrage",
+   "say": "bờ lút rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blood Rite",
+   "say": "bờ lút rai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Thirst",
+   "say": "thớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rupture",
+   "say": "rúp tiu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blood Mist",
+   "say": "bờ lút mít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sanguivore",
+   "say": "xan gui vô",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shuriken Toss",
+   "say": "su ri ken tót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Jinada",
+   "say": "gi na đa",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Walk",
+   "say": "sa đao quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Friendly Shadow",
+   "say": "phờ rin đờ li sa đao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Track",
+   "say": "trác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cutpurse",
+   "say": "cút pớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Big Game Hunter",
+   "say": "bích ghêm hun tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Thunder Clap",
+   "say": "thun đơ cờ láp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cinder Brew",
+   "say": "xin đơ bờ riu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Drunken Brawler",
+   "say": "đờ run ken bờ ro lơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Drunken Brawler - Brew Up",
+   "say": "đờ run ken bờ ro lơ bờ riu úp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Liquid Courage",
+   "say": "li qui cao rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Primal Split",
+   "say": "pờ ri man xờ pờ lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Earth Brewling",
+   "say": "ớt bờ riu linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Storm Brewling",
+   "say": "xờ tom bờ riu linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fire Brewling",
+   "say": "phai bờ riu linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Primal Split Cancel",
+   "say": "pờ ri man xờ pờ lít can xen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Primal Companion",
+   "say": "pờ ri man com pa ni ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hurl Boulder",
+   "say": "hơn bao đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Earth Element",
+   "say": "ớt e le men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Demolish",
+   "say": "đe mo lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dispel Magic",
+   "say": "đít pen ma giích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cyclone",
+   "say": "xích lôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wind Walk",
+   "say": "quin quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Permanent Immolation",
+   "say": "pơ ma nen im mo la ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Permanent Phase",
+   "say": "pơ ma nen phây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cinder Dash",
+   "say": "xin đơ đát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hairball",
+   "say": "hơ ban",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Viscous Nasal Goo",
+   "say": "vít cao na xan gu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Quill Spray",
+   "say": "qui xờ pờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Prickly",
+   "say": "pờ rích li",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Brawler's Grit",
+   "say": "bờ ro lơ gờ rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Warpath",
+   "say": "qua pát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spawn Spiderlings",
+   "say": "xờ pon xờ pi đơ linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Poison Sting",
+   "say": "poi xon xờ tinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spawn Spiderling",
+   "say": "xờ pon xờ pi đơ linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spin Web",
+   "say": "xờ pin quép",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spider's Milk",
+   "say": "xờ pi đơ min",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Incapacitating Bite",
+   "say": "in ca pa xi ta tinh bai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Insatiable Hunger",
+   "say": "in xa ti áp hun gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spinner's Snare",
+   "say": "xờ pin nơ xờ nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Destroy Spin Web",
+   "say": "đét troi xờ pin quép",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hoof Stomp",
+   "say": "húp xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Double Edge",
+   "say": "đao ét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Retaliate",
+   "say": "re ta li át",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stampede",
+   "say": "xờ tam pít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Work Horse",
+   "say": "quóc hót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Horsepower",
+   "say": "ho xe pơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hitch A Ride",
+   "say": "hít a rai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rawhide",
+   "say": "ro hai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chaos Bolt",
+   "say": "chao bon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reality Rift",
+   "say": "ri li ti ríp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chaos Strike",
+   "say": "chao xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Phantasm",
+   "say": "phan tát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Phantasmagoria",
+   "say": "phan tát ma go ri a",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reins of Chaos",
+   "say": "rên ộp chao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fundamental Forging",
+   "say": "phun đa men tan pho giinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Armageddon's Flank",
+   "say": "a ma giét đon phờ lang",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Penitence",
+   "say": "pe ni ten",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Divine Favor",
+   "say": "đi vai pha vo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Holy Persuasion",
+   "say": "ho li pơ xu a xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Martyrdom",
+   "say": "ma tơ đom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Anoint Zealot",
+   "say": "a noi di lót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hand of God",
+   "say": "han ộp gót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Zealot",
+   "say": "di lót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Strafe",
+   "say": "xờ trây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Burning Barrage",
+   "say": "bơ ninh ba rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Searing Arrows",
+   "say": "xi rinh a rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Skeleton Walk",
+   "say": "xờ ke le ton quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Burning Army",
+   "say": "bơ ninh a mi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Death Pact",
+   "say": "đít pác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bone and Arrow",
+   "say": "bôn en a rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tar Bomb",
+   "say": "ta bom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Infernal Shred",
+   "say": "in phơ nan xờ hờ rét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Crystal Nova",
+   "say": "cờ rít tan no va",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frostbite",
+   "say": "phờ rót tờ bai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arcane Aura",
+   "say": "a kên o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Freezing Field",
+   "say": "phờ ri dinh phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stop Freezing Field",
+   "say": "xờ tóp phờ ri dinh phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Crystal Clone",
+   "say": "cờ rít tan cờ lôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Glacial Guard",
+   "say": "gờ la xi an gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Normal Punch",
+   "say": "no man pun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Vacuum",
+   "say": "va cu um",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ion Shell",
+   "say": "i ôn sen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Surge",
+   "say": "xớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wall of Replica",
+   "say": "quan ộp rép li ca",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Quick Wit",
+   "say": "qui quít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Heart of Battle",
+   "say": "hớt ộp bát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mental Fortitude",
+   "say": "men tan pho ti tiu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bramble Maze",
+   "say": "bờ ram mây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bedlam",
+   "say": "bét lam",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Terrorize",
+   "say": "tơ ro rai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Realm",
+   "say": "sa đao rin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cursed Crown",
+   "say": "cơ xét cờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pixie Dust",
+   "say": "pích xi đút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Starbreaker",
+   "say": "xờ ta bờ ri cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Celestial Hammer",
+   "say": "xe lét ti an ham mơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Converge",
+   "say": "con vớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Luminosity",
+   "say": "lu mi no xi ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Solar Guardian",
+   "say": "xo la gơ đi an",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Break of Dawn",
+   "say": "bờ rích ộp đon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Poison Touch",
+   "say": "poi xon tao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shallow Grave",
+   "say": "san lao gờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Wave",
+   "say": "sa đao quây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nothl Projection",
+   "say": "nót pờ ro giéc ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "End Projection",
+   "say": "en pờ ro giéc ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Through the Realm",
+   "say": "tờ hờ rao đờ rin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Weave",
+   "say": "quíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nothl Boon",
+   "say": "nót bun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Crypt Swarm",
+   "say": "cờ ríp xờ quam",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Witchcraft",
+   "say": "quít cờ hờ cờ ráp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit Siphon",
+   "say": "xờ pi rít xi phon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Exorcism",
+   "say": "éc xo xít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit Collector",
+   "say": "xờ pi rít con léc to",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mourning Ritual",
+   "say": "mơ ninh ri tu an",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Thunder Strike",
+   "say": "thun đơ xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Glimpse",
+   "say": "gờ lim",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Kinetic Field",
+   "say": "ki ne tích phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Kinetic Fence",
+   "say": "ki ne tích phen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Static Storm",
+   "say": "xờ ta tích xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Electromagnetic Repulsion",
+   "say": "e léc tro mác ne tích re pun xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Devour",
+   "say": "đe vơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Scorched Earth",
+   "say": "xờ co chét ớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Infernal Blade",
+   "say": "in phơ nan bờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Devoured Ability",
+   "say": "đe vao rét a bi li ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Devil's Bargain",
+   "say": "đe vin ba ghên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fireball",
+   "say": "phi re ban",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Breathe Fire",
+   "say": "bờ rít phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dragon Tail",
+   "say": "đờ ra gon tên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dragon Blood",
+   "say": "đờ ra gon bờ lút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wyrm's Wrath",
+   "say": "quơm rát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Elder Dragon Form",
+   "say": "en đơ đờ ra gon phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frost Arrows",
+   "say": "phờ rót a rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Multishot",
+   "say": "mun ti sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gust",
+   "say": "gút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Precision Aura",
+   "say": "pờ re xi xi ôn o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Marksmanship",
+   "say": "ma cờ xờ man síp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Glacier",
+   "say": "gờ la cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Boulder Smash",
+   "say": "bao đơ xờ mát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rolling Boulder",
+   "say": "ron linh bao đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Geomagnetic Grip",
+   "say": "gi ô mác ne tích gờ ríp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stone Remnant",
+   "say": "xờ tôn rem nan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Enchant Remnant",
+   "say": "en chan rem nan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Magnetize",
+   "say": "mác ne tai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fissure",
+   "say": "phít xiu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Enchant Totem",
+   "say": "en chan to tem",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Aftershock",
+   "say": "áp tơ sóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Echo Slam",
+   "say": "e cho xờ lam",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit Cairn",
+   "say": "xờ pi rít cơn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Slugger",
+   "say": "xờ lúc gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Echo Stomp",
+   "say": "e cho xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Astral Spirit",
+   "say": "át tran xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Return Astral Spirit",
+   "say": "re tơn át tran xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Move Astral Spirit",
+   "say": "mốp át tran xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Natural Order",
+   "say": "na tu ran o đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Earth Splitter",
+   "say": "ớt xờ pờ lít tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Momentum",
+   "say": "mo men tum",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tip the Scales",
+   "say": "típ đờ xờ ca lét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Searing Chains",
+   "say": "xi rinh chên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sleight of Fist",
+   "say": "xờ le át ộp phít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flame Guard",
+   "say": "phờ lêm gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Immolation",
+   "say": "im mo la ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fire Remnant",
+   "say": "phai rem nan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Activate Fire Remnant",
+   "say": "ác ti vây phai rem nan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Untouchable",
+   "say": "un tao cháp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sproink",
+   "say": "xờ pờ roi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Little Friends",
+   "say": "lít phờ rin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Enchant",
+   "say": "en chan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nature's Attendants",
+   "say": "na tiu át ten đan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Impetus",
+   "say": "im pe tút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rabble-Rouser",
+   "say": "ráp rao xơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Malefice",
+   "say": "ma le phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Demonic Summoning",
+   "say": "đe mo ních xum mo ninh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Midnight Pulse",
+   "say": "mít nây pun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Black Hole",
+   "say": "bờ lác hôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gravity Well",
+   "say": "gờ ra vi ti quen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Splitting Image",
+   "say": "xờ pờ lít tinh i mây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Event Horizon",
+   "say": "e ven ho ri don",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Time Walk",
+   "say": "tai quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Distortion Field",
+   "say": "đít to ti ôn phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reverse Time Walk",
+   "say": "re vớt tai quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Time Lock",
+   "say": "tai lóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Time Dilation",
+   "say": "tai đi la ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chronosphere",
+   "say": "cờ ro nót phi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Time Zone",
+   "say": "tai dôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sprout",
+   "say": "xờ pờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Teleportation",
+   "say": "te le po ta ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nature's Call",
+   "say": "na tiu can",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wrath of Nature",
+   "say": "rát ộp na tiu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Curse of the Oldgrowth",
+   "say": "cớt ộp đờ on đờ gờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit of the Forest",
+   "say": "xờ pi rít ộp đờ pho rét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nature's Profit",
+   "say": "na tiu pờ ro phít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stroke of Fate",
+   "say": "xờ trốc ộp phây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Phantom's Embrace",
+   "say": "phan tom em bờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dark Portrait",
+   "say": "đác po trây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ink Swell",
+   "say": "inh xờ quen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ink Explosion",
+   "say": "inh éc xờ pờ lo xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Soulbind",
+   "say": "xao bin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ink Trail",
+   "say": "inh trên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rocket Barrage",
+   "say": "ro két ba rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Homing Missile",
+   "say": "ho minh mít xai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flak Cannon",
+   "say": "phờ lác can non",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Call Down",
+   "say": "can đao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Side Gunner",
+   "say": "xai gun nơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chop Shop",
+   "say": "chóp sóp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Afterburner",
+   "say": "áp tơ bơ nơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hunter's Boomerang",
+   "say": "hun tơ bu me rang",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Decoy",
+   "say": "đe coi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Acorn Shot",
+   "say": "a con sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bushwhack",
+   "say": "bút hờ quác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Scurry",
+   "say": "xờ cơ ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sharpshooter",
+   "say": "sa pờ su tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "End Sharpshooter",
+   "say": "en sa pờ su tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mistwoods Wayfarer",
+   "say": "mít tờ quút quây pha rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tomo'kan Tracker",
+   "say": "to mo can tra cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Inner Fire",
+   "say": "in nơ phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Burning Spear",
+   "say": "bơ ninh xờ pơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Berserker's Blood",
+   "say": "bơ xơ cơ bờ lút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blood Magic",
+   "say": "bờ lút ma giích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Life Break",
+   "say": "lai bờ rích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Quas",
+   "say": "qui át",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wex",
+   "say": "uéc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Exort",
+   "say": "éc xót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Invoked Spell",
+   "say": "in vo két xờ pen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Invoke",
+   "say": "in vốc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Attribute Bonus",
+   "say": "át tri biu bo nút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cold Snap",
+   "say": "con xờ náp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ghost Walk",
+   "say": "gót quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tornado",
+   "say": "to na đo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Alacrity",
+   "say": "a lác ri ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chaos Meteor",
+   "say": "chao me tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sun Strike",
+   "say": "xun xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Forge Spirit",
+   "say": "phóc xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Melting Strike",
+   "say": "men tinh xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Wall",
+   "say": "ai quan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Deafening Blast",
+   "say": "đi phe ninh bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mastermind",
+   "say": "mát tơ min",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dual Breath",
+   "say": "đu an bờ rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Path",
+   "say": "ai pát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Destroy Ice Path",
+   "say": "đét troi ai pát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Liquid Fire",
+   "say": "li qui phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Liquid Frost",
+   "say": "li qui phờ rót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Macropyre",
+   "say": "mác ro pơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Double Trouble",
+   "say": "đao trao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blade Dance",
+   "say": "bờ lây đan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blade Fury",
+   "say": "bờ lây phu ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Healing Ward",
+   "say": "hi linh quát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Omnislash",
+   "say": "om nít lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Swiftslash",
+   "say": "xờ quíp tờ xờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Duelist",
+   "say": "đu lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bladeform",
+   "say": "bờ la đe phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Illuminate",
+   "say": "in lu mi nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Solar Bind",
+   "say": "xo la bin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Will-O-Wisp",
+   "say": "quin o quít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chakra Magic",
+   "say": "chác ra ma giích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit Form",
+   "say": "xờ pi rít phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Recall",
+   "say": "re can",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blinding Light",
+   "say": "bờ lin đinh lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Release Illuminate",
+   "say": "re lít in lu mi nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Special Reserve",
+   "say": "xờ pe xi an re xớp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bright Speed",
+   "say": "bờ rây xờ pít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Switch Discipline",
+   "say": "xờ quít đít xíp lai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Echo Slash",
+   "say": "e cho xờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Grappling Claw",
+   "say": "gờ ráp pờ linh cờ lo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Kazurai Katana",
+   "say": "ca du rây ca ta na",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Raptor Dance",
+   "say": "ráp to đan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Falcon Rush",
+   "say": "phan con rút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Talon Toss",
+   "say": "ta lon tót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shodo Sai",
+   "say": "so đo xây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cancel",
+   "say": "can xen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Raven's Veil",
+   "say": "ra ven vên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tidal Wave",
+   "say": "ti đan quây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Torrent",
+   "say": "to ren",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tidebringer",
+   "say": "ti đép rin gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "X Marks the Spot",
+   "say": "kờ xờ mác đờ xờ pót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Return",
+   "say": "re tơn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ghostship",
+   "say": "gót tờ síp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Admiral's Rum",
+   "say": "át mi ran rum",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Amphibian Rhapsody",
+   "say": "am phi bi an rờ háp xo đi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bullbelly Blitz",
+   "say": "bun lờ ben li bờ lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hotfeet Hustle",
+   "say": "hót phít hút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Island Elixir",
+   "say": "ít lan e lích xơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frogstomp",
+   "say": "phờ róc xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Croak of Genius",
+   "say": "cờ roác ộp gie niu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Catchy Lick",
+   "say": "cát chi lích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Encore",
+   "say": "en cô",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Overwhelming Odds",
+   "say": "o vơ quen minh ót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Press The Attack",
+   "say": "pờ rét đờ át tác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Moment of Courage",
+   "say": "mo men ộp cao rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Duel",
+   "say": "đun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Split Earth",
+   "say": "xờ pờ lít ớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Diabolic Edict",
+   "say": "đi a bo lích e đích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lightning Storm",
+   "say": "lây ninh xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nihilism",
+   "say": "ni hi lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pulse Nova",
+   "say": "pun no va",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Defilement",
+   "say": "đe phi le men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frost Blast",
+   "say": "phờ rót bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sacrifice",
+   "say": "xác ri phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sinister Gaze",
+   "say": "xi nít tơ gây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frost Shield",
+   "say": "phờ rót sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chain Frost",
+   "say": "chên phờ rót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Spire",
+   "say": "ai xờ pai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rage",
+   "say": "rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unfettered",
+   "say": "un phét te rét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Feast",
+   "say": "phít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Open Wounds",
+   "say": "o pen quao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ghoul Frenzy",
+   "say": "gao phờ ren di",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Infest",
+   "say": "in phét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Consume",
+   "say": "con xiu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dragon Slave",
+   "say": "đờ ra gon xờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Light Strike Array",
+   "say": "lây xờ trai a rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fiery Soul",
+   "say": "phi ri xao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flame Cloak",
+   "say": "phờ lêm cờ loác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Laguna Blade",
+   "say": "la gu na bờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Slow Burn",
+   "say": "xờ lao bơn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Combustion",
+   "say": "com bút ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Earth Spike",
+   "say": "ớt xờ pai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mana Drain",
+   "say": "ma na đờ rên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Finger of Death",
+   "say": "phin gơ ộp đít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "To Hell and Back",
+   "say": "tu hen en bác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gift Bearer",
+   "say": "gíp bi rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bear Necessities",
+   "say": "bơ ne xét xi tít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Spirit Bear",
+   "say": "xum mon xờ pi rít bơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit Link",
+   "say": "xờ pi rít linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Savage Roar",
+   "say": "xa vây rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "True Form",
+   "say": "tru phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Lone Druid",
+   "say": "xum mon lôn đờ rui",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Entangling Claws",
+   "say": "en tang linh cờ lót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Entangle",
+   "say": "en tang",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fetch",
+   "say": "phét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lucent Beam",
+   "say": "lu xen bim",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lunar Orbit",
+   "say": "lu na o bít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Moon Glaives",
+   "say": "mun gờ lây vét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lunar Blessing",
+   "say": "lu na bờ lét xinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eclipse",
+   "say": "éc líp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Wolves",
+   "say": "xum mon quon vét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wolf Bite",
+   "say": "quon bai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Howl",
+   "say": "hao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pack Hunter",
+   "say": "pác hun tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Feral Impulse",
+   "say": "phe ran im pun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shapeshift",
+   "say": "sa pe síp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cripple",
+   "say": "cờ ríp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hamstring",
+   "say": "ham xờ trinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hightail",
+   "say": "hây tên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Apex Predator",
+   "say": "a péc pờ re đa to",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Horn Toss",
+   "say": "hon tót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shockwave",
+   "say": "sóc quây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Empower",
+   "say": "em pơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Skewer",
+   "say": "xờ cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reverse Polarity",
+   "say": "re vớt po la ri ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Solid Core",
+   "say": "xo lít cô",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dispose",
+   "say": "đít pốt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unleash",
+   "say": "un lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rebound",
+   "say": "re bao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bodyguard",
+   "say": "bo đi gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Special Delivery",
+   "say": "xờ pe xi an đe li ve ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spear of Mars",
+   "say": "xờ pơ ộp mát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "God's Rebuke",
+   "say": "gót re biu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dauntless",
+   "say": "đon tờ lét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Immovable",
+   "say": "im mo váp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bulwark",
+   "say": "bun quác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arena Of Blood",
+   "say": "a re na ộp bờ lút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cold Blooded",
+   "say": "con bờ lu đét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Split Shot",
+   "say": "xờ pờ lít sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mystic Snake",
+   "say": "mít tích xờ nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mana Shield",
+   "say": "ma na sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stone Gaze",
+   "say": "xờ tôn gây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gorgon's Grasp",
+   "say": "go gon gờ rát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Undulation",
+   "say": "un đu la ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Earthbind",
+   "say": "ơ tờ hờ bin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Poof",
+   "say": "púp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ransack",
+   "say": "ran xác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Divided We Stand",
+   "say": "đi vi đét que xờ tan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "MegaMeepo",
+   "say": "me ga mi po",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "MegaMeepo Fling",
+   "say": "me ga mi po phờ linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dig",
+   "say": "đích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pack Rat",
+   "say": "pác rát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sticky Fingers",
+   "say": "xờ ti ki phin gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fling",
+   "say": "phờ linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Geomancy",
+   "say": "gi ô man xi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sacred Arrow",
+   "say": "xác rét a rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Moonlight Shadow",
+   "say": "mun lây sa đao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Solar Flare",
+   "say": "xo la phờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Leap",
+   "say": "líp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Starstorm",
+   "say": "xờ ta xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Selemene's Faithful",
+   "say": "xe le min phây hờ phun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Celestial Quiver",
+   "say": "xe lét ti an qui vơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Boundless Strike",
+   "say": "bao đờ lét xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mischief",
+   "say": "mít chíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Revert Form",
+   "say": "re vớt phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tree Dance",
+   "say": "tri đan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Primal Spring",
+   "say": "pờ ri man xờ pờ rinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spring Early",
+   "say": "xờ pờ rinh ơ li",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wukong's Command",
+   "say": "quu cong com man",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Jingu Mastery",
+   "say": "gin gu mát te ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Changing of the Guard",
+   "say": "chan giinh ộp đờ gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Waveform",
+   "say": "qua ve phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Adaptive Strike",
+   "say": "a đáp tai xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Syntropy",
+   "say": "xin tro pi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ebb",
+   "say": "ép",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flow",
+   "say": "phờ lao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Morph",
+   "say": "móp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Morph Replicate",
+   "say": "móp rép li cây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Accumulation",
+   "say": "ác cu mu la ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ebb and Flow",
+   "say": "ép en phờ lao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dead Shot",
+   "say": "đít sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "The Calling",
+   "say": "đờ can linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gunslinger",
+   "say": "gun xờ lin gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pierce the Veil",
+   "say": "pớc đờ vên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ofrenda",
+   "say": "óp ren đa",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Supernatural",
+   "say": "xu pơ na tu ran",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spectral Slug",
+   "say": "xờ péc tran xờ lúc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Destroy Ofrenda",
+   "say": "đét troi óp ren đa",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mirror Image",
+   "say": "mơ ro i mây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ensnare",
+   "say": "en xờ nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rip Tide",
+   "say": "ríp tai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Deluge",
+   "say": "đe liu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eelskin",
+   "say": "in xờ kin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Song of the Siren",
+   "say": "xong ộp đờ xi ren",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Song of the Siren End",
+   "say": "xong ộp đờ xi ren en",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reel In",
+   "say": "rin in",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Slithereen Cutlass",
+   "say": "xờ li the rin cút lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Death Seeker",
+   "say": "đít xi cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Death Pulse",
+   "say": "đít pun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Heartstopper Aura",
+   "say": "hơ tờ xờ tóp pơ o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sadist",
+   "say": "xa đít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ghost Shroud",
+   "say": "gót xờ hờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reaper's Scythe",
+   "say": "ri pơ xờ xít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadowraze",
+   "say": "sa đao rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Necromastery",
+   "say": "néc ro mát te ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Presence of the Dark Lord",
+   "say": "pờ re xen ộp đờ đác lót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Feast of Souls",
+   "say": "phít ộp xao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Requiem of Souls",
+   "say": "re qui im ộp xao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Void",
+   "say": "voi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Crippling Fear",
+   "say": "cờ ríp pờ linh phơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hunter in the Night",
+   "say": "hun tơ in đờ nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dark Ascension",
+   "say": "đác át xen xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Heart of Darkness",
+   "say": "hớt ộp đa nét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Night Reign",
+   "say": "nây rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Midnight Feast",
+   "say": "mít nây phít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Impale",
+   "say": "im pên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mind Flare",
+   "say": "min phờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spiked Carapace",
+   "say": "xờ pi két ca ra pây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Vendetta",
+   "say": "ven đét ta",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Burrow",
+   "say": "bơ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unburrow",
+   "say": "un bơ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nyxth Sense",
+   "say": "ních xen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mana Burn",
+   "say": "ma na bơn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Scarab Metabolism",
+   "say": "xờ ca ráp me ta bo lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arcane Orb",
+   "say": "a kên óp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ominous Discernment",
+   "say": "o mi nao đít cơ nờ men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Astral Imprisonment",
+   "say": "át tran im pờ ri xon men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Essence Flux",
+   "say": "ét xen phờ lúc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sanity's Eclipse",
+   "say": "xa ni ti éc líp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Objurgation",
+   "say": "óp giơ ga ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dumb Luck",
+   "say": "đum lúc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fireblast",
+   "say": "phi rép lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fire Shield",
+   "say": "phai sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unrefined Fireblast",
+   "say": "un re phi nét phi rép lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ignite",
+   "say": "ích nai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bloodlust",
+   "say": "bờ lút lút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Multicast",
+   "say": "mun ti cát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Armor",
+   "say": "ai a mo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hammer of Purity",
+   "say": "ham mơ ộp pu ri ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Purification",
+   "say": "pu ri phi ca ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Degen Aura",
+   "say": "đe gien o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Healing Hammer",
+   "say": "hi linh ham mơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Repel",
+   "say": "re pen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Guardian Angel",
+   "say": "gơ đi an an gien",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fortune's End",
+   "say": "pho tiu en",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fate's Edict",
+   "say": "phây e đích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Purifying Flames",
+   "say": "pu ri phi inh phờ la mét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "False Promise",
+   "say": "phan pờ ro mai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rain of Destiny",
+   "say": "rên ộp đét ti ni",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Diviner's Deck",
+   "say": "đi vi nơ đéc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Clairvoyant Curse",
+   "say": "cờ lơ vo in cớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Clairvoyant Cure",
+   "say": "cờ lơ vo in xiu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Prognosticate",
+   "say": "pờ róc nót ti cây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Swashbuckle",
+   "say": "xờ quát hờ búc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shield Crash",
+   "say": "sin cờ rát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lucky Shot",
+   "say": "lu ki sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rolling Thunder",
+   "say": "ron linh thun đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fortune Favors the Bold",
+   "say": "pho tiu pha vót đờ bon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stop Rolling",
+   "say": "xờ tóp ron linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Roll Up",
+   "say": "ron úp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "End Roll Up",
+   "say": "en ron úp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fan of Knives",
+   "say": "phan ộp ni vét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stifling Dagger",
+   "say": "xờ típ linh đác gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Phantom Strike",
+   "say": "phan tom xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Immaterial",
+   "say": "im ma te ri an",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blur",
+   "say": "bờ lơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Coup de Grace",
+   "say": "cao đe gờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit Lance",
+   "say": "xờ pi rít lan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Doppelganger",
+   "say": "đóp pen gan gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Juxtapose",
+   "say": "giúc xờ ta pốt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Phantom Rush",
+   "say": "phan tom rút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Illusory Armaments",
+   "say": "in lu xo ri a ma men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Icarus Dive",
+   "say": "i ca rút đai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stop Icarus Dive",
+   "say": "xờ tóp i ca rút đai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fire Spirits",
+   "say": "phai xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sun Ray",
+   "say": "xun rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stop Sun Ray",
+   "say": "xờ tóp xun rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Toggle Movement",
+   "say": "tóc mo ve men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Supernova",
+   "say": "xu pơ no va",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Launch Fire Spirit",
+   "say": "lon phai xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dying Light",
+   "say": "đi inh lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blinding Sun",
+   "say": "bờ lin đinh xun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Onslaught",
+   "say": "on xờ lóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Begin Onslaught",
+   "say": "be gin on xờ lóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Trample",
+   "say": "tram",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Uproar",
+   "say": "úp rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pulverize",
+   "say": "pun ve rai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rock Throw",
+   "say": "róc tờ hờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Colossal",
+   "say": "co lót xan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Illusory Orb",
+   "say": "in lu xo ri óp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ethereal Jaunt",
+   "say": "e the rin gion",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Puckish",
+   "say": "pu kít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Waning Rift",
+   "say": "qua ninh ríp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Phase Shift",
+   "say": "phây síp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dream Coil",
+   "say": "đờ rim coi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Meat Shield",
+   "say": "mít sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Meat Hook",
+   "say": "mít húc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rot",
+   "say": "rót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eject",
+   "say": "e giéc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dismember",
+   "say": "đít mem bơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flesh Heap",
+   "say": "phờ lét híp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nether Blast",
+   "say": "ne thơ bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Decrepify",
+   "say": "đéc re pi phi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nether Ward",
+   "say": "ne thơ quát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Life Drain",
+   "say": "lai đờ rên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Oblivion Savant",
+   "say": "óp li vi ôn xa van",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Strike",
+   "say": "sa đao xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Scream Of Pain",
+   "say": "xờ cờ rim ộp pên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sonic Wave",
+   "say": "xo ních quây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Masochist",
+   "say": "ma xo chít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Succubus",
+   "say": "xúc cu bút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bondage",
+   "say": "bon đây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Jetpack",
+   "say": "giét pác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Jetpack Toggle",
+   "say": "giét pác tóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Overclocking",
+   "say": "o vơ cờ lo kinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Battery Assault",
+   "say": "bát te ri át xon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Power Cogs",
+   "say": "pơ cóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rocket Flare",
+   "say": "ro két phờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hookshot",
+   "say": "húc sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Armor Power",
+   "say": "a mo pơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Plasma Field",
+   "say": "pờ lát ma phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Static Link",
+   "say": "xờ ta tích linh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Storm Surge",
+   "say": "xờ tom xớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unstable Current",
+   "say": "un xờ táp cơ ren",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eye of the Storm",
+   "say": "e i ộp đờ xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dynamo",
+   "say": "đi na mo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Smoke Screen",
+   "say": "xờ mốc xờ cờ rin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blink Strike",
+   "say": "bờ linh xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cloak and Dagger",
+   "say": "cờ loác en đác gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Backstab",
+   "say": "bác xờ táp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tricks of the Trade",
+   "say": "trích ộp đờ trây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spotlight",
+   "say": "xờ pót lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tame the Beasts",
+   "say": "têm đờ bít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Crack",
+   "say": "cờ rác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Escape Act",
+   "say": "ét cây ác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wheel of Wonder",
+   "say": "quin ộp quon đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Impalement Arts",
+   "say": "im pa le men át",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Souvenir Slot",
+   "say": "xao ve nơ xờ lót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dark Carnival Barker",
+   "say": "đác ca ni van ba cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Funhouse Mirror",
+   "say": "phun hao mơ ro",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Whoopee Cushion",
+   "say": "quu pi cu si ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Strongman Tonic",
+   "say": "xờ trong man to ních",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unicycle",
+   "say": "u ni xích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Weighted Pie",
+   "say": "que a tét pi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Crystal Ball",
+   "say": "cờ rít tan ban",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Telekinesis",
+   "say": "te le ki ne xít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Telekinesis Land",
+   "say": "te le ki ne xít lan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fade Bolt",
+   "say": "phây bon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arcane Supremacy",
+   "say": "a kên xúp re ma xi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Might and Magus",
+   "say": "mây en ma gút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Curiosity",
+   "say": "cu ri ô xi ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spell Steal",
+   "say": "xờ pen xờ tin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stolen Spell",
+   "say": "xờ to len xờ pen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Burrowstrike",
+   "say": "bơ rao trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sand Storm",
+   "say": "xan xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Caustic Finale",
+   "say": "cót tích phi nên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Epicenter",
+   "say": "e pi xen tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stinger",
+   "say": "xờ tin gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Disruption",
+   "say": "đít rúp ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Soul Catcher",
+   "say": "xao cát chơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Poison",
+   "say": "sa đao poi xon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Poison Release",
+   "say": "sa đao poi xon re lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Demonic Purge",
+   "say": "đe mo ních pớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Demonic Cleanse",
+   "say": "đe mo ních cờ lin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Disseminate",
+   "say": "đít xe mi nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Menace",
+   "say": "me nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ether Shock",
+   "say": "e thơ sóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shackles",
+   "say": "sác lét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mass Serpent Ward",
+   "say": "mát xơ pen quát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fowl Play",
+   "say": "phao pờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chicken Fingers",
+   "say": "chi ken phin gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Urnaconda",
+   "say": "ơ na con đa",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flamethrower",
+   "say": "phờ la mét hờ rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Whirling Death",
+   "say": "quơ linh đít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Timber Chain",
+   "say": "tim bơ chên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reactive Armor",
+   "say": "rích tai a mo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chakram",
+   "say": "chác ram",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Return Chakram",
+   "say": "re tơn chác ram",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Twisted Chakram",
+   "say": "tờ quít tét chác ram",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Exposure Therapy",
+   "say": "éc xờ po xiu the ra pi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arcane Curse",
+   "say": "a kên cớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Glaives of Wisdom",
+   "say": "gờ lây vét ộp quít đom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Last Word",
+   "say": "lát quót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Global Silence",
+   "say": "gờ lo ban xi len",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Suffer In Silence",
+   "say": "xúp phơ in xi len",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wraithfire Blast",
+   "say": "rây hờ phai bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bone Guard",
+   "say": "bôn gớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spectral Blade",
+   "say": "xờ péc tran bờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mortal Strike",
+   "say": "mo tan xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reincarnation",
+   "say": "rên ca na ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Vampiric Spirit",
+   "say": "vam pi rích xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arcane Bolt",
+   "say": "a kên bon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Concussive Shot",
+   "say": "con cút xai sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ancient Seal",
+   "say": "an xin xin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mystic Flare",
+   "say": "mít tích phờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shield of the Scion",
+   "say": "sin ộp đờ xờ xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Staff of the Scion",
+   "say": "xờ táp ộp đờ xờ xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ruin and Restoration",
+   "say": "rui en rét to ra ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Seaborn Sentinel",
+   "say": "xi bon xen ti nen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Guardian Sprint",
+   "say": "gơ đi an xờ pờ rin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Slithereen Crush",
+   "say": "xờ li the rin cờ rút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bash of the Deep",
+   "say": "bát ộp đờ đíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Corrosive Haze",
+   "say": "co ro xai hây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Depth Shroud",
+   "say": "đép xờ hờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dark Pact",
+   "say": "đác pác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Pounce",
+   "say": "pao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Essence Shift",
+   "say": "ét xen síp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Dance",
+   "say": "sa đao đan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Saltwater Shiv",
+   "say": "xan tờ qua tơ síp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Scatterblast",
+   "say": "xờ cát tơ bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mortimer Kisses",
+   "say": "mo ti mơ kít xét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gobble Up",
+   "say": "góp úp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spit Out",
+   "say": "xờ pít ao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Firesnap Cookie",
+   "say": "phi rét náp cu ki",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Buckshot",
+   "say": "búc sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lil' Shredder",
+   "say": "lin xờ hờ rét đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Boomstick",
+   "say": "bum xờ tích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Concussive Grenade",
+   "say": "con cút xai gờ re nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shrapnel",
+   "say": "xờ hờ ráp nen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Headshot",
+   "say": "hít sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Take Aim",
+   "say": "tây êm",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stop Take Aim",
+   "say": "xờ tóp tây êm",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Assassinate",
+   "say": "át xát xi nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Keen Scope",
+   "say": "kin xờ cốp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spectral Dagger",
+   "say": "xờ péc tran đác gơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Desolate",
+   "say": "đe xo lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dispersion",
+   "say": "đít pơ xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Haunt",
+   "say": "hon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Step",
+   "say": "sa đao xờ tép",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reality",
+   "say": "ri li ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spectral",
+   "say": "xờ péc tran",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Charge of Darkness",
+   "say": "chác ộp đa nét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bulldoze",
+   "say": "bun lờ đốt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Greater Bash",
+   "say": "gờ ri tơ bát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nether Strike",
+   "say": "ne thơ xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Planar Pocket",
+   "say": "pờ la na po két",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Herd Mentality",
+   "say": "hớt men ta li ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Empowering Haste",
+   "say": "em pa o rinh hát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Electric Rave",
+   "say": "e léc trích rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Static Remnant",
+   "say": "xờ ta tích rem nan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Electric Vortex",
+   "say": "e léc trích vo téc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Overload",
+   "say": "o vơ loát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ball Lightning",
+   "say": "ban lây ninh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Galvanized",
+   "say": "gan va ni dét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Storm Hammer",
+   "say": "xờ tom ham mơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Great Cleave",
+   "say": "gờ rít cờ líp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Warcry",
+   "say": "qua cờ ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "God's Strength",
+   "say": "gót xờ treng",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Vanquisher",
+   "say": "van qui sơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wrath of God",
+   "say": "rát ộp gót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Proximity Mines",
+   "say": "pờ róc xi mi ti mi nét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Snare Trap",
+   "say": "xờ nây tráp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stasis Trap",
+   "say": "xờ ta xít tráp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sticky Bomb",
+   "say": "xờ ti ki bom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reactive Tazer",
+   "say": "rích tai ta dơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Detonate Tazer",
+   "say": "đe to nây ta dơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Remote Mines",
+   "say": "re mốt mi nét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "PINPOINT DETONATE",
+   "say": "pin poi đe to nây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Minefield Sign",
+   "say": "mi ne phin xích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Squee's Scope",
+   "say": "xờ qui e xờ cốp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spoon's Stash",
+   "say": "xờ pun xờ tát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Refraction",
+   "say": "rép rác ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Meld",
+   "say": "men",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Psi Blades",
+   "say": "pờ xi bờ la đét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Psionic Trap",
+   "say": "pờ xi ô ních tráp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hidden Gates",
+   "say": "hít đen ga tét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Trap",
+   "say": "tráp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Psionic Projection",
+   "say": "pờ xi ô ních pờ ro giéc ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Inner Peace",
+   "say": "in nơ pích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "End Meditation",
+   "say": "en me đi ta ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reflection",
+   "say": "rép léc ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Conjure Image",
+   "say": "con giu i mây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Metamorphosis",
+   "say": "me ta mo pho xít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Terror Wave",
+   "say": "tơ ro quây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Demon Zeal",
+   "say": "đe mon din",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Sunder",
+   "say": "xun đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dark Unity",
+   "say": "đác u ni ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gush",
+   "say": "gút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Kraken Shell",
+   "say": "cờ ra ken sen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Anchor Smash",
+   "say": "an cho xờ mát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ravage",
+   "say": "ra vây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dead in the Water",
+   "say": "đít in đờ qua tơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Leviathan's Catch",
+   "say": "le vi a than cát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Blubber",
+   "say": "bờ lúp bơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Defense Matrix",
+   "say": "đe phen mát rích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Keen Conveyance",
+   "say": "kin con ve in",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Laser",
+   "say": "la xơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "March of the Machines",
+   "say": "mác ộp đờ ma chi nét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rearm",
+   "say": "rơm",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Warp Flare",
+   "say": "quáp phờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Deploy Turrets",
+   "say": "đép loi tơ rét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Avalanche",
+   "say": "a va lan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Toss",
+   "say": "tót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Craggy Exterior",
+   "say": "cờ rác gi éc xờ te rơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tree Grab",
+   "say": "tri gờ ráp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tree Throw",
+   "say": "tri tờ hờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tree Volley",
+   "say": "tri von lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Grow",
+   "say": "gờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Insurmountable",
+   "say": "in xơ mao táp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nature's Guise",
+   "say": "na tiu gui",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nature's Grasp",
+   "say": "na tiu gờ rát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Leech Seed",
+   "say": "lích xít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Living Armor",
+   "say": "li vinh a mo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Overgrowth",
+   "say": "o vơ gờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eyes In The Forest",
+   "say": "e ít in đờ pho rét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Super Bloom",
+   "say": "xu pơ bờ lum",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Berserker's Rage",
+   "say": "bơ xơ cơ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Battle Stance",
+   "say": "bát xờ tan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fervor",
+   "say": "phơ vo",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Battle Trance",
+   "say": "bát tran",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Raise Dead",
+   "say": "rây đít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ice Shards",
+   "say": "ai sát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Snowball",
+   "say": "xờ nao ban",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Launch Snowball",
+   "say": "lon xờ nao ban",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tag Team",
+   "say": "tác tim",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Drinking Buddies",
+   "say": "đờ rin kinh bút đít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bitter Chill",
+   "say": "bít tơ chin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Walrus Kick",
+   "say": "quan rút kích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Decay",
+   "say": "đe cây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Soul Rip",
+   "say": "xao ríp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Deathlust",
+   "say": "đít hờ lút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flesh Golem",
+   "say": "phờ lét go lem",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Zombie Bite",
+   "say": "dom bi bai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Ceaseless Dirge",
+   "say": "xi xe lét đớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Earthshock",
+   "say": "ơ tờ hờ sóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Overpower",
+   "say": "o vơ pơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fury Swipes",
+   "say": "phu ri xờ qui pét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Enrage",
+   "say": "en rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Maul",
+   "say": "mon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bear Down",
+   "say": "bơ đao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Magic Missile",
+   "say": "ma giích mít xai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Vengeance Aura",
+   "say": "ven gin o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wave of Terror",
+   "say": "quây ộp tơ ro",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nether Swap",
+   "say": "ne thơ xờ quáp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Soul Strike",
+   "say": "xao xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Retribution",
+   "say": "rét ri bu ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Venomous Gale",
+   "say": "ve no mao ghên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Plague Ward",
+   "say": "pờ la gu quát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Noxious Plague",
+   "say": "nóc xi ót pờ la gu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Snakebite",
+   "say": "xờ na ke bai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Poison Nova",
+   "say": "poi xon no va",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Septic Shock",
+   "say": "xép tích sóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Poison Attack",
+   "say": "poi xon át tác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nethertoxin",
+   "say": "ne thơ tóc xin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Corrosive Skin",
+   "say": "co ro xai xờ kin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Predator",
+   "say": "pờ re đa to",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Viper Strike",
+   "say": "vi pơ xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nosedive",
+   "say": "no xe đai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Grave Chill",
+   "say": "gờ rây chin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Soul Assumption",
+   "say": "xao át xum pờ ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gravekeeper's Cloak",
+   "say": "gờ ra ve ki pơ cờ loác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Familiars",
+   "say": "xum mon pha mi lớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Silent as the Grave",
+   "say": "xi len át đờ gờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Stone Form",
+   "say": "xờ tôn phom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lurker",
+   "say": "lơ cơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Recall Familiar",
+   "say": "re can pha mi lơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Aether Remnant",
+   "say": "e thơ rem nan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dissimilate",
+   "say": "đít xi mi lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Astral Step",
+   "say": "át tran xờ tép",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Resonant Pulse",
+   "say": "re xo nan pun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Symmetry",
+   "say": "xim mét ri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Intrinsic Edge",
+   "say": "in trin xích ét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fatal Bonds",
+   "say": "pha tan bon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shadow Word",
+   "say": "sa đao quót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Upheaval",
+   "say": "u phi van",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chaotic Offering",
+   "say": "chao tích óp phe rinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Flaming Fists",
+   "say": "phờ la minh phít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eldritch Explosion",
+   "say": "en đờ rít éc xờ pờ lo xi ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eldritch Summoning",
+   "say": "en đờ rít xum mo ninh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Black Grimoire",
+   "say": "bờ lác gờ ri mơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "The Swarm",
+   "say": "đờ xờ quam",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shukuchi",
+   "say": "su cu chi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Geminate Attack",
+   "say": "gie mi nây át tác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Time Lapse",
+   "say": "tai láp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rewoven",
+   "say": "ri u ven",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Threads of Fate",
+   "say": "tờ hờ rít ộp phây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Gale Force",
+   "say": "ghên phóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shackleshot",
+   "say": "sác le sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Powershot",
+   "say": "pơ sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Windrun",
+   "say": "quin đờ run",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Focus Fire",
+   "say": "pho cút phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Focus Fire Cancel",
+   "say": "pho cút phai can xen",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Easy Breezy",
+   "say": "i xi bờ ri di",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tailwind",
+   "say": "tên quin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arctic Burn",
+   "say": "a cờ tích bơn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Splinter Blast",
+   "say": "xờ pờ lin tơ bờ lát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cold Embrace",
+   "say": "con em bờ rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Winter's Curse",
+   "say": "quin tơ cớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eldwurm Scholar",
+   "say": "en đờ quơm xờ cho la",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Essence of the Blueheart",
+   "say": "ét xen ộp đờ bờ lu hớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dragon Sight",
+   "say": "đờ ra gon xây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eldwurm Studies",
+   "say": "en đờ quơm xờ tu đít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tether",
+   "say": "te thơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirits",
+   "say": "xờ pi rít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Overcharge",
+   "say": "o vơ chác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Relocate",
+   "say": "re lo cây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Break Tether",
+   "say": "bờ rích te thơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirits In",
+   "say": "xờ pi rít in",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirits Out",
+   "say": "xờ pi rít ao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Wellspring",
+   "say": "quen lờ xờ pờ rinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Equilibrium",
+   "say": "e qui líp riu",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Paralyzing Cask",
+   "say": "pa ra li dinh cát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Voodoo Restoration",
+   "say": "vu đu rét to ra ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Maledict",
+   "say": "ma le đích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Death Ward",
+   "say": "đít quát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Voodoo Switcheroo",
+   "say": "vu đu xờ quít che ru",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Heavenly Jump",
+   "say": "hi ven li gium",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arc Lightning",
+   "say": "ác lây ninh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lightning Bolt",
+   "say": "lây ninh bon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Nimbus",
+   "say": "nim bút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Static Field",
+   "say": "xờ ta tích phin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Thundergod's Wrath",
+   "say": "thun đơ gót rát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Lightning Hands",
+   "say": "lây ninh han",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Attacks",
+   "say": "át tác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Backdoor Protection",
+   "say": "bác đơ pờ ro téc ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Purge",
+   "say": "pớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Auto Deliver",
+   "say": "o to đe li vơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Return to Base",
+   "say": "re tơn tu bây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Go To Secret Shop",
+   "say": "go tu xéc rét sóp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Transfer Items",
+   "say": "tran xờ phơ i tem",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Return Items",
+   "say": "re tơn i tem",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Retrieve Items",
+   "say": "rét ríp i tem",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shield",
+   "say": "sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Speed Burst",
+   "say": "xờ pít bớt",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spell Block",
+   "say": "xờ pen bờ lóc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Bash",
+   "say": "bát",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Slam",
+   "say": "xờ lam",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Roar of Retribution",
+   "say": "rơ ộp rét ri bu ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Throw",
+   "say": "tờ hờ rao",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Strength of the Immortal",
+   "say": "xờ treng ộp đờ im mo tan",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Speed Aura",
+   "say": "xờ pít o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Intimidate",
+   "say": "in ti mi đây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Vex",
+   "say": "véc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Rally",
+   "say": "ran li",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Break",
+   "say": "bờ rích",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Desecrate",
+   "say": "đe xéc rây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Petrify",
+   "say": "pét ri phi",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Envenomed Weapon",
+   "say": "en ve no mét qui pon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frost Attack",
+   "say": "phờ rót át tác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spell Immunity",
+   "say": "xờ pen im mu ni ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Shard Split",
+   "say": "sát xờ pờ lít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Snowball Shot",
+   "say": "xờ nao ban sót",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hurl Big Boulder",
+   "say": "hơn bích bao đơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Critical Strike",
+   "say": "cờ ri ti can xờ trai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Packleader's Aura",
+   "say": "pác li đơ o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Time Warp Aura",
+   "say": "tai quáp o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Swiftness Aura",
+   "say": "xờ quíp tờ nét o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "War Stomp",
+   "say": "qua xờ tom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Icefire Bomb",
+   "say": "i xe phai bom",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Eggstremism",
+   "say": "éc gờ xờ tre mít",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Weakening Aura",
+   "say": "qui ke ninh o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Miner's Aura",
+   "say": "mi nơ o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Miner's Slam",
+   "say": "mi nơ xờ lam",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Odobenus Blight",
+   "say": "o đo be nút bờ lây",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Magic Amplification Aura",
+   "say": "ma giích am pờ li phi ca ti ôn o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tempest",
+   "say": "tem pét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unyielding Shield",
+   "say": "u ni in đinh sin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reflect",
+   "say": "rép léc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "The Shining",
+   "say": "đờ si ninh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Alleviation",
+   "say": "an le vi a ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Fortification",
+   "say": "pho ti phi ca ti ôn",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Reinforced",
+   "say": "rên pho xét",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Piercing",
+   "say": "pơ xinh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Runty",
+   "say": "run ti",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Hurricane",
+   "say": "hơ ri kên",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Steal Weapon",
+   "say": "xờ tin qui pon",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Toughness Aura",
+   "say": "tao hờ nét o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Inspiration Aura",
+   "say": "in xờ pi ra ti ôn o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Granite Aura",
+   "say": "gờ ra nai o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Unholy Aura",
+   "say": "un ho li o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Heal",
+   "say": "hin",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Take Off",
+   "say": "tây óp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Prospecting Aura",
+   "say": "pờ rót péc tinh o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Chain Lightning",
+   "say": "chên lây ninh",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "War Drums Aura",
+   "say": "qua đờ rum o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Dragonhide Aura",
+   "say": "đờ ra gon hai o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Searing Swoop",
+   "say": "xi rinh xờ quúp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Cloak Aura",
+   "say": "cờ loác o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Splash Attack",
+   "say": "xờ pờ lát át tác",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Prowler Aura",
+   "say": "pờ rao lơ o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Frenzy",
+   "say": "phờ ren di",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Seal Flop",
+   "say": "xin phờ lóp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Seal of Disapproval Aura",
+   "say": "xin ộp đi xáp pờ ro van o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Mana Aura",
+   "say": "ma na o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Heal Amplification Aura",
+   "say": "hin am pờ li phi ca ti ôn o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Riverborn Aura",
+   "say": "ri vơ bon o ra",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Arm of the Deep",
+   "say": "am ộp đờ đíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Tendrils of the Deep",
+   "say": "ten đờ rin ộp đờ đíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Congregations of the Deep",
+   "say": "cong re ga ti ôn ộp đờ đíp",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Throw Snowball",
+   "say": "tờ hờ rao xờ nao ban",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Build Snowman",
+   "say": "bui xờ nao man",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Summon Penguin",
+   "say": "xum mon pen gui",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Decorate Tree",
+   "say": "đe co rây tri",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Festive Firework",
+   "say": "phét tai phi rớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Spirit of Frostivus",
+   "say": "xờ pi rít ộp phờ rót ti vút",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "High Five",
+   "say": "hây phai",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Guild Banner",
+   "say": "gui ban nơ",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Carnival Balloon",
+   "say": "ca ni van ban lun",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Carnival Firework",
+   "say": "ca ni van phi rớc",
+   "kind": "ability",
+   "review": true
+  },
+  {
+   "match": "Carnival Pie",
+   "say": "ca ni van pi",
+   "kind": "ability",
+   "review": true
+  }
+ ]
+}

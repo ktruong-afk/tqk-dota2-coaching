@@ -1,0 +1,370 @@
+{
+  "patch": "7.17",
+  "id": 36,
+  "date": "2018-06-10T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_17",
+  "general": [],
+  "items": {
+    "cyclone": [
+      "Bonus movement speed reduced from +40 to +30"
+    ],
+    "moon_shard": [
+      "Night vision increased from 300/150 (base/consumed) to 400/200"
+    ],
+    "refresher": [
+      "Recipe cost reduced from 1800 to 1700"
+    ],
+    "talisman_of_evasion": [
+      "Evasion reduced from 20% to 15%",
+      "Cost reduced from 1450 to 1400"
+    ],
+    "solar_crest": [
+      "Base evasion reduced from 20% to 15% (active application is still 20%)"
+    ]
+  },
+  "heroes": {
+    "abaddon": {
+      "talents": [
+        "Level 10 Talent increased from +20% XP to +25%",
+        "Level 15 Talent increased from +60 Mist Coil Heal/Damage to +75",
+        "Level 15 Talent increased from +6 Armor to +8"
+      ]
+    },
+    "alchemist": {
+      "alchemist_chemical_rage": [
+        "Now applies a basic dispel on cast"
+      ]
+    },
+    "ancient_apparition": {
+      "talents": [
+        "Level 10 Talent increased from +60 Gold/Min to +90"
+      ]
+    },
+    "antimage": {
+      "general": [
+        "Base damage increased by 2"
+      ]
+    },
+    "bane": {
+      "general": [
+        "Base damage reduced by 2"
+      ],
+      "bane_brain_sap": [
+        "Manacost increased from 70/100/130/160 to 90/115/140/165"
+      ]
+    },
+    "beastmaster": {
+      "general": [
+        "Base armor reduced by 2"
+      ]
+    },
+    "bristleback": {
+      "bristleback_viscous_nasal_goo": [
+        "Now has a -2 base armor reduction"
+      ]
+    },
+    "clinkz": {
+      "general": [
+        "Base armor increased by 1"
+      ],
+      "clinkz_strafe": [
+        "Dodge now works against non-player units",
+        "Attack speed increased from 80/140/200/260 to 110/160/210/260"
+      ]
+    },
+    "rattletrap": {
+      "general": [
+        "Base damage reduced by 4"
+      ]
+    },
+    "crystal_maiden": {
+      "crystal_maiden_crystal_nova": [
+        "Cooldown reduced from 12/11/10/9 to 11/10/9/8"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +120 Gold/Min to +150"
+      ]
+    },
+    "dark_willow": {
+      "dark_willow_bramble_maze": [
+        "Cooldown reduced from 40/35/30/25 to 34/31/28/25"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +20 Damage to +30"
+      ]
+    },
+    "death_prophet": {
+      "death_prophet_exorcism": [
+        "Spirit spawn interval increased from 0.3 to 0.35"
+      ]
+    },
+    "disruptor": {
+      "disruptor_thunder_strike": [
+        "Cooldown increased from 15/13/11/9 to 18/15/12/9"
+      ]
+    },
+    "earthshaker": {
+      "earthshaker_echo_slam": [
+        "Now has 100 Initial Damage"
+      ]
+    },
+    "enchantress": {
+      "enchantress_natures_attendants": [
+        "Cooldown reduced from 45 to 35"
+      ],
+      "enchantress_enchant": [
+        "Slow rescaled from 3/4/5/6 to 3.75/4.5/5.25/6"
+      ]
+    },
+    "enigma": {
+      "general": [
+        "Demonic Conversion manacost reduced from 170 to 140/150/160/170",
+        "Demonic Conversion Eidolon HP regen increased from 0.25 to 4"
+      ]
+    },
+    "gyrocopter": {
+      "talents": [
+        "Level 15 Talent changed from +3 Flak Cannon Attacks to +0.5s Homing Missile Stun Duration",
+        "Level 20 Talent reduced from +45 Movement Speed to +40"
+      ]
+    },
+    "huskar": {
+      "talents": [
+        "Level 25 Talent changed from 0 Inner Vitality Cooldown to Burning Spears Pure and Pierces Immunity",
+        "Level 25 Talent increased from +125 Attack Range to +150"
+      ]
+    },
+    "invoker": {
+      "general": [
+        "Catacylsm max spread distance reduced from 220 to 200"
+      ]
+    },
+    "wisp": {
+      "wisp_spirits": [
+        "Damage reduced from 25/50/75/100 to 20/40/60/80"
+      ],
+      "wisp_tether": [
+        "Movement speed reduced from 7/10/13/16 to 5/8/11/14%"
+      ],
+      "talents": [
+        "Level 10 Talent reduced from +60 Damage to +45",
+        "Level 20 Talent reduced from +20 Health Regen to +15"
+      ]
+    },
+    "juggernaut": {
+      "general": [
+        "Base armor increased by 1"
+      ]
+    },
+    "keeper_of_the_light": {
+      "keeper_of_the_light_chakra_magic": [
+        "No longer has a 25/35/45/55 manacost"
+      ]
+    },
+    "leshrac": {
+      "leshrac_lightning_storm": [
+        "Cast range reduced from 650/700/750/800 to 650"
+      ]
+    },
+    "lich": {
+      "lich_frost_nova": [
+        "Attack slow increased from -20 to -30",
+        "Cooldown reduced from 8 to 7"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +175 Health to +200"
+      ]
+    },
+    "lycan": {
+      "lycan_feral_impulse": [
+        "Damage reduced from 15/26/37/48% to 12/24/36/48%"
+      ]
+    },
+    "magnataur": {
+      "general": [
+        "Base strength increased by 1"
+      ],
+      "magnataur_skewer": [
+        "Slow increased from 2.5/2.75/3/3.25 to 3.25"
+      ],
+      "magnataur_shockwave": [
+        "Damage increased from 75/150/225/300 to 90/160/230/300"
+      ]
+    },
+    "meepo": {
+      "general": [
+        "Base armor increased by 2"
+      ]
+    },
+    "mirana": {
+      "talents": [
+        "Level 25 Talent reduced from -80s Moonlight Shadow Cooldown to -75s"
+      ]
+    },
+    "naga_siren": {
+      "naga_siren_song_of_the_siren": [
+        "Manacost increased from 100/150/200 to 150/175/200"
+      ]
+    },
+    "necrolyte": {
+      "talents": [
+        "Level 15 Talent increased from +16% Ghost Shroud Slow to +20%",
+        "Level 25 Talent increased from -1.5s Death Pulse Cooldown to -2.5s",
+        "Level 25 Talent increased from +0.6 heartstopper Aura to +0.8"
+      ]
+    },
+    "night_stalker": {
+      "night_stalker_crippling_fear": [
+        "Cooldown increased from 12 to 24/20/16/12"
+      ],
+      "night_stalker_void": [
+        "Cooldown increased from 8 to 11/10/9/8"
+      ]
+    },
+    "oracle": {
+      "oracle_fortunes_end": [
+        "Is no longer disjointable"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +90 Gold/Min to +120"
+      ]
+    },
+    "pangolier": {
+      "general": [
+        "Fixed Rolling Thunder having no effect on units like Primal Split Brewlings and Ancients neutrals (still doesn't affect roshan)"
+      ]
+    },
+    "phantom_assassin": {
+      "phantom_assassin_stifling_dagger": [
+        "Slow rescaled from 1/2/3/4 seconds to 1.75/2.5/3.25/4"
+      ],
+      "talents": [
+        "Level 20 Talent improved from Double Strike Stifling Dagger to Triple Strike Stifling Dagger"
+      ]
+    },
+    "phoenix": {
+      "phoenix_supernova": [
+        "Stun duration from 1.5/2/2.5 to 2/2.5/3.0"
+      ]
+    },
+    "puck": {
+      "puck_waning_rift": [
+        "Silence duration increased from 0.75/1.5/2.25/3 to 1.5/2/2.5/3"
+      ]
+    },
+    "pudge": {
+      "talents": [
+        "Level 10 Talent changed from +5 Armor to +30% XP",
+        "Level 15 Talent changed from +75 Damage to +12% Rot Slow"
+      ]
+    },
+    "riki": {
+      "general": [
+        "Base armor increased by 1",
+        "Base damage increased by 4"
+      ]
+    },
+    "sand_king": {
+      "general": [
+        "Base damage reduced by 3"
+      ],
+      "sandking_caustic_finale": [
+        "Slow reduced from 21/24/27/30% to 15/20/25/30%"
+      ]
+    },
+    "shadow_shaman": {
+      "general": [
+        "Base intelligence increased by 2"
+      ],
+      "shadow_shaman_voodoo": [
+        "Manacost reduced from 110/140/170/200 to 70/110/150/190"
+      ],
+      "talents": [
+        "Level 15 Talent increased from -4s Hex Cooldown to -5s",
+        "Level 25 Talent reduced from +60 Wards Attack Damage to +50"
+      ]
+    },
+    "silencer": {
+      "silencer_curse_of_the_silent": [
+        "Penalty duration increased from 4 to 5 seconds"
+      ]
+    },
+    "sniper": {
+      "sniper_assassinate": [
+        "Cast range increased from 2000/2500/3000 to 3000"
+      ],
+      "talents": [
+        "Level 10 Talent changed from +15% Cooldown Reduction to +25%"
+      ]
+    },
+    "spectre": {
+      "talents": [
+        "Level 15 Talent increased from -8s Spectral Dagger Cooldown to -10s"
+      ]
+    },
+    "spirit_breaker": {
+      "spirit_breaker_greater_bash": [
+        "Disable duration increased from 1/1.2/1.4/1.6 to 1.2/1.4/1.6/1.8"
+      ],
+      "spirit_breaker_nether_strike": [
+        "Damage reduced from 150/250/350 to 150/200/250"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +400 Night Vision to +600"
+      ]
+    },
+    "sven": {
+      "sven_storm_bolt": [
+        "Manacost reduced from 140 to 110/120/130/140"
+      ]
+    },
+    "terrorblade": {
+      "general": [
+        "Agility gain increased from 3.2 to 3.7"
+      ]
+    },
+    "tiny": {
+      "general": [
+        "Base movement speed increased from 280 to 285"
+      ],
+      "tiny_toss_tree": [
+        "Splash damage increased from 130% to 150%"
+      ],
+      "tiny_grow": [
+        "Status Resistance increased from 20/30/40% to 30/40/50%"
+      ]
+    },
+    "ursa": {
+      "ursa_overpower": [
+        "Duration increased from 15 to 20"
+      ],
+      "talents": [
+        "Level 20 Talent changed from +1s Enrage Duration to +1.5s"
+      ]
+    },
+    "winter_wyvern": {
+      "general": [
+        "Base Intelligence increased by 2"
+      ]
+    },
+    "skeleton_king": {
+      "skeleton_king_mortal_strike": [
+        "Skeletons now have 30% Magic Resistance"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +25 Skeletons Attack Damage to +35"
+      ]
+    },
+    "zuus": {
+      "zuus_lightning_bolt": [
+        "Manacost increased from 75/95/115/135 to 90/105/120/135"
+      ]
+    }
+  },
+  "counts": {
+    "general": 0,
+    "items": 5,
+    "heroes": 51,
+    "heroNotes": 87
+  }
+}

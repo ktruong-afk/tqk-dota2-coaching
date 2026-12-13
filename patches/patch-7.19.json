@@ -1,0 +1,178 @@
+{
+  "patch": "7.19",
+  "id": 38,
+  "date": "2018-07-30T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_19",
+  "general": [
+    "Daily Bonus Hero changed from 2 Mangoes to 1",
+    "Added 2 trees near the cliff area below the Dire primary jungle shrine"
+  ],
+  "items": {},
+  "heroes": {
+    "abaddon": {
+      "abaddon_death_coil": [
+        "Manacost reduced from 50/60/70/80 to 50"
+      ]
+    },
+    "ancient_apparition": {
+      "ancient_apparition_ice_vortex": [
+        "Manacost reduced from 80/90/100/110 to 65/80/95/110"
+      ]
+    },
+    "bloodseeker": {
+      "talents": [
+        "Level 25 Talent reduced from +20% Max Thirst and Damage to +18%"
+      ],
+      "bloodseeker_thirst": [
+        "Bonus rescaled from 16/24/32/40 to 7/18/29/40"
+      ]
+    },
+    "broodmother": {
+      "broodmother_spin_web": [
+        "Movement speed reduced from 40/50/60/70% to 25/40/55/70%",
+        "Charge replenish rate increased from 40 to 45 seconds"
+      ]
+    },
+    "centaur": {
+      "general": [
+        "Base strength increased by 2"
+      ]
+    },
+    "crystal_maiden": {
+      "crystal_maiden_crystal_nova": [
+        "Manacost increased from 100/120/140/160 to 130/140/150/160"
+      ]
+    },
+    "drow_ranger": {
+      "general": [
+        "Base strength reduced by 1"
+      ]
+    },
+    "enchantress": {
+      "enchantress_natures_attendants": [
+        "Manacost increased from 110/120/140/150 to 170/160/150/140"
+      ]
+    },
+    "juggernaut": {
+      "juggernaut_blade_fury": [
+        "Damage increased from 80/105/130/150 to 90/115/140/160"
+      ]
+    },
+    "necrolyte": {
+      "necrolyte_reapers_scythe": [
+        "Scepter cooldown increased from 55/40/25 to 60/50/40",
+        "Cast point increased from 0.5 to 0.55"
+      ],
+      "necrolyte_ghost_shroud": [
+        "Self magic resistance reduction increased from 30% to 40%"
+      ]
+    },
+    "ogre_magi": {
+      "ogre_magi_fireblast": [
+        "Damage increased from 55/110/165/220 to 60/120/180/240"
+      ]
+    },
+    "obsidian_destroyer": {
+      "obsidian_destroyer_sanity_eclipse": [
+        "Damage multiplier increased from 8/9/10 to 9/10/11"
+      ],
+      "general": [
+        "Essence Aura mana bonus increased from 125/200/275/350 to 150/250/350/450"
+      ]
+    },
+    "phantom_lancer": {
+      "phantom_lancer_juxtapose": [
+        "Illusion incoming damage increased from 500% to 600%"
+      ],
+      "general": [
+        "Base intelligence reduced by 2"
+      ]
+    },
+    "phoenix": {
+      "talents": [
+        "Level 15 Talent reduced from +60 Fire Spirits DPS to +50"
+      ]
+    },
+    "puck": {
+      "puck_waning_rift": [
+        "Silence duration increased from 1.5/2/2.5/3 to 2/2.5/3/3.5"
+      ]
+    },
+    "pudge": {
+      "pudge_meat_hook": [
+        "Cooldown increased from 17/15/13/11 to 27/22/17/12"
+      ]
+    },
+    "pugna": {
+      "general": [
+        "Base damage reduced by 2"
+      ]
+    },
+    "riki": {
+      "riki_smoke_screen": [
+        "Cast point improved from 0.4 to 0.2"
+      ]
+    },
+    "shadow_shaman": {
+      "general": [
+        "Base armor increased by 1"
+      ]
+    },
+    "sniper": {
+      "talents": [
+        "Level 15 Talent increased from +25 Shrapnel DPS to +35"
+      ]
+    },
+    "sven": {
+      "general": [
+        "Base damage increased by 2"
+      ]
+    },
+    "templar_assassin": {
+      "templar_assassin_psionic_trap": [
+        "damage reduced from 250/350/450 to 250/300/350"
+      ]
+    },
+    "shredder": {
+      "shredder_reactive_armor": [
+        "Armor per stack increased from 1/1.2/1.4/1.6 to 1.3/1.4/1.5/1.6"
+      ]
+    },
+    "treant": {
+      "treant_leech_seed": [
+        "Manacost increased from 80/95/110/125 to 100/110/120/130"
+      ]
+    },
+    "visage": {
+      "visage_gravekeepers_cloak": [
+        "Minimum damage reduced from 50 to 40"
+      ]
+    },
+    "weaver": {
+      "general": [
+        "Base movement speed reduced from 280 to 275"
+      ]
+    },
+    "windrunner": {
+      "windrunner_windrun": [
+        "Cooldown increased from 12 to 15/14/13/12"
+      ]
+    },
+    "winter_wyvern": {
+      "winter_wyvern_splinter_blast": [
+        "Manacost increased from 90/110/130/150 to 105/120/135/150"
+      ]
+    },
+    "zuus": {
+      "zuus_cloud": [
+        "Radius reduced from 500 to 450"
+      ]
+    }
+  },
+  "counts": {
+    "general": 2,
+    "items": 0,
+    "heroes": 29,
+    "heroNotes": 35
+  }
+}

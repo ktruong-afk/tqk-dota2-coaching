@@ -1,0 +1,300 @@
+{
+ "version": 1,
+ "note": "Tip cho icon hub trong trận (docs/Y-TUONG.md muc 4b). enemy: <hero key> -> [{icon, text}] (icon = lane|losing|combo|rune|neutral|item|warn|fight|farm). phase: early|mid|late -> {icon: [tip]}",
+ "enemy": {
+  "clinkz": [
+   {
+    "icon": "warn",
+    "text": "Clinkz tàng hình: đi gank / giữ lane nhớ mua Dust hoặc Sentry."
+   },
+   {
+    "icon": "item",
+    "text": "Mang Dust / Sentry theo người (khắc tàng hình)."
+   }
+  ],
+  "riki": [
+   {
+    "icon": "warn",
+    "text": "Riki tàng hình: đi gank / giữ lane nhớ mua Dust hoặc Sentry."
+   },
+   {
+    "icon": "item",
+    "text": "Mang Dust / Sentry theo người (khắc tàng hình)."
+   }
+  ],
+  "bounty_hunter": [
+   {
+    "icon": "warn",
+    "text": "Bounty Hunter tàng hình: đi gank / giữ lane nhớ mua Dust hoặc Sentry."
+   },
+   {
+    "icon": "item",
+    "text": "Mang Dust / Sentry theo người (khắc tàng hình)."
+   }
+  ],
+  "nyx_assassin": [
+   {
+    "icon": "warn",
+    "text": "Nyx tàng hình: đi gank / giữ lane nhớ mua Dust hoặc Sentry."
+   },
+   {
+    "icon": "item",
+    "text": "Mang Dust / Sentry theo người (khắc tàng hình)."
+   }
+  ],
+  "weaver": [
+   {
+    "icon": "warn",
+    "text": "Weaver tàng hình: đi gank / giữ lane nhớ mua Dust hoặc Sentry."
+   },
+   {
+    "icon": "item",
+    "text": "Mang Dust / Sentry theo người (khắc tàng hình)."
+   }
+  ],
+  "treant": [
+   {
+    "icon": "warn",
+    "text": "Treant tàng hình trong rừng cây — cắm Sentry ở đường rừng hay đi."
+   }
+  ],
+  "invoker": [
+   {
+    "icon": "warn",
+    "text": "Invoker có Ghost Walk (tàng hình) — giữ Dust khi đuổi."
+   }
+  ],
+  "mirana": [
+   {
+    "icon": "warn",
+    "text": "Mirana bật Moonlight Shadow cả đội tàng hình — chuẩn bị Dust / Sentry khi giao tranh."
+   }
+  ],
+  "sand_king": [
+   {
+    "icon": "fight",
+    "text": "Sand King đứng trong Sand Storm tàng hình — Dust hoặc đánh lan để lộ."
+   }
+  ],
+  "enigma": [
+   {
+    "icon": "fight",
+    "text": "Enigma có Black Hole: đứng tản ra, đừng dồn cục khi vào giao tranh."
+   }
+  ],
+  "magnataur": [
+   {
+    "icon": "fight",
+    "text": "Magnus Reverse Polarity: tránh đứng sát nhau trước mặt Magnus."
+   }
+  ],
+  "faceless_void": [
+   {
+    "icon": "fight",
+    "text": "Faceless Void Chronosphere: đừng đứng chung một chỗ, giữ BKB/thoát cho tới sau Chrono."
+   }
+  ],
+  "tidehunter": [
+   {
+    "icon": "fight",
+    "text": "Tidehunter Ravage tầm rộng: tản đội hình, ép Tide dùng Blink trước."
+   }
+  ],
+  "earthshaker": [
+   {
+    "icon": "fight",
+    "text": "Earthshaker Echo Slam: đứng tản, cắm ward thấy Blink."
+   }
+  ],
+  "phoenix": [
+   {
+    "icon": "fight",
+    "text": "Phoenix Supernova: tập trung đập trứng, đừng bỏ chạy hết."
+   }
+  ],
+  "necrolyte": [
+   {
+    "icon": "item",
+    "text": "Necrophos hồi máu nhiều: cân nhắc Spirit Vessel / Eye of Skadi."
+   }
+  ],
+  "huskar": [
+   {
+    "icon": "item",
+    "text": "Huskar: Spirit Vessel / đồ giảm hồi máu và gây sát thương phép hiệu quả."
+   }
+  ],
+  "alchemist": [
+   {
+    "icon": "farm",
+    "text": "Alchemist farm rất nhanh: ép giao tranh sớm, cướp rừng của nó."
+   }
+  ],
+  "anti_mage": [
+   {
+    "icon": "farm",
+    "text": "Anti-Mage farm nhanh và tách đẩy: chiếm rừng, đánh trước khi Manta + BF."
+   }
+  ],
+  "phantom_lancer": [
+   {
+    "icon": "item",
+    "text": "Phantom Lancer nhiều ảo ảnh: đồ đánh lan (Mjollnir, Battle Fury, Radiance)."
+   }
+  ],
+  "naga_siren": [
+   {
+    "icon": "item",
+    "text": "Naga Siren nhiều ảo ảnh: đồ đánh lan, cẩn thận Song of the Siren."
+   }
+  ],
+  "terrorblade": [
+   {
+    "icon": "item",
+    "text": "Terrorblade ảo ảnh mạnh: đồ đánh lan và gây sát thương phép."
+   }
+  ],
+  "chaos_knight": [
+   {
+    "icon": "item",
+    "text": "Chaos Knight: ảo ảnh đánh rất đau — đồ đánh lan / khống chế."
+   }
+  ],
+  "silencer": [
+   {
+    "icon": "warn",
+    "text": "Silencer Global Silence: giữ đồ chủ động (BKB, Euls) dùng trước khi bị câm."
+   }
+  ],
+  "skywrath_mage": [
+   {
+    "icon": "item",
+    "text": "Skywrath Mage dồn phép: cân nhắc Pipe / Glimmer / BKB."
+   }
+  ],
+  "zuus": [
+   {
+    "icon": "item",
+    "text": "Zeus dồn phép toàn bản đồ: máu thấp thì về sớm, cân nhắc Pipe / Infused Raindrops."
+   }
+  ],
+  "pudge": [
+   {
+    "icon": "lane",
+    "text": "Pudge lăm le móc: đứng sau creep, tránh đường thẳng tới Pudge."
+   }
+  ],
+  "spirit_breaker": [
+   {
+    "icon": "warn",
+    "text": "Spirit Breaker lao từ xa: đứng gần đồng đội, giữ phép khống chế khi thấy Charge."
+   }
+  ],
+  "nature_prophet": [
+   {
+    "icon": "farm",
+    "text": "Nature's Prophet đẩy lẻ khắp nơi: giữ TP, phản đẩy nhanh."
+   }
+  ],
+  "tinker": [
+   {
+    "icon": "farm",
+    "text": "Tinker đẩy lẻ và bay khắp map: gank khi nó ra farm, giữ TP."
+   }
+  ],
+  "broodmother": [
+   {
+    "icon": "lane",
+    "text": "Broodmother: mua Quelling Blade / đồ đánh lan để dọn nhện ở lane."
+   }
+  ],
+  "slark": [
+   {
+    "icon": "fight",
+    "text": "Slark: Dark Pact giải khống chế — khống chế sau khi nó dùng xong."
+   }
+  ],
+  "legion_commander": [
+   {
+    "icon": "warn",
+    "text": "Legion Commander Duel: đừng đi lẻ khi nó có Blink."
+   }
+  ]
+ },
+ "phase": {
+  "early": {
+   "rune": [
+    "Bounty 0:00 rồi mỗi 3 phút; Power từ 6:00 mỗi 2 phút.",
+    "Support đứng sẵn rune lúc 2:45 để giữ / cướp rune nước & bounty.",
+    "Wisdom rune 7:00 — đội nào nhặt được kinh nghiệm lớn."
+   ],
+   "warn": [
+    "Cắm ward chặn đường rừng địch trước 3:00.",
+    "Mid biến mất khỏi map → báo team (ping)."
+   ],
+   "fight": [
+    "Đầu trận tránh đánh tổng khi chưa có ultimate."
+   ],
+   "farm": [
+    "Last hit + deny là ưu tiên số 1 lúc đầu.",
+    "Kéo creep (pull) để giữ lane gần trụ mình."
+   ],
+   "item": [
+    "Mua mắt / dọn đường cho support; carry ưu tiên giày + đồ hồi."
+   ],
+   "neutral": [
+    "Tier 1 mở lúc 5:00 — xem ngọc nên chọn."
+   ]
+  },
+  "mid": {
+   "rune": [
+    "Kiểm soát Power rune giúp mid gank tốt hơn.",
+    "Lotus Pool: nhặt mỗi 3 phút."
+   ],
+   "neutral": [
+    "Mỗi tier mới mở: chọn ngọc theo build, đừng để trống ô."
+   ],
+   "farm": [
+    "Đẩy lane rồi mới vào rừng — giữ lane ở giữa map.",
+    "Farm theo vòng: lane → rừng gần → lane.",
+    "Đẩy trụ khi địch thiếu người (chết / farm xa)."
+   ],
+   "warn": [
+    "Không thấy 3+ địch trên map → đừng đi farm sâu.",
+    "Giữ TP để về thủ trụ."
+   ],
+   "fight": [
+    "Đánh quanh mắt đã cắm; tránh vào sương mù của địch."
+   ],
+   "item": [
+    "Đồ chủ chốt (core) trước, đồ tình huống sau.",
+    "Cân nhắc BKB nếu địch nhiều khống chế."
+   ]
+  },
+  "late": {
+   "fight": [
+    "Giao tranh quanh Roshan / Aegis — ưu tiên mắt quanh hố Roshan.",
+    "Chỉ đánh khi đủ người; carry giữ buyback.",
+    "Hạ mục tiêu chính trước (carry / hero gây sát thương)."
+   ],
+   "warn": [
+    "Luôn giữ vàng buyback.",
+    "Đi theo nhóm, không farm lẻ ở rừng địch.",
+    "Chết cuối trận rất lâu — chơi an toàn khi không thấy địch."
+   ],
+   "farm": [
+    "Đẩy lane trước khi đánh Roshan / đập nhà.",
+    "Dùng Glyph khéo khi bị đẩy cao."
+   ],
+   "rune": [
+    "Cuối trận rune vẫn quan trọng cho gank và tầm nhìn."
+   ],
+   "neutral": [
+    "Tier cao: chọn ngọc giúp giao tranh (sống sót / khống chế)."
+   ],
+   "item": [
+    "Đồ cuối: ưu tiên đồ sống sót (BKB, Satanic, Aeon Disk) nếu hay bị dồn."
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "notes": "Mốc giờ trong trận (giây theo đồng hồ trận). Theo patch 7.42 — kiểm tra lại khi Valve đổi. lead = nhắc trước bao nhiêu giây. from/to = chỉ nhắc trong khoảng giờ này. Ghi chú 7.42: Glyph còn 2 charge (hồi 6 phút, không còn reset khi mất trụ); Tormentor xuất hiện lần đầu 15:00, rơi Greater Horn of Battle mỗi lần chết và Shard từ lần chết thứ 2; Siege creep sau 30:00 ra mỗi 2,5 phút (1 xe từ 30:00–59:59, 2 xe từ 60:00+); lính bị kéo ra khỏi lane chậm dần tối đa 25% trong 10 giây (trừ kéo gần trụ T1 safelane).",
+  "events": [
+    { "id": "bounty", "label": "Bounty rune", "first": 240, "every": 240, "lead": 15, "text": "Bounty rune sau {s} giây", "sub": "Support / mid đi lấy (chu kỳ 4 phút), đừng để địch cướp" },
+    { "id": "power", "label": "Power rune", "first": 360, "every": 120, "lead": 15, "text": "Power rune sau {s} giây", "sub": "Mid kiểm tra rune trên / dưới; Invisibility Rune nay có thêm Disguise (chống True Sight khi xa hero/công trình địch, như Smoke không tăng tốc); Illusion Rune có 40% Item Potency" },
+    { "id": "wisdom", "label": "Shrine of Wisdom", "first": 420, "every": 420, "lead": 30, "text": "Shrine of Wisdom sau {s} giây", "sub": "XP còn 200 + 200 mỗi lần dùng tiếp theo — đi theo nhóm để tranh chấp, địch đứng trong vùng sẽ làm lùi đếm ngược" },
+    { "id": "lotus", "label": "Lotus", "first": 180, "every": 180, "lead": 15, "text": "Lotus sau {s} giây", "sub": "Hồi máu + mana ở hồ lotus gần lane (tối đa 6 bông)" },
+    { "id": "pull", "label": "Kéo lính", "lead": 3, "from": 60, "to": 600, "atSecondOfMinute": [15, 45], "text": "Kéo lính rừng (pull) ngay", "sub": "Đánh trại nhỏ lúc x:15 hoặc x:45; lưu ý 7.42 lính bị kéo ra khỏi lane sẽ chậm dần tối đa 25% (trừ kéo gần trụ T1 safelane)" },
+    { "id": "daynight", "label": "Ngày / đêm", "first": 300, "every": 300, "lead": 20, "text": "Trời {phase} sau {s} giây", "sub": "Tầm nhìn đổi — cẩn thận hero mạnh ban đêm; Roshan và Tormentor đổi bên theo ngày/đêm" }
+  ]
+}

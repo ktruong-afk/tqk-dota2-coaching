@@ -1,0 +1,497 @@
+{
+  "_note": "Tag đồ bổ sung do Antigravity gán cho 30 món trong items_missing.json theo định dạng items_v2.json",
+  "items": {
+    "infused_raindrop": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "def:shield",
+          "note": "hấp thụ sát thương phép khi nhận đòn phép lớn"
+        },
+        {
+          "t": "stat:mana_regen"
+        }
+      ]
+    },
+    "yasha": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:agi"
+        },
+        {
+          "t": "stat:attack_speed"
+        },
+        {
+          "t": "stat:movement_speed"
+        }
+      ]
+    },
+    "headdress": {
+      "use": "aura",
+      "tags": [
+        {
+          "t": "def:self_heal",
+          "note": "aura hồi máu đồng minh"
+        }
+      ]
+    },
+    "maelstrom": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:burst_magic",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "note": "chain lightning khi tấn công"
+        },
+        {
+          "t": "use:chain_lightning"
+        },
+        {
+          "t": "stat:damage"
+        }
+      ]
+    },
+    "dragon_lance": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:attack_range",
+          "note": "tăng tầm đánh (+150 đánh xa, +25 cận chiến)"
+        },
+        {
+          "t": "stat:agi"
+        },
+        {
+          "t": "stat:str"
+        }
+      ]
+    },
+    "echo_sabre": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:slow",
+          "delivery": "attack",
+          "bkb": "pierces",
+          "dur": 0.8,
+          "note": "đòn đánh kép làm chậm mạnh"
+        },
+        {
+          "t": "stat:str"
+        },
+        {
+          "t": "stat:mana_regen"
+        }
+      ]
+    },
+    "lesser_crit": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:burst_phys",
+          "delivery": "attack",
+          "bkb": "pierces",
+          "note": "chí mạng vật lý (Crystalys)"
+        },
+        {
+          "t": "stat:damage"
+        }
+      ]
+    },
+    "falcon_blade": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:health"
+        },
+        {
+          "t": "stat:mana_regen"
+        },
+        {
+          "t": "stat:damage"
+        }
+      ]
+    },
+    "greater_crit": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:burst_phys",
+          "delivery": "attack",
+          "bkb": "pierces",
+          "note": "chí mạng vật lý lớn (Daedalus)"
+        },
+        {
+          "t": "stat:damage"
+        }
+      ]
+    },
+    "soul_booster": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:health"
+        },
+        {
+          "t": "stat:mana"
+        }
+      ]
+    },
+    "assault": {
+      "use": "aura",
+      "tags": [
+        {
+          "t": "cap:armor_reduce",
+          "delivery": "aoe",
+          "bkb": "pierces",
+          "note": "aura trừ giáp địch"
+        },
+        {
+          "t": "cap:aura_team",
+          "note": "aura tăng giáp và tốc đánh cho đồng minh"
+        },
+        {
+          "t": "stat:armor"
+        },
+        {
+          "t": "stat:attack_speed"
+        }
+      ]
+    },
+    "sange": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:str"
+        },
+        {
+          "t": "stat:status_resistance"
+        },
+        {
+          "t": "stat:hp_regen_amp"
+        }
+      ]
+    },
+    "heart": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "def:self_heal",
+          "note": "hồi máu mạnh theo % máu tối đa ngoài giao tranh"
+        },
+        {
+          "t": "stat:str"
+        },
+        {
+          "t": "stat:health"
+        }
+      ]
+    },
+    "skadi": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:slow",
+          "delivery": "attack",
+          "bkb": "pierces",
+          "dur": 3,
+          "note": "làm chậm 20/40% xuyên BKB, áp dụng trên cả ảo ảnh theo Item Potency"
+        },
+        {
+          "t": "cap:heal_reduce",
+          "delivery": "attack",
+          "bkb": "pierces",
+          "dur": 3,
+          "note": "giảm 40% hồi máu và hút máu mục tiêu xuyên BKB (theo Item Potency)"
+        },
+        {
+          "t": "stat:all"
+        }
+      ]
+    },
+    "aghanims_shard": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "note:upgrade_ability",
+          "note": "nâng cấp hoặc mở khoá kỹ năng đặc thù hero"
+        }
+      ]
+    },
+    "yasha_and_kaya": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:magic_amp"
+        },
+        {
+          "t": "stat:agi"
+        },
+        {
+          "t": "stat:int"
+        },
+        {
+          "t": "stat:movement_speed"
+        }
+      ]
+    },
+    "hand_of_midas": {
+      "use": "active",
+      "tags": [
+        {
+          "t": "note:farm_tool",
+          "note": "ăn quái nhận vàng và kinh nghiệm thưởng"
+        },
+        {
+          "t": "stat:attack_speed"
+        }
+      ]
+    },
+    "consecrated_wraps": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "def:shield",
+          "note": "tích luỹ lớp khiên chặn sát thương"
+        },
+        {
+          "t": "def:damage_reduction",
+          "note": "kháng phép cộng thêm"
+        },
+        {
+          "t": "stat:all"
+        },
+        {
+          "t": "stat:health"
+        }
+      ]
+    },
+    "helm_of_the_dominator": {
+      "use": "active",
+      "tags": [
+        {
+          "t": "cap:summons",
+          "delivery": "targeted",
+          "note": "thu phục 1 lính tăng máu và tốc chạy"
+        },
+        {
+          "t": "cap:aura_team"
+        }
+      ]
+    },
+    "mage_slayer": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:magic_amp",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "dur": 6,
+          "note": "đòn đánh giảm sát thương phép mục tiêu gây ra (ảo ảnh áp dụng theo Item Potency)"
+        },
+        {
+          "t": "def:damage_reduction",
+          "note": "kháng phép bản thân"
+        },
+        {
+          "t": "stat:damage"
+        },
+        {
+          "t": "stat:mana_regen"
+        }
+      ]
+    },
+    "kaya_and_sange": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:magic_amp"
+        },
+        {
+          "t": "stat:str"
+        },
+        {
+          "t": "stat:int"
+        },
+        {
+          "t": "stat:status_resistance"
+        },
+        {
+          "t": "stat:hp_regen_amp"
+        }
+      ]
+    },
+    "phylactery": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:burst_magic",
+          "delivery": "targeted",
+          "bkb": "blocked",
+          "note": "sát thương phép cộng thêm khi dùng phép đơn mục tiêu"
+        },
+        {
+          "t": "cap:slow",
+          "delivery": "targeted",
+          "bkb": "blocked",
+          "dur": 1.5
+        },
+        {
+          "t": "stat:all"
+        }
+      ]
+    },
+    "essence_distiller": {
+      "use": "active",
+      "tags": [
+        {
+          "t": "def:self_heal",
+          "note": "thu hồi linh hồn để hồi máu"
+        },
+        {
+          "t": "stat:armor"
+        },
+        {
+          "t": "stat:mana_regen"
+        }
+      ]
+    },
+    "octarine_core": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:cooldown_reduction",
+          "note": "giảm 20% hồi chiêu mọi skill và trang bị"
+        },
+        {
+          "t": "stat:health"
+        },
+        {
+          "t": "stat:mana"
+        },
+        {
+          "t": "stat:mana_regen"
+        }
+      ]
+    },
+    "vladmir": {
+      "use": "aura",
+      "tags": [
+        {
+          "t": "def:lifesteal",
+          "delivery": "aoe",
+          "note": "aura hút máu cho đồng minh xung quanh"
+        },
+        {
+          "t": "cap:aura_team",
+          "note": "aura sát thương, giáp và hồi mana"
+        },
+        {
+          "t": "stat:damage"
+        },
+        {
+          "t": "stat:armor"
+        }
+      ]
+    },
+    "devastator": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:magic_amp",
+          "delivery": "attack",
+          "bkb": "pierces",
+          "dur": 4,
+          "note": "giảm 15% kháng phép mục tiêu và công trình (Parasma, theo Item Potency)"
+        },
+        {
+          "t": "cap:burst_magic",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "dur": 4
+        },
+        {
+          "t": "cap:slow",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "dur": 1
+        },
+        {
+          "t": "stat:int"
+        },
+        {
+          "t": "stat:attack_speed"
+        }
+      ]
+    },
+    "witch_blade": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "cap:true_strike",
+          "note": "đòn đánh kích hoạt không trượt"
+        },
+        {
+          "t": "cap:burst_magic",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "dur": 4
+        },
+        {
+          "t": "cap:slow",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "dur": 1
+        },
+        {
+          "t": "stat:int"
+        },
+        {
+          "t": "stat:attack_speed"
+        }
+      ]
+    },
+    "specialists_array": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "use:split_shot",
+          "note": "bắn thêm mục tiêu phụ"
+        },
+        {
+          "t": "stat:agi"
+        },
+        {
+          "t": "stat:damage"
+        }
+      ]
+    },
+    "hydras_breath": {
+      "use": "passive",
+      "tags": [
+        {
+          "t": "stat:attack_range",
+          "note": "tăng tầm bắn cho tướng tầm xa"
+        },
+        {
+          "t": "cap:burst_magic",
+          "delivery": "attack",
+          "bkb": "blocked",
+          "dur": 3,
+          "note": "đòn đánh gây độc theo giây và nảy nhiều mục tiêu"
+        },
+        {
+          "t": "stat:agi"
+        },
+        {
+          "t": "stat:str"
+        },
+        {
+          "t": "stat:damage"
+        }
+      ]
+    }
+  }
+}

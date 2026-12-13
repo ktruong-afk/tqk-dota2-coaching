@@ -1,0 +1,392 @@
+{
+  "patch": "7.12",
+  "id": 31,
+  "date": "2018-03-29T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_12",
+  "general": [
+    "Enabled Pangolier in Captain's Mode",
+    "Neutral Creep Stack bounty increased from 15% to 20%"
+  ],
+  "items": {
+    "clarity": [
+      "Mana Regeneration reduced from 3.2 to 3.0"
+    ],
+    "heart": [
+      "Strength increased from 40 to 45"
+    ],
+    "moon_shard": [
+      "Attack Speed increased from 120 to 130"
+    ],
+    "nullifier": [
+      "Projectile speed decreased from 1200 to 900"
+    ],
+    "refresher": [
+      "Mana regeneration increased from 3 to 5"
+    ],
+    "satanic": [
+      "Duration increased from 4.5 to 5 seconds"
+    ],
+    "silver_edge": [
+      "Break duration decreased from 5 to 4 seconds",
+      "Cooldown reduced from 24 to 22"
+    ],
+    "basher": [
+      "Bash duration increased from 1.4 to 1.5"
+    ],
+    "abyssal_blade": [
+      "Bash duration increased from 1.4 to 1.5"
+    ],
+    "spirit_vessel": [
+      "Enemy current health based damage changed from 3% Direct HP modification to 4.5% Magical Damage"
+    ]
+  },
+  "heroes": {
+    "antimage": {
+      "antimage_mana_void": [
+        "Damage increased from 0.6/0.85/1.1 to 0.8/0.95/1.1"
+      ]
+    },
+    "arc_warden": {
+      "arc_warden_flux": [
+        "Cooldown reduced from 18 to 16"
+      ],
+      "arc_warden_magnetic_field": [
+        "AoE increased from 275 to 300"
+      ]
+    },
+    "axe": {
+      "axe_battle_hunger": [
+        "Duration increased from 10 to 12"
+      ]
+    },
+    "bounty_hunter": {
+      "bounty_hunter_shuriken_toss": [
+        "Manacost increased from 120/130/140/150 to 150"
+      ]
+    },
+    "bloodseeker": {
+      "bloodseeker_thirst": [
+        "Linger bonus duration increased from 2 to 4"
+      ]
+    },
+    "chen": {
+      "chen_holy_persuasion": [
+        "Can no longer target non-player allied creeps"
+      ]
+    },
+    "clinkz": {
+      "clinkz_strafe": [
+        "Duration increased from 3 to 3.5 seconds"
+      ]
+    },
+    "crystal_maiden": {
+      "general": [
+        "Base damage increased by 3"
+      ],
+      "crystal_maiden_brilliance_aura": [
+        "Self mana regen increased from 1/2/3/4 to 1.3/2.2/3.1/4"
+      ]
+    },
+    "dark_seer": {
+      "dark_seer_vacuum": [
+        "AoE increased from 250/350/450/550 to 400/450/500/550",
+        "Cooldown rescaled from 32 to 60/50/40/30",
+        "Cast range rescaled from 500 to 450/500/550/600",
+        "Pull duration increased from 0.5 to 0.3/0.4/0.5/0.6",
+        "Damage rescaled from 40/80/120/160 to 25/50/100/200"
+      ],
+      "dark_seer_wall_of_replica": [
+        "Incoming illusion damage reduced from 400% to 300%",
+        "Width increased from 1000 to 1300"
+      ]
+    },
+    "dark_willow": {
+      "dark_willow_terrorize": [
+        "Cast time increased from 0.8 to 1.0"
+      ],
+      "dark_willow_bedlam": [
+        "Cooldown increased from 40/30/20 to 40/35/30"
+      ]
+    },
+    "dazzle": {
+      "dazzle_poison_touch": [
+        "Damage increased from 10/20/30/40 to 10/24/38/52"
+      ]
+    },
+    "death_prophet": {
+      "death_prophet_spirit_siphon": [
+        "Charge restore time increased from 45 to 60/55/50/45"
+      ],
+      "death_prophet_silence": [
+        "Manacost increased from 80 to 80/90/100/110"
+      ]
+    },
+    "disruptor": {
+      "disruptor_static_storm": [
+        "No longer lingers on your hero for 0.5 seconds after walking away from the AoE (it already ends immediately once the spell is over)"
+      ],
+      "disruptor_kinetic_field": [
+        "Cooldown increased from 13/12/11/10 to 19/16/13/10"
+      ]
+    },
+    "drow_ranger": {
+      "drow_ranger_trueshot": [
+        "Attack damage bonus increased from 10/18/26/34% to 10/20/30/40%"
+      ]
+    },
+    "elder_titan": {
+      "elder_titan_echo_stomp": [
+        "Initial Stun duration reduced from 0.8 to 0.2"
+      ]
+    },
+    "ember_spirit": {
+      "general": [
+        "Base armor increased by 1"
+      ]
+    },
+    "enchantress": {
+      "enchantress_untouchable": [
+        "Slow rescaled from 40/70/100/130 to 20/60/100/140"
+      ],
+      "enchantress_enchant": [
+        "Cooldown rescaled from 30/24/18/12 to 55/40/25/10",
+        "Slow increased from 2.25/3.5/4.75/6 to 3/4/5/6",
+        "Dominate duration rescaled from 80 to 50/60/70/80"
+      ],
+      "enchantress_impetus": [
+        "Manacost rescaled from 55/60/65 to 40/55/70"
+      ]
+    },
+    "gyrocopter": {
+      "gyrocopter_flak_cannon": [
+        "Cooldown increased from 30 to 40"
+      ],
+      "gyrocopter_homing_missile": [
+        "Hits to destroy reduced from 3/3/4/4 to 3"
+      ]
+    },
+    "wisp": {
+      "wisp_tether": [
+        "Now sets your movement speed to match the tethered target's speed",
+        "No longer has a duration",
+        "Movement speed rescaled from 10/12/14/16% to 7/10/13/16%",
+        "Regen sharing rescaled from 1.5x to 1.2/1.3/1.4/1.5"
+      ],
+      "wisp_relocate": [
+        "Cooldown increased from 120/100/80 to 130/110/90"
+      ],
+      "general": [
+        "Base damage reduced by 4"
+      ]
+    },
+    "leshrac": {
+      "general": [
+        "Base movement speed increased from 325 to 330"
+      ],
+      "leshrac_lightning_storm": [
+        "Damage rescaled from 50/100/150/200 to 80/120/160/200",
+        "Slow duration rescaled from 0.7/0.8/0.9/1.0 to 0.4/0.6/0.8/1.0",
+        "Cast point reduced from 0.45 to 0.4"
+      ]
+    },
+    "lich": {
+      "lich_death_charge": [
+        "Mana conversion increased from 30/50/70/90 to 55/70/85/100"
+      ]
+    },
+    "life_stealer": {
+      "life_stealer_open_wounds": [
+        "Manacost increased from 140/130/120/110 to 140"
+      ]
+    },
+    "lion": {
+      "lion_impale": [
+        "Manacost rescaled from 100/120/140/160 to 70/100/130/160"
+      ]
+    },
+    "magnataur": {
+      "magnataur_skewer": [
+        "AoE increased from 125 to 135"
+      ],
+      "magnataur_reverse_polarity": [
+        "Stun duration increased from 2.25/3/3.75 to 2.75/3.25/3.75"
+      ]
+    },
+    "mirana": {
+      "general": [
+        "Base attack damage range from 39-50 to 43-48"
+      ]
+    },
+    "monkey_king": {
+      "monkey_king_wukongs_command": [
+        "Soldier attack rate improved from 1.4 to 1.3"
+      ]
+    },
+    "necrolyte": {
+      "necrolyte_heartstopper_aura": [
+        "Increased from 0.5/1/1.5/2% to 0.5/1.1/1.7/2.3%"
+      ],
+      "necrolyte_death_pulse": [
+        "Manacost rescaled from 125/145/165/185 to 100/130/160/190"
+      ]
+    },
+    "ogre_magi": {
+      "ogre_magi_multicast": [
+        "No longer increases Fire Blast manacost"
+      ]
+    },
+    "omniknight": {
+      "omniknight_martyr": [
+        "Manacost increased from 50 to 85"
+      ]
+    },
+    "phantom_assassin": {
+      "phantom_assassin_stifling_dagger": [
+        "Can be targeted on Spell Immune (the slow won't have any effect, but the physical damage will go through)"
+      ]
+    },
+    "phoenix": {
+      "phoenix_supernova": [
+        "Radius increased from 1000 to 1300",
+        "Now turns night into day for the duration (has highest priority)"
+      ]
+    },
+    "razor": {
+      "razor_static_link": [
+        "Cast range reduced from 600 to 550 (break range still 800)"
+      ],
+      "razor_unstable_current": [
+        "Damage reduced from 100/130/160/190 to 60/100/140/180"
+      ]
+    },
+    "riki": {
+      "riki_tricks_of_the_trade": [
+        "Reworked. Instead of hitting every hero in the AoE once per second, it hits a random hero once per 0.5/0.45/0.4 seconds.",
+        "Will hit creeps if there are no heroes available",
+        "Duration increased from 3/4/5 to 4/5/6"
+      ]
+    },
+    "rubick": {
+      "rubick_telekinesis": [
+        "Cooldown increased from 22 to 28/26/24/22"
+      ]
+    },
+    "sand_king": {
+      "sandking_burrowstrike": [
+        "Stun duration rescaled from 2.17 to 1.9/2.0/2.1/2.2"
+      ],
+      "general": [
+        "Base movement speed reduced from 295 to 290"
+      ]
+    },
+    "shadow_demon": {
+      "shadow_demon_demonic_purge": [
+        "Slow now always scales linearly with time from 100% to 20%",
+        "Cooldown increased from 40 to 60 (affects charge replenish)",
+        "Duration increased from 5 to 7 seconds",
+        "No longer roots non-hero units for 3 seconds",
+        "Now continuously dispels the target"
+      ]
+    },
+    "slark": {
+      "general": [
+        "Base HP regen increased from 1.5 to 2.75",
+        "Turn rate improved from 0.5 to 0.6"
+      ]
+    },
+    "slardar": {
+      "slardar_sprint": [
+        "No longer has a 15% damage amplification",
+        "Duration reduced from 12 to 10"
+      ]
+    },
+    "sniper": {
+      "sniper_assassinate": [
+        "Manacost reduced from 175/275/375 to 175/225/275"
+      ]
+    },
+    "spectre": {
+      "spectre_spectral_dagger": [
+        "Damage increased from 50/100/150/200 to 90/140/190/240"
+      ]
+    },
+    "spirit_breaker": {
+      "spirit_breaker_bull_rush": [
+        "Active no longer reduces your movement speed afterwards",
+        "Cooldown increased from 12 to 20"
+      ]
+    },
+    "templar_assassin": {
+      "general": [
+        "Movement speed increased from 300 to 310"
+      ]
+    },
+    "shredder": {
+      "shredder_chakram": [
+        "Manacost per second reduced from 20/25/30 to 16/23/30",
+        "Initial manacost reduced from 100/150/200 to 80/140/200"
+      ]
+    },
+    "tiny": {
+      "general": [
+        "Base Health Regen reduced from 2.5 to 1.5"
+      ],
+      "tiny_avalanche": [
+        "Cooldown increased from 17 to 20/19/18/17"
+      ]
+    },
+    "treant": {
+      "general": [
+        "Base intelligence increased by 3"
+      ]
+    },
+    "troll_warlord": {
+      "troll_warlord_berserkers_rage": [
+        "Base attack time improved from 1.5 to 1.45"
+      ]
+    },
+    "tusk": {
+      "tusk_ice_shards": [
+        "Cooldown increased from 19/16/13/10 to 21/18/15/12"
+      ]
+    },
+    "undying": {
+      "general": [
+        "Undying Zombie critical health attack speed boost increased from 50 to 75"
+      ],
+      "undying_flesh_golem": [
+        "Hero kill heal increased from 10% to 15/20/25%"
+      ]
+    },
+    "warlock": {
+      "general": [
+        "Golem's attack damage increased from 75/100/125 to 75/125/175"
+      ]
+    },
+    "windrunner": {
+      "general": [
+        "Fixed some clunkiness with how Windranger attacks the target during Focus Fire"
+      ]
+    },
+    "winter_wyvern": {
+      "winter_wyvern_arctic_burn": [
+        "Attack range changed from 275/375/475/575 to 350/425/500/575"
+      ],
+      "general": [
+        "Base intelligence increased by 1"
+      ]
+    },
+    "zuus": {
+      "general": [
+        "Attack range increased from 350 to 380",
+        "Base damage increased by 5"
+      ]
+    }
+  },
+  "counts": {
+    "general": 2,
+    "items": 10,
+    "heroes": 52,
+    "heroNotes": 95
+  }
+}

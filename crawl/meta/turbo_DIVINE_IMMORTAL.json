@@ -1,0 +1,3187 @@
+{
+  "meta": {
+    "source": "stratz",
+    "patch": "7.41",
+    "fetchedAt": "2026-10-16T03:07:16.012Z",
+    "mode": "turbo",
+    "bracket": "DIVINE_IMMORTAL",
+    "notes": "Pub hero meta stats per position 1-5 from STRATZ winWeek API (Turbo, Divine / Immortal)"
+  },
+  "heroes": [
+    {
+      "hero_id": 1,
+      "positions": {
+        "1": {
+          "matches": 2116,
+          "wins": 1017
+        },
+        "2": {
+          "matches": 228,
+          "wins": 105
+        },
+        "3": {
+          "matches": 196,
+          "wins": 87
+        },
+        "4": {
+          "matches": 101,
+          "wins": 40
+        },
+        "5": {
+          "matches": 150,
+          "wins": 64
+        }
+      }
+    },
+    {
+      "hero_id": 2,
+      "positions": {
+        "1": {
+          "matches": 186,
+          "wins": 82
+        },
+        "2": {
+          "matches": 395,
+          "wins": 261
+        },
+        "3": {
+          "matches": 4103,
+          "wins": 2101
+        },
+        "4": {
+          "matches": 406,
+          "wins": 187
+        },
+        "5": {
+          "matches": 231,
+          "wins": 112
+        }
+      }
+    },
+    {
+      "hero_id": 3,
+      "positions": {
+        "1": {
+          "matches": 43,
+          "wins": 9
+        },
+        "2": {
+          "matches": 156,
+          "wins": 80
+        },
+        "3": {
+          "matches": 63,
+          "wins": 19
+        },
+        "4": {
+          "matches": 522,
+          "wins": 234
+        },
+        "5": {
+          "matches": 630,
+          "wins": 307
+        }
+      }
+    },
+    {
+      "hero_id": 4,
+      "positions": {
+        "1": {
+          "matches": 416,
+          "wins": 194
+        },
+        "2": {
+          "matches": 119,
+          "wins": 59
+        },
+        "3": {
+          "matches": 198,
+          "wins": 83
+        },
+        "4": {
+          "matches": 164,
+          "wins": 71
+        },
+        "5": {
+          "matches": 112,
+          "wins": 39
+        }
+      }
+    },
+    {
+      "hero_id": 5,
+      "positions": {
+        "1": {
+          "matches": 70,
+          "wins": 55
+        },
+        "2": {
+          "matches": 100,
+          "wins": 39
+        },
+        "3": {
+          "matches": 105,
+          "wins": 73
+        },
+        "4": {
+          "matches": 718,
+          "wins": 390
+        },
+        "5": {
+          "matches": 2154,
+          "wins": 1058
+        }
+      }
+    },
+    {
+      "hero_id": 6,
+      "positions": {
+        "1": {
+          "matches": 4311,
+          "wins": 2331
+        },
+        "2": {
+          "matches": 328,
+          "wins": 183
+        },
+        "3": {
+          "matches": 214,
+          "wins": 124
+        },
+        "4": {
+          "matches": 147,
+          "wins": 95
+        },
+        "5": {
+          "matches": 178,
+          "wins": 114
+        }
+      }
+    },
+    {
+      "hero_id": 7,
+      "positions": {
+        "1": {
+          "matches": 111,
+          "wins": 51
+        },
+        "2": {
+          "matches": 997,
+          "wins": 398
+        },
+        "3": {
+          "matches": 1792,
+          "wins": 863
+        },
+        "4": {
+          "matches": 1429,
+          "wins": 722
+        },
+        "5": {
+          "matches": 619,
+          "wins": 300
+        }
+      }
+    },
+    {
+      "hero_id": 8,
+      "positions": {
+        "1": {
+          "matches": 4192,
+          "wins": 2170
+        },
+        "2": {
+          "matches": 135,
+          "wins": 66
+        },
+        "3": {
+          "matches": 276,
+          "wins": 169
+        },
+        "4": {
+          "matches": 128,
+          "wins": 68
+        },
+        "5": {
+          "matches": 134,
+          "wins": 71
+        }
+      }
+    },
+    {
+      "hero_id": 9,
+      "positions": {
+        "1": {
+          "matches": 279,
+          "wins": 136
+        },
+        "2": {
+          "matches": 327,
+          "wins": 169
+        },
+        "3": {
+          "matches": 416,
+          "wins": 208
+        },
+        "4": {
+          "matches": 1363,
+          "wins": 740
+        },
+        "5": {
+          "matches": 662,
+          "wins": 369
+        }
+      }
+    },
+    {
+      "hero_id": 10,
+      "positions": {
+        "1": {
+          "matches": 922,
+          "wins": 449
+        },
+        "2": {
+          "matches": 146,
+          "wins": 67
+        },
+        "3": {
+          "matches": 82,
+          "wins": 32
+        },
+        "4": {
+          "matches": 89,
+          "wins": 31
+        },
+        "5": {
+          "matches": 113,
+          "wins": 49
+        }
+      }
+    },
+    {
+      "hero_id": 11,
+      "positions": {
+        "1": {
+          "matches": 1818,
+          "wins": 883
+        },
+        "2": {
+          "matches": 1700,
+          "wins": 784
+        },
+        "3": {
+          "matches": 325,
+          "wins": 123
+        },
+        "4": {
+          "matches": 235,
+          "wins": 96
+        },
+        "5": {
+          "matches": 175,
+          "wins": 56
+        }
+      }
+    },
+    {
+      "hero_id": 12,
+      "positions": {
+        "1": {
+          "matches": 1904,
+          "wins": 1054
+        },
+        "2": {
+          "matches": 98,
+          "wins": 55
+        },
+        "3": {
+          "matches": 134,
+          "wins": 84
+        },
+        "4": {
+          "matches": 88,
+          "wins": 53
+        },
+        "5": {
+          "matches": 100,
+          "wins": 47
+        }
+      }
+    },
+    {
+      "hero_id": 13,
+      "positions": {
+        "1": {
+          "matches": 38,
+          "wins": 12
+        },
+        "2": {
+          "matches": 1058,
+          "wins": 549
+        },
+        "3": {
+          "matches": 97,
+          "wins": 50
+        },
+        "4": {
+          "matches": 172,
+          "wins": 69
+        },
+        "5": {
+          "matches": 112,
+          "wins": 44
+        }
+      }
+    },
+    {
+      "hero_id": 14,
+      "positions": {
+        "1": {
+          "matches": 539,
+          "wins": 272
+        },
+        "2": {
+          "matches": 1443,
+          "wins": 709
+        },
+        "3": {
+          "matches": 2487,
+          "wins": 1363
+        },
+        "4": {
+          "matches": 3543,
+          "wins": 1750
+        },
+        "5": {
+          "matches": 3437,
+          "wins": 1716
+        }
+      }
+    },
+    {
+      "hero_id": 15,
+      "positions": {
+        "1": {
+          "matches": 469,
+          "wins": 210
+        },
+        "2": {
+          "matches": 321,
+          "wins": 167
+        },
+        "3": {
+          "matches": 763,
+          "wins": 391
+        },
+        "4": {
+          "matches": 117,
+          "wins": 49
+        },
+        "5": {
+          "matches": 112,
+          "wins": 39
+        }
+      }
+    },
+    {
+      "hero_id": 16,
+      "positions": {
+        "1": {
+          "matches": 41,
+          "wins": 19
+        },
+        "2": {
+          "matches": 325,
+          "wins": 161
+        },
+        "3": {
+          "matches": 846,
+          "wins": 380
+        },
+        "4": {
+          "matches": 222,
+          "wins": 91
+        },
+        "5": {
+          "matches": 91,
+          "wins": 47
+        }
+      }
+    },
+    {
+      "hero_id": 17,
+      "positions": {
+        "1": {
+          "matches": 163,
+          "wins": 77
+        },
+        "2": {
+          "matches": 2384,
+          "wins": 1201
+        },
+        "3": {
+          "matches": 175,
+          "wins": 84
+        },
+        "4": {
+          "matches": 136,
+          "wins": 64
+        },
+        "5": {
+          "matches": 93,
+          "wins": 47
+        }
+      }
+    },
+    {
+      "hero_id": 18,
+      "positions": {
+        "1": {
+          "matches": 852,
+          "wins": 448
+        },
+        "2": {
+          "matches": 75,
+          "wins": 34
+        },
+        "3": {
+          "matches": 227,
+          "wins": 138
+        },
+        "4": {
+          "matches": 164,
+          "wins": 92
+        },
+        "5": {
+          "matches": 140,
+          "wins": 94
+        }
+      }
+    },
+    {
+      "hero_id": 19,
+      "positions": {
+        "1": {
+          "matches": 759,
+          "wins": 309
+        },
+        "2": {
+          "matches": 489,
+          "wins": 221
+        },
+        "3": {
+          "matches": 811,
+          "wins": 386
+        },
+        "4": {
+          "matches": 767,
+          "wins": 340
+        },
+        "5": {
+          "matches": 448,
+          "wins": 199
+        }
+      }
+    },
+    {
+      "hero_id": 20,
+      "positions": {
+        "1": {
+          "matches": 517,
+          "wins": 271
+        },
+        "2": {
+          "matches": 272,
+          "wins": 151
+        },
+        "3": {
+          "matches": 623,
+          "wins": 328
+        },
+        "4": {
+          "matches": 736,
+          "wins": 387
+        },
+        "5": {
+          "matches": 974,
+          "wins": 506
+        }
+      }
+    },
+    {
+      "hero_id": 21,
+      "positions": {
+        "1": {
+          "matches": 869,
+          "wins": 412
+        },
+        "2": {
+          "matches": 1019,
+          "wins": 520
+        },
+        "3": {
+          "matches": 950,
+          "wins": 427
+        },
+        "4": {
+          "matches": 1057,
+          "wins": 502
+        },
+        "5": {
+          "matches": 596,
+          "wins": 273
+        }
+      }
+    },
+    {
+      "hero_id": 22,
+      "positions": {
+        "1": {
+          "matches": 177,
+          "wins": 80
+        },
+        "2": {
+          "matches": 3489,
+          "wins": 1726
+        },
+        "3": {
+          "matches": 576,
+          "wins": 287
+        },
+        "4": {
+          "matches": 2600,
+          "wins": 1405
+        },
+        "5": {
+          "matches": 1696,
+          "wins": 875
+        }
+      }
+    },
+    {
+      "hero_id": 23,
+      "positions": {
+        "1": {
+          "matches": 107,
+          "wins": 48
+        },
+        "2": {
+          "matches": 413,
+          "wins": 188
+        },
+        "3": {
+          "matches": 683,
+          "wins": 342
+        },
+        "4": {
+          "matches": 131,
+          "wins": 74
+        },
+        "5": {
+          "matches": 95,
+          "wins": 41
+        }
+      }
+    },
+    {
+      "hero_id": 25,
+      "positions": {
+        "1": {
+          "matches": 277,
+          "wins": 101
+        },
+        "2": {
+          "matches": 1701,
+          "wins": 831
+        },
+        "3": {
+          "matches": 314,
+          "wins": 130
+        },
+        "4": {
+          "matches": 561,
+          "wins": 262
+        },
+        "5": {
+          "matches": 417,
+          "wins": 173
+        }
+      }
+    },
+    {
+      "hero_id": 26,
+      "positions": {
+        "1": {
+          "matches": 230,
+          "wins": 68
+        },
+        "2": {
+          "matches": 1373,
+          "wins": 604
+        },
+        "3": {
+          "matches": 311,
+          "wins": 115
+        },
+        "4": {
+          "matches": 2444,
+          "wins": 1167
+        },
+        "5": {
+          "matches": 4490,
+          "wins": 2155
+        }
+      }
+    },
+    {
+      "hero_id": 27,
+      "positions": {
+        "1": {
+          "matches": 90,
+          "wins": 60
+        },
+        "2": {
+          "matches": 95,
+          "wins": 44
+        },
+        "3": {
+          "matches": 98,
+          "wins": 57
+        },
+        "4": {
+          "matches": 824,
+          "wins": 455
+        },
+        "5": {
+          "matches": 1876,
+          "wins": 1005
+        }
+      }
+    },
+    {
+      "hero_id": 28,
+      "positions": {
+        "1": {
+          "matches": 161,
+          "wins": 101
+        },
+        "2": {
+          "matches": 320,
+          "wins": 175
+        },
+        "3": {
+          "matches": 1484,
+          "wins": 810
+        },
+        "4": {
+          "matches": 238,
+          "wins": 142
+        },
+        "5": {
+          "matches": 151,
+          "wins": 87
+        }
+      }
+    },
+    {
+      "hero_id": 29,
+      "positions": {
+        "1": {
+          "matches": 87,
+          "wins": 29
+        },
+        "2": {
+          "matches": 84,
+          "wins": 49
+        },
+        "3": {
+          "matches": 1537,
+          "wins": 801
+        },
+        "4": {
+          "matches": 213,
+          "wins": 117
+        },
+        "5": {
+          "matches": 125,
+          "wins": 70
+        }
+      }
+    },
+    {
+      "hero_id": 30,
+      "positions": {
+        "1": {
+          "matches": 48,
+          "wins": 11
+        },
+        "2": {
+          "matches": 127,
+          "wins": 55
+        },
+        "3": {
+          "matches": 91,
+          "wins": 35
+        },
+        "4": {
+          "matches": 1158,
+          "wins": 571
+        },
+        "5": {
+          "matches": 2456,
+          "wins": 1204
+        }
+      }
+    },
+    {
+      "hero_id": 31,
+      "positions": {
+        "1": {
+          "matches": 90,
+          "wins": 26
+        },
+        "2": {
+          "matches": 119,
+          "wins": 57
+        },
+        "3": {
+          "matches": 105,
+          "wins": 33
+        },
+        "4": {
+          "matches": 1170,
+          "wins": 595
+        },
+        "5": {
+          "matches": 2722,
+          "wins": 1430
+        }
+      }
+    },
+    {
+      "hero_id": 32,
+      "positions": {
+        "1": {
+          "matches": 703,
+          "wins": 352
+        },
+        "2": {
+          "matches": 293,
+          "wins": 161
+        },
+        "3": {
+          "matches": 259,
+          "wins": 126
+        },
+        "4": {
+          "matches": 338,
+          "wins": 172
+        },
+        "5": {
+          "matches": 166,
+          "wins": 79
+        }
+      }
+    },
+    {
+      "hero_id": 33,
+      "positions": {
+        "1": {
+          "matches": 46,
+          "wins": 25
+        },
+        "2": {
+          "matches": 93,
+          "wins": 41
+        },
+        "3": {
+          "matches": 468,
+          "wins": 234
+        },
+        "4": {
+          "matches": 577,
+          "wins": 294
+        },
+        "5": {
+          "matches": 288,
+          "wins": 159
+        }
+      }
+    },
+    {
+      "hero_id": 34,
+      "positions": {
+        "1": {
+          "matches": 60,
+          "wins": 23
+        },
+        "2": {
+          "matches": 1017,
+          "wins": 467
+        },
+        "3": {
+          "matches": 125,
+          "wins": 60
+        },
+        "4": {
+          "matches": 268,
+          "wins": 115
+        },
+        "5": {
+          "matches": 184,
+          "wins": 78
+        }
+      }
+    },
+    {
+      "hero_id": 35,
+      "positions": {
+        "1": {
+          "matches": 2283,
+          "wins": 1167
+        },
+        "2": {
+          "matches": 4084,
+          "wins": 2243
+        },
+        "3": {
+          "matches": 898,
+          "wins": 446
+        },
+        "4": {
+          "matches": 1395,
+          "wins": 751
+        },
+        "5": {
+          "matches": 774,
+          "wins": 401
+        }
+      }
+    },
+    {
+      "hero_id": 36,
+      "positions": {
+        "1": {
+          "matches": 704,
+          "wins": 358
+        },
+        "2": {
+          "matches": 2110,
+          "wins": 1079
+        },
+        "3": {
+          "matches": 1837,
+          "wins": 933
+        },
+        "4": {
+          "matches": 311,
+          "wins": 157
+        },
+        "5": {
+          "matches": 205,
+          "wins": 127
+        }
+      }
+    },
+    {
+      "hero_id": 37,
+      "positions": {
+        "1": {
+          "matches": 80,
+          "wins": 19
+        },
+        "2": {
+          "matches": 51,
+          "wins": 26
+        },
+        "3": {
+          "matches": 112,
+          "wins": 34
+        },
+        "4": {
+          "matches": 625,
+          "wins": 264
+        },
+        "5": {
+          "matches": 1169,
+          "wins": 542
+        }
+      }
+    },
+    {
+      "hero_id": 38,
+      "positions": {
+        "1": {
+          "matches": 162,
+          "wins": 52
+        },
+        "2": {
+          "matches": 149,
+          "wins": 65
+        },
+        "3": {
+          "matches": 402,
+          "wins": 159
+        },
+        "4": {
+          "matches": 128,
+          "wins": 39
+        },
+        "5": {
+          "matches": 79,
+          "wins": 23
+        }
+      }
+    },
+    {
+      "hero_id": 39,
+      "positions": {
+        "1": {
+          "matches": 162,
+          "wins": 70
+        },
+        "2": {
+          "matches": 2965,
+          "wins": 1363
+        },
+        "3": {
+          "matches": 533,
+          "wins": 258
+        },
+        "4": {
+          "matches": 667,
+          "wins": 290
+        },
+        "5": {
+          "matches": 359,
+          "wins": 151
+        }
+      }
+    },
+    {
+      "hero_id": 40,
+      "positions": {
+        "1": {
+          "matches": 115,
+          "wins": 41
+        },
+        "2": {
+          "matches": 125,
+          "wins": 49
+        },
+        "3": {
+          "matches": 292,
+          "wins": 132
+        },
+        "4": {
+          "matches": 1102,
+          "wins": 533
+        },
+        "5": {
+          "matches": 983,
+          "wins": 458
+        }
+      }
+    },
+    {
+      "hero_id": 41,
+      "positions": {
+        "1": {
+          "matches": 5066,
+          "wins": 2770
+        },
+        "2": {
+          "matches": 221,
+          "wins": 116
+        },
+        "3": {
+          "matches": 592,
+          "wins": 333
+        },
+        "4": {
+          "matches": 213,
+          "wins": 120
+        },
+        "5": {
+          "matches": 232,
+          "wins": 121
+        }
+      }
+    },
+    {
+      "hero_id": 42,
+      "positions": {
+        "1": {
+          "matches": 1089,
+          "wins": 568
+        },
+        "2": {
+          "matches": 141,
+          "wins": 67
+        },
+        "3": {
+          "matches": 1143,
+          "wins": 617
+        },
+        "4": {
+          "matches": 186,
+          "wins": 79
+        },
+        "5": {
+          "matches": 117,
+          "wins": 62
+        }
+      }
+    },
+    {
+      "hero_id": 43,
+      "positions": {
+        "1": {
+          "matches": 66,
+          "wins": 28
+        },
+        "2": {
+          "matches": 348,
+          "wins": 175
+        },
+        "3": {
+          "matches": 309,
+          "wins": 139
+        },
+        "4": {
+          "matches": 134,
+          "wins": 70
+        },
+        "5": {
+          "matches": 116,
+          "wins": 66
+        }
+      }
+    },
+    {
+      "hero_id": 44,
+      "positions": {
+        "1": {
+          "matches": 4364,
+          "wins": 2358
+        },
+        "2": {
+          "matches": 304,
+          "wins": 175
+        },
+        "3": {
+          "matches": 218,
+          "wins": 101
+        },
+        "4": {
+          "matches": 200,
+          "wins": 112
+        },
+        "5": {
+          "matches": 234,
+          "wins": 110
+        }
+      }
+    },
+    {
+      "hero_id": 45,
+      "positions": {
+        "1": {
+          "matches": 34,
+          "wins": 24
+        },
+        "2": {
+          "matches": 209,
+          "wins": 92
+        },
+        "3": {
+          "matches": 131,
+          "wins": 80
+        },
+        "4": {
+          "matches": 694,
+          "wins": 388
+        },
+        "5": {
+          "matches": 571,
+          "wins": 314
+        }
+      }
+    },
+    {
+      "hero_id": 46,
+      "positions": {
+        "1": {
+          "matches": 602,
+          "wins": 257
+        },
+        "2": {
+          "matches": 281,
+          "wins": 136
+        },
+        "3": {
+          "matches": 170,
+          "wins": 44
+        },
+        "4": {
+          "matches": 112,
+          "wins": 57
+        },
+        "5": {
+          "matches": 79,
+          "wins": 36
+        }
+      }
+    },
+    {
+      "hero_id": 47,
+      "positions": {
+        "1": {
+          "matches": 243,
+          "wins": 144
+        },
+        "2": {
+          "matches": 625,
+          "wins": 297
+        },
+        "3": {
+          "matches": 623,
+          "wins": 344
+        },
+        "4": {
+          "matches": 211,
+          "wins": 109
+        },
+        "5": {
+          "matches": 197,
+          "wins": 108
+        }
+      }
+    },
+    {
+      "hero_id": 48,
+      "positions": {
+        "1": {
+          "matches": 1512,
+          "wins": 774
+        },
+        "2": {
+          "matches": 146,
+          "wins": 64
+        },
+        "3": {
+          "matches": 224,
+          "wins": 138
+        },
+        "4": {
+          "matches": 181,
+          "wins": 89
+        },
+        "5": {
+          "matches": 106,
+          "wins": 60
+        }
+      }
+    },
+    {
+      "hero_id": 49,
+      "positions": {
+        "1": {
+          "matches": 214,
+          "wins": 102
+        },
+        "2": {
+          "matches": 371,
+          "wins": 116
+        },
+        "3": {
+          "matches": 418,
+          "wins": 229
+        },
+        "4": {
+          "matches": 73,
+          "wins": 33
+        },
+        "5": {
+          "matches": 76,
+          "wins": 37
+        }
+      }
+    },
+    {
+      "hero_id": 50,
+      "positions": {
+        "1": {
+          "matches": 34,
+          "wins": 10
+        },
+        "2": {
+          "matches": 42,
+          "wins": 19
+        },
+        "3": {
+          "matches": 58,
+          "wins": 26
+        },
+        "4": {
+          "matches": 295,
+          "wins": 160
+        },
+        "5": {
+          "matches": 743,
+          "wins": 389
+        }
+      }
+    },
+    {
+      "hero_id": 51,
+      "positions": {
+        "1": {
+          "matches": 41,
+          "wins": 15
+        },
+        "2": {
+          "matches": 266,
+          "wins": 214
+        },
+        "3": {
+          "matches": 406,
+          "wins": 194
+        },
+        "4": {
+          "matches": 985,
+          "wins": 521
+        },
+        "5": {
+          "matches": 810,
+          "wins": 435
+        }
+      }
+    },
+    {
+      "hero_id": 52,
+      "positions": {
+        "1": {
+          "matches": 83,
+          "wins": 24
+        },
+        "2": {
+          "matches": 621,
+          "wins": 330
+        },
+        "3": {
+          "matches": 208,
+          "wins": 76
+        },
+        "4": {
+          "matches": 207,
+          "wins": 74
+        },
+        "5": {
+          "matches": 166,
+          "wins": 57
+        }
+      }
+    },
+    {
+      "hero_id": 53,
+      "positions": {
+        "1": {
+          "matches": 411,
+          "wins": 160
+        },
+        "2": {
+          "matches": 400,
+          "wins": 176
+        },
+        "3": {
+          "matches": 416,
+          "wins": 187
+        },
+        "4": {
+          "matches": 620,
+          "wins": 269
+        },
+        "5": {
+          "matches": 414,
+          "wins": 177
+        }
+      }
+    },
+    {
+      "hero_id": 54,
+      "positions": {
+        "1": {
+          "matches": 1675,
+          "wins": 860
+        },
+        "2": {
+          "matches": 197,
+          "wins": 33
+        },
+        "3": {
+          "matches": 312,
+          "wins": 164
+        },
+        "4": {
+          "matches": 204,
+          "wins": 119
+        },
+        "5": {
+          "matches": 169,
+          "wins": 105
+        }
+      }
+    },
+    {
+      "hero_id": 55,
+      "positions": {
+        "1": {
+          "matches": 121,
+          "wins": 85
+        },
+        "2": {
+          "matches": 137,
+          "wins": 68
+        },
+        "3": {
+          "matches": 875,
+          "wins": 486
+        },
+        "4": {
+          "matches": 176,
+          "wins": 75
+        },
+        "5": {
+          "matches": 114,
+          "wins": 70
+        }
+      }
+    },
+    {
+      "hero_id": 56,
+      "positions": {
+        "1": {
+          "matches": 820,
+          "wins": 408
+        },
+        "2": {
+          "matches": 376,
+          "wins": 195
+        },
+        "3": {
+          "matches": 173,
+          "wins": 95
+        },
+        "4": {
+          "matches": 187,
+          "wins": 115
+        },
+        "5": {
+          "matches": 156,
+          "wins": 89
+        }
+      }
+    },
+    {
+      "hero_id": 57,
+      "positions": {
+        "1": {
+          "matches": 64,
+          "wins": 29
+        },
+        "2": {
+          "matches": 86,
+          "wins": 44
+        },
+        "3": {
+          "matches": 300,
+          "wins": 138
+        },
+        "4": {
+          "matches": 308,
+          "wins": 174
+        },
+        "5": {
+          "matches": 322,
+          "wins": 172
+        }
+      }
+    },
+    {
+      "hero_id": 58,
+      "positions": {
+        "1": {
+          "matches": 65,
+          "wins": 50
+        },
+        "2": {
+          "matches": 68,
+          "wins": 32
+        },
+        "3": {
+          "matches": 156,
+          "wins": 95
+        },
+        "4": {
+          "matches": 315,
+          "wins": 167
+        },
+        "5": {
+          "matches": 269,
+          "wins": 148
+        }
+      }
+    },
+    {
+      "hero_id": 59,
+      "positions": {
+        "1": {
+          "matches": 165,
+          "wins": 74
+        },
+        "2": {
+          "matches": 870,
+          "wins": 365
+        },
+        "3": {
+          "matches": 405,
+          "wins": 199
+        },
+        "4": {
+          "matches": 252,
+          "wins": 124
+        },
+        "5": {
+          "matches": 147,
+          "wins": 67
+        }
+      }
+    },
+    {
+      "hero_id": 60,
+      "positions": {
+        "1": {
+          "matches": 155,
+          "wins": 93
+        },
+        "2": {
+          "matches": 152,
+          "wins": 75
+        },
+        "3": {
+          "matches": 835,
+          "wins": 437
+        },
+        "4": {
+          "matches": 169,
+          "wins": 102
+        },
+        "5": {
+          "matches": 162,
+          "wins": 107
+        }
+      }
+    },
+    {
+      "hero_id": 61,
+      "positions": {
+        "1": {
+          "matches": 132,
+          "wins": 49
+        },
+        "2": {
+          "matches": 141,
+          "wins": 65
+        },
+        "3": {
+          "matches": 152,
+          "wins": 65
+        },
+        "4": {
+          "matches": 139,
+          "wins": 30
+        },
+        "5": {
+          "matches": 102,
+          "wins": 32
+        }
+      }
+    },
+    {
+      "hero_id": 62,
+      "positions": {
+        "1": {
+          "matches": 133,
+          "wins": 46
+        },
+        "2": {
+          "matches": 140,
+          "wins": 69
+        },
+        "3": {
+          "matches": 176,
+          "wins": 72
+        },
+        "4": {
+          "matches": 764,
+          "wins": 347
+        },
+        "5": {
+          "matches": 338,
+          "wins": 145
+        }
+      }
+    },
+    {
+      "hero_id": 63,
+      "positions": {
+        "1": {
+          "matches": 1189,
+          "wins": 550
+        },
+        "2": {
+          "matches": 190,
+          "wins": 88
+        },
+        "3": {
+          "matches": 377,
+          "wins": 187
+        },
+        "4": {
+          "matches": 438,
+          "wins": 202
+        },
+        "5": {
+          "matches": 302,
+          "wins": 155
+        }
+      }
+    },
+    {
+      "hero_id": 64,
+      "positions": {
+        "1": {
+          "matches": 92,
+          "wins": 24
+        },
+        "2": {
+          "matches": 251,
+          "wins": 102
+        },
+        "3": {
+          "matches": 146,
+          "wins": 39
+        },
+        "4": {
+          "matches": 743,
+          "wins": 318
+        },
+        "5": {
+          "matches": 1202,
+          "wins": 555
+        }
+      }
+    },
+    {
+      "hero_id": 65,
+      "positions": {
+        "1": {
+          "matches": 14,
+          "wins": 8
+        },
+        "2": {
+          "matches": 116,
+          "wins": 38
+        },
+        "3": {
+          "matches": 140,
+          "wins": 59
+        },
+        "4": {
+          "matches": 213,
+          "wins": 91
+        },
+        "5": {
+          "matches": 147,
+          "wins": 65
+        }
+      }
+    },
+    {
+      "hero_id": 66,
+      "positions": {
+        "1": {
+          "matches": 47,
+          "wins": 45
+        },
+        "2": {
+          "matches": 10,
+          "wins": 5
+        },
+        "3": {
+          "matches": 54,
+          "wins": 49
+        },
+        "4": {
+          "matches": 146,
+          "wins": 79
+        },
+        "5": {
+          "matches": 205,
+          "wins": 111
+        }
+      }
+    },
+    {
+      "hero_id": 67,
+      "positions": {
+        "1": {
+          "matches": 2446,
+          "wins": 1348
+        },
+        "2": {
+          "matches": 158,
+          "wins": 86
+        },
+        "3": {
+          "matches": 252,
+          "wins": 113
+        },
+        "4": {
+          "matches": 138,
+          "wins": 71
+        },
+        "5": {
+          "matches": 174,
+          "wins": 69
+        }
+      }
+    },
+    {
+      "hero_id": 68,
+      "positions": {
+        "1": {
+          "matches": 79,
+          "wins": 59
+        },
+        "2": {
+          "matches": 199,
+          "wins": 98
+        },
+        "3": {
+          "matches": 136,
+          "wins": 91
+        },
+        "4": {
+          "matches": 894,
+          "wins": 459
+        },
+        "5": {
+          "matches": 1333,
+          "wins": 723
+        }
+      }
+    },
+    {
+      "hero_id": 69,
+      "positions": {
+        "1": {
+          "matches": 107,
+          "wins": 45
+        },
+        "2": {
+          "matches": 248,
+          "wins": 193
+        },
+        "3": {
+          "matches": 1127,
+          "wins": 580
+        },
+        "4": {
+          "matches": 177,
+          "wins": 90
+        },
+        "5": {
+          "matches": 92,
+          "wins": 47
+        }
+      }
+    },
+    {
+      "hero_id": 70,
+      "positions": {
+        "1": {
+          "matches": 1584,
+          "wins": 775
+        },
+        "2": {
+          "matches": 215,
+          "wins": 110
+        },
+        "3": {
+          "matches": 342,
+          "wins": 146
+        },
+        "4": {
+          "matches": 139,
+          "wins": 47
+        },
+        "5": {
+          "matches": 109,
+          "wins": 32
+        }
+      }
+    },
+    {
+      "hero_id": 71,
+      "positions": {
+        "1": {
+          "matches": 87,
+          "wins": 42
+        },
+        "2": {
+          "matches": 281,
+          "wins": 111
+        },
+        "3": {
+          "matches": 971,
+          "wins": 464
+        },
+        "4": {
+          "matches": 1861,
+          "wins": 913
+        },
+        "5": {
+          "matches": 645,
+          "wins": 291
+        }
+      }
+    },
+    {
+      "hero_id": 72,
+      "positions": {
+        "1": {
+          "matches": 716,
+          "wins": 350
+        },
+        "2": {
+          "matches": 121,
+          "wins": 54
+        },
+        "3": {
+          "matches": 206,
+          "wins": 115
+        },
+        "4": {
+          "matches": 304,
+          "wins": 155
+        },
+        "5": {
+          "matches": 223,
+          "wins": 113
+        }
+      }
+    },
+    {
+      "hero_id": 73,
+      "positions": {
+        "1": {
+          "matches": 600,
+          "wins": 309
+        },
+        "2": {
+          "matches": 421,
+          "wins": 279
+        },
+        "3": {
+          "matches": 443,
+          "wins": 211
+        },
+        "4": {
+          "matches": 425,
+          "wins": 229
+        },
+        "5": {
+          "matches": 254,
+          "wins": 135
+        }
+      }
+    },
+    {
+      "hero_id": 74,
+      "positions": {
+        "1": {
+          "matches": 203,
+          "wins": 78
+        },
+        "2": {
+          "matches": 4578,
+          "wins": 2386
+        },
+        "3": {
+          "matches": 556,
+          "wins": 260
+        },
+        "4": {
+          "matches": 2642,
+          "wins": 1345
+        },
+        "5": {
+          "matches": 1470,
+          "wins": 741
+        }
+      }
+    },
+    {
+      "hero_id": 75,
+      "positions": {
+        "1": {
+          "matches": 183,
+          "wins": 107
+        },
+        "2": {
+          "matches": 444,
+          "wins": 214
+        },
+        "3": {
+          "matches": 238,
+          "wins": 140
+        },
+        "4": {
+          "matches": 1060,
+          "wins": 541
+        },
+        "5": {
+          "matches": 1355,
+          "wins": 737
+        }
+      }
+    },
+    {
+      "hero_id": 76,
+      "positions": {
+        "1": {
+          "matches": 69,
+          "wins": 43
+        },
+        "2": {
+          "matches": 810,
+          "wins": 404
+        },
+        "3": {
+          "matches": 111,
+          "wins": 69
+        },
+        "4": {
+          "matches": 169,
+          "wins": 99
+        },
+        "5": {
+          "matches": 107,
+          "wins": 74
+        }
+      }
+    },
+    {
+      "hero_id": 77,
+      "positions": {
+        "1": {
+          "matches": 123,
+          "wins": 76
+        },
+        "2": {
+          "matches": 62,
+          "wins": 28
+        },
+        "3": {
+          "matches": 333,
+          "wins": 189
+        },
+        "4": {
+          "matches": 144,
+          "wins": 95
+        },
+        "5": {
+          "matches": 118,
+          "wins": 82
+        }
+      }
+    },
+    {
+      "hero_id": 78,
+      "positions": {
+        "1": {
+          "matches": 58,
+          "wins": 15
+        },
+        "2": {
+          "matches": 75,
+          "wins": 37
+        },
+        "3": {
+          "matches": 309,
+          "wins": 159
+        },
+        "4": {
+          "matches": 135,
+          "wins": 39
+        },
+        "5": {
+          "matches": 100,
+          "wins": 33
+        }
+      }
+    },
+    {
+      "hero_id": 79,
+      "positions": {
+        "1": {
+          "matches": 58,
+          "wins": 49
+        },
+        "2": {
+          "matches": 67,
+          "wins": 26
+        },
+        "3": {
+          "matches": 69,
+          "wins": 45
+        },
+        "4": {
+          "matches": 417,
+          "wins": 229
+        },
+        "5": {
+          "matches": 609,
+          "wins": 299
+        }
+      }
+    },
+    {
+      "hero_id": 80,
+      "positions": {
+        "1": {
+          "matches": 355,
+          "wins": 169
+        },
+        "2": {
+          "matches": 146,
+          "wins": 57
+        },
+        "3": {
+          "matches": 128,
+          "wins": 52
+        },
+        "4": {
+          "matches": 78,
+          "wins": 35
+        },
+        "5": {
+          "matches": 47,
+          "wins": 20
+        }
+      }
+    },
+    {
+      "hero_id": 81,
+      "positions": {
+        "1": {
+          "matches": 417,
+          "wins": 214
+        },
+        "2": {
+          "matches": 217,
+          "wins": 192
+        },
+        "3": {
+          "matches": 428,
+          "wins": 214
+        },
+        "4": {
+          "matches": 134,
+          "wins": 70
+        },
+        "5": {
+          "matches": 116,
+          "wins": 58
+        }
+      }
+    },
+    {
+      "hero_id": 82,
+      "positions": {
+        "1": {
+          "matches": 113,
+          "wins": 58
+        },
+        "2": {
+          "matches": 267,
+          "wins": 147
+        },
+        "3": {
+          "matches": 85,
+          "wins": 47
+        },
+        "4": {
+          "matches": 88,
+          "wins": 32
+        },
+        "5": {
+          "matches": 79,
+          "wins": 33
+        }
+      }
+    },
+    {
+      "hero_id": 83,
+      "positions": {
+        "1": {
+          "matches": 48,
+          "wins": 10
+        },
+        "2": {
+          "matches": 12,
+          "wins": 7
+        },
+        "3": {
+          "matches": 122,
+          "wins": 49
+        },
+        "4": {
+          "matches": 323,
+          "wins": 124
+        },
+        "5": {
+          "matches": 459,
+          "wins": 218
+        }
+      }
+    },
+    {
+      "hero_id": 84,
+      "positions": {
+        "1": {
+          "matches": 215,
+          "wins": 123
+        },
+        "2": {
+          "matches": 917,
+          "wins": 477
+        },
+        "3": {
+          "matches": 1287,
+          "wins": 704
+        },
+        "4": {
+          "matches": 1699,
+          "wins": 904
+        },
+        "5": {
+          "matches": 2474,
+          "wins": 1306
+        }
+      }
+    },
+    {
+      "hero_id": 85,
+      "positions": {
+        "1": {
+          "matches": 92,
+          "wins": 29
+        },
+        "2": {
+          "matches": 71,
+          "wins": 28
+        },
+        "3": {
+          "matches": 639,
+          "wins": 288
+        },
+        "4": {
+          "matches": 716,
+          "wins": 335
+        },
+        "5": {
+          "matches": 705,
+          "wins": 343
+        }
+      }
+    },
+    {
+      "hero_id": 86,
+      "positions": {
+        "1": {
+          "matches": 140,
+          "wins": 42
+        },
+        "2": {
+          "matches": 1943,
+          "wins": 960
+        },
+        "3": {
+          "matches": 584,
+          "wins": 287
+        },
+        "4": {
+          "matches": 4232,
+          "wins": 2171
+        },
+        "5": {
+          "matches": 3178,
+          "wins": 1637
+        }
+      }
+    },
+    {
+      "hero_id": 87,
+      "positions": {
+        "1": {
+          "matches": 59,
+          "wins": 49
+        },
+        "2": {
+          "matches": 47,
+          "wins": 19
+        },
+        "3": {
+          "matches": 75,
+          "wins": 61
+        },
+        "4": {
+          "matches": 544,
+          "wins": 267
+        },
+        "5": {
+          "matches": 1168,
+          "wins": 590
+        }
+      }
+    },
+    {
+      "hero_id": 88,
+      "positions": {
+        "1": {
+          "matches": 51,
+          "wins": 27
+        },
+        "2": {
+          "matches": 618,
+          "wins": 333
+        },
+        "3": {
+          "matches": 620,
+          "wins": 338
+        },
+        "4": {
+          "matches": 1550,
+          "wins": 842
+        },
+        "5": {
+          "matches": 685,
+          "wins": 358
+        }
+      }
+    },
+    {
+      "hero_id": 89,
+      "positions": {
+        "1": {
+          "matches": 248,
+          "wins": 143
+        },
+        "2": {
+          "matches": 64,
+          "wins": 37
+        },
+        "3": {
+          "matches": 110,
+          "wins": 76
+        },
+        "4": {
+          "matches": 136,
+          "wins": 82
+        },
+        "5": {
+          "matches": 127,
+          "wins": 81
+        }
+      }
+    },
+    {
+      "hero_id": 90,
+      "positions": {
+        "1": {
+          "matches": 57,
+          "wins": 6
+        },
+        "2": {
+          "matches": 316,
+          "wins": 155
+        },
+        "3": {
+          "matches": 177,
+          "wins": 55
+        },
+        "4": {
+          "matches": 532,
+          "wins": 249
+        },
+        "5": {
+          "matches": 351,
+          "wins": 141
+        }
+      }
+    },
+    {
+      "hero_id": 91,
+      "positions": {
+        "1": {
+          "matches": 44,
+          "wins": 22
+        },
+        "2": {
+          "matches": 123,
+          "wins": 58
+        },
+        "3": {
+          "matches": 65,
+          "wins": 33
+        },
+        "4": {
+          "matches": 415,
+          "wins": 211
+        },
+        "5": {
+          "matches": 917,
+          "wins": 460
+        }
+      }
+    },
+    {
+      "hero_id": 92,
+      "positions": {
+        "1": {
+          "matches": 25,
+          "wins": 6
+        },
+        "2": {
+          "matches": 112,
+          "wins": 54
+        },
+        "3": {
+          "matches": 118,
+          "wins": 60
+        },
+        "4": {
+          "matches": 144,
+          "wins": 72
+        },
+        "5": {
+          "matches": 94,
+          "wins": 48
+        }
+      }
+    },
+    {
+      "hero_id": 93,
+      "positions": {
+        "1": {
+          "matches": 3366,
+          "wins": 1684
+        },
+        "2": {
+          "matches": 401,
+          "wins": 216
+        },
+        "3": {
+          "matches": 393,
+          "wins": 223
+        },
+        "4": {
+          "matches": 178,
+          "wins": 75
+        },
+        "5": {
+          "matches": 221,
+          "wins": 98
+        }
+      }
+    },
+    {
+      "hero_id": 94,
+      "positions": {
+        "1": {
+          "matches": 843,
+          "wins": 460
+        },
+        "2": {
+          "matches": 166,
+          "wins": 84
+        },
+        "3": {
+          "matches": 261,
+          "wins": 134
+        },
+        "4": {
+          "matches": 146,
+          "wins": 88
+        },
+        "5": {
+          "matches": 132,
+          "wins": 83
+        }
+      }
+    },
+    {
+      "hero_id": 95,
+      "positions": {
+        "1": {
+          "matches": 715,
+          "wins": 348
+        },
+        "2": {
+          "matches": 62,
+          "wins": 37
+        },
+        "3": {
+          "matches": 117,
+          "wins": 60
+        },
+        "4": {
+          "matches": 68,
+          "wins": 28
+        },
+        "5": {
+          "matches": 44,
+          "wins": 19
+        }
+      }
+    },
+    {
+      "hero_id": 96,
+      "positions": {
+        "1": {
+          "matches": 74,
+          "wins": 30
+        },
+        "2": {
+          "matches": 234,
+          "wins": 191
+        },
+        "3": {
+          "matches": 1330,
+          "wins": 707
+        },
+        "4": {
+          "matches": 154,
+          "wins": 71
+        },
+        "5": {
+          "matches": 118,
+          "wins": 59
+        }
+      }
+    },
+    {
+      "hero_id": 97,
+      "positions": {
+        "1": {
+          "matches": 197,
+          "wins": 100
+        },
+        "2": {
+          "matches": 850,
+          "wins": 428
+        },
+        "3": {
+          "matches": 1924,
+          "wins": 986
+        },
+        "4": {
+          "matches": 892,
+          "wins": 431
+        },
+        "5": {
+          "matches": 780,
+          "wins": 397
+        }
+      }
+    },
+    {
+      "hero_id": 98,
+      "positions": {
+        "1": {
+          "matches": 67,
+          "wins": 16
+        },
+        "2": {
+          "matches": 119,
+          "wins": 61
+        },
+        "3": {
+          "matches": 1092,
+          "wins": 486
+        },
+        "4": {
+          "matches": 185,
+          "wins": 75
+        },
+        "5": {
+          "matches": 123,
+          "wins": 33
+        }
+      }
+    },
+    {
+      "hero_id": 99,
+      "positions": {
+        "1": {
+          "matches": 145,
+          "wins": 78
+        },
+        "2": {
+          "matches": 245,
+          "wins": 204
+        },
+        "3": {
+          "matches": 1434,
+          "wins": 733
+        },
+        "4": {
+          "matches": 139,
+          "wins": 74
+        },
+        "5": {
+          "matches": 86,
+          "wins": 36
+        }
+      }
+    },
+    {
+      "hero_id": 100,
+      "positions": {
+        "1": {
+          "matches": 103,
+          "wins": 42
+        },
+        "2": {
+          "matches": 285,
+          "wins": 150
+        },
+        "3": {
+          "matches": 483,
+          "wins": 226
+        },
+        "4": {
+          "matches": 904,
+          "wins": 451
+        },
+        "5": {
+          "matches": 925,
+          "wins": 457
+        }
+      }
+    },
+    {
+      "hero_id": 101,
+      "positions": {
+        "1": {
+          "matches": 66,
+          "wins": 13
+        },
+        "2": {
+          "matches": 930,
+          "wins": 453
+        },
+        "3": {
+          "matches": 158,
+          "wins": 71
+        },
+        "4": {
+          "matches": 1512,
+          "wins": 736
+        },
+        "5": {
+          "matches": 1081,
+          "wins": 503
+        }
+      }
+    },
+    {
+      "hero_id": 102,
+      "positions": {
+        "1": {
+          "matches": 175,
+          "wins": 65
+        },
+        "2": {
+          "matches": 32,
+          "wins": 13
+        },
+        "3": {
+          "matches": 364,
+          "wins": 146
+        },
+        "4": {
+          "matches": 300,
+          "wins": 138
+        },
+        "5": {
+          "matches": 449,
+          "wins": 214
+        }
+      }
+    },
+    {
+      "hero_id": 103,
+      "positions": {
+        "1": {
+          "matches": 48,
+          "wins": 23
+        },
+        "2": {
+          "matches": 220,
+          "wins": 25
+        },
+        "3": {
+          "matches": 226,
+          "wins": 129
+        },
+        "4": {
+          "matches": 267,
+          "wins": 163
+        },
+        "5": {
+          "matches": 182,
+          "wins": 109
+        }
+      }
+    },
+    {
+      "hero_id": 104,
+      "positions": {
+        "1": {
+          "matches": 253,
+          "wins": 107
+        },
+        "2": {
+          "matches": 476,
+          "wins": 134
+        },
+        "3": {
+          "matches": 2246,
+          "wins": 1039
+        },
+        "4": {
+          "matches": 200,
+          "wins": 104
+        },
+        "5": {
+          "matches": 85,
+          "wins": 38
+        }
+      }
+    },
+    {
+      "hero_id": 105,
+      "positions": {
+        "1": {
+          "matches": 42,
+          "wins": 15
+        },
+        "2": {
+          "matches": 270,
+          "wins": 127
+        },
+        "3": {
+          "matches": 190,
+          "wins": 83
+        },
+        "4": {
+          "matches": 1591,
+          "wins": 795
+        },
+        "5": {
+          "matches": 978,
+          "wins": 471
+        }
+      }
+    },
+    {
+      "hero_id": 106,
+      "positions": {
+        "1": {
+          "matches": 195,
+          "wins": 87
+        },
+        "2": {
+          "matches": 1497,
+          "wins": 760
+        },
+        "3": {
+          "matches": 227,
+          "wins": 113
+        },
+        "4": {
+          "matches": 183,
+          "wins": 103
+        },
+        "5": {
+          "matches": 93,
+          "wins": 48
+        }
+      }
+    },
+    {
+      "hero_id": 107,
+      "positions": {
+        "1": {
+          "matches": 25,
+          "wins": 10
+        },
+        "2": {
+          "matches": 333,
+          "wins": 169
+        },
+        "3": {
+          "matches": 396,
+          "wins": 201
+        },
+        "4": {
+          "matches": 837,
+          "wins": 428
+        },
+        "5": {
+          "matches": 465,
+          "wins": 224
+        }
+      }
+    },
+    {
+      "hero_id": 108,
+      "positions": {
+        "1": {
+          "matches": 121,
+          "wins": 43
+        },
+        "2": {
+          "matches": 121,
+          "wins": 43
+        },
+        "3": {
+          "matches": 1809,
+          "wins": 880
+        },
+        "4": {
+          "matches": 219,
+          "wins": 89
+        },
+        "5": {
+          "matches": 150,
+          "wins": 58
+        }
+      }
+    },
+    {
+      "hero_id": 109,
+      "positions": {
+        "1": {
+          "matches": 866,
+          "wins": 406
+        },
+        "2": {
+          "matches": 49,
+          "wins": 25
+        },
+        "3": {
+          "matches": 206,
+          "wins": 67
+        },
+        "4": {
+          "matches": 154,
+          "wins": 68
+        },
+        "5": {
+          "matches": 109,
+          "wins": 36
+        }
+      }
+    },
+    {
+      "hero_id": 110,
+      "positions": {
+        "1": {
+          "matches": 31,
+          "wins": 11
+        },
+        "2": {
+          "matches": 384,
+          "wins": 218
+        },
+        "3": {
+          "matches": 513,
+          "wins": 281
+        },
+        "4": {
+          "matches": 907,
+          "wins": 453
+        },
+        "5": {
+          "matches": 518,
+          "wins": 247
+        }
+      }
+    },
+    {
+      "hero_id": 111,
+      "positions": {
+        "1": {
+          "matches": 29,
+          "wins": 17
+        },
+        "2": {
+          "matches": 84,
+          "wins": 33
+        },
+        "3": {
+          "matches": 39,
+          "wins": 25
+        },
+        "4": {
+          "matches": 507,
+          "wins": 285
+        },
+        "5": {
+          "matches": 1215,
+          "wins": 676
+        }
+      }
+    },
+    {
+      "hero_id": 112,
+      "positions": {
+        "1": {
+          "matches": 60,
+          "wins": 21
+        },
+        "2": {
+          "matches": 172,
+          "wins": 87
+        },
+        "3": {
+          "matches": 124,
+          "wins": 63
+        },
+        "4": {
+          "matches": 519,
+          "wins": 257
+        },
+        "5": {
+          "matches": 731,
+          "wins": 353
+        }
+      }
+    },
+    {
+      "hero_id": 113,
+      "positions": {
+        "1": {
+          "matches": 223,
+          "wins": 75
+        },
+        "2": {
+          "matches": 450,
+          "wins": 223
+        },
+        "3": {
+          "matches": 136,
+          "wins": 42
+        },
+        "4": {
+          "matches": 166,
+          "wins": 56
+        },
+        "5": {
+          "matches": 110,
+          "wins": 44
+        }
+      }
+    },
+    {
+      "hero_id": 114,
+      "positions": {
+        "1": {
+          "matches": 1730,
+          "wins": 808
+        },
+        "2": {
+          "matches": 460,
+          "wins": 225
+        },
+        "3": {
+          "matches": 307,
+          "wins": 148
+        },
+        "4": {
+          "matches": 218,
+          "wins": 102
+        },
+        "5": {
+          "matches": 188,
+          "wins": 97
+        }
+      }
+    },
+    {
+      "hero_id": 119,
+      "positions": {
+        "1": {
+          "matches": 85,
+          "wins": 56
+        },
+        "2": {
+          "matches": 165,
+          "wins": 55
+        },
+        "3": {
+          "matches": 103,
+          "wins": 62
+        },
+        "4": {
+          "matches": 707,
+          "wins": 353
+        },
+        "5": {
+          "matches": 631,
+          "wins": 337
+        }
+      }
+    },
+    {
+      "hero_id": 120,
+      "positions": {
+        "1": {
+          "matches": 107,
+          "wins": 49
+        },
+        "2": {
+          "matches": 1010,
+          "wins": 512
+        },
+        "3": {
+          "matches": 1031,
+          "wins": 511
+        },
+        "4": {
+          "matches": 189,
+          "wins": 77
+        },
+        "5": {
+          "matches": 127,
+          "wins": 53
+        }
+      }
+    },
+    {
+      "hero_id": 121,
+      "positions": {
+        "1": {
+          "matches": 47,
+          "wins": 8
+        },
+        "2": {
+          "matches": 63,
+          "wins": 33
+        },
+        "3": {
+          "matches": 85,
+          "wins": 25
+        },
+        "4": {
+          "matches": 759,
+          "wins": 393
+        },
+        "5": {
+          "matches": 979,
+          "wins": 511
+        }
+      }
+    },
+    {
+      "hero_id": 123,
+      "positions": {
+        "1": {
+          "matches": 153,
+          "wins": 64
+        },
+        "2": {
+          "matches": 262,
+          "wins": 125
+        },
+        "3": {
+          "matches": 230,
+          "wins": 120
+        },
+        "4": {
+          "matches": 1601,
+          "wins": 778
+        },
+        "5": {
+          "matches": 1135,
+          "wins": 582
+        }
+      }
+    },
+    {
+      "hero_id": 126,
+      "positions": {
+        "1": {
+          "matches": 160,
+          "wins": 80
+        },
+        "2": {
+          "matches": 1317,
+          "wins": 695
+        },
+        "3": {
+          "matches": 343,
+          "wins": 159
+        },
+        "4": {
+          "matches": 174,
+          "wins": 80
+        },
+        "5": {
+          "matches": 108,
+          "wins": 54
+        }
+      }
+    },
+    {
+      "hero_id": 128,
+      "positions": {
+        "1": {
+          "matches": 295,
+          "wins": 125
+        },
+        "2": {
+          "matches": 2611,
+          "wins": 1362
+        },
+        "3": {
+          "matches": 1204,
+          "wins": 599
+        },
+        "4": {
+          "matches": 2027,
+          "wins": 988
+        },
+        "5": {
+          "matches": 1508,
+          "wins": 759
+        }
+      }
+    },
+    {
+      "hero_id": 129,
+      "positions": {
+        "1": {
+          "matches": 111,
+          "wins": 41
+        },
+        "2": {
+          "matches": 261,
+          "wins": 122
+        },
+        "3": {
+          "matches": 2272,
+          "wins": 1119
+        },
+        "4": {
+          "matches": 256,
+          "wins": 111
+        },
+        "5": {
+          "matches": 164,
+          "wins": 84
+        }
+      }
+    },
+    {
+      "hero_id": 131,
+      "positions": {
+        "1": {
+          "matches": 5,
+          "wins": 2
+        },
+        "2": {
+          "matches": 26,
+          "wins": 11
+        },
+        "3": {
+          "matches": 26,
+          "wins": 10
+        },
+        "4": {
+          "matches": 566,
+          "wins": 284
+        },
+        "5": {
+          "matches": 803,
+          "wins": 359
+        }
+      }
+    },
+    {
+      "hero_id": 135,
+      "positions": {
+        "1": {
+          "matches": 107,
+          "wins": 47
+        },
+        "2": {
+          "matches": 323,
+          "wins": 229
+        },
+        "3": {
+          "matches": 1548,
+          "wins": 773
+        },
+        "4": {
+          "matches": 227,
+          "wins": 113
+        },
+        "5": {
+          "matches": 148,
+          "wins": 78
+        }
+      }
+    },
+    {
+      "hero_id": 136,
+      "positions": {
+        "1": {
+          "matches": 123,
+          "wins": 59
+        },
+        "2": {
+          "matches": 194,
+          "wins": 111
+        },
+        "3": {
+          "matches": 182,
+          "wins": 83
+        },
+        "4": {
+          "matches": 254,
+          "wins": 127
+        },
+        "5": {
+          "matches": 219,
+          "wins": 114
+        }
+      }
+    },
+    {
+      "hero_id": 137,
+      "positions": {
+        "1": {
+          "matches": 46,
+          "wins": 21
+        },
+        "2": {
+          "matches": 411,
+          "wins": 248
+        },
+        "3": {
+          "matches": 1203,
+          "wins": 636
+        },
+        "4": {
+          "matches": 210,
+          "wins": 116
+        },
+        "5": {
+          "matches": 117,
+          "wins": 59
+        }
+      }
+    },
+    {
+      "hero_id": 138,
+      "positions": {
+        "1": {
+          "matches": 1251,
+          "wins": 641
+        },
+        "2": {
+          "matches": 267,
+          "wins": 143
+        },
+        "3": {
+          "matches": 263,
+          "wins": 162
+        },
+        "4": {
+          "matches": 334,
+          "wins": 200
+        },
+        "5": {
+          "matches": 251,
+          "wins": 119
+        }
+      }
+    },
+    {
+      "hero_id": 145,
+      "positions": {
+        "1": {
+          "matches": 1984,
+          "wins": 855
+        },
+        "2": {
+          "matches": 842,
+          "wins": 407
+        },
+        "3": {
+          "matches": 294,
+          "wins": 125
+        },
+        "4": {
+          "matches": 131,
+          "wins": 43
+        },
+        "5": {
+          "matches": 113,
+          "wins": 51
+        }
+      }
+    },
+    {
+      "hero_id": 155,
+      "positions": {
+        "1": {
+          "matches": 16,
+          "wins": 6
+        },
+        "2": {
+          "matches": 213,
+          "wins": 41
+        },
+        "3": {
+          "matches": 293,
+          "wins": 148
+        },
+        "4": {
+          "matches": 291,
+          "wins": 156
+        },
+        "5": {
+          "matches": 294,
+          "wins": 159
+        }
+      }
+    }
+  ]
+}

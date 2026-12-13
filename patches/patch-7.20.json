@@ -1,0 +1,1159 @@
+{
+  "patch": "7.20",
+  "id": 39,
+  "date": "2018-11-19T18:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_20",
+  "general": [],
+  "items": {
+    "phase_boots": [
+      "Reworked item ability and recipe"
+    ],
+    "power_treads": [
+      "Reworked item recipe and bonuses"
+    ],
+    "tranquil_boots": [
+      "No longer disabled by attacking creeps"
+    ],
+    "sange": [
+      "Now provides +12% Status Resistance instead of Maim",
+      "Recipe cost reduced from 700 to 650",
+      "Now provides +16% Status Resistance instead of Maim"
+    ],
+    "heavens_halberd": [
+      "Now provides +14% Status Resistance instead of Maim"
+    ],
+    "yasha": [
+      "Recipe cost reduced from 700 to 650"
+    ],
+    "kaya": [
+      "Recipe cost increased from 500 to 650"
+    ],
+    "solar_crest": [
+      "Reworked item recipe and bonuses"
+    ],
+    "bracer": [
+      "Now gives +6% Magic Resistance"
+    ],
+    "wraith_band": [
+      "Now gives +8 Attack Speed"
+    ],
+    "null_talisman": [
+      "Now gives +3% Spell Amp"
+    ],
+    "hurricane_pike": [
+      "Now has a 450 gold recipe instead of Wraith Band"
+    ],
+    "dagon": [
+      "Reworked item recipe"
+    ],
+    "veil_of_discord": [
+      "Reworked item recipe"
+    ],
+    "ancient_janggo": [
+      "Reworked item recipe"
+    ],
+    "rod_of_atos": [
+      "Reworked item recipe"
+    ],
+    "ring_of_basilius": [
+      "Mana regeneration increased from 0.5 to 0.65"
+    ],
+    "bloodstone": [
+      "No longer has Pocket Deny",
+      "No longer reduces respawn times",
+      "Now passively doubles your mana regeneration",
+      "Starts with 12 charges, deaths remove 3 charges, kills provide 1 charge",
+      "Each charge provides 0.25 MP and HP regen",
+      "Can now be cast to transfer 60% of your current mana to health"
+    ],
+    "aeon_disk": [
+      "Health increased from 250 to 300",
+      "Mana increased from 250 to 300",
+      "No longer provides passive Status Resistance",
+      "Provides +50% Status Resistance during the 2.5s active buff duration"
+    ],
+    "satanic": [
+      "Passively provides 30% Status Resistance",
+      "Bonus damage reduced from 50 to 25"
+    ],
+    "heart": [
+      "Now provides +50% Health Regen Amplification",
+      "Out-of-combat regen reduced from 7% to 5%",
+      "HP bonus reduced from 500 to 400",
+      "Reworked item recipe"
+    ],
+    "spirit_vessel": [
+      "No longer amplifies health regen nor provides current health percentage regen",
+      "Enemy damage per second increased from 20 to 25"
+    ],
+    "headdress": [
+      "Recipe reduced from 300 to 175"
+    ],
+    "mekansm": [
+      "Recipe increased from 900 to 950"
+    ],
+    "arcane_boots": [
+      "Mana restore increased from 135 to 160"
+    ],
+    "guardian_greaves": [
+      "Heal increased from 275 to 300",
+      "Mana restore increased from 160 to 200"
+    ],
+    "pipe": [
+      "Now gives the +2 Stats from its components"
+    ],
+    "basher": [
+      "Recipe cost reduced from 1000 to 900"
+    ],
+    "butterfly": [
+      "No longer has an active ability"
+    ],
+    "lesser_crit": [
+      "Bonus damage increased from +30 to +38"
+    ],
+    "desolator": [
+      "Armor reduction increased from 6 to 7"
+    ],
+    "force_staff": [
+      "Can now override Slark's Pounce"
+    ],
+    "hand_of_midas": [
+      "Attack Speed increased from 30 to 40"
+    ],
+    "ward_sentry": [
+      "Range increased from 850 to 1000"
+    ],
+    "gem": [
+      "Grants 300 ground vision and truesight to team that last held it when dropped"
+    ],
+    "lifesteal": [
+      "No longer provides +10 Damage",
+      "Cost reduced from 1100 to 900"
+    ],
+    "mask_of_madness": [
+      "Damage reduced from +20 to +10"
+    ]
+  },
+  "heroes": {
+    "abaddon": {
+      "general": [
+        "Base movement speed increased from 310 to 325",
+        "Base agility increased by 6"
+      ],
+      "abaddon_death_coil": [
+        "Projectile speed reduced from 1600 to 1300"
+      ],
+      "abaddon_frostmourne": [
+        "Reworked"
+      ],
+      "talents": [
+        "Level 25 Talent changed from Curse of Avernus to +375 AoE Mist Coil"
+      ]
+    },
+    "ancient_apparition": {
+      "ancient_apparition_ice_vortex": [
+        "No longer has a self bonus"
+      ],
+      "ancient_apparition_chilling_touch": [
+        "Has been reworked"
+      ]
+    },
+    "antimage": {
+      "general": [
+        "Removed Scepter upgrade",
+        "Spell Shield replaced with Counterspell"
+      ]
+    },
+    "arc_warden": {
+      "arc_warden_tempest_double": [
+        "Bounty increased from a fixed 180 Gold/XP to 180/240/300"
+      ],
+      "talents": [
+        "Level 15 Talent changed from +350 Health to +300"
+      ]
+    },
+    "axe": {
+      "axe_berserkers_call": [
+        "Armor bonus reduced from 40 to 30"
+      ]
+    },
+    "bane": {
+      "bane_enfeeble": [
+        "Has been reworked"
+      ],
+      "talents": [
+        "Level 15 Talent changed from Enfeeble Steals Damage to Enfeeble Steals Attack Speed",
+        "Level 20 Talent changed from +100 Enfeeble Damage Reduction to +100 Enfeeble Attack Speed Reduction"
+      ]
+    },
+    "batrider": {
+      "batrider_flaming_lasso": [
+        "Now does 20/40/60 damage per second"
+      ]
+    },
+    "beastmaster": {
+      "general": [
+        "Call of the Wild has been reworked"
+      ],
+      "beastmaster_primal_roar": [
+        "Self movement boost increased from 30 to 40%",
+        "Secondary units push distance from 300 to 450",
+        "Secondary units push duration from 0.6 to 1.0",
+        "Secondary unit slow duration now matches primary target",
+        "Secondary unit slow increased from 50 to 60"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +2 Hawks Summoned to -15s Hawks Cooldown"
+      ]
+    },
+    "bloodseeker": {
+      "bloodseeker_thirst": [
+        "Changed from giving attack damage to +30/45/60/75 Attack Speed",
+        "Movement speed increased from 7/18/29/40% to 12/24/36/48%"
+      ],
+      "bloodseeker_bloodrage": [
+        "Incoming and outgoing damage reduced from 25/30/35/40% to 10/15/20/25%",
+        "Now does full amplification regardless of the distance"
+      ],
+      "bloodseeker_blood_bath": [
+        "Damage from 120/160/200/240 to 125/175/225/275"
+      ],
+      "bloodseeker_rupture": [
+        "Now deals 8% of current health as pure damage per 100 units moved. No longer lethal",
+        "Duration from 12 to 8/10/12",
+        "Cast range from 800 to 700/800/900",
+        "Cooldown from 60 to 70/60/50"
+      ],
+      "talents": [
+        "Level 20 Talent changed from +18% Rupture Damage to +600 Rupture Cast Range"
+      ]
+    },
+    "bounty_hunter": {
+      "general": [
+        "Strength from 18+2.1 to 20+2.5"
+      ],
+      "bounty_hunter_wind_walk": [
+        "No longer deals 30/60/90/120 damage. Attacking out of invisibility now applies a 14/20/26/32% movement slow for 4 seconds"
+      ],
+      "bounty_hunter_jinada": [
+        "Has been reworked"
+      ],
+      "bounty_hunter_track": [
+        "Movement speed bonus is now given to your hero only",
+        "Now causes all attacks you do to the Tracked enemy to crit for 1.4/1.6/1.8x",
+        "Cast no longer breaks invisibility",
+        "Gold radius from 925 to 1200"
+      ],
+      "talents": [
+        "Level 20 Talent changed from +125% Jinada Critical Strike to +90 Jinada Gold Steal"
+      ]
+    },
+    "brewmaster": {
+      "general": [
+        "Intelligence gain increased from 1.3 to 1.6",
+        "Base movement speed increased from 295 to 305",
+        "Thunderclap manacost from 90/105/130/150 to 90/100/110/120",
+        "Drunken Haze has been replaced with Cinder Brew",
+        "Level 25 changed from +15% Drunken Brawler Chance to +200% Critical Strike Damage"
+      ],
+      "brewmaster_drunken_brawler": [
+        "Has been reworked"
+      ]
+    },
+    "bristleback": {
+      "bristleback_viscous_nasal_goo": [
+        "Armor reduction increased from 1/1.4/1.8/2.2 to 1.4/1.8/2.2/2.6"
+      ]
+    },
+    "broodmother": {
+      "general": [
+        "Spiderling/Spiderite magic resistance reduced from 50% to 40%"
+      ]
+    },
+    "centaur": {
+      "general": [
+        "Strength gain reduced from 4.3 to 4.0",
+        "Return has been renamed to Retaliate"
+      ],
+      "centaur_hoof_stomp": [
+        "Damage reduced from 100/150/200/250 to 80/110/140/170"
+      ],
+      "centaur_double_edge": [
+        "Damage changed from 175/250/325/400 to 150/200/250/300 + 40/60/80/100% of Strength as damage",
+        "Cast point from 0.5 to 0.4"
+      ],
+      "centaur_return": [
+        "No longer has a strength component",
+        "Damage increased from 16/18/20/22 to 16/32/48/64",
+        "Now gains charges each time you are attacked by an enemy hero or tower"
+      ],
+      "centaur_stampede": [
+        "Cooldown increased from 90/75/60 to 110/100/90",
+        "Manacost increased from 100 to 150"
+      ],
+      "talents": [
+        "Level 10 Talent changed from +10% Magic Resistance to +20 Movement Speed",
+        "Level 15 Talent changed from +15% Return Strength Damage to +50% Double Edge Strength Damage",
+        "Level 15 Talent changed from +75 Damage to +30 Base Damage",
+        "Level 20 Talent changed from +300 Double Edge Damage to +50 Retaliate Damage"
+      ]
+    },
+    "chaos_knight": {
+      "chaos_knight_chaos_strike": [
+        "Has been reworked"
+      ],
+      "chaos_knight_reality_rift": [
+        "No longer reduces armor",
+        "Now moves the target a fixed amount of distance",
+        "Now maims the target applying a 15/25/35/45% movement and 30/50/70/90 attack speed slow for 2 seconds",
+        "Cooldown rescaled from 18/14/10/6 to 20/15/10/5",
+        "Cast range from 550/600/650/700 to 475/550/625/700"
+      ],
+      "chaos_knight_chaos_bolt": [
+        "Minimum damage rescaled from 75/100/125/150 to 60/90/120/150",
+        "Maximum damage rescaled from 200/225/250/275 to 180/210/240/270",
+        "Projectile speed reduced from 1000 to 700"
+      ],
+      "chaos_knight_phantasm": [
+        "Phantasm no longer has a chance to summon an extra illusion",
+        "Illusion count increased from 1/2/3 to 3",
+        "Illusion damage rescaled from 100% to 40/70/100%",
+        "Illusion duration reduced from 42 to 30"
+      ],
+      "talents": [
+        "Level 25 Talent changed from -7 Reality Rift Armor Reduction to -2s Chaos Strike Cooldown"
+      ]
+    },
+    "chen": {
+      "chen_penitence": [
+        "Projectile speed reduced from 2000 to 1400",
+        "No longer amplifies damage",
+        "Now causes all allied units attacking the target unit to gain 30/60/90/120 Attack Speed"
+      ],
+      "general": [
+        "Test of Faith has been replaced with Divine Favor"
+      ],
+      "chen_holy_persuasion": [
+        "Now has a neutral creep level requirement of 4/5/6/6",
+        "Minimum health increased from 700/800/900/1000 to 1000",
+        "Now sends an allied unit anywhere on the map to you instead of sending them home",
+        "Cooldown changed from 32/24/18/10 to 15"
+      ],
+      "talents": [
+        "Level 15 Talent changed from -10s Test of Faith Cooldown to -10s Divine Favor Cooldown"
+      ]
+    },
+    "clinkz": {
+      "clinkz_death_pact": [
+        "Replaced with Burning Army"
+      ]
+    },
+    "rattletrap": {
+      "rattletrap_rocket_flare": [
+        "Projectile speed increased from 1750 to 2250"
+      ],
+      "rattletrap_power_cogs": [
+        "Knockback distance increased from 250 to 300",
+        "Knockback duration increased from 0.85 to 1",
+        "Damage from 50/100/150/200 to 50/125/200/275",
+        "Mana burn from 50/100/150/200 to 50/80/110/140"
+      ]
+    },
+    "crystal_maiden": {
+      "general": [
+        "Base damage increased by 2"
+      ],
+      "crystal_maiden_frostbite": [
+        "No longer has an interrupt",
+        "Cast range increased from 525 to 550"
+      ],
+      "crystal_maiden_freezing_field": [
+        "No longer has a 0.3 cast point"
+      ]
+    },
+    "dark_seer": {
+      "dark_seer_surge": [
+        "Duration rescaled from 3/4.5/6/7.5 to 6",
+        "Cooldown rescaled from 13/12/11/10 to 16/14/12/10",
+        "Now causes the target to be unslowable",
+        "Speed changed from 550 to +36/54/72/90%",
+        "Now causes the target to ignore movement speed limit",
+        "Now causes the target to ignore unit collisions"
+      ],
+      "dark_seer_wall_of_replica": [
+        "Now uses Vector Targeting to cast",
+        "Cast point reduced from 0.4 to 0.2",
+        "Cast range increased 500/900/1300 to 1300",
+        "Always now slows heroes touching the wall continuously",
+        "Slow reduced from 75% to 50/60/70%"
+      ]
+    },
+    "dazzle": {
+      "dazzle_poison_touch": [
+        "Mana cost increased from 80 to 80/90/100/110",
+        "Debuff now stacks"
+      ],
+      "dazzle_innate_weave": [
+        "Replaced with Bad Juju"
+      ],
+      "dazzle_shadow_wave": [
+        "Cooldown increased from 12/10/8/6 to 13/11/9/7"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +0.5 Weave Armor Per Second to +0.5 Bad Juju Armor Reduction",
+        "Level 25 Talent changed from -4s Shadow Wave Cooldown to +40% Poison Touch Slow"
+      ]
+    },
+    "death_prophet": {
+      "general": [
+        "Movement speed increased from 305 to 310"
+      ],
+      "death_prophet_spirit_siphon": [
+        "Now drains 4/6/8/10% speed"
+      ]
+    },
+    "disruptor": {
+      "disruptor_thunder_strike": [
+        "Damage increased from 40/60/80/100 to 45/70/95/120"
+      ]
+    },
+    "doom_bringer": {
+      "general": [
+        "Base attack range increased from 150 to 175"
+      ],
+      "doom_bringer_devour": [
+        "No longer has a restriction on consuming while another unit is being consumed",
+        "Now gives you 5/10/15/20 HP regen per second while the creep is being consumed",
+        "Now takes a constant 80 seconds to consume a creep",
+        "Can now be toggled off to not steal the creep ability"
+      ],
+      "doom_bringer_scorched_earth": [
+        "No longer heals",
+        "Cooldown reduced from 55 to 55/50/45/40",
+        "Damage increased from 16/24/32/40 to 20/30/40/50"
+      ],
+      "talents": [
+        "Level 10 Talent changed from +10 Scorched Earth Damage/Heal to +20 Scorched Earth Damage"
+      ]
+    },
+    "dragon_knight": {
+      "dragon_knight_elder_dragon_form": [
+        "Splash Attack now does 75% damage in the 300 AoE",
+        "Splash Attack no longer does partial damage if the attack misses"
+      ]
+    },
+    "drow_ranger": {
+      "drow_ranger_trueshot": [
+        "Now provides attack speed based on 20/36/52/68% of your Agility"
+      ],
+      "drow_ranger_marksmanship": [
+        "Has been reworked"
+      ],
+      "talents": [
+        "Level 20 Talent changed from +20 Marksmanship Agility to +25% Evasion",
+        "Level 25 Talent changed from +20% Precision Aura Damage to +25% Precision Aura Attack Speed"
+      ]
+    },
+    "earthshaker": {
+      "earthshaker_fissure": [
+        "Cooldown increased from 18/17/16/15 to 21/19/17/15"
+      ]
+    },
+    "earth_spirit": {
+      "general": [
+        "Strength gain increased from 3.5 to 3.8"
+      ],
+      "earth_spirit_rolling_boulder": [
+        "Changed from an 80% slow for 0.4/0.6/0.8/1.0 seconds to a stun for 0.4/0.6/0.8/1.0",
+        "Stun duration lasts an extra 0.4/0.6/0.8/1.0 seconds when using a rock"
+      ],
+      "earth_spirit_boulder_smash": [
+        "Changed from a stun for 0.5/1/1.5/2 seconds to an 80% slow for 1.25/2.5/3.25/4 seconds",
+        "Damage increased from 50/100/150/200 to 105/170/235/300"
+      ],
+      "earth_spirit_stone_caller": [
+        "Max charges increased from 6 to 7"
+      ],
+      "earth_spirit_magnetize": [
+        "AoE increased from 300 to 350"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +1s Boulder Smash Stun duration to +0.75s Rolling Boulder Stun Duration"
+      ]
+    },
+    "elder_titan": {
+      "elder_titan_ancestral_spirit": [
+        "Damage reduced from 60/90/120/150 to 50",
+        "Return speed increased from 600 to 800",
+        "Attack damage per hero from 15/30/45/60 to 20/40/60/80",
+        "Now provides +1.5/3/4.5/6 Armor per hero hit and +0.5 per creep",
+        "Movement speed increased from 5% to 7%",
+        "Movement speed cap increased from 30% to 40%",
+        "Bonus duration increased from 9 to 10 seconds"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +100% Lifesteal to Astral Spirit Grants Spell Immunity"
+      ]
+    },
+    "ember_spirit": {
+      "ember_spirit_fire_remnant": [
+        "Now does damage along the way (at half radius) instead of only at the destination"
+      ]
+    },
+    "enigma": {
+      "general": [
+        "Base movement speed reduced from 300 to 290"
+      ]
+    },
+    "faceless_void": {
+      "faceless_void_time_lock": [
+        "Now causes Faceless Void to land a free second attack while the target is locked in place"
+      ],
+      "talents": [
+        "Level 15 Talent from +100 Time Lock Damage to +70"
+      ]
+    },
+    "grimstroke": {
+      "general": [
+        "Enabled in Captains Mode"
+      ],
+      "grimstroke_soul_chain": [
+        "Now applies a Leashed state to the targets, disallowing teleportation and mobility based abilities",
+        "Duration reduced from 6/8/10 to 6/7/8"
+      ],
+      "grimstroke_ink_creature": [
+        "Creature now gets closer to the target before latching on"
+      ],
+      "grimstroke_spirit_walk": [
+        "Now does its maximum impact based on the duration it hit any hero",
+        "Max stun duration reduced from 2.2/2.8/3.4/4 to 2/2.6/3.2/3.8"
+      ],
+      "talents": [
+        "Level 20 Talent changed from +2 Hits to Kill Phantom to +1"
+      ]
+    },
+    "huskar": {
+      "huskar_berserkers_blood": [
+        "No longer gives magic resistance. Now provides health regen up to 20/40/60/80% of Strength based on missing health",
+        "Now ramps up faster when lower health"
+      ],
+      "general": [
+        "Inner Vitality replaced with Inner Fire"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +15% Lifesteal to +20%",
+        "Level 15 Talent increased from +10 Burning Spears DPS to +15",
+        "Level 20 Talent increased from +15 Strength to +20",
+        "Level 25 Talent increased from +150 Attack Range to +175"
+      ]
+    },
+    "wisp": {
+      "wisp_spirits": [
+        "Cooldown increased from 26/22/18/14 to 26/24/22/20"
+      ]
+    },
+    "jakiro": {
+      "jakiro_macropyre": [
+        "Damage now lingers on the affected units for 2 seconds"
+      ]
+    },
+    "juggernaut": {
+      "general": [
+        "Agility increased by 10 (base damage unchanged)",
+        "Changed how Omnislash does the strikes"
+      ],
+      "juggernaut_omni_slash": [
+        "No longer constantly issues self interrupts during each attack",
+        "No longer instantly kills creeps"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +5 Omnislash Strikes to +1s Omnislash Duration"
+      ]
+    },
+    "keeper_of_the_light": {
+      "general": [
+        "Removed Mana Leak and Spirit Form",
+        "Scepter now just causes your Illuminate to heal during the day"
+      ],
+      "keeper_of_the_light_illuminate": [
+        "Cooldown increased from 10 to 11"
+      ],
+      "keeper_of_the_light_chakra_magic": [
+        "Now works differently"
+      ],
+      "keeper_of_the_light_blinding_light": [
+        "Reworked into a basic ability"
+      ],
+      "keeper_of_the_light_will_o_wisp": [
+        "Added as new Ultimate"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +2s Mana Leak Stun to +2 Will-O-Wisp Flickers"
+      ]
+    },
+    "legion_commander": {
+      "general": [
+        "Winning a Duel automatically casts Press the Attack on you"
+      ]
+    },
+    "lich": {
+      "general": [
+        "Intelligence increased from 16 + 3.3 to 20 + 3.6",
+        "Frost Nova manacost reduced from 125/150/170/190 to 105/130/155/180",
+        "Ice Armor replaced with Frost Shield"
+      ],
+      "lich_death_charge": [
+        "Replaced with Sinister Gaze"
+      ],
+      "talents": [
+        "Level 20 Talent changed from 180 Gold/Min to +2s Frost Shield",
+        "Level 20 Talent reduced from +175 Cast Range to +150",
+        "Level 25 Talent increased from Ice Armor Provides +30 HP Regen to Frost Shield Provides +60 HP Regen"
+      ]
+    },
+    "life_stealer": {
+      "life_stealer_feast": [
+        "Changed from 4.5/5.5/6.5/7.5% of Current Health to 1.75/2.5/3.25/4% of Max Health"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +2% Current Health to +1% Max Health"
+      ]
+    },
+    "lion": {
+      "lion_mana_drain": [
+        "Slow increased from 16/19/22/25% to 20/24/28/32%"
+      ],
+      "lion_finger_of_death": [
+        "Now gains +50 Damage per hero kill."
+      ]
+    },
+    "lone_druid": {
+      "general": [
+        "Base movement speed increased from 320 to 340",
+        "Spirit Bear movement speed increased from 320/330/340/350 to 340/350/360/370",
+        "Spirit Bear attack backswing time reduced from 0.67 to 0.4",
+        "Spirit Bear attack damage increased from 35/45/55/65 to 35/50/65/80",
+        "Spirit Bear now has a level 1 ability, Defender",
+        "Rabid replaced with Spirit Link"
+      ]
+    },
+    "luna": {
+      "luna_lunar_blessing": [
+        "Now provides +8/14/20/26 Primary Attribute bonus as the aura bonus"
+      ],
+      "talents": [
+        "Level 15 Talent changed from +24 Lunar Blessing Damage to +14 Lunar Blessing Attributes"
+      ]
+    },
+    "lycan": {
+      "lycan_howl": [
+        "Has been reworked"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +600 Howl Health to +40% Chance Shapeshift Critical Strike"
+      ]
+    },
+    "magnataur": {
+      "magnataur_skewer": [
+        "Cooldown reduced from 25 to 26/24/22/20"
+      ],
+      "magnataur_shockwave": [
+        "Has been reworked"
+      ]
+    },
+    "medusa": {
+      "medusa_stone_gaze": [
+        "No longer grants enemies +100% Magic Resistance",
+        "No longer instantly kills illusions"
+      ],
+      "medusa_mystic_snake": [
+        "No longer changes damage type against Stone Gazed enemies"
+      ]
+    },
+    "meepo": {
+      "general": [
+        "Base movement speed increased from 310 to 320",
+        "Geostrike replaced with Ransack",
+        "Clones now only drain 50% of normal XP from the area"
+      ],
+      "talents": [
+        "Level 10 Talent reduced from +20 Damage to +15"
+      ]
+    },
+    "mirana": {
+      "mirana_leap": [
+        "Now causes the direction Mirana is facing to point towards the leap direction"
+      ]
+    },
+    "monkey_king": {
+      "monkey_king_mischief": [
+        "Will now always transform into a courier when nearby another courier",
+        "Now grants you 0.3 seconds of invulnerability when transforming into another unit",
+        "Cooldown increased from 3 to 20"
+      ]
+    },
+    "morphling": {
+      "morphling_waveform": [
+        "Cooldown increased from 14/13/12/11 to 17/15/13/11"
+      ]
+    },
+    "naga_siren": {
+      "naga_siren_mirror_image": [
+        "Duration reduced from 30 to 24",
+        "Cooldown reduced from 40 to 45/40/35/30",
+        "Manacost rescaled from 70/80/90/100 to 70/85/100/115",
+        "Incoming damage reduced from 550/500/450/400% to 475/450/425/400%"
+      ],
+      "naga_siren_rip_tide": [
+        "Has been reworked"
+      ]
+    },
+    "furion": {
+      "general": [
+        "Treants experience bounty reduced from 30 to 20",
+        "Treants gold bounty reduced from 21 to 16"
+      ]
+    },
+    "necrolyte": {
+      "general": [
+        "Base attack range reduced from 550 to 500"
+      ],
+      "necrolyte_heartstopper_aura": [
+        "Now provides the unit kill regeneration instead of Death Pulse"
+      ]
+    },
+    "night_stalker": {
+      "night_stalker_crippling_fear": [
+        "Has been reworked"
+      ],
+      "night_stalker_hunter_in_the_night": [
+        "No longer has an active"
+      ],
+      "general": [
+        "Darkness replaced with Dark Ascension",
+        "Level 25 changed from -8s Crippling Fear Cooldown to -40s Dark Ascension cooldown"
+      ]
+    },
+    "nyx_assassin": {
+      "nyx_assassin_vendetta": [
+        "Now applies a break debuff on the target for 4 seconds"
+      ]
+    },
+    "ogre_magi": {
+      "ogre_magi_multicast": [
+        "Now affects targeted offensive items",
+        "No longer provides passive improvements to the base abilities"
+      ],
+      "ogre_magi_ignite": [
+        "Cast range increased from 700 to 700/800/900/1000",
+        "Base cast launches two projectiles"
+      ],
+      "general": [
+        "Fire Blast cooldown rescaled from 12 to 12/11/10/9"
+      ],
+      "ogre_magi_bloodlust": [
+        "Cooldown reduced from 20 to 20/18/16/14",
+        "Movement speed reduced from 10/12/14/16% to 8/10/12/14%"
+      ]
+    },
+    "omniknight": {
+      "omniknight_purification": [
+        "Can now be cast on Spell Immune units"
+      ],
+      "omniknight_martyr": [
+        "Replaced with Heavenly Grace"
+      ],
+      "omniknight_guardian_angel": [
+        "AoE increased from 600 to 1200",
+        "Cooldown reduced from 180/170/160 to 160/150/140"
+      ],
+      "talents": [
+        "Level 25 Talent changed from +3s Repel Duration to -8s Heavenly Grace Cooldown"
+      ]
+    },
+    "oracle": {
+      "oracle_fortunes_end": [
+        "Damage increased from 90/120/150/180 to 120/150/180/210"
+      ]
+    },
+    "obsidian_destroyer": {
+      "obsidian_destroyer_arcane_orb": [
+        "Now splashes its bonus damage in a 175 AoE around the target",
+        "No longer does bonus damage to illusions"
+      ],
+      "general": [
+        "Essence Aura replaced with Equilibrium"
+      ],
+      "talents": [
+        "Level 15 Talent changed from +15% Essence Aura Chance to +6 Armor"
+      ]
+    },
+    "pangolier": {
+      "general": [
+        "Heartpiercer replaced with Lucky Shot"
+      ]
+    },
+    "phantom_assassin": {
+      "phantom_assassin_phantom_strike": [
+        "Cooldown rescaled from 14/11/8/5 to 11/9/7/5",
+        "Cast point reduced from 0.3 to 0.25",
+        "Attack Speed rescaled from 130 to 100/125/150/175",
+        "No longer has an attack limit",
+        "Attack Speed bonus now lasts for 2.5 seconds",
+        "Manacost rescaled from 50 to 35/40/45/50",
+        "Attack Speed bonus no longer depends on attacking the specific target"
+      ],
+      "phantom_assassin_blur": [
+        "S non-evasion passive component has been changed into an active"
+      ]
+    },
+    "phantom_lancer": {
+      "general": [
+        "Phantom Lance slow reduced from 10/20/30/40% to 10/18/26/34%"
+      ],
+      "phantom_lancer_juxtapose": [
+        "Incoming damage increased from 600% to 650%"
+      ]
+    },
+    "phoenix": {
+      "phoenix_icarus_dive": [
+        "Slow rescaled from 28% to 19/22/25/28%"
+      ]
+    },
+    "puck": {
+      "puck_dream_coil": [
+        "Now applies a Leashed state to the targets"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +50 Attack Damage to +90",
+        "Level 15 Talent increased from +8% Spell Amplification to +15%"
+      ]
+    },
+    "pudge": {
+      "pudge_innate_graft_flesh": [
+        "No longer gives Magic Resistance",
+        "Now grants 3/6/9/12 HP regen"
+      ],
+      "pudge_dismember": [
+        "Strength based damage increased from 30/45/60% to 30/60/90%"
+      ]
+    },
+    "queenofpain": {
+      "queenofpain_sonic_wave": [
+        "Now knocks units back 350 units over 1.4 seconds"
+      ]
+    },
+    "razor": {
+      "razor_unstable_current": [
+        "No longer slows or purges a random enemy unit every 5 seconds",
+        "Now deals 60/80/100/120 damage to every enemy unit within 500 AoE every 6/5/4/3 seconds"
+      ],
+      "razor_plasma_field": [
+        "Now applies a slow on units it hits, Minimum 5% Maximum 25/30/35/40% for 1.5 seconds"
+      ],
+      "talents": [
+        "Level 25 Talent changed from -3s Unstable Current to +200 Unstable Current Damage"
+      ]
+    },
+    "riki": {
+      "riki_blink_strike": [
+        "Cooldown rescaled from 16/12/8/4 to 10/8/6/4",
+        "Damage rescaled from 100 to 75/90/105/120"
+      ]
+    },
+    "rubick": {
+      "general": [
+        "Base damage increased by 3",
+        "Agility increased from 14 + 1.6 to 19 + 2.1",
+        "Intelligence gain increased from 2.4 to 2.7",
+        "Null Field replaced with Arcane Supremacy"
+      ],
+      "rubick_spell_steal": [
+        "Ability cast points now have a min of 0.15 instead of 0"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +100 Cast Range to +125",
+        "Level 20 Talent changed from +5% Null Field to -5s Fade Bolt Cooldown",
+        "Level 25 Talent changed from +75% Spell Amp For Stolen Spells to +50%"
+      ]
+    },
+    "sand_king": {
+      "sandking_sand_storm": [
+        "Is no longer a channeled ability",
+        "AoE changed from 525 to 350/450/550/650",
+        "Damage rescaled from 40/60/80/100 to 25/50/75/100",
+        "Cooldown rescaled from 34/26/18/10 to 34/28/22/16",
+        "Duration reduced from 50 to 20/25/30/35",
+        "Visual effects updated slightly"
+      ],
+      "sandking_epicenter": [
+        "AoE growth now always increases by 50 per pulse"
+      ]
+    },
+    "shadow_demon": {
+      "shadow_demon_shadow_servant": [
+        "Has been reworked"
+      ],
+      "shadow_demon_disruption": [
+        "Illusions health is now determined at the start of the cast",
+        "Duration increased from 2.5 to 2.75"
+      ]
+    },
+    "nevermore": {
+      "general": [
+        "Base armor increased by 1"
+      ]
+    },
+    "shadow_shaman": {
+      "shadow_shaman_mass_serpent_ward": [
+        "now spawn in a circle, with a slightly bigger empty spot in the middle",
+        "now has an AoE spawn indicator"
+      ]
+    },
+    "skywrath_mage": {
+      "skywrath_mage_concussive_shot": [
+        "Now hits a creep if there are no nearby enemy heroes"
+      ]
+    },
+    "slardar": {
+      "general": [
+        "Base armor increased by 1"
+      ],
+      "slardar_bash": [
+        "Has been reworked"
+      ],
+      "slardar_slithereen_crush": [
+        "Bonuses have been reworked"
+      ],
+      "talents": [
+        "Level 15 Talent changed from +100 Bash Damage to +75",
+        "Level 25 Talent changed from +15% Bash Chance to +1.5s Slithereen Crush Stun"
+      ]
+    },
+    "slark": {
+      "general": [
+        "Turn rate improved from 0.6 to 0.7",
+        "A hero dying with Essence Shift debuff on them causes Slark to permanently steal 1 Agility"
+      ],
+      "slark_pounce": [
+        "Now applies a Leashed state to the target, disallowing teleportation and mobility based abilities"
+      ],
+      "slark_shadow_dance": [
+        "Duration rescaled from 4 to 4/4.5/5"
+      ]
+    },
+    "sniper": {
+      "sniper_take_aim": [
+        "Can now be activated to double your attack range for your next attack"
+      ]
+    },
+    "spirit_breaker": {
+      "spirit_breaker_nether_strike": [
+        "Can no longer be cast when rooted"
+      ],
+      "spirit_breaker_charge_of_darkness": [
+        "No longer moves at a fixed speed"
+      ],
+      "general": [
+        "Fixed Charge of Darkness not using the movement speed for the impact damage"
+      ],
+      "spirit_breaker_greater_bash": [
+        "No longer gives you movement speed",
+        "Damage reduced from 12/24/36/48 to 16/24/32/40%"
+      ],
+      "spirit_breaker_bull_rush": [
+        "Replaced with Bulldoze"
+      ],
+      "talents": [
+        "Level 20 Talent reduced from +30% Greater Bash chance to +15%",
+        "Level 20 Talent changed from +400 Charge Speed to -7s Bulldoze Cooldown"
+      ]
+    },
+    "sven": {
+      "sven_warcry": [
+        "Has been reworked"
+      ]
+    },
+    "techies": {
+      "general": [
+        "Base movement speed increased from 270 to 315",
+        "Base intelligence increased by 2"
+      ]
+    },
+    "templar_assassin": {
+      "talents": [
+        "Level 20 Talent changed from Refraction Dispels to Meld Dispels",
+        "Level 25 Talent changed from Psi Blades Spill Paralyzes to 1.5s Meld Hit Bash"
+      ]
+    },
+    "terrorblade": {
+      "terrorblade_sunder": [
+        "Can no longer pierce Spell Immunity"
+      ],
+      "talents": [
+        "Level 20 Talent reduced from -10s Reflection Cooldown to -8"
+      ]
+    },
+    "tidehunter": {
+      "tidehunter_anchor_smash": [
+        "Now attacks every unit in the area with a bonus 45/90/135/180 damage on top of your attack"
+      ],
+      "tidehunter_ravage": [
+        "Damage increased from 200/290/380 to 200/300/400"
+      ],
+      "talents": [
+        "Level 10 Talent increased from +80 Gush Damage to +100"
+      ]
+    },
+    "shredder": {
+      "shredder_chakram": [
+        "Projectile damage no longer ignores Ancients"
+      ],
+      "shredder_whirling_death": [
+        "Is now always pure damage",
+        "Damage changed from 100/150/200/250 to 90/120/150/180",
+        "Stat reduction rescaled from 15% to 12/13/14/15%",
+        "Now deals 10/14/18/22 extra damage per tree cut down"
+      ],
+      "talents": [
+        "Level 25 Talent increased from +8% Whirling Death to +12%"
+      ]
+    },
+    "tiny": {
+      "tiny_tree_grab": [
+        "Area damage no longer works when denying units",
+        "Cooldown increased from 24/20/16/12 to 27/22/17/12"
+      ],
+      "tiny_grow": [
+        "No longer provides 30/40/50% Status Resistance",
+        "Armor increased from 5/10/15 to 7/16/25"
+      ],
+      "tiny_avalanche": [
+        "Has been reworked",
+        "Duration increased from 1 to 1.8",
+        "AoE increased from 275 to 400",
+        "Cooldown reduced from 23/21/19/17 to 23/20/17/14",
+        "Total damage rescaled from 120/180/240/300 to 90/160/230/300"
+      ],
+      "tiny_toss": [
+        "Avalanche damage bonus increased from 2x to 3x"
+      ],
+      "talents": [
+        "Level 10 Talent changed from +20% Magic Resistance to +20 Movement Speed",
+        "Level 25 Talent changed from -12s Avalanche CD to -9s"
+      ]
+    },
+    "treant": {
+      "treant_natures_guise": [
+        "Has been reworked"
+      ]
+    },
+    "troll_warlord": {
+      "general": [
+        "Base damage increased from 38-56 to 44-56",
+        "Basher and Abyssal Blade are no longer restricted items",
+        "Fixed Fervor incrementing when missing attacks"
+      ],
+      "troll_warlord_berserkers_rage": [
+        "Now applies an ensnare instead of a bash",
+        "Proc chance increased from 10% to 10/12/14/16%"
+      ],
+      "troll_warlord_fervor": [
+        "Stack limit increased from 7 to 12",
+        "Now starts at 0 stacks when attacking a new unit"
+      ],
+      "troll_warlord_battle_trance": [
+        "Has been reworked"
+      ],
+      "talents": [
+        "Level 25 Talent changed from Battle Trance Basic Dispel to Battle Trance Strong Dispel"
+      ]
+    },
+    "tusk": {
+      "general": [
+        "Frozen Sigil replaced with Tag Team"
+      ]
+    },
+    "abyssal_underlord": {
+      "abyssal_underlord_atrophy_aura": [
+        "Now provides a permanent +2/3/4/5 bonus damage when a hero dies under the aura"
+      ]
+    },
+    "undying": {
+      "general": [
+        "Base movement speed reduced from 305 to 295"
+      ],
+      "undying_flesh_golem": [
+        "Has been reworked",
+        "Model size increased a bit"
+      ]
+    },
+    "ursa": {
+      "general": [
+        "Fixed Overpower not consuming attack count when an attack is evaded"
+      ]
+    },
+    "vengefulspirit": {
+      "vengefulspirit_command_aura": [
+        "No longer creates illusions of dying allies",
+        "Now creates the Scepter effect on dying as a base mechanic"
+      ],
+      "general": [
+        "Netherswap cast range rescaled from 700/950/1200 to 700/850/1000",
+        "Netherswap now has 2 charges with 90/80/70 second replenish time"
+      ]
+    },
+    "venomancer": {
+      "venomancer_plague_ward": [
+        "collision size increased"
+      ],
+      "talents": [
+        "Level 15 Talent changed from +200 Cast Range to Gale Hero Impact Summons 2 Wards",
+        "Level 20 Talent changed from Gale Hero Impact Summons 2 Wards to +15% Spell Lifesteal"
+      ]
+    },
+    "viper": {
+      "viper_nethertoxin": [
+        "AoE increased from 300 to 350",
+        "Damage rescaled from 20/30/40/50 to 20/35/50/65"
+      ]
+    },
+    "warlock": {
+      "warlock_fatal_bonds": [
+        "Now bounces from unit to unit",
+        "No longer ignores units in Fog of War"
+      ]
+    },
+    "weaver": {
+      "weaver_the_swarm": [
+        "Units now have higher attack priority"
+      ],
+      "weaver_geminate_attack": [
+        "Cooldown increased from 7/6/5/3 to 9/7/5/3"
+      ]
+    },
+    "witch_doctor": {
+      "witch_doctor_death_ward": [
+        "Damage increased from 60/105/150 to 75/125/175"
+      ]
+    },
+    "skeleton_king": {
+      "general": [
+        "Skeletons health reduced from 350 to 250",
+        "Skeletons now reincarnate 3 seconds after dying the first time"
+      ]
+    },
+    "zuus": {
+      "zuus_cloud": [
+        "Is no longer automatically selected when hitting Tab",
+        "S Lightning Bolt no longer benefits from cooldown reductions on your hero"
+      ]
+    }
+  },
+  "counts": {
+    "general": 0,
+    "items": 37,
+    "heroes": 100,
+    "heroNotes": 374
+  }
+}

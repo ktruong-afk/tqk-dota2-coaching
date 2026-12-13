@@ -1,0 +1,30 @@
+{
+  "patch": "7.09",
+  "id": 28,
+  "date": "2018-02-15T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_09",
+  "general": [
+    "Courier cost reduced from 200 to 50",
+    "Starting gold is reduced from 625 to 600<br>",
+    "Tangoes now come with 3 charges and cost 90 gold<br>",
+    "Initial bounty rune now gives +40 gold to all heroes instead of 100 to the hero that picks it up ",
+    "Those bounty runes look slightly different",
+    "<br>",
+    "Killing a neutral camp stack now gives a bonus 15% gold bounty to the hero that stacked it. No bonus is given if the stack is cleared by an enemy or the hero that stacked it. ",
+    "New audio is now played once a stack is successful. Stacked neutrals have a buff with the stacker's hero icon on it",
+    "<br>",
+    "Tier 1 mid lane towers are now a bit closer to the river",
+    "Removed a tree in the radiant jungle ",
+    "To the top right of the blue crystals near the ancients",
+    "<br>",
+    "Range creep attack acquisition range reduced from 800 to 600"
+  ],
+  "items": {},
+  "heroes": {},
+  "counts": {
+    "general": 14,
+    "items": 0,
+    "heroes": 0,
+    "heroNotes": 0
+  }
+}

@@ -1,0 +1,2801 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-13T08:20:52.068Z",
+ "source": "tools/voice/export-phrases.js",
+ "notes": "Cau co dinh app doc trong tran (giong thu san). spoken = cau dua vao giong; key = ten file giong tren server: <voice.base>/<voiceId>/<modelVersion>/<key>.wav. Sinh lai: node tools/voice/export-phrases.js",
+ "voiceId": "vi-coach-1",
+ "modelVersion": "vieneu-v3-turbo-1",
+ "count": 277,
+ "phrases": [
+  {
+   "id": "timer.bounty.15",
+   "say": "Rune vàng sau 15 giây",
+   "src": "locales:timer.bounty.say",
+   "vars": {
+    "s": 15
+   },
+   "spoken": "Rune vàng sau mười lăm giây",
+   "key": "5a7a98c94802a06308262b20b9d13cae"
+  },
+  {
+   "id": "timer.bounty.14",
+   "say": "Rune vàng sau 14 giây",
+   "src": "locales:timer.bounty.say",
+   "vars": {
+    "s": 14
+   },
+   "spoken": "Rune vàng sau mười bốn giây",
+   "key": "8525e9708529625f575ef9e726dedd24"
+  },
+  {
+   "id": "timer.power.15",
+   "say": "Rune sông sau 15 giây",
+   "src": "locales:timer.power.say",
+   "vars": {
+    "s": 15
+   },
+   "spoken": "Rune sông sau mười lăm giây",
+   "key": "114a631eec0ef8a8d3f33f9b9b7c86fd"
+  },
+  {
+   "id": "timer.power.14",
+   "say": "Rune sông sau 14 giây",
+   "src": "locales:timer.power.say",
+   "vars": {
+    "s": 14
+   },
+   "spoken": "Rune sông sau mười bốn giây",
+   "key": "cf0d6ec83a085102d60ce7e808845d79"
+  },
+  {
+   "id": "timer.wisdom.30",
+   "say": "Đền kinh nghiệm sau 30 giây",
+   "src": "locales:timer.wisdom.say",
+   "vars": {
+    "s": 30
+   },
+   "spoken": "Đền kinh nghiệm sau ba mươi giây",
+   "key": "dcb4911e66b53465d212b053f440573a"
+  },
+  {
+   "id": "timer.wisdom.29",
+   "say": "Đền kinh nghiệm sau 29 giây",
+   "src": "locales:timer.wisdom.say",
+   "vars": {
+    "s": 29
+   },
+   "spoken": "Đền kinh nghiệm sau hai mươi chín giây",
+   "key": "6e608850e3dad6e710ad22441d5239b1"
+  },
+  {
+   "id": "timer.lotus.15",
+   "say": "Hoa sen hồi máu sau 15 giây",
+   "src": "locales:timer.lotus.say",
+   "vars": {
+    "s": 15
+   },
+   "spoken": "Hoa sen hồi máu sau mười lăm giây",
+   "key": "586f078553b1d2a0f31030312d6647d5"
+  },
+  {
+   "id": "timer.lotus.14",
+   "say": "Hoa sen hồi máu sau 14 giây",
+   "src": "locales:timer.lotus.say",
+   "vars": {
+    "s": 14
+   },
+   "spoken": "Hoa sen hồi máu sau mười bốn giây",
+   "key": "d48b197a4997142c88c99209d8dfa288"
+  },
+  {
+   "id": "timer.water.15",
+   "say": "Rune nước sau 15 giây",
+   "src": "locales:timer.water.say",
+   "vars": {
+    "s": 15
+   },
+   "spoken": "Rune nước sau mười lăm giây",
+   "key": "aff8e7a360fe35fbc6e0ccdb89882ecc"
+  },
+  {
+   "id": "timer.water.14",
+   "say": "Rune nước sau 14 giây",
+   "src": "locales:timer.water.say",
+   "vars": {
+    "s": 14
+   },
+   "spoken": "Rune nước sau mười bốn giây",
+   "key": "5ae432dd10fa76274640af41ce98416e"
+  },
+  {
+   "id": "timer.tormentor.30",
+   "say": "Tormentor ra sau 30 giây",
+   "src": "locales:timer.tormentor.say",
+   "vars": {
+    "s": 30
+   },
+   "spoken": "Tormentor ra sau ba mươi giây",
+   "key": "a4c0ba4a72b595901870fcc0a46de46e"
+  },
+  {
+   "id": "timer.tormentor.29",
+   "say": "Tormentor ra sau 29 giây",
+   "src": "locales:timer.tormentor.say",
+   "vars": {
+    "s": 29
+   },
+   "spoken": "Tormentor ra sau hai mươi chín giây",
+   "key": "70d94a9c086b64f083e9b447d2a2e006"
+  },
+  {
+   "id": "timer.daynight.20.day",
+   "say": "Trời sáng sau 20 giây",
+   "src": "locales:timer.daynight.say",
+   "vars": {
+    "s": 20,
+    "phase": "sáng"
+   },
+   "spoken": "Trời sáng sau hai mươi giây",
+   "key": "71ed18cb7e8287cf3682d6cd5ef41760"
+  },
+  {
+   "id": "timer.daynight.20.night",
+   "say": "Trời tối sau 20 giây",
+   "src": "locales:timer.daynight.say",
+   "vars": {
+    "s": 20,
+    "phase": "tối"
+   },
+   "spoken": "Trời tối sau hai mươi giây",
+   "key": "1e8718acd8091e46da900e295d11ad91"
+  },
+  {
+   "id": "timer.daynight.19.day",
+   "say": "Trời sáng sau 19 giây",
+   "src": "locales:timer.daynight.say",
+   "vars": {
+    "s": 19,
+    "phase": "sáng"
+   },
+   "spoken": "Trời sáng sau mười chín giây",
+   "key": "205561e033d990644f3b5dc8b3fe83bb"
+  },
+  {
+   "id": "timer.daynight.19.night",
+   "say": "Trời tối sau 19 giây",
+   "src": "locales:timer.daynight.say",
+   "vars": {
+    "s": 19,
+    "phase": "tối"
+   },
+   "spoken": "Trời tối sau mười chín giây",
+   "key": "4f4f8a52b4f0369bf475b937b70f0109"
+  },
+  {
+   "id": "timer.neutral.30.t1",
+   "say": "Đồ rừng cấp 1 mở sau 30 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 30,
+    "tier": 1
+   },
+   "spoken": "Đồ rừng cấp một mở sau ba mươi giây",
+   "key": "0e29fa4655c088cb9f817a5526717c01"
+  },
+  {
+   "id": "timer.neutral.30.t2",
+   "say": "Đồ rừng cấp 2 mở sau 30 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 30,
+    "tier": 2
+   },
+   "spoken": "Đồ rừng cấp hai mở sau ba mươi giây",
+   "key": "586a92cd656b9d629aff8ce21fe20a3a"
+  },
+  {
+   "id": "timer.neutral.30.t3",
+   "say": "Đồ rừng cấp 3 mở sau 30 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 30,
+    "tier": 3
+   },
+   "spoken": "Đồ rừng cấp ba mở sau ba mươi giây",
+   "key": "510d1b8c940a2b1124255236431b2ea5"
+  },
+  {
+   "id": "timer.neutral.30.t4",
+   "say": "Đồ rừng cấp 4 mở sau 30 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 30,
+    "tier": 4
+   },
+   "spoken": "Đồ rừng cấp bốn mở sau ba mươi giây",
+   "key": "01a903cac373ea122febfb2adc848f49"
+  },
+  {
+   "id": "timer.neutral.30.t5",
+   "say": "Đồ rừng cấp 5 mở sau 30 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 30,
+    "tier": 5
+   },
+   "spoken": "Đồ rừng cấp năm mở sau ba mươi giây",
+   "key": "6083136ab52a90bf49bbc6132d6d8d58"
+  },
+  {
+   "id": "timer.neutral.29.t1",
+   "say": "Đồ rừng cấp 1 mở sau 29 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 29,
+    "tier": 1
+   },
+   "spoken": "Đồ rừng cấp một mở sau hai mươi chín giây",
+   "key": "8b91f39230bc940c81c8cd5ed49c09a2"
+  },
+  {
+   "id": "timer.neutral.29.t2",
+   "say": "Đồ rừng cấp 2 mở sau 29 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 29,
+    "tier": 2
+   },
+   "spoken": "Đồ rừng cấp hai mở sau hai mươi chín giây",
+   "key": "fd80ae201f27e404526764428ffc5dad"
+  },
+  {
+   "id": "timer.neutral.29.t3",
+   "say": "Đồ rừng cấp 3 mở sau 29 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 29,
+    "tier": 3
+   },
+   "spoken": "Đồ rừng cấp ba mở sau hai mươi chín giây",
+   "key": "043af43200f87e1cd80a844009829546"
+  },
+  {
+   "id": "timer.neutral.29.t4",
+   "say": "Đồ rừng cấp 4 mở sau 29 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 29,
+    "tier": 4
+   },
+   "spoken": "Đồ rừng cấp bốn mở sau hai mươi chín giây",
+   "key": "67bd69507f09ca3ea2c18e24f564506a"
+  },
+  {
+   "id": "timer.neutral.29.t5",
+   "say": "Đồ rừng cấp 5 mở sau 29 giây",
+   "src": "locales:timer.neutral.say",
+   "vars": {
+    "s": 29,
+    "tier": 5
+   },
+   "spoken": "Đồ rừng cấp năm mở sau hai mươi chín giây",
+   "key": "33348a83ee6049a468f872350d025502"
+  },
+  {
+   "id": "timer.merged.bounty+power.15",
+   "say": "Bounty rune + Power rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Power rune",
+    "s": 15
+   },
+   "spoken": "Bounty rune + Power rune sau mười lăm giây",
+   "key": "966601316362cd90e6b75e178bb69fea"
+  },
+  {
+   "id": "timer.merged.bounty+power.14",
+   "say": "Bounty rune + Power rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Power rune",
+    "s": 14
+   },
+   "spoken": "Bounty rune + Power rune sau mười bốn giây",
+   "key": "93be4887abe8b0474703d09c1e9ad3c2"
+  },
+  {
+   "id": "timer.merged.bounty+wisdom.15",
+   "say": "Bounty rune + Shrine of Wisdom sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Shrine of Wisdom",
+    "s": 15
+   },
+   "spoken": "Bounty rune + Shrine of Wisdom sau mười lăm giây",
+   "key": "2bf0938d01f9051feb0e2bc19bb152ab"
+  },
+  {
+   "id": "timer.merged.bounty+wisdom.14",
+   "say": "Bounty rune + Shrine of Wisdom sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Shrine of Wisdom",
+    "s": 14
+   },
+   "spoken": "Bounty rune + Shrine of Wisdom sau mười bốn giây",
+   "key": "9eb81c22ee1b3ca4a4a98a4be16f1848"
+  },
+  {
+   "id": "timer.merged.bounty+lotus.15",
+   "say": "Bounty rune + Lotus sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Lotus",
+    "s": 15
+   },
+   "spoken": "Bounty rune + Lotus sau mười lăm giây",
+   "key": "25f2628a23164ec73bf01534c8f9fb2e"
+  },
+  {
+   "id": "timer.merged.bounty+lotus.14",
+   "say": "Bounty rune + Lotus sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Lotus",
+    "s": 14
+   },
+   "spoken": "Bounty rune + Lotus sau mười bốn giây",
+   "key": "65161dbc6076a36f28287a7efeefb42e"
+  },
+  {
+   "id": "timer.merged.bounty+water.15",
+   "say": "Bounty rune + Water rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Water rune",
+    "s": 15
+   },
+   "spoken": "Bounty rune + Water rune sau mười lăm giây",
+   "key": "b35463b44868cd692b22dee89ea54511"
+  },
+  {
+   "id": "timer.merged.bounty+water.14",
+   "say": "Bounty rune + Water rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Water rune",
+    "s": 14
+   },
+   "spoken": "Bounty rune + Water rune sau mười bốn giây",
+   "key": "1bb9ff57c0c036d77a006590ba09edcc"
+  },
+  {
+   "id": "timer.merged.bounty+tormentor.15",
+   "say": "Bounty rune + Tormentor sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Tormentor",
+    "s": 15
+   },
+   "spoken": "Bounty rune + Tormentor sau mười lăm giây",
+   "key": "fea114bc7a59b9b002fc60dc7d7b87f8"
+  },
+  {
+   "id": "timer.merged.bounty+tormentor.14",
+   "say": "Bounty rune + Tormentor sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Tormentor",
+    "s": 14
+   },
+   "spoken": "Bounty rune + Tormentor sau mười bốn giây",
+   "key": "190b143dbf0219dc2e7b8998b9edd88d"
+  },
+  {
+   "id": "timer.merged.bounty+daynight.15",
+   "say": "Bounty rune + Ngày / đêm sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Ngày / đêm",
+    "s": 15
+   },
+   "spoken": "Bounty rune + Ngày đêm sau mười lăm giây",
+   "key": "c6d722f7c06cf3cf6baf094457e7ab47"
+  },
+  {
+   "id": "timer.merged.bounty+daynight.14",
+   "say": "Bounty rune + Ngày / đêm sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Bounty rune + Ngày / đêm",
+    "s": 14
+   },
+   "spoken": "Bounty rune + Ngày đêm sau mười bốn giây",
+   "key": "b78bb22a0126c5c65737d58610193017"
+  },
+  {
+   "id": "timer.merged.power+bounty.15",
+   "say": "Power rune + Bounty rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Bounty rune",
+    "s": 15
+   },
+   "spoken": "Power rune + Bounty rune sau mười lăm giây",
+   "key": "3d4d7f0e0fac6c73093d0340bcb9634a"
+  },
+  {
+   "id": "timer.merged.power+bounty.14",
+   "say": "Power rune + Bounty rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Bounty rune",
+    "s": 14
+   },
+   "spoken": "Power rune + Bounty rune sau mười bốn giây",
+   "key": "6aee95883aafcfbb843aaad12e31c599"
+  },
+  {
+   "id": "timer.merged.power+wisdom.15",
+   "say": "Power rune + Shrine of Wisdom sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Shrine of Wisdom",
+    "s": 15
+   },
+   "spoken": "Power rune + Shrine of Wisdom sau mười lăm giây",
+   "key": "b47497680d775f383103d5f4f35a70ec"
+  },
+  {
+   "id": "timer.merged.power+wisdom.14",
+   "say": "Power rune + Shrine of Wisdom sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Shrine of Wisdom",
+    "s": 14
+   },
+   "spoken": "Power rune + Shrine of Wisdom sau mười bốn giây",
+   "key": "44158950ee96c4980a5d2e0191f6aa0c"
+  },
+  {
+   "id": "timer.merged.power+lotus.15",
+   "say": "Power rune + Lotus sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Lotus",
+    "s": 15
+   },
+   "spoken": "Power rune + Lotus sau mười lăm giây",
+   "key": "7ecfd0cc93fb49798b145d22862fb985"
+  },
+  {
+   "id": "timer.merged.power+lotus.14",
+   "say": "Power rune + Lotus sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Lotus",
+    "s": 14
+   },
+   "spoken": "Power rune + Lotus sau mười bốn giây",
+   "key": "6ae2ce8cf2edf02139d08281d2e35701"
+  },
+  {
+   "id": "timer.merged.power+water.15",
+   "say": "Power rune + Water rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Water rune",
+    "s": 15
+   },
+   "spoken": "Power rune + Water rune sau mười lăm giây",
+   "key": "0ea970ff946e31fccb757fd3dede7086"
+  },
+  {
+   "id": "timer.merged.power+water.14",
+   "say": "Power rune + Water rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Water rune",
+    "s": 14
+   },
+   "spoken": "Power rune + Water rune sau mười bốn giây",
+   "key": "d14637f67b37828749d82db18cb5dc28"
+  },
+  {
+   "id": "timer.merged.power+tormentor.15",
+   "say": "Power rune + Tormentor sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Tormentor",
+    "s": 15
+   },
+   "spoken": "Power rune + Tormentor sau mười lăm giây",
+   "key": "d13ba33c70d4c233b74f6c0172bf39cb"
+  },
+  {
+   "id": "timer.merged.power+tormentor.14",
+   "say": "Power rune + Tormentor sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Tormentor",
+    "s": 14
+   },
+   "spoken": "Power rune + Tormentor sau mười bốn giây",
+   "key": "7215a651cb9e90bd9012afa8b7555178"
+  },
+  {
+   "id": "timer.merged.power+daynight.15",
+   "say": "Power rune + Ngày / đêm sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Ngày / đêm",
+    "s": 15
+   },
+   "spoken": "Power rune + Ngày đêm sau mười lăm giây",
+   "key": "331461845693795f183509c6ab2b24ea"
+  },
+  {
+   "id": "timer.merged.power+daynight.14",
+   "say": "Power rune + Ngày / đêm sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Power rune + Ngày / đêm",
+    "s": 14
+   },
+   "spoken": "Power rune + Ngày đêm sau mười bốn giây",
+   "key": "b59f7dab1013381efbca19e1076d80ec"
+  },
+  {
+   "id": "timer.merged.wisdom+bounty.15",
+   "say": "Shrine of Wisdom + Bounty rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Bounty rune",
+    "s": 15
+   },
+   "spoken": "Shrine of Wisdom + Bounty rune sau mười lăm giây",
+   "key": "f0badbd9425328b2ca585aaa81f2612e"
+  },
+  {
+   "id": "timer.merged.wisdom+bounty.14",
+   "say": "Shrine of Wisdom + Bounty rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Bounty rune",
+    "s": 14
+   },
+   "spoken": "Shrine of Wisdom + Bounty rune sau mười bốn giây",
+   "key": "5cecc0a2d3764f416459282507a9eafe"
+  },
+  {
+   "id": "timer.merged.wisdom+power.15",
+   "say": "Shrine of Wisdom + Power rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Power rune",
+    "s": 15
+   },
+   "spoken": "Shrine of Wisdom + Power rune sau mười lăm giây",
+   "key": "ee3a29abbbf91cd5047383959042859c"
+  },
+  {
+   "id": "timer.merged.wisdom+power.14",
+   "say": "Shrine of Wisdom + Power rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Power rune",
+    "s": 14
+   },
+   "spoken": "Shrine of Wisdom + Power rune sau mười bốn giây",
+   "key": "b49654e24aee0733976064714ca7c2de"
+  },
+  {
+   "id": "timer.merged.wisdom+lotus.15",
+   "say": "Shrine of Wisdom + Lotus sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Lotus",
+    "s": 15
+   },
+   "spoken": "Shrine of Wisdom + Lotus sau mười lăm giây",
+   "key": "39b0fe2347f0f10816c01622ac49497f"
+  },
+  {
+   "id": "timer.merged.wisdom+lotus.14",
+   "say": "Shrine of Wisdom + Lotus sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Lotus",
+    "s": 14
+   },
+   "spoken": "Shrine of Wisdom + Lotus sau mười bốn giây",
+   "key": "f2e073b3917d958b1f5cfdece5e44f9c"
+  },
+  {
+   "id": "timer.merged.wisdom+water.15",
+   "say": "Shrine of Wisdom + Water rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Water rune",
+    "s": 15
+   },
+   "spoken": "Shrine of Wisdom + Water rune sau mười lăm giây",
+   "key": "b5d52da95026472c634598cdff03bf7a"
+  },
+  {
+   "id": "timer.merged.wisdom+water.14",
+   "say": "Shrine of Wisdom + Water rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Water rune",
+    "s": 14
+   },
+   "spoken": "Shrine of Wisdom + Water rune sau mười bốn giây",
+   "key": "808ac5fd85d677826de7b0d476c5d7e4"
+  },
+  {
+   "id": "timer.merged.wisdom+tormentor.30",
+   "say": "Shrine of Wisdom + Tormentor sau 30 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Tormentor",
+    "s": 30
+   },
+   "spoken": "Shrine of Wisdom + Tormentor sau ba mươi giây",
+   "key": "0a2ecfb026295441e88a02e729cf2c21"
+  },
+  {
+   "id": "timer.merged.wisdom+tormentor.29",
+   "say": "Shrine of Wisdom + Tormentor sau 29 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Tormentor",
+    "s": 29
+   },
+   "spoken": "Shrine of Wisdom + Tormentor sau hai mươi chín giây",
+   "key": "17e120310c5621ec1e97099483932864"
+  },
+  {
+   "id": "timer.merged.wisdom+daynight.20",
+   "say": "Shrine of Wisdom + Ngày / đêm sau 20 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Ngày / đêm",
+    "s": 20
+   },
+   "spoken": "Shrine of Wisdom + Ngày đêm sau hai mươi giây",
+   "key": "83513b2b226e1503abdf0d34389ed4ab"
+  },
+  {
+   "id": "timer.merged.wisdom+daynight.19",
+   "say": "Shrine of Wisdom + Ngày / đêm sau 19 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Shrine of Wisdom + Ngày / đêm",
+    "s": 19
+   },
+   "spoken": "Shrine of Wisdom + Ngày đêm sau mười chín giây",
+   "key": "30f9f13f1c2f0c0e63246376d85540b3"
+  },
+  {
+   "id": "timer.merged.lotus+bounty.15",
+   "say": "Lotus + Bounty rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Bounty rune",
+    "s": 15
+   },
+   "spoken": "Lotus + Bounty rune sau mười lăm giây",
+   "key": "70f8a289ddc156373b59bdff15e26f7c"
+  },
+  {
+   "id": "timer.merged.lotus+bounty.14",
+   "say": "Lotus + Bounty rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Bounty rune",
+    "s": 14
+   },
+   "spoken": "Lotus + Bounty rune sau mười bốn giây",
+   "key": "5857346c6e0cb55eb895a6ce178d0b3d"
+  },
+  {
+   "id": "timer.merged.lotus+power.15",
+   "say": "Lotus + Power rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Power rune",
+    "s": 15
+   },
+   "spoken": "Lotus + Power rune sau mười lăm giây",
+   "key": "db88c1f886fa3ca3a502d719e0f4aa32"
+  },
+  {
+   "id": "timer.merged.lotus+power.14",
+   "say": "Lotus + Power rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Power rune",
+    "s": 14
+   },
+   "spoken": "Lotus + Power rune sau mười bốn giây",
+   "key": "d8d0c849f26af11a8ac6fb810db25713"
+  },
+  {
+   "id": "timer.merged.lotus+wisdom.15",
+   "say": "Lotus + Shrine of Wisdom sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Shrine of Wisdom",
+    "s": 15
+   },
+   "spoken": "Lotus + Shrine of Wisdom sau mười lăm giây",
+   "key": "00f13833ca2f3938cffe1a66fa0ee4a1"
+  },
+  {
+   "id": "timer.merged.lotus+wisdom.14",
+   "say": "Lotus + Shrine of Wisdom sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Shrine of Wisdom",
+    "s": 14
+   },
+   "spoken": "Lotus + Shrine of Wisdom sau mười bốn giây",
+   "key": "6dd75b6a4b839f933f8abe6846201f43"
+  },
+  {
+   "id": "timer.merged.lotus+water.15",
+   "say": "Lotus + Water rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Water rune",
+    "s": 15
+   },
+   "spoken": "Lotus + Water rune sau mười lăm giây",
+   "key": "5a33c8c607f4f609c4d2845e2055fc01"
+  },
+  {
+   "id": "timer.merged.lotus+water.14",
+   "say": "Lotus + Water rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Water rune",
+    "s": 14
+   },
+   "spoken": "Lotus + Water rune sau mười bốn giây",
+   "key": "788151ddbd38b993c644cd230b201b08"
+  },
+  {
+   "id": "timer.merged.lotus+tormentor.15",
+   "say": "Lotus + Tormentor sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Tormentor",
+    "s": 15
+   },
+   "spoken": "Lotus + Tormentor sau mười lăm giây",
+   "key": "36e42c36088728a027d783122af323f5"
+  },
+  {
+   "id": "timer.merged.lotus+tormentor.14",
+   "say": "Lotus + Tormentor sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Tormentor",
+    "s": 14
+   },
+   "spoken": "Lotus + Tormentor sau mười bốn giây",
+   "key": "eb31fc20a1289ef71a3126c8817473c5"
+  },
+  {
+   "id": "timer.merged.lotus+daynight.15",
+   "say": "Lotus + Ngày / đêm sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Ngày / đêm",
+    "s": 15
+   },
+   "spoken": "Lotus + Ngày đêm sau mười lăm giây",
+   "key": "f43f778af9f56f8fcae065fef73dbc4d"
+  },
+  {
+   "id": "timer.merged.lotus+daynight.14",
+   "say": "Lotus + Ngày / đêm sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Lotus + Ngày / đêm",
+    "s": 14
+   },
+   "spoken": "Lotus + Ngày đêm sau mười bốn giây",
+   "key": "f75d11a015354a869496e8c36a8270da"
+  },
+  {
+   "id": "timer.merged.water+bounty.15",
+   "say": "Water rune + Bounty rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Bounty rune",
+    "s": 15
+   },
+   "spoken": "Water rune + Bounty rune sau mười lăm giây",
+   "key": "af50de73d7ff6eae81ebabbce99ecab2"
+  },
+  {
+   "id": "timer.merged.water+bounty.14",
+   "say": "Water rune + Bounty rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Bounty rune",
+    "s": 14
+   },
+   "spoken": "Water rune + Bounty rune sau mười bốn giây",
+   "key": "8d4186f6142c3403b8d97ba8b4bc81c3"
+  },
+  {
+   "id": "timer.merged.water+power.15",
+   "say": "Water rune + Power rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Power rune",
+    "s": 15
+   },
+   "spoken": "Water rune + Power rune sau mười lăm giây",
+   "key": "0cefdf8b2cf949d15abc6ad9d86e86ba"
+  },
+  {
+   "id": "timer.merged.water+power.14",
+   "say": "Water rune + Power rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Power rune",
+    "s": 14
+   },
+   "spoken": "Water rune + Power rune sau mười bốn giây",
+   "key": "396d976e2537c423a30f57a3629a352c"
+  },
+  {
+   "id": "timer.merged.water+wisdom.15",
+   "say": "Water rune + Shrine of Wisdom sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Shrine of Wisdom",
+    "s": 15
+   },
+   "spoken": "Water rune + Shrine of Wisdom sau mười lăm giây",
+   "key": "6b75dd69d61412366b66369ba30541ee"
+  },
+  {
+   "id": "timer.merged.water+wisdom.14",
+   "say": "Water rune + Shrine of Wisdom sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Shrine of Wisdom",
+    "s": 14
+   },
+   "spoken": "Water rune + Shrine of Wisdom sau mười bốn giây",
+   "key": "2321a20f98c44a683a4ec1fc5fc12eea"
+  },
+  {
+   "id": "timer.merged.water+lotus.15",
+   "say": "Water rune + Lotus sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Lotus",
+    "s": 15
+   },
+   "spoken": "Water rune + Lotus sau mười lăm giây",
+   "key": "96ee770c96993cbef5331172846f1eef"
+  },
+  {
+   "id": "timer.merged.water+lotus.14",
+   "say": "Water rune + Lotus sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Lotus",
+    "s": 14
+   },
+   "spoken": "Water rune + Lotus sau mười bốn giây",
+   "key": "0a068124c48c60e705c2d112c95f5732"
+  },
+  {
+   "id": "timer.merged.water+tormentor.15",
+   "say": "Water rune + Tormentor sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Tormentor",
+    "s": 15
+   },
+   "spoken": "Water rune + Tormentor sau mười lăm giây",
+   "key": "2ac0e2ffcda36e594a36ee578fc47b31"
+  },
+  {
+   "id": "timer.merged.water+tormentor.14",
+   "say": "Water rune + Tormentor sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Tormentor",
+    "s": 14
+   },
+   "spoken": "Water rune + Tormentor sau mười bốn giây",
+   "key": "6bc42af3e0311e541e6ea0c6b304ca03"
+  },
+  {
+   "id": "timer.merged.water+daynight.15",
+   "say": "Water rune + Ngày / đêm sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Ngày / đêm",
+    "s": 15
+   },
+   "spoken": "Water rune + Ngày đêm sau mười lăm giây",
+   "key": "e2fd31de2794dc05f74697a15bf4af2c"
+  },
+  {
+   "id": "timer.merged.water+daynight.14",
+   "say": "Water rune + Ngày / đêm sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Water rune + Ngày / đêm",
+    "s": 14
+   },
+   "spoken": "Water rune + Ngày đêm sau mười bốn giây",
+   "key": "e7787f6b35c0b162d885ec67aa903d92"
+  },
+  {
+   "id": "timer.merged.tormentor+bounty.15",
+   "say": "Tormentor + Bounty rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Bounty rune",
+    "s": 15
+   },
+   "spoken": "Tormentor + Bounty rune sau mười lăm giây",
+   "key": "0eedf706e6bd4f47a6284d5ab1ad9011"
+  },
+  {
+   "id": "timer.merged.tormentor+bounty.14",
+   "say": "Tormentor + Bounty rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Bounty rune",
+    "s": 14
+   },
+   "spoken": "Tormentor + Bounty rune sau mười bốn giây",
+   "key": "491df2c3b464f6c64f5002f3ba9afa2b"
+  },
+  {
+   "id": "timer.merged.tormentor+power.15",
+   "say": "Tormentor + Power rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Power rune",
+    "s": 15
+   },
+   "spoken": "Tormentor + Power rune sau mười lăm giây",
+   "key": "83e7adc238474d72a26f42c4a205488f"
+  },
+  {
+   "id": "timer.merged.tormentor+power.14",
+   "say": "Tormentor + Power rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Power rune",
+    "s": 14
+   },
+   "spoken": "Tormentor + Power rune sau mười bốn giây",
+   "key": "08c5a2974383fd936d4bf5e05c8ae214"
+  },
+  {
+   "id": "timer.merged.tormentor+wisdom.30",
+   "say": "Tormentor + Shrine of Wisdom sau 30 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Shrine of Wisdom",
+    "s": 30
+   },
+   "spoken": "Tormentor + Shrine of Wisdom sau ba mươi giây",
+   "key": "8c1234082c9bfdd48ae6b0fd6e702504"
+  },
+  {
+   "id": "timer.merged.tormentor+wisdom.29",
+   "say": "Tormentor + Shrine of Wisdom sau 29 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Shrine of Wisdom",
+    "s": 29
+   },
+   "spoken": "Tormentor + Shrine of Wisdom sau hai mươi chín giây",
+   "key": "3ea3430750b363dedbcd79786bded243"
+  },
+  {
+   "id": "timer.merged.tormentor+lotus.15",
+   "say": "Tormentor + Lotus sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Lotus",
+    "s": 15
+   },
+   "spoken": "Tormentor + Lotus sau mười lăm giây",
+   "key": "d02e062c2fd31b00d76b8cf8e5c3a04b"
+  },
+  {
+   "id": "timer.merged.tormentor+lotus.14",
+   "say": "Tormentor + Lotus sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Lotus",
+    "s": 14
+   },
+   "spoken": "Tormentor + Lotus sau mười bốn giây",
+   "key": "b333630a157bba017c61f20c6e1db4ae"
+  },
+  {
+   "id": "timer.merged.tormentor+water.15",
+   "say": "Tormentor + Water rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Water rune",
+    "s": 15
+   },
+   "spoken": "Tormentor + Water rune sau mười lăm giây",
+   "key": "f720d56663674628476c262eb129d894"
+  },
+  {
+   "id": "timer.merged.tormentor+water.14",
+   "say": "Tormentor + Water rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Water rune",
+    "s": 14
+   },
+   "spoken": "Tormentor + Water rune sau mười bốn giây",
+   "key": "fccdbdc2a0061a20bdc599b5fa1ebe5f"
+  },
+  {
+   "id": "timer.merged.tormentor+daynight.20",
+   "say": "Tormentor + Ngày / đêm sau 20 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Ngày / đêm",
+    "s": 20
+   },
+   "spoken": "Tormentor + Ngày đêm sau hai mươi giây",
+   "key": "6ffb22f1cafd3a6092cea6d6dc6bf3b5"
+  },
+  {
+   "id": "timer.merged.tormentor+daynight.19",
+   "say": "Tormentor + Ngày / đêm sau 19 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Tormentor + Ngày / đêm",
+    "s": 19
+   },
+   "spoken": "Tormentor + Ngày đêm sau mười chín giây",
+   "key": "d488fed9b4065a033feb422ba981ab5e"
+  },
+  {
+   "id": "timer.merged.daynight+bounty.15",
+   "say": "Ngày / đêm + Bounty rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Bounty rune",
+    "s": 15
+   },
+   "spoken": "Ngày đêm + Bounty rune sau mười lăm giây",
+   "key": "dcb53ab435286f114b6d10f047f1cdcd"
+  },
+  {
+   "id": "timer.merged.daynight+bounty.14",
+   "say": "Ngày / đêm + Bounty rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Bounty rune",
+    "s": 14
+   },
+   "spoken": "Ngày đêm + Bounty rune sau mười bốn giây",
+   "key": "5cbe8628e67099add0e16290fadb26af"
+  },
+  {
+   "id": "timer.merged.daynight+power.15",
+   "say": "Ngày / đêm + Power rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Power rune",
+    "s": 15
+   },
+   "spoken": "Ngày đêm + Power rune sau mười lăm giây",
+   "key": "fc40cdf3f1fa5f2a89f2fb6799551d3c"
+  },
+  {
+   "id": "timer.merged.daynight+power.14",
+   "say": "Ngày / đêm + Power rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Power rune",
+    "s": 14
+   },
+   "spoken": "Ngày đêm + Power rune sau mười bốn giây",
+   "key": "68182b4237c5edbaf02ed6e485745c09"
+  },
+  {
+   "id": "timer.merged.daynight+wisdom.20",
+   "say": "Ngày / đêm + Shrine of Wisdom sau 20 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Shrine of Wisdom",
+    "s": 20
+   },
+   "spoken": "Ngày đêm + Shrine of Wisdom sau hai mươi giây",
+   "key": "b47bc31a21b9cb8a229b3ceb4ebef627"
+  },
+  {
+   "id": "timer.merged.daynight+wisdom.19",
+   "say": "Ngày / đêm + Shrine of Wisdom sau 19 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Shrine of Wisdom",
+    "s": 19
+   },
+   "spoken": "Ngày đêm + Shrine of Wisdom sau mười chín giây",
+   "key": "92ad9832db5cdaf13673ded81e0aa55e"
+  },
+  {
+   "id": "timer.merged.daynight+lotus.15",
+   "say": "Ngày / đêm + Lotus sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Lotus",
+    "s": 15
+   },
+   "spoken": "Ngày đêm + Lotus sau mười lăm giây",
+   "key": "834a8bae8704b7353518d95759bbe2f2"
+  },
+  {
+   "id": "timer.merged.daynight+lotus.14",
+   "say": "Ngày / đêm + Lotus sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Lotus",
+    "s": 14
+   },
+   "spoken": "Ngày đêm + Lotus sau mười bốn giây",
+   "key": "692464ada6f8b53364ad52e0b3328c29"
+  },
+  {
+   "id": "timer.merged.daynight+water.15",
+   "say": "Ngày / đêm + Water rune sau 15 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Water rune",
+    "s": 15
+   },
+   "spoken": "Ngày đêm + Water rune sau mười lăm giây",
+   "key": "e805224a16a2e2da894260b2251166c2"
+  },
+  {
+   "id": "timer.merged.daynight+water.14",
+   "say": "Ngày / đêm + Water rune sau 14 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Water rune",
+    "s": 14
+   },
+   "spoken": "Ngày đêm + Water rune sau mười bốn giây",
+   "key": "cf21915d99ad88dbdfb22f60b810a9e6"
+  },
+  {
+   "id": "timer.merged.daynight+tormentor.20",
+   "say": "Ngày / đêm + Tormentor sau 20 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Tormentor",
+    "s": 20
+   },
+   "spoken": "Ngày đêm + Tormentor sau hai mươi giây",
+   "key": "b65584fa9f5f68712fbe8069d789a950"
+  },
+  {
+   "id": "timer.merged.daynight+tormentor.19",
+   "say": "Ngày / đêm + Tormentor sau 19 giây",
+   "src": "locales:timer.merged",
+   "vars": {
+    "list": "Ngày / đêm + Tormentor",
+    "s": 19
+   },
+   "spoken": "Ngày đêm + Tormentor sau mười chín giây",
+   "key": "e3eb7c785311a8528e97761e2337d850"
+  },
+  {
+   "id": "danger.escape_now",
+   "say": "THOÁT NGAY",
+   "src": "locales:danger.escape_now",
+   "spoken": "THOÁT NGAY",
+   "key": "8b685722539d7032309f1adc877b5bab"
+  },
+  {
+   "id": "danger.hexed",
+   "say": "Đang bị hex",
+   "src": "locales:danger.hexed",
+   "spoken": "Đang bị hex",
+   "key": "450d4b351b6d688ba0152850f38aa3e7"
+  },
+  {
+   "id": "danger.hp_drop",
+   "say": "Máu tụt nhanh",
+   "src": "locales:danger.hp_drop",
+   "spoken": "Máu tụt nhanh",
+   "key": "030c5598406e89437c090706aaede0c7"
+  },
+  {
+   "id": "danger.invoke_then",
+   "say": "Invoke rồi bấm:",
+   "src": "locales:danger.invoke_then",
+   "spoken": "Invoke rồi bấm:",
+   "key": "23cd9633771cee717d52ea050f22e383"
+  },
+  {
+   "id": "danger.invoked_ready",
+   "say": "Đã sẵn ở ô D/F — bấm luôn.",
+   "src": "locales:danger.invoked_ready",
+   "spoken": "Đã sẵn ở ô D F, bấm luôn.",
+   "key": "bfa1556f7bb3fed73c70cae09c6ee177"
+  },
+  {
+   "id": "danger.run",
+   "say": "Chạy về trụ, dùng TP nếu an toàn.",
+   "src": "locales:danger.run",
+   "spoken": "Chạy về trụ, dùng TP nếu an toàn.",
+   "key": "73a406fdf383f0507f496ba93855263e"
+  },
+  {
+   "id": "danger.silenced",
+   "say": "Đang bị câm",
+   "src": "locales:danger.silenced",
+   "spoken": "Đang bị câm",
+   "key": "e48f5e1c534893a6478b06ee02c7b062"
+  },
+  {
+   "id": "danger.stunned",
+   "say": "Đang bị choáng",
+   "src": "locales:danger.stunned",
+   "spoken": "Đang bị choáng",
+   "key": "69ef556ab2e68d5a1814b1fb43d5bae2"
+  },
+  {
+   "id": "lanepick.title",
+   "say": "Chọn 2 hero địch đi lane cùng anh",
+   "src": "locales:lanepick.title",
+   "spoken": "Chọn hai hero địch đi lane cùng anh",
+   "key": "036b90626c93c93393b0c45a39489e82"
+  },
+  {
+   "id": "ob.voice_sample",
+   "say": "Rune Bounty sau 30 giây.",
+   "src": "locales:ob.voice_sample",
+   "spoken": "Rune Bounty sau ba mươi giây.",
+   "key": "5e383cb6f0c157ec6f7e7ec3df86acb1"
+  },
+  {
+   "id": "voice.lab_s1",
+   "say": "Bounty rune 30 giây",
+   "src": "locales:voice.lab_s1",
+   "spoken": "Bounty rune ba mươi giây",
+   "key": "c20fc5c3ab457d56affc1fe87ae56285"
+  },
+  {
+   "id": "voice.lab_s2",
+   "say": "THOÁT! Có 3 địch đang tới",
+   "src": "locales:voice.lab_s2",
+   "spoken": "THOÁT! Có ba địch đang tới",
+   "key": "ff738e0d94a4baff51fb535381c98edf"
+  },
+  {
+   "id": "voice.lab_s3",
+   "say": "Invoker: Cold Snap, Tornado, EMP",
+   "src": "locales:voice.lab_s3",
+   "spoken": "Invoker: Cold Snap, Tornado, EMP",
+   "key": "12de26bba283f4cd740e3596d813da49"
+  },
+  {
+   "id": "voice.test_line",
+   "say": "Bounty rune sau 15 giây",
+   "src": "locales:voice.test_line",
+   "spoken": "Bounty rune sau mười lăm giây",
+   "key": "bf8682fb39cb5f5e80f74a1c83f00463"
+  },
+  {
+   "id": "danger.escape_with.Blink Dagger",
+   "say": "THOÁT: Blink Dagger",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Blink Dagger"
+   },
+   "spoken": "THOÁT: Blink Dagger",
+   "key": "6c9bfcc07fdc1a40b851f410f11f66ea"
+  },
+  {
+   "id": "danger.escape_with.Force Staff",
+   "say": "THOÁT: Force Staff",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Force Staff"
+   },
+   "spoken": "THOÁT: Force Staff",
+   "key": "fb026fdb7f14a6c40e86a24b826616a3"
+  },
+  {
+   "id": "danger.escape_with.Hurricane Pike",
+   "say": "THOÁT: Hurricane Pike",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Hurricane Pike"
+   },
+   "spoken": "THOÁT: Hurricane Pike",
+   "key": "fb4fb36565e6a5e077b8c9583aaa10d7"
+  },
+  {
+   "id": "danger.escape_with.Black King Bar",
+   "say": "THOÁT: Black King Bar",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Black King Bar"
+   },
+   "spoken": "THOÁT: Black King Bar",
+   "key": "360e561c9b8a1153dbde5463192a5150"
+  },
+  {
+   "id": "danger.escape_with.Glimmer Cape",
+   "say": "THOÁT: Glimmer Cape",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Glimmer Cape"
+   },
+   "spoken": "THOÁT: Glimmer Cape",
+   "key": "27f6264dd18a7021346104797022b1c2"
+  },
+  {
+   "id": "danger.escape_with.Manta Style",
+   "say": "THOÁT: Manta Style",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Manta Style"
+   },
+   "spoken": "THOÁT: Manta Style",
+   "key": "1fe7b5cc00446b971c9bb84f9a350907"
+  },
+  {
+   "id": "danger.escape_with.Ghost Scepter",
+   "say": "THOÁT: Ghost Scepter",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Ghost Scepter"
+   },
+   "spoken": "THOÁT: Ghost Scepter",
+   "key": "58f27cd0fb783a36f714e779f0600ef6"
+  },
+  {
+   "id": "danger.escape_with.Eul's Scepter",
+   "say": "THOÁT: Eul's Scepter",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Eul's Scepter"
+   },
+   "spoken": "THOÁT: Eul's Scepter",
+   "key": "8110f43396c8b71f6de53bc83f534f9b"
+  },
+  {
+   "id": "danger.escape_with.Wind Waker",
+   "say": "THOÁT: Wind Waker",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Wind Waker"
+   },
+   "spoken": "THOÁT: Wind Waker",
+   "key": "75e3c162197c9027d4f091cf922bc45c"
+  },
+  {
+   "id": "danger.escape_with.Shadow Blade",
+   "say": "THOÁT: Shadow Blade",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Shadow Blade"
+   },
+   "spoken": "THOÁT: Shadow Blade",
+   "key": "ce3458e8c3d2339b195210eeb78bea5c"
+  },
+  {
+   "id": "danger.escape_with.Silver Edge",
+   "say": "THOÁT: Silver Edge",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Silver Edge"
+   },
+   "spoken": "THOÁT: Silver Edge",
+   "key": "30222b7bef792d66793d2c342f7c5a3c"
+  },
+  {
+   "id": "danger.escape_with.Linken's Sphere",
+   "say": "THOÁT: Linken's Sphere",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Linken's Sphere"
+   },
+   "spoken": "THOÁT: Linken's Sphere",
+   "key": "9da0a1c7b46d13e6b5bd12892bda7199"
+  },
+  {
+   "id": "danger.escape_with.Lotus Orb",
+   "say": "THOÁT: Lotus Orb",
+   "src": "locales:danger.escape_with",
+   "vars": {
+    "name": "Lotus Orb"
+   },
+   "spoken": "THOÁT: Lotus Orb",
+   "key": "2a7e78dfb73216768578338590facb2c"
+  },
+  {
+   "id": "tips.toast_title.Abaddon",
+   "say": "Mẹo · Abaddon",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Abaddon"
+   },
+   "spoken": "Mẹo, Abaddon",
+   "key": "721b893d34e62fcc4ffb78b5d34380c6"
+  },
+  {
+   "id": "tips.toast_title.Alchemist",
+   "say": "Mẹo · Alchemist",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Alchemist"
+   },
+   "spoken": "Mẹo, Alchemist",
+   "key": "b8419adb0ec66bc370ee68e52fac4b01"
+  },
+  {
+   "id": "tips.toast_title.Ancient Apparition",
+   "say": "Mẹo · Ancient Apparition",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Ancient Apparition"
+   },
+   "spoken": "Mẹo, Ancient Apparition",
+   "key": "e18a37b6a374964872929fa824e4ec46"
+  },
+  {
+   "id": "tips.toast_title.Anti-Mage",
+   "say": "Mẹo · Anti-Mage",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Anti-Mage"
+   },
+   "spoken": "Mẹo, Anti-Mage",
+   "key": "6a72a36c16f3c650164f34f8386f2091"
+  },
+  {
+   "id": "tips.toast_title.Arc Warden",
+   "say": "Mẹo · Arc Warden",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Arc Warden"
+   },
+   "spoken": "Mẹo, Arc Warden",
+   "key": "f3dbce6bab5590db00fa0acad5f8fc7d"
+  },
+  {
+   "id": "tips.toast_title.Axe",
+   "say": "Mẹo · Axe",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Axe"
+   },
+   "spoken": "Mẹo, Axe",
+   "key": "8cf42b5f124fe70b12bcda2187e3a135"
+  },
+  {
+   "id": "tips.toast_title.Bane",
+   "say": "Mẹo · Bane",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Bane"
+   },
+   "spoken": "Mẹo, Bane",
+   "key": "23f71257f3403de35199e70522b9dcb7"
+  },
+  {
+   "id": "tips.toast_title.Batrider",
+   "say": "Mẹo · Batrider",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Batrider"
+   },
+   "spoken": "Mẹo, Batrider",
+   "key": "fd504c2272e7a021dca35127954958e5"
+  },
+  {
+   "id": "tips.toast_title.Beastmaster",
+   "say": "Mẹo · Beastmaster",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Beastmaster"
+   },
+   "spoken": "Mẹo, Beastmaster",
+   "key": "411d6ac1b4f50ebe75978ff6c4531adf"
+  },
+  {
+   "id": "tips.toast_title.Bloodseeker",
+   "say": "Mẹo · Bloodseeker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Bloodseeker"
+   },
+   "spoken": "Mẹo, Bloodseeker",
+   "key": "47039c0ebde18b29e6ca3161b5e600c6"
+  },
+  {
+   "id": "tips.toast_title.Bounty Hunter",
+   "say": "Mẹo · Bounty Hunter",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Bounty Hunter"
+   },
+   "spoken": "Mẹo, Bounty Hunter",
+   "key": "3a161b051b1c61dcc9e07a8fd3efc123"
+  },
+  {
+   "id": "tips.toast_title.Brewmaster",
+   "say": "Mẹo · Brewmaster",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Brewmaster"
+   },
+   "spoken": "Mẹo, Brewmaster",
+   "key": "9b97b12562ed55d7a44e370186d5aa36"
+  },
+  {
+   "id": "tips.toast_title.Bristleback",
+   "say": "Mẹo · Bristleback",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Bristleback"
+   },
+   "spoken": "Mẹo, Bristleback",
+   "key": "fd73d184b1ee07d0f94cbf9394f7d113"
+  },
+  {
+   "id": "tips.toast_title.Broodmother",
+   "say": "Mẹo · Broodmother",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Broodmother"
+   },
+   "spoken": "Mẹo, Broodmother",
+   "key": "639690dd1ee7d11ecb46808c8225605f"
+  },
+  {
+   "id": "tips.toast_title.Centaur Warrunner",
+   "say": "Mẹo · Centaur Warrunner",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Centaur Warrunner"
+   },
+   "spoken": "Mẹo, Centaur Warrunner",
+   "key": "c63435498f0e47e780c577489a165d86"
+  },
+  {
+   "id": "tips.toast_title.Chaos Knight",
+   "say": "Mẹo · Chaos Knight",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Chaos Knight"
+   },
+   "spoken": "Mẹo, Chaos Knight",
+   "key": "d7f9d9c71cfe9180a1d626faaf500fdf"
+  },
+  {
+   "id": "tips.toast_title.Chen",
+   "say": "Mẹo · Chen",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Chen"
+   },
+   "spoken": "Mẹo, Chen",
+   "key": "b5e58fac94ed257fa08a4d11c8158c14"
+  },
+  {
+   "id": "tips.toast_title.Clinkz",
+   "say": "Mẹo · Clinkz",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Clinkz"
+   },
+   "spoken": "Mẹo, Clinkz",
+   "key": "178ad9c6be70690fdc2416781b1d4dd3"
+  },
+  {
+   "id": "tips.toast_title.Clockwerk",
+   "say": "Mẹo · Clockwerk",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Clockwerk"
+   },
+   "spoken": "Mẹo, Clockwerk",
+   "key": "42827b393dccb4c6dd17abf44fc4ce3d"
+  },
+  {
+   "id": "tips.toast_title.Crystal Maiden",
+   "say": "Mẹo · Crystal Maiden",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Crystal Maiden"
+   },
+   "spoken": "Mẹo, Crystal Maiden",
+   "key": "f77775b9f0a34b0f7cb71989f48355e7"
+  },
+  {
+   "id": "tips.toast_title.Dark Seer",
+   "say": "Mẹo · Dark Seer",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Dark Seer"
+   },
+   "spoken": "Mẹo, Dark Seer",
+   "key": "eb2d51c51e57c847afec3e62c4c79961"
+  },
+  {
+   "id": "tips.toast_title.Dark Willow",
+   "say": "Mẹo · Dark Willow",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Dark Willow"
+   },
+   "spoken": "Mẹo, Dark Willow",
+   "key": "97935bba5e8cd0e3330d88ef9bc4ea3b"
+  },
+  {
+   "id": "tips.toast_title.Dawnbreaker",
+   "say": "Mẹo · Dawnbreaker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Dawnbreaker"
+   },
+   "spoken": "Mẹo, Dawnbreaker",
+   "key": "11a27677f965eeda5fdea0dbc84b2cad"
+  },
+  {
+   "id": "tips.toast_title.Dazzle",
+   "say": "Mẹo · Dazzle",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Dazzle"
+   },
+   "spoken": "Mẹo, Dazzle",
+   "key": "4dd0bc071ed2ef992a057077b8a282be"
+  },
+  {
+   "id": "tips.toast_title.Death Prophet",
+   "say": "Mẹo · Death Prophet",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Death Prophet"
+   },
+   "spoken": "Mẹo, Death Prophet",
+   "key": "ff8ce12b3bf3a365fe6228c6d6fff4f5"
+  },
+  {
+   "id": "tips.toast_title.Disruptor",
+   "say": "Mẹo · Disruptor",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Disruptor"
+   },
+   "spoken": "Mẹo, Disruptor",
+   "key": "6651443ef70ec063166852c4a9f255af"
+  },
+  {
+   "id": "tips.toast_title.Doom",
+   "say": "Mẹo · Doom",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Doom"
+   },
+   "spoken": "Mẹo, Doom",
+   "key": "c3f6c4495782ee64c623e83df0becd84"
+  },
+  {
+   "id": "tips.toast_title.Dragon Knight",
+   "say": "Mẹo · Dragon Knight",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Dragon Knight"
+   },
+   "spoken": "Mẹo, Dragon Knight",
+   "key": "9b8784dc841d144466d5ff7b90e1aa55"
+  },
+  {
+   "id": "tips.toast_title.Drow Ranger",
+   "say": "Mẹo · Drow Ranger",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Drow Ranger"
+   },
+   "spoken": "Mẹo, Drow Ranger",
+   "key": "64e6c4407da3f21e84136644efdfa2b6"
+  },
+  {
+   "id": "tips.toast_title.Earth Spirit",
+   "say": "Mẹo · Earth Spirit",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Earth Spirit"
+   },
+   "spoken": "Mẹo, Earth Spirit",
+   "key": "6b0ef34a492c88345b8d1e5c9dda0f36"
+  },
+  {
+   "id": "tips.toast_title.Earthshaker",
+   "say": "Mẹo · Earthshaker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Earthshaker"
+   },
+   "spoken": "Mẹo, Earthshaker",
+   "key": "7e035b96730f5ad863542eb96406f74c"
+  },
+  {
+   "id": "tips.toast_title.Elder Titan",
+   "say": "Mẹo · Elder Titan",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Elder Titan"
+   },
+   "spoken": "Mẹo, Elder Titan",
+   "key": "d9d1062ca008486cb4c05b1876a10280"
+  },
+  {
+   "id": "tips.toast_title.Ember Spirit",
+   "say": "Mẹo · Ember Spirit",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Ember Spirit"
+   },
+   "spoken": "Mẹo, Ember Spirit",
+   "key": "9117de17062637c6c7371d36d93ab3f3"
+  },
+  {
+   "id": "tips.toast_title.Enchantress",
+   "say": "Mẹo · Enchantress",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Enchantress"
+   },
+   "spoken": "Mẹo, Enchantress",
+   "key": "d5fc2e1a41edfb3c3e47f32f752befac"
+  },
+  {
+   "id": "tips.toast_title.Enigma",
+   "say": "Mẹo · Enigma",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Enigma"
+   },
+   "spoken": "Mẹo, Enigma",
+   "key": "126806050bf3b8bc6c4e5e89853a293d"
+  },
+  {
+   "id": "tips.toast_title.Faceless Void",
+   "say": "Mẹo · Faceless Void",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Faceless Void"
+   },
+   "spoken": "Mẹo, Faceless Void",
+   "key": "5e63c3c18b09f257a33beb3d79c2b175"
+  },
+  {
+   "id": "tips.toast_title.Grimstroke",
+   "say": "Mẹo · Grimstroke",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Grimstroke"
+   },
+   "spoken": "Mẹo, Grimstroke",
+   "key": "31270c00b563547fcfc28e5af8530529"
+  },
+  {
+   "id": "tips.toast_title.Gyrocopter",
+   "say": "Mẹo · Gyrocopter",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Gyrocopter"
+   },
+   "spoken": "Mẹo, Gyrocopter",
+   "key": "614f8d897962115a06945efd48c39d20"
+  },
+  {
+   "id": "tips.toast_title.Hoodwink",
+   "say": "Mẹo · Hoodwink",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Hoodwink"
+   },
+   "spoken": "Mẹo, Hoodwink",
+   "key": "7c715c58e5a5710b48f5ab0cc6bcedc2"
+  },
+  {
+   "id": "tips.toast_title.Huskar",
+   "say": "Mẹo · Huskar",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Huskar"
+   },
+   "spoken": "Mẹo, Huskar",
+   "key": "a03806f512ca7de67dfc2ce4c78ad79d"
+  },
+  {
+   "id": "tips.toast_title.Invoker",
+   "say": "Mẹo · Invoker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Invoker"
+   },
+   "spoken": "Mẹo, Invoker",
+   "key": "a043611835bd2ed76e559d51dfef1ff8"
+  },
+  {
+   "id": "tips.toast_title.Io",
+   "say": "Mẹo · Io",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Io"
+   },
+   "spoken": "Mẹo, Io",
+   "key": "6b0ed188e076ab08b54df56591ac1691"
+  },
+  {
+   "id": "tips.toast_title.Jakiro",
+   "say": "Mẹo · Jakiro",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Jakiro"
+   },
+   "spoken": "Mẹo, Jakiro",
+   "key": "0d6cf53a27d197c3e4741845f42d2c26"
+  },
+  {
+   "id": "tips.toast_title.Juggernaut",
+   "say": "Mẹo · Juggernaut",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Juggernaut"
+   },
+   "spoken": "Mẹo, Juggernaut",
+   "key": "03c719abed2423341d9f827d3cffb677"
+  },
+  {
+   "id": "tips.toast_title.Keeper of the Light",
+   "say": "Mẹo · Keeper of the Light",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Keeper of the Light"
+   },
+   "spoken": "Mẹo, Keeper of the Light",
+   "key": "e6d57eb8207132245db4b81f4bf5d006"
+  },
+  {
+   "id": "tips.toast_title.Kez",
+   "say": "Mẹo · Kez",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Kez"
+   },
+   "spoken": "Mẹo, Kez",
+   "key": "b07376f46ab84cda723efbb38ab6ace0"
+  },
+  {
+   "id": "tips.toast_title.Kunkka",
+   "say": "Mẹo · Kunkka",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Kunkka"
+   },
+   "spoken": "Mẹo, Kunkka",
+   "key": "ff7988534a84620af36332cbfeb162a5"
+  },
+  {
+   "id": "tips.toast_title.Largo",
+   "say": "Mẹo · Largo",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Largo"
+   },
+   "spoken": "Mẹo, Largo",
+   "key": "906fe58b5b7a0f5c53eb7d47110a2cf0"
+  },
+  {
+   "id": "tips.toast_title.Legion Commander",
+   "say": "Mẹo · Legion Commander",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Legion Commander"
+   },
+   "spoken": "Mẹo, Legion Commander",
+   "key": "d56db496efe2b2da98ee76b5cbfb9b43"
+  },
+  {
+   "id": "tips.toast_title.Leshrac",
+   "say": "Mẹo · Leshrac",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Leshrac"
+   },
+   "spoken": "Mẹo, Leshrac",
+   "key": "53fcbbef93b83e5e6f5e66595997c884"
+  },
+  {
+   "id": "tips.toast_title.Lich",
+   "say": "Mẹo · Lich",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Lich"
+   },
+   "spoken": "Mẹo, Lich",
+   "key": "ea03498abaf17eb754e4c5e28e4ead7d"
+  },
+  {
+   "id": "tips.toast_title.Lifestealer",
+   "say": "Mẹo · Lifestealer",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Lifestealer"
+   },
+   "spoken": "Mẹo, Lifestealer",
+   "key": "de6b054b2ca425cfce1f54082b68f0d6"
+  },
+  {
+   "id": "tips.toast_title.Lina",
+   "say": "Mẹo · Lina",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Lina"
+   },
+   "spoken": "Mẹo, Lina",
+   "key": "c1cab08092778655b8d5bbd053dd86aa"
+  },
+  {
+   "id": "tips.toast_title.Lion",
+   "say": "Mẹo · Lion",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Lion"
+   },
+   "spoken": "Mẹo, Lion",
+   "key": "71453508c15eae6d6d41ee00fe59cce0"
+  },
+  {
+   "id": "tips.toast_title.Lone Druid",
+   "say": "Mẹo · Lone Druid",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Lone Druid"
+   },
+   "spoken": "Mẹo, Lone Druid",
+   "key": "400c6982531c14b15815a93abd4fa5b2"
+  },
+  {
+   "id": "tips.toast_title.Luna",
+   "say": "Mẹo · Luna",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Luna"
+   },
+   "spoken": "Mẹo, Luna",
+   "key": "b446ab1c52b0c8789a8ecf172c9d0b4d"
+  },
+  {
+   "id": "tips.toast_title.Lycan",
+   "say": "Mẹo · Lycan",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Lycan"
+   },
+   "spoken": "Mẹo, Lycan",
+   "key": "4c463ea0c766d329277e3fd76828e814"
+  },
+  {
+   "id": "tips.toast_title.Magnus",
+   "say": "Mẹo · Magnus",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Magnus"
+   },
+   "spoken": "Mẹo, Magnus",
+   "key": "e393d79688c2d5b5cdfb30c7b47fb0ad"
+  },
+  {
+   "id": "tips.toast_title.Marci",
+   "say": "Mẹo · Marci",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Marci"
+   },
+   "spoken": "Mẹo, Marci",
+   "key": "11aa41f448c44c55918d5bb8a74f2760"
+  },
+  {
+   "id": "tips.toast_title.Mars",
+   "say": "Mẹo · Mars",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Mars"
+   },
+   "spoken": "Mẹo, Mars",
+   "key": "ee2c55c67f10d8fb61e145ae85467f7f"
+  },
+  {
+   "id": "tips.toast_title.Medusa",
+   "say": "Mẹo · Medusa",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Medusa"
+   },
+   "spoken": "Mẹo, Medusa",
+   "key": "05891e297535c733ee138f592730b5a5"
+  },
+  {
+   "id": "tips.toast_title.Meepo",
+   "say": "Mẹo · Meepo",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Meepo"
+   },
+   "spoken": "Mẹo, Meepo",
+   "key": "4b3d3798058adda547f38fd2969c982f"
+  },
+  {
+   "id": "tips.toast_title.Mirana",
+   "say": "Mẹo · Mirana",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Mirana"
+   },
+   "spoken": "Mẹo, Mirana",
+   "key": "7aebb3fa7a6153dbcb77e08d7b519f8e"
+  },
+  {
+   "id": "tips.toast_title.Monkey King",
+   "say": "Mẹo · Monkey King",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Monkey King"
+   },
+   "spoken": "Mẹo, Monkey King",
+   "key": "7e2e60a04a7654c1bc3616e93ccf5738"
+  },
+  {
+   "id": "tips.toast_title.Morphling",
+   "say": "Mẹo · Morphling",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Morphling"
+   },
+   "spoken": "Mẹo, Morphling",
+   "key": "8393b6c72bc30d39a348b73faaea6fcc"
+  },
+  {
+   "id": "tips.toast_title.Muerta",
+   "say": "Mẹo · Muerta",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Muerta"
+   },
+   "spoken": "Mẹo, Muerta",
+   "key": "fc346e8c3b12c270478b1e288f764d70"
+  },
+  {
+   "id": "tips.toast_title.Naga Siren",
+   "say": "Mẹo · Naga Siren",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Naga Siren"
+   },
+   "spoken": "Mẹo, Naga Siren",
+   "key": "29a40cff6ca521a400b98adb1825494f"
+  },
+  {
+   "id": "tips.toast_title.Nature's Prophet",
+   "say": "Mẹo · Nature's Prophet",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Nature's Prophet"
+   },
+   "spoken": "Mẹo, Nature's Prophet",
+   "key": "cd4f559c44b330e1663a0231472ae390"
+  },
+  {
+   "id": "tips.toast_title.Necrophos",
+   "say": "Mẹo · Necrophos",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Necrophos"
+   },
+   "spoken": "Mẹo, Necrophos",
+   "key": "b1d27206fe8e7da435db50260a829147"
+  },
+  {
+   "id": "tips.toast_title.Night Stalker",
+   "say": "Mẹo · Night Stalker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Night Stalker"
+   },
+   "spoken": "Mẹo, Night Stalker",
+   "key": "89b65b294830df65aba3dc7c58a8e2a8"
+  },
+  {
+   "id": "tips.toast_title.Nyx Assassin",
+   "say": "Mẹo · Nyx Assassin",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Nyx Assassin"
+   },
+   "spoken": "Mẹo, Nyx Assassin",
+   "key": "4472cabbabba64146ab9e0dd5d0add88"
+  },
+  {
+   "id": "tips.toast_title.Ogre Magi",
+   "say": "Mẹo · Ogre Magi",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Ogre Magi"
+   },
+   "spoken": "Mẹo, Ogre Magi",
+   "key": "fac82f756b29bbe8ea8b6a2feb448535"
+  },
+  {
+   "id": "tips.toast_title.Omniknight",
+   "say": "Mẹo · Omniknight",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Omniknight"
+   },
+   "spoken": "Mẹo, Omniknight",
+   "key": "8a215c05e2c412c5ccb97bcbc2c6b863"
+  },
+  {
+   "id": "tips.toast_title.Oracle",
+   "say": "Mẹo · Oracle",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Oracle"
+   },
+   "spoken": "Mẹo, Oracle",
+   "key": "9fb2f63f335a97428d715559fb178ed2"
+  },
+  {
+   "id": "tips.toast_title.Outworld Devourer",
+   "say": "Mẹo · Outworld Devourer",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Outworld Devourer"
+   },
+   "spoken": "Mẹo, Outworld Devourer",
+   "key": "b1a5c33c6214eec5004206c15c3de689"
+  },
+  {
+   "id": "tips.toast_title.Pangolier",
+   "say": "Mẹo · Pangolier",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Pangolier"
+   },
+   "spoken": "Mẹo, Pangolier",
+   "key": "825a3365d2ed18a2f37f5805289dc68a"
+  },
+  {
+   "id": "tips.toast_title.Phantom Assassin",
+   "say": "Mẹo · Phantom Assassin",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Phantom Assassin"
+   },
+   "spoken": "Mẹo, Phantom Assassin",
+   "key": "3f93baea26cda53af998e9299489be4b"
+  },
+  {
+   "id": "tips.toast_title.Phantom Lancer",
+   "say": "Mẹo · Phantom Lancer",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Phantom Lancer"
+   },
+   "spoken": "Mẹo, Phantom Lancer",
+   "key": "82c8d1f53afc86201b92debe7cb16bb7"
+  },
+  {
+   "id": "tips.toast_title.Phoenix",
+   "say": "Mẹo · Phoenix",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Phoenix"
+   },
+   "spoken": "Mẹo, Phoenix",
+   "key": "6dcd222f95a1bc856ecc7bf3c51bf2e6"
+  },
+  {
+   "id": "tips.toast_title.Primal Beast",
+   "say": "Mẹo · Primal Beast",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Primal Beast"
+   },
+   "spoken": "Mẹo, Primal Beast",
+   "key": "d8b37fefa37d83bf460739d4fa8848bb"
+  },
+  {
+   "id": "tips.toast_title.Puck",
+   "say": "Mẹo · Puck",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Puck"
+   },
+   "spoken": "Mẹo, Puck",
+   "key": "7dc0e246bca6ba62c1bb133eb19dd39a"
+  },
+  {
+   "id": "tips.toast_title.Pudge",
+   "say": "Mẹo · Pudge",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Pudge"
+   },
+   "spoken": "Mẹo, Pudge",
+   "key": "91be80f1c8686260e868aba8b6e4515d"
+  },
+  {
+   "id": "tips.toast_title.Pugna",
+   "say": "Mẹo · Pugna",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Pugna"
+   },
+   "spoken": "Mẹo, Pugna",
+   "key": "794724399f76190f8c00638e00f260fd"
+  },
+  {
+   "id": "tips.toast_title.Queen of Pain",
+   "say": "Mẹo · Queen of Pain",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Queen of Pain"
+   },
+   "spoken": "Mẹo, Queen of Pain",
+   "key": "96ba58d2736be75f02527d41026e97f2"
+  },
+  {
+   "id": "tips.toast_title.Razor",
+   "say": "Mẹo · Razor",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Razor"
+   },
+   "spoken": "Mẹo, Razor",
+   "key": "2a8851567e0ab76221d62bd6f8310c63"
+  },
+  {
+   "id": "tips.toast_title.Riki",
+   "say": "Mẹo · Riki",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Riki"
+   },
+   "spoken": "Mẹo, Riki",
+   "key": "8e2093274e52687919980fbad840a5c5"
+  },
+  {
+   "id": "tips.toast_title.Ring Master",
+   "say": "Mẹo · Ring Master",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Ring Master"
+   },
+   "spoken": "Mẹo, Ring Master",
+   "key": "37847c00b68b90b7d3c4697345fc870b"
+  },
+  {
+   "id": "tips.toast_title.Rubick",
+   "say": "Mẹo · Rubick",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Rubick"
+   },
+   "spoken": "Mẹo, Rubick",
+   "key": "5f96296754c35b8cf03ef18a06729d80"
+  },
+  {
+   "id": "tips.toast_title.Sand King",
+   "say": "Mẹo · Sand King",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Sand King"
+   },
+   "spoken": "Mẹo, Sand King",
+   "key": "7f0928ac5741048ffb665062bc657adf"
+  },
+  {
+   "id": "tips.toast_title.Shadow Demon",
+   "say": "Mẹo · Shadow Demon",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Shadow Demon"
+   },
+   "spoken": "Mẹo, Shadow Demon",
+   "key": "e5e512104f1b313b89f45c010f3fdc63"
+  },
+  {
+   "id": "tips.toast_title.Shadow Fiend",
+   "say": "Mẹo · Shadow Fiend",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Shadow Fiend"
+   },
+   "spoken": "Mẹo, Shadow Fiend",
+   "key": "95f07d5624ccc435d4df4ce2916dc3d4"
+  },
+  {
+   "id": "tips.toast_title.Shadow Shaman",
+   "say": "Mẹo · Shadow Shaman",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Shadow Shaman"
+   },
+   "spoken": "Mẹo, Shadow Shaman",
+   "key": "27abf1eba8b08ef95526334c19641263"
+  },
+  {
+   "id": "tips.toast_title.Silencer",
+   "say": "Mẹo · Silencer",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Silencer"
+   },
+   "spoken": "Mẹo, Silencer",
+   "key": "a1da10f98c0d6ccaf33ad9a6521f0f9c"
+  },
+  {
+   "id": "tips.toast_title.Skywrath Mage",
+   "say": "Mẹo · Skywrath Mage",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Skywrath Mage"
+   },
+   "spoken": "Mẹo, Skywrath Mage",
+   "key": "5ba14c73b3400b533f4277b4c315114f"
+  },
+  {
+   "id": "tips.toast_title.Slardar",
+   "say": "Mẹo · Slardar",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Slardar"
+   },
+   "spoken": "Mẹo, Slardar",
+   "key": "0f7e3f12215afacf55df60ceccb55963"
+  },
+  {
+   "id": "tips.toast_title.Slark",
+   "say": "Mẹo · Slark",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Slark"
+   },
+   "spoken": "Mẹo, Slark",
+   "key": "20bc075633ffa5c0e0b41141bb8cff3c"
+  },
+  {
+   "id": "tips.toast_title.Snapfire",
+   "say": "Mẹo · Snapfire",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Snapfire"
+   },
+   "spoken": "Mẹo, Snapfire",
+   "key": "ce8beae80594d2a81ec643a5ed530fdb"
+  },
+  {
+   "id": "tips.toast_title.Sniper",
+   "say": "Mẹo · Sniper",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Sniper"
+   },
+   "spoken": "Mẹo, Sniper",
+   "key": "6d937ec54a82d56e192a13d834ff5a3d"
+  },
+  {
+   "id": "tips.toast_title.Spectre",
+   "say": "Mẹo · Spectre",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Spectre"
+   },
+   "spoken": "Mẹo, Spectre",
+   "key": "988650569ae46807b3386e0adafbd4c5"
+  },
+  {
+   "id": "tips.toast_title.Spirit Breaker",
+   "say": "Mẹo · Spirit Breaker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Spirit Breaker"
+   },
+   "spoken": "Mẹo, Spirit Breaker",
+   "key": "ddd0921316329f637484a47157a9e7c7"
+  },
+  {
+   "id": "tips.toast_title.Storm Spirit",
+   "say": "Mẹo · Storm Spirit",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Storm Spirit"
+   },
+   "spoken": "Mẹo, Storm Spirit",
+   "key": "40f2df5d771fcda7de54a375f1a6dc59"
+  },
+  {
+   "id": "tips.toast_title.Sven",
+   "say": "Mẹo · Sven",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Sven"
+   },
+   "spoken": "Mẹo, Sven",
+   "key": "d10bad22dd63905f40df44dbb4427397"
+  },
+  {
+   "id": "tips.toast_title.Techies",
+   "say": "Mẹo · Techies",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Techies"
+   },
+   "spoken": "Mẹo, Techies",
+   "key": "16d7b40b87e81f31874ea0f4e9b8fdd8"
+  },
+  {
+   "id": "tips.toast_title.Templar Assassin",
+   "say": "Mẹo · Templar Assassin",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Templar Assassin"
+   },
+   "spoken": "Mẹo, Templar Assassin",
+   "key": "fb7de82234eecf5d144e142a767ded33"
+  },
+  {
+   "id": "tips.toast_title.Terrorblade",
+   "say": "Mẹo · Terrorblade",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Terrorblade"
+   },
+   "spoken": "Mẹo, Terrorblade",
+   "key": "d5012f4e5cc5b27c7718836b210768e0"
+  },
+  {
+   "id": "tips.toast_title.Tidehunter",
+   "say": "Mẹo · Tidehunter",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Tidehunter"
+   },
+   "spoken": "Mẹo, Tidehunter",
+   "key": "3cb6af20240b63e8ad08f349e413ca11"
+  },
+  {
+   "id": "tips.toast_title.Timbersaw",
+   "say": "Mẹo · Timbersaw",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Timbersaw"
+   },
+   "spoken": "Mẹo, Timbersaw",
+   "key": "c96452f92b7de428d494b809963f4705"
+  },
+  {
+   "id": "tips.toast_title.Tinker",
+   "say": "Mẹo · Tinker",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Tinker"
+   },
+   "spoken": "Mẹo, Tinker",
+   "key": "705473449656fdcd3c927c1b1033af83"
+  },
+  {
+   "id": "tips.toast_title.Tiny",
+   "say": "Mẹo · Tiny",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Tiny"
+   },
+   "spoken": "Mẹo, Tiny",
+   "key": "939b046e024a2d851fc3cd582a740f02"
+  },
+  {
+   "id": "tips.toast_title.Treant Protector",
+   "say": "Mẹo · Treant Protector",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Treant Protector"
+   },
+   "spoken": "Mẹo, Treant Protector",
+   "key": "b5bc7ed7145d16852a7561a00ac31262"
+  },
+  {
+   "id": "tips.toast_title.Troll Warlord",
+   "say": "Mẹo · Troll Warlord",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Troll Warlord"
+   },
+   "spoken": "Mẹo, Troll Warlord",
+   "key": "5570cde9c3c9fd14264a3ce2a09a0ade"
+  },
+  {
+   "id": "tips.toast_title.Tusk",
+   "say": "Mẹo · Tusk",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Tusk"
+   },
+   "spoken": "Mẹo, Tusk",
+   "key": "f4686cd2fe1189e746ad518e458e0467"
+  },
+  {
+   "id": "tips.toast_title.Underlord",
+   "say": "Mẹo · Underlord",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Underlord"
+   },
+   "spoken": "Mẹo, Underlord",
+   "key": "3d6842a47451dc1b8967523f8b9a187b"
+  },
+  {
+   "id": "tips.toast_title.Undying",
+   "say": "Mẹo · Undying",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Undying"
+   },
+   "spoken": "Mẹo, Undying",
+   "key": "e4bb51167406dc9d9dc1d62c1e6944a9"
+  },
+  {
+   "id": "tips.toast_title.Ursa",
+   "say": "Mẹo · Ursa",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Ursa"
+   },
+   "spoken": "Mẹo, Ursa",
+   "key": "48b628178d924bb0f945e139562e4e38"
+  },
+  {
+   "id": "tips.toast_title.Vengeful Spirit",
+   "say": "Mẹo · Vengeful Spirit",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Vengeful Spirit"
+   },
+   "spoken": "Mẹo, Vengeful Spirit",
+   "key": "3b26425f974c33429c7b300c0ed8c308"
+  },
+  {
+   "id": "tips.toast_title.Venomancer",
+   "say": "Mẹo · Venomancer",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Venomancer"
+   },
+   "spoken": "Mẹo, Venomancer",
+   "key": "f30c69c54cc7a9b3352d56ff0c30b56b"
+  },
+  {
+   "id": "tips.toast_title.Viper",
+   "say": "Mẹo · Viper",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Viper"
+   },
+   "spoken": "Mẹo, Viper",
+   "key": "c3378f6b1cdbafedd497cb74cb990375"
+  },
+  {
+   "id": "tips.toast_title.Visage",
+   "say": "Mẹo · Visage",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Visage"
+   },
+   "spoken": "Mẹo, Visage",
+   "key": "265670b765f966f1e0fd2b8803c4e11c"
+  },
+  {
+   "id": "tips.toast_title.Void Spirit",
+   "say": "Mẹo · Void Spirit",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Void Spirit"
+   },
+   "spoken": "Mẹo, Void Spirit",
+   "key": "9a7e6e2b12db2e9bfd3af599cc4d33ee"
+  },
+  {
+   "id": "tips.toast_title.Warlock",
+   "say": "Mẹo · Warlock",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Warlock"
+   },
+   "spoken": "Mẹo, Warlock",
+   "key": "a409abadea34c9cfc0647f4ea76618c3"
+  },
+  {
+   "id": "tips.toast_title.Weaver",
+   "say": "Mẹo · Weaver",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Weaver"
+   },
+   "spoken": "Mẹo, Weaver",
+   "key": "0e50eaa13e8c545c228eb6f26fa51e78"
+  },
+  {
+   "id": "tips.toast_title.Windranger",
+   "say": "Mẹo · Windranger",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Windranger"
+   },
+   "spoken": "Mẹo, Windranger",
+   "key": "b5ad285fc3888c0c36e667134d8fb261"
+  },
+  {
+   "id": "tips.toast_title.Winter Wyvern",
+   "say": "Mẹo · Winter Wyvern",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Winter Wyvern"
+   },
+   "spoken": "Mẹo, Winter Wyvern",
+   "key": "4709f818f9e71fd39ffa52ff2ca255b4"
+  },
+  {
+   "id": "tips.toast_title.Witch Doctor",
+   "say": "Mẹo · Witch Doctor",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Witch Doctor"
+   },
+   "spoken": "Mẹo, Witch Doctor",
+   "key": "50b62f83a732245fda057b26cc5c6de9"
+  },
+  {
+   "id": "tips.toast_title.Wraith King",
+   "say": "Mẹo · Wraith King",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Wraith King"
+   },
+   "spoken": "Mẹo, Wraith King",
+   "key": "69e4832c97cb4e36f13b08331b800a7e"
+  },
+  {
+   "id": "tips.toast_title.Zeus",
+   "say": "Mẹo · Zeus",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "Zeus"
+   },
+   "spoken": "Mẹo, Zeus",
+   "key": "6edb1ef195af022d3d6c0875e8ece650"
+  },
+  {
+   "id": "tips.toast_title.hero của anh",
+   "say": "Mẹo · hero của anh",
+   "src": "locales:tips.toast_title",
+   "vars": {
+    "who": "hero của anh"
+   },
+   "spoken": "Mẹo, hero của anh",
+   "key": "19394b79f486f6b3b3c7efe55ca05f13"
+  },
+  {
+   "id": "lane.common.sustain",
+   "say": "Mua đồ hồi phục",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Mua đồ hồi phục",
+   "key": "8b170830cef4c11d411974799038b9f1"
+  },
+  {
+   "id": "lane.common.xp",
+   "say": "Đứng hút kinh nghiệm",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Đứng hút kinh nghiệm",
+   "key": "6908bae7f4a0c419a3e668b21fcf2c5a"
+  },
+  {
+   "id": "lane.safe.gank",
+   "say": "Gọi đồng đội gank",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Gọi đồng đội gank",
+   "key": "f44888b02cbc5005479f2e2ab2431813"
+  },
+  {
+   "id": "lane.safe.pull",
+   "say": "Kéo lính (cùng support)",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Kéo lính",
+   "key": "174bd54784f6714994009e6e14c29c97"
+  },
+  {
+   "id": "lane.safe.jungle",
+   "say": "Vào rừng farm",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Vào rừng farm",
+   "key": "23fcacf3c054ffc17fd0b8c5e5ddbb59"
+  },
+  {
+   "id": "lane.safe.swap",
+   "say": "Đổi lane",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Đổi lane",
+   "key": "2e3731250e50d179428d30480a04b390"
+  },
+  {
+   "id": "lane.off.xp_off",
+   "say": "Ưu tiên kinh nghiệm hơn last hit",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Ưu tiên kinh nghiệm hơn last hit",
+   "key": "9c0f0a158fb5b33a134d3ef31f15cae8"
+  },
+  {
+   "id": "lane.off.jungle",
+   "say": "Đánh trại lớn / kéo trại",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Đánh trại lớn kéo trại",
+   "key": "e7a0b99de7cc91d1171a7dc4f7f4c913"
+  },
+  {
+   "id": "lane.mid.rune",
+   "say": "Lấy rune hồi phục",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Lấy rune hồi phục",
+   "key": "297087f149f04e8bd277fcfdaabdfd4d"
+  },
+  {
+   "id": "lane.mid.gank",
+   "say": "Gọi rừng / support hỗ trợ",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Gọi rừng support hỗ trợ",
+   "key": "d81ca9f48b2ce04443e6d90c6bc4134d"
+  },
+  {
+   "id": "lane.mid.tower",
+   "say": "Giữ lính dưới trụ",
+   "src": "knowledge/lane-help.json",
+   "spoken": "Giữ lính dưới trụ",
+   "key": "951b5035c511e27ca99d5a27a733c8e2"
+  },
+  {
+   "id": "event.midway",
+   "say": "Midway of Madness",
+   "src": "events/list/midway.json",
+   "spoken": "Midway of Madness",
+   "key": "94340d63ca18e3329286ab4394be08b8"
+  }
+ ]
+}

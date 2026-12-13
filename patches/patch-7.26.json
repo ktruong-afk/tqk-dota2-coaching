@@ -1,0 +1,22 @@
+{
+  "patch": "7.26",
+  "id": 45,
+  "date": "2020-04-18T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_26",
+  "general": [
+    "This release is focused only on the following systemic changes. Once these changes settle a bit, there will be follow up hero and item specific adjustments.",
+    "<br>",
+    "Attributes no longer provide Magic Resistance, Spell Amplification and Movement Speed for Strength, Intelligence and Agility respectively.",
+    "<br>",
+    "Gold bounties reduced by 10% (affects buildings, lane creeps, neutrals and heroes)",
+    "Kill streak gold is reduced by 50%"
+  ],
+  "items": {},
+  "heroes": {},
+  "counts": {
+    "general": 6,
+    "items": 0,
+    "heroes": 0,
+    "heroNotes": 0
+  }
+}

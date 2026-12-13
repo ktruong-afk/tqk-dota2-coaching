@@ -1,0 +1,58 @@
+{
+ "_note": "GIẢ ĐỊNH — anh chỉnh cho đúng cảm giác trận. 'budget_gpm' = vàng/phút có thể dành cho đồ khắc chế sau khi trừ giày, ward, đồ bắt buộc. ETA = cost / budget_gpm (phút, tính từ đầu trận).",
+ "budget_gpm": {
+  "pos1": 380,
+  "pos2": 420,
+  "pos3": 330,
+  "pos4": 190,
+  "pos5": 140
+ },
+ "income_note": "Support (pos4/5) thường gom đồ chậm; pos2/pos3 hợp để cầm món khắc chế đắt sớm.",
+ "hero_combat_note": "Mốc cấp 6 (ulti) mid ≈ phút 6–7; Armlet / BKB của carry nhanh ≈ phút 10–14.",
+ "networth_curve": {
+  "pos1": {
+   "0": 600,
+   "10": 3417,
+   "15": 5711,
+   "20": 8604,
+   "30": 15151
+  },
+  "pos2": {
+   "0": 600,
+   "10": 3390,
+   "15": 5475,
+   "20": 7858,
+   "30": 13178
+  },
+  "pos3": {
+   "0": 600,
+   "10": 3208,
+   "15": 5204,
+   "20": 7494,
+   "30": 12318
+  },
+  "pos4": {
+   "0": 600,
+   "10": 1899,
+   "15": 3112,
+   "20": 4558,
+   "30": 7970
+  },
+  "pos5": {
+   "0": 600,
+   "10": 1868,
+   "15": 3055,
+   "20": 4445,
+   "30": 7706
+  }
+ },
+ "essentials": {
+  "pos1": 1000,
+  "pos2": 1000,
+  "pos3": 1000,
+  "pos4": 900,
+  "pos5": 900
+ },
+ "eta_model": "networth",
+ "_note2": "ETA = phút net worth trung vị (LEGEND_ANCIENT, theo vị trí) đạt giá đồ + essentials (giày / đồ bắt buộc). Số liệu thật từ crawl timing; essentials là giả định."
+}

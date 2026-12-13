@@ -1,0 +1,119 @@
+{
+  "patch": "7.07",
+  "id": 26,
+  "date": "2017-10-31T23:00:00Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_07",
+  "general": [
+    "All hero Talent Trees have been redesigned. Many new ability-specific talents have been added.",
+    "Slippers cost reduced from 150 to 135",
+    "Mantle cost reduced from 150 to 135",
+    "Wraith Band Recipe reduced from 170 to 165",
+    "Bracer recipe reduced from 175 to 165",
+    "Null recipe increased from 155 to 165",
+    "Wraith/Bracer/Null no longer give +3 attack damage. They now give an additional +1 to primary attribute.",
+    "Veil no longer provides +6 Damage",
+    "Veil Intelligence bonus increased from +12 to +14",
+    "Dagon no longer provides +9 Damage.",
+    "Dagon Intelligence bonus increased +2",
+    "Drums of Endurance no longer provide +3 Damage.",
+    "Drums of Endurance Strength bonus increased +1",
+    "Rod of Atos no longer provides +6 Damage.",
+    "Perseverance no longer gives +10 Damage.",
+    "Linken's Sphere no longer gives +15 Damage.",
+    "Refresher Orb no longer gives +20 Damage.",
+    "Refresher Orb mana regen increased from 250 to 300%",
+    "Lotus Orb no longer gives +10 Damage.",
+    "Removed the following items from the side shop: Quarterstaff, Orb of Venom, Blades of Attack, Sage's Mask, Stout Shield, Ring of Regeneration, Ring of health, Bottle (1 charge)",
+    "Added the following item to the side shop: Ring of Protection",
+    "Added the following items to Secret Shop: Voidstone, Ring of Health, Bottle (full charge)",
+    "Observer Wards cost increased from 60 to 80",
+    "Observer Wards XP bounty increased from 25 to 100",
+    "Tango cost rescaled from 125 for 4 uses to 150 for 5 uses",
+    "Smoke of Deceit cost increased from 50 to 80",
+    "Courier cost increased from 100 to 200",
+    "Ground Courier movement speed increased from 350 to 380",
+    "Flying Courier speed increased from 430 to 450",
+    "Flying Courier upgrade can no longer be purchased. Courier now upgrades automatically at 3 minutes.",
+    "Flying Courier now has Courier Shield instead of the Haste ability (200 CD, Duration: 2).",
+    "Courier can no longer refill Bottle.",
+    "Courier can no longer be purchased more than once."
+  ],
+  "items": {
+    "aether_lens": [
+      "Item Reworked",
+      "Default: OLD:",
+      "Default: Provides:",
+      "+220 Cast Range",
+      "+250 Mana",
+      "+100% Mana Regeneration",
+      "+6% Spell Amp",
+      "Default: NEW:",
+      "Default: Provides:",
+      "+250 Cast Range",
+      "+450 Mana",
+      "+125% Mana Regeneration"
+    ],
+    "meteor_hammer": [
+      "New Item",
+      "Default: Requires:",
+      "Default: Ogre Axe (1000)",
+      "Default: Staff of Wizardry (1000)",
+      "Default: Ring of Regen (300)",
+      "Default: Sage's Mask (325)",
+      "Default: Total: 2625",
+      "Default: Provides:",
+      "Default: +12 Strength",
+      "Default: +12 Intelligence",
+      "Default: +4 HP Regen",
+      "Default: +1.5 Mana Regen",
+      "Default: Active:",
+      "Default: Channeling, 3 seconds. Summons a Meteor that strikes a 300 AoE and stuns for 1.75 seconds. Applies a 6 second debuff that deals 60 damage per second to structures (115 to non-structures). Cast Range: 600 , CD: 40, Mana cost: 125. You have vision over the impact area for the channel duration. Meteor impact destroys trees. Meteor takes 0.5 seconds to land."
+    ]
+  },
+  "heroes": {
+    "beastmaster": {
+      "Title": [
+        "<span class=\\\"Reworked\\\">Hero Reworked</span>"
+      ],
+      "general": [
+        "Default: Wild Axes reworked:",
+        "Default: Wild Axes spread distance (how far the axes are from each other at mid distance) increased from 353 to 450",
+        "Default: Wild Axes hit radius increased from 140 to 175",
+        "Default: Wild Axes mana cost reduced from 105/110/115/120 to 60/65/70/75",
+        "Default: Wild Axes damage reduced from 70/100/130/160 to 40/70/100/130",
+        "Default: Wild Axes cooldown reduced from 13 to 8",
+        "Default: Wild Axes now places a stacking debuff on affected units. Amplifies all damage the target takes from Beastmaster or his units by 6/8/10/12% for each axe hit. Debuff lasts 10 seconds.",
+        "Default: Primal Roar now causes Beastmaster and all his units to gain 30% movement speed for 3 seconds.",
+        "Default: Reworked Call of the Wild. It is now a single ability.",
+        "Default: Beasts last 60 seconds. Cooldown: 60, Mana cost: 50/60/70/80",
+        "Default: Level 1: Boar Level 1",
+        "Default: Level 2: Boar Level 2",
+        "Default: Level 3: Boar Level 3 + Hawk",
+        "Default: Level 4: Boar Level 4 + Hawk + Random Neutral",
+        "Default: Boar HP: 275/350/425/500",
+        "Default: Boar Attack Damage: 20/30/40/50 (rescaled from 10/25/40/55)",
+        "Default: Boar Slow: 10/20/30/40%",
+        "Default: Boar Slow Duration: 3",
+        "Default: Hawk no longer becomes invisible.",
+        "Default: Hawk HP: 350 (increased from 40/60/80/100)",
+        "Default: Hawk Armor: 5",
+        "Default: Hawk Speed: 450",
+        "Default: Hawk Night Sight: 1000",
+        "Default: Hawk Day Sight: 1000",
+        "Default: Neutral: Will select a random neutral from the following list (Alpha Wolf, Hellbear Smasher, Satyr Tormenter, Centaur Conqueror, Dark Troll Summoner)"
+      ],
+      "talents": [
+        "Level 10: +30 Movement Speed OR +25% XP Gain",
+        "Level 15: +40 Boar Damage OR +7 Armor",
+        "Level 20: +500 Health OR +120 Wild Axes Damage",
+        "Level 25: +2 Hawks OR +40 Inner Beast Attack Speed"
+      ]
+    }
+  },
+  "counts": {
+    "general": 33,
+    "items": 2,
+    "heroes": 1,
+    "heroNotes": 30
+  }
+}

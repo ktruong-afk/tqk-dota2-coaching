@@ -1,0 +1,1306 @@
+{
+  "patch": "7.42",
+  "source": "docs/patch-7.42-notes.md",
+  "counts": {
+    "total": 127,
+    "rework": 22,
+    "buff": 30,
+    "nerf": 32,
+    "adjust": 43
+  },
+  "heroes": [
+    {
+      "id": 8,
+      "key": "juggernaut",
+      "name": "Juggernaut",
+      "category": "rework",
+      "badges": [
+        "Xoá skill",
+        "Scepter mới"
+      ],
+      "summary": "Xoá Swiftslash; Blade Fury tự disarm và chỉ còn Basic Dispel cuối chiêu, nhưng Scepter chuyển sang nâng cấp Blade Fury (cho phép đánh thường 75% sát thương & Item Potency khi đang xoay)."
+    },
+    {
+      "id": 10,
+      "key": "morphling",
+      "name": "Morphling",
+      "category": "rework",
+      "badges": [
+        "Rework Scepter"
+      ],
+      "summary": "Aghanim's Scepter (Morph) làm lại: mỗi lần dùng chiêu chọn mục tiêu sẽ tạo 2 bản sao lần lượt lặp lại chiêu đó lên địch gần đó (50% rồi 25% hiệu lực). Ebb and Flow bị Break tắt hoàn toàn."
+    },
+    {
+      "id": 16,
+      "key": "sand_king",
+      "name": "Sand King",
+      "category": "rework",
+      "badges": [
+        "Đổi Scepter"
+      ],
+      "summary": "Scepter chuyển từ Epicenter sang Burrowstrike (+425 tầm, để lại vệt gai nổ Stinger 75% sát thương sau 0,8s). Stinger có 60% Item Potency và tăng sát thương."
+    },
+    {
+      "id": 34,
+      "key": "tinker",
+      "name": "Tinker",
+      "category": "rework",
+      "badges": [
+        "Đổi cơ chế skill"
+      ],
+      "summary": "Warp Flare không còn trói (root) mà làm chậm 100% trong 3s. Scepter Deploy Turrets tăng 20% tốc độ & tầm tên lửa; Scepter March tăng hồi máu, Laser giảm % trừ máu."
+    },
+    {
+      "id": 38,
+      "key": "beastmaster",
+      "name": "Beastmaster",
+      "category": "rework",
+      "badges": [
+        "Xoá skill",
+        "Scepter mới"
+      ],
+      "summary": "Xoá Drums of Slom; thêm skill Scepter mới Summon Ancient Thunderhide (triệu hồi Creep-Hero có chiêu Slam làm chậm và aura cộng dồn tới +20% máu & sát thương)."
+    },
+    {
+      "id": 43,
+      "key": "death_prophet",
+      "name": "Death Prophet",
+      "category": "rework",
+      "badges": [
+        "Rework nội tại",
+        "Đổi Shard & Scepter"
+      ],
+      "summary": "Witchcraft làm lại (bỏ giảm hồi chiêu, mỗi đòn đánh tạo linh hồn gây dmg và hồi máu). Shard chuyển sang Crypt Swarm (2 charge, slow 100%); Scepter chuyển sang Spirit Siphon (hút 2% max HP & 120 AS xuyên BKB)."
+    },
+    {
+      "id": 45,
+      "key": "pugna",
+      "name": "Pugna",
+      "category": "rework",
+      "badges": [
+        "Đổi Scepter",
+        "Rework ulti"
+      ],
+      "summary": "Scepter chuyển từ Life Drain sang Oblivion Savant (2 charge cho phép dùng lại chiêu đang hồi). Life Drain dùng được nhiều mục tiêu cùng lúc và tự cân bằng theo sát thương/hồi máu thực tế."
+    },
+    {
+      "id": 50,
+      "key": "dazzle",
+      "name": "Dazzle",
+      "category": "rework",
+      "badges": [
+        "Shard mới",
+        "Skill phụ mới"
+      ],
+      "summary": "Shard nâng cấp Nothl Projection (+250 tầm dùng, +500 tầm xích) và thêm skill phụ Through the Realm (kéo xác tới chỗ hồn để kết thúc sớm tức thì)."
+    },
+    {
+      "id": 52,
+      "key": "leshrac",
+      "name": "Leshrac",
+      "category": "rework",
+      "badges": [
+        "Rework skill"
+      ],
+      "summary": "Nihilism làm lại: không còn tự biến Ethereal (dùng được khi bật BKB), disarm địch trong 550 tầm trong 4s và liên tục basic dispel cả địch lẫn bản thân."
+    },
+    {
+      "id": 53,
+      "key": "furion",
+      "name": "Nature's Prophet",
+      "category": "rework",
+      "badges": [
+        "Rework skill"
+      ],
+      "summary": "Curse of the Oldgrowth làm lại thành bị động (đòn đánh của NP và Treant gây đốt sát thương phép + làm chậm cộng dồn). Teleportation bỏ barrier và tăng hồi chiêu đầu trận."
+    },
+    {
+      "id": 66,
+      "key": "chen",
+      "name": "Chen",
+      "category": "rework",
+      "badges": [
+        "Rework nội tại"
+      ],
+      "summary": "Zealot làm lại (tăng máu tối thiểu/tốc chạy/dmg cho quái thu phục; phong 1 quái làm Anointed Zealot dạng Creep-Hero hồi sinh được). Holy Persuasion tự chọn bản thân để triệu hồi toàn bộ quái về."
+    },
+    {
+      "id": 77,
+      "key": "lycan",
+      "name": "Lycan",
+      "category": "rework",
+      "badges": [
+        "Innate mới"
+      ],
+      "summary": "Xoá innate Apex Predator, thay bằng Pack Hunter (đòn đánh đánh dấu kẻ địch trong 6s, lộ tàng hình/sương mù, tăng sát thương và hút máu cho Lycan cùng đệ)."
+    },
+    {
+      "id": 78,
+      "key": "brewmaster",
+      "name": "Brewmaster",
+      "category": "rework",
+      "badges": [
+        "Skill Brewling mới",
+        "Rework nội tại"
+      ],
+      "summary": "Liquid Courage kích hoạt toàn lực 5s khi nhận 400 sát thương trong 7s (hồi 15s). Fire Brewling trong Primal Split có skill mới Cinder Dash (kéo đồng đội/địch lướt theo hướng chỉ định)."
+    },
+    {
+      "id": 80,
+      "key": "lone_druid",
+      "name": "Lone Druid",
+      "category": "rework",
+      "badges": [
+        "Scepter mới"
+      ],
+      "summary": "Spirit Bear có skill Scepter mới Summon Lone Druid (giữ linh hồn nếu Lone Druid chết trong tầm xích và hồi sinh chủ nhân tại chỗ gấu đầy máu/mana). Scepter tầm disarm đổi thành 1300."
+    },
+    {
+      "id": 81,
+      "key": "chaos_knight",
+      "name": "Chaos Knight",
+      "category": "rework",
+      "badges": [
+        "Innate mới"
+      ],
+      "summary": "Xoá innate Fundamental Forging, thay bằng Ahead, Armageddon (tăng tốc chạy khi di chuyển liên tục; kích hoạt toàn bản đồ để gom bóng Phantasm và lao tới mục tiêu)."
+    },
+    {
+      "id": 82,
+      "key": "meepo",
+      "name": "Meepo",
+      "category": "rework",
+      "badges": [
+        "Universal",
+        "Xoá skill",
+        "Đổi Shard & Scepter"
+      ],
+      "summary": "Chuyển thành hero Universal; xoá MegaMeepo; Shard chuyển sang Divided We Stand (nhấc và ném Meepo/lính đồng đội); Scepter chuyển sang Dig (4s, hồi 50% max HP)."
+    },
+    {
+      "id": 85,
+      "key": "undying",
+      "name": "Undying",
+      "category": "rework",
+      "badges": [
+        "Shard mới"
+      ],
+      "summary": "Shard không còn nâng cấp Tombstone, thay bằng skill mới Zombie Bite (lao tới cắn +250 dmg & hồi máu; biến hero địch thành zombie bị silence 3s, hoặc giết ngay lính thường thành zombie)."
+    },
+    {
+      "id": 87,
+      "key": "disruptor",
+      "name": "Disruptor",
+      "category": "rework",
+      "badges": [
+        "Shard mới"
+      ],
+      "summary": "Shard mới nâng cấp Kinetic Field (kẻ địch chạm vòng bị đẩy lùi nhẹ mỗi 3s); Kinetic Fence cũng áp dụng hiệu ứng này, giảm mana/hồi chiêu và tạo rào nhanh hơn (0,5s)."
+    },
+    {
+      "id": 88,
+      "key": "nyx_assassin",
+      "name": "Nyx Assassin",
+      "category": "rework",
+      "badges": [
+        "Innate mới"
+      ],
+      "summary": "Xoá innate Mana Burn, thay bằng Scarab Metabolism (sau 3s không nhận dmg tăng tốc chạy và hồi 0,35% máu/mana mỗi giây; Burrow nhân 3x). Mind Flare bỏ phần dmg tích luỹ, tăng % đốt mana."
+    },
+    {
+      "id": 102,
+      "key": "abaddon",
+      "name": "Abaddon",
+      "category": "rework",
+      "badges": [
+        "Rework nội tại",
+        "Đổi Scepter"
+      ],
+      "summary": "Withering Mist bỏ ngưỡng máu, luôn giảm hồi máu tỉ lệ theo máu địch (tối đa 40%+1%/cấp). Scepter chuyển từ Borrowed Time sang Mist Coil (nổ AoE 400 và tự chém mọi địch trong vùng)."
+    },
+    {
+      "id": 108,
+      "key": "abyssal_underlord",
+      "name": "Underlord",
+      "category": "rework",
+      "badges": [
+        "Rework nội tại",
+        "Đổi Scepter"
+      ],
+      "summary": "Invading Force đổi kháng sát thương thành tạo barrier vật lý 8,5%+0,25%/cấp máu tối đa trong 6s. Scepter Fiend's Gate chỉ còn tạo Pit of Malice ở cổng đích."
+    },
+    {
+      "id": 145,
+      "key": "kez",
+      "name": "Kez",
+      "category": "rework",
+      "badges": [
+        "Rework ulti"
+      ],
+      "summary": "Raptor Dance đổi từ sát thương Chuẩn sang đòn đánh Vật lý cố định (kích hoạt on-hit, không cleave, bỏ hút máu từ lính). Falcon Rush đồng bộ Item Potency 30/35/40/45%."
+    },
+    {
+      "id": 6,
+      "key": "drow_ranger",
+      "name": "Drow Ranger",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Int mỗi cấp (1.4 → 1.7); Frost Arrows Scepter giảm số stack tối đa (9 → 7) nhưng tăng mạnh sát thương và giảm hồi máu mỗi stack; giảm hồi chiêu Gust; tăng dmg Marksmanship đầu trận."
+    },
+    {
+      "id": 15,
+      "key": "razor",
+      "name": "Razor",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng sát thương trung bình cơ bản; giảm mana Static Link (65 → 45–60); tăng sát thương Storm Surge đầu trận (50–170 → 65–170)."
+    },
+    {
+      "id": 17,
+      "key": "storm_spirit",
+      "name": "Storm Spirit",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng sát thương tối đa & Int cơ bản (23 → 24); Galvanized tăng hồi mana mỗi điểm (0.2 → 0.25)."
+    },
+    {
+      "id": 19,
+      "key": "tiny",
+      "name": "Tiny",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Int cơ bản (17 → 19); Avalanche bay nhanh hơn (1200 → 1500); Tree Grab tăng tầm dùng (200 → 275); buff talent cấp 10."
+    },
+    {
+      "id": 27,
+      "key": "shadow_shaman",
+      "name": "Shadow Shaman",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Fowl Play luôn ra 3 gà ở mọi cấp và tăng tốc chạy đều theo cấp; giảm mana Hex (130–190 → 120–180). (Mass Serpent Ward tăng nhẹ hồi chiêu ở cấp 2–3)."
+    },
+    {
+      "id": 37,
+      "key": "warlock",
+      "name": "Warlock",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng bán kính Shadow Word (225 → 250); tăng dmg talent Upheaval cấp 20; làm mới talent cấp 10 và 15."
+    },
+    {
+      "id": 40,
+      "key": "venomancer",
+      "name": "Venomancer",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng tầm dùng Snakebite theo cấp (tới 750); Plague Ward áp 50% Poison Sting cộng dồn và tự đánh hero gần nhất; Noxious Plague không thể bị dispel."
+    },
+    {
+      "id": 47,
+      "key": "viper",
+      "name": "Viper",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng sát thương cộng thêm của Predator theo cấp; tăng sát thương tối đa của talent Nethertoxin cấp 15."
+    },
+    {
+      "id": 51,
+      "key": "rattletrap",
+      "name": "Clockwerk",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng mạnh sát thương mỗi điểm giáp của Armor Power (0.25% → 0.558%); giảm mana Battery Assault; Overclocking miễn phí mana và giảm hồi chiêu (50 → 45s)."
+    },
+    {
+      "id": 55,
+      "key": "dark_seer",
+      "name": "Dark Seer",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Giảm mạnh hồi chiêu Vacuum ở mọi cấp (60–30s → 50–26s); bóng Wall of Replica và Normal Punch có 60% Item Potency."
+    },
+    {
+      "id": 57,
+      "key": "omniknight",
+      "name": "Omniknight",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Hammer of Purity tính thêm sát thương đòn đánh vào lượng hồi máu và hồi 40% giá trị khi đánh đơn vị không phải hero."
+    },
+    {
+      "id": 58,
+      "key": "enchantress",
+      "name": "Enchantress",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng thời gian thu phục quái đầu trận của Enchant (30–120s → 45–120s); tăng máu cộng thêm cho quái ở cấp 1; tăng talent cấp 20 cho đệ."
+    },
+    {
+      "id": 60,
+      "key": "night_stalker",
+      "name": "Night Stalker",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng tốc đánh Scepter Hunter in the Night (50 → 70); tăng talent DPS Crippling Fear cấp 10 (+10 → +15)."
+    },
+    {
+      "id": 61,
+      "key": "broodmother",
+      "name": "Broodmother",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Spider's Milk tăng hồi máu (1.9% → 2.9%), mở rộng bán kính lên 900 và kích hoạt cả khi đệ giết; Spiderling tăng sát thương mỗi đòn (BAT chỉnh 1.2 → 1.6s)."
+    },
+    {
+      "id": 63,
+      "key": "weaver",
+      "name": "Weaver",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng nhẹ Str mỗi cấp; Threads of Fate kéo nhanh hơn (1.25s) và làm chậm mỗi 6s; Geminate Attack đánh được ward và có +15% Item Potency; Time Lapse Scepter tách nút riêng."
+    },
+    {
+      "id": 73,
+      "key": "alchemist",
+      "name": "Alchemist",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng sát thương mỗi Scepter của Greevil's Greed (+15 → +20); Berserk Potion giảm mana (100 → 75) và không thể bị dispel."
+    },
+    {
+      "id": 83,
+      "key": "treant",
+      "name": "Treant Protector",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Nature's Grasp bỏ phạt 35% sát thương lên lính; Leech Seed giảm mana (35 → 20); talent cấp 25 giảm thêm hồi chiêu Leech Seed (3 → 5s)."
+    },
+    {
+      "id": 89,
+      "key": "naga_siren",
+      "name": "Naga Siren",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Rip Tide tăng trừ giáp đầu trận (2/4/6/8 → 3.5/5/6.5/8); đổi mới nhánh talent cấp 15, 20, 25."
+    },
+    {
+      "id": 92,
+      "key": "visage",
+      "name": "Visage",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Agi cơ bản (11 → 12); Grave Chill hút thêm tốc đánh ở mọi cấp (35–65 → 40–70)."
+    },
+    {
+      "id": 94,
+      "key": "medusa",
+      "name": "Medusa",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Int cơ bản; giảm mana Mystic Snake; Gorgon's Grasp đổi sang sát thương Phép, ra chiêu nhanh hơn, giảm hồi chiêu và tăng mạnh sát thương nổ đầu."
+    },
+    {
+      "id": 95,
+      "key": "troll_warlord",
+      "name": "Troll Warlord",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng hồi máu cơ bản (+1); Battle Trance đổi 35% kháng làm chậm thành 15/20/25% Status Resistance."
+    },
+    {
+      "id": 97,
+      "key": "magnataur",
+      "name": "Magnus",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Str cơ bản (23 → 24); tăng sát thương Shockwave ở cấp 1–3 (75/150/225 → 90/160/230)."
+    },
+    {
+      "id": 99,
+      "key": "bristleback",
+      "name": "Bristleback",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng sát thương cơ bản (+3); tăng khuếch đại Prickly (4.5% → 5%); Viscous Nasal Goo trừ nhiều giáp hơn ở cấp 4."
+    },
+    {
+      "id": 110,
+      "key": "phoenix",
+      "name": "Phoenix",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng sát thương cơ bản Sun Ray ở mọi cấp; tăng thời gian choáng Supernova đầu trận (1.6/2/2.4s → 1.8/2.1/2.4s)."
+    },
+    {
+      "id": 111,
+      "key": "oracle",
+      "name": "Oracle",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Giảm hồi chiêu Fate's Edict đầu trận (17/14/11/8s → 14/12/10/8s); giảm mana Purifying Flames (75 → 60–75). (False Promise tăng nhẹ mana)."
+    },
+    {
+      "id": 114,
+      "key": "monkey_king",
+      "name": "Monkey King",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Boundless Strike giảm hồi chiêu, tăng dmg cộng thêm & thời gian choáng (giảm nhẹ % chí mạng), Shard cho phép nhảy tới đúng vị trí chọn; Tree Dance tăng tầm lên 1000 và không bị quái rừng ngắt CD."
+    },
+    {
+      "id": 126,
+      "key": "void_spirit",
+      "name": "Void Spirit",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Agi cơ bản; giảm mana Dissimilate; tăng barrier Resonant Pulse; Astral Step có +25% Item Potency. (Intrinsic Edge bị Break tắt)."
+    },
+    {
+      "id": 129,
+      "key": "mars",
+      "name": "Mars",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Spear ghim ổn định hơn ở cả 2 hang Roshan; God's Rebuke giảm 2s hồi chiêu và tăng tầm đẩy; Arena giảm hồi chiêu cấp cuối và tăng sát thương Scepter (35% → 45%)."
+    },
+    {
+      "id": 131,
+      "key": "ringmaster",
+      "name": "Ring Master",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng tầm/làm chậm Whoopee Cushion; Unicycle kéo dài 10 → 15s; tăng dmg Impalement Arts; tăng tỉ lệ đánh trượt Spotlight (30% → 45%). (Wheel of Wonder giảm nhẹ dmg)."
+    },
+    {
+      "id": 136,
+      "key": "marci",
+      "name": "Marci",
+      "category": "buff",
+      "badges": [
+        "Buff"
+      ],
+      "summary": "Tăng Agi cơ bản (20 → 22); giảm hồi chiêu Special Delivery (215 → 200s); Bodyguard giảm hồi chiêu cuối và tăng barrier cấp đầu."
+    },
+    {
+      "id": 5,
+      "key": "crystal_maiden",
+      "name": "Crystal Maiden",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Tăng mana & hồi chiêu Freezing Field (tăng nhẹ dmg đầu); giảm bán kính Crystal Clone (450 → 425); giảm talent dmg Freezing Field cấp 20."
+    },
+    {
+      "id": 12,
+      "key": "phantom_lancer",
+      "name": "Phantom Lancer",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Agi mỗi cấp (3.4 → 3.2); giảm tầm lướt Scepter Phantom Rush; giảm thời gian bóng Juxtapose (8 → 7s); tăng CD Shard (18 → 20s); giảm talent Doppelganger cấp 25."
+    },
+    {
+      "id": 14,
+      "key": "pudge",
+      "name": "Pudge",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Shard Meat Hook bỏ hoàn lại 50% hồi chiêu khi kéo trúng đồng đội (đổi thành +100 tầm); giảm tỉ lệ Str của Dismember (0.3/0.6/0.9 → 0.3/0.5/0.7)."
+    },
+    {
+      "id": 22,
+      "key": "zuus",
+      "name": "Zeus",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm tầm đánh (380 → 365); Nimbus mang máu Pip Fragile (cận chiến đánh 2 nấc); giảm talent sát thương Thundergod's Wrath cấp 15."
+    },
+    {
+      "id": 25,
+      "key": "lina",
+      "name": "Lina",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm sát thương Laguna Blade (400/580/760 → 360/525/690); Flame Cloak giảm Spell Amp (35% → 30%) và không còn cho max điểm Fiery Soul khi bật."
+    },
+    {
+      "id": 26,
+      "key": "lion",
+      "name": "Lion",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Spell Amp To Hell and Back (20% → 15%); giảm sát thương Finger of Death và cộng thêm mỗi mạng (25 → 20); thay talent cấp 15. (Tăng nhẹ Agi cơ bản)."
+    },
+    {
+      "id": 30,
+      "key": "witch_doctor",
+      "name": "Witch Doctor",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Tăng mana Death Ward ở cấp 2–3 (200 → 200/250/300); giảm talent máu cấp 10 (+200 → +175) và sát thương Death Ward cấp 25 (+40 → +35)."
+    },
+    {
+      "id": 33,
+      "key": "enigma",
+      "name": "Enigma",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Malefice Shard không còn gọi Eidolon lên đơn vị không phải hero; giảm hồi máu/dmg Eidolon; giảm DPS Black Hole và talent cấp 10."
+    },
+    {
+      "id": 36,
+      "key": "necrolyte",
+      "name": "Necrophos",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm hồi máu/mana Sadist; giảm sát thương Scepter Heartstopper (50% → 45%); tăng hồi chiêu Death Seeker; giảm talent AoE cấp 20."
+    },
+    {
+      "id": 54,
+      "key": "life_stealer",
+      "name": "Lifestealer",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm hồi máu tối đa Infest (cả bản thường & Scepter), giảm bán kính nổ (700 → 600), Scepter không còn chọn được địch bật BKB/xuyên phản chiêu. (Shard thêm 3s Open Wounds)."
+    },
+    {
+      "id": 62,
+      "key": "bounty_hunter",
+      "name": "Bounty Hunter",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm nhẹ thời gian choáng và tốc chạy Shadow Walk; giảm khuếch đại sát thương Track (8/12/16% → 6/10/14%); giảm talent cấp 15 và 20."
+    },
+    {
+      "id": 48,
+      "key": "luna",
+      "name": "Luna",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Agi mỗi cấp (3.4 → 3.2); Lunar Orbit không nhận tăng AoE; Moon Glaives nảy mất hút máu/chí mạng và giảm 40% Item Potency mỗi lần nảy."
+    },
+    {
+      "id": 49,
+      "key": "dragon_knight",
+      "name": "Dragon Knight",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm thời gian trừ sát thương Breathe Fire đầu trận; giảm AoE Wyrm's Wrath cấp cao; giảm cả 4 mốc talent cấp 10, 15, 20."
+    },
+    {
+      "id": 69,
+      "key": "doom_bringer",
+      "name": "Doom",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Lvl ? Pain không dùng lên đồng đội được nữa; Devour cố định 66 mana (tăng đầu trận); tăng hồi chiêu Scorched Earth."
+    },
+    {
+      "id": 71,
+      "key": "spirit_breaker",
+      "name": "Spirit Breaker",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Empowering Haste bị Break chặn tích điểm mới; giảm bán kính Charge (300 → 275); giảm thời gian Bulldoze (8 → 7s); giảm dmg Greater Bash và talent tốc độ cấp 15."
+    },
+    {
+      "id": 74,
+      "key": "invoker",
+      "name": "Invoker",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm sát thương Sun Strike (175–575 → 175–495); Disarm của Deafening Blast giải được bằng dispel; giảm sát thương đốt Meteor cấp cuối và talent Ice Wall cấp 10. (Shard Ice Wall 1.25x)."
+    },
+    {
+      "id": 76,
+      "key": "obsidian_destroyer",
+      "name": "Outworld Devourer",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Str mỗi cấp, % mana Arcane Orb (10–13% → 9–12%), barrier Objurgation (thường & Scepter), sát thương Sanity's Eclipse và talent giảm hồi chiêu cấp 20."
+    },
+    {
+      "id": 86,
+      "key": "rubick",
+      "name": "Rubick",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Spell Amp (11–26% → 9–21%) và tầm dùng (60–240 → 50–200) của Arcane Supremacy; giảm talent Spell Amp cấp 25 (+40% → +30%)."
+    },
+    {
+      "id": 90,
+      "key": "keeper_of_the_light",
+      "name": "Keeper of the Light",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Bright Speed bị Break tắt; giảm tầm cộng thêm Spirit Form (100–250 → 100–200); giảm trừ kháng phép Solar Bind (20–40% → 16–32%) và các talent liên quan."
+    },
+    {
+      "id": 91,
+      "key": "wisp",
+      "name": "Io",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Equilibrium bị Break tắt và giảm khuếch đại tối đa theo cấp; giảm thời gian Overcharge (8 → 7s) và talent cấp 10."
+    },
+    {
+      "id": 93,
+      "key": "slark",
+      "name": "Slark",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm sát thương cơ bản (-2); giảm talent thời gian Shadow Dance cấp 25 (+1.5s → +1.25s); Pounce không còn chặn skill di chuyển khi địch bật BKB theo luật Leash mới."
+    },
+    {
+      "id": 96,
+      "key": "centaur",
+      "name": "Centaur Warrunner",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Horsepower bị Break tắt hoàn toàn; giảm tỉ lệ Str của Double Edge, Stampede và talent cấp 15 (tăng nhẹ dmg gốc Double Edge)."
+    },
+    {
+      "id": 98,
+      "key": "shredder",
+      "name": "Timbersaw",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Agi cơ bản (16 → 13, tăng gain 1.6 → 1.8); giảm sát thương chặt cây Whirling Death, sát thương Chakram và talent cấp 25."
+    },
+    {
+      "id": 101,
+      "key": "skywrath_mage",
+      "name": "Skywrath Mage",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm trừ kháng phép Ancient Seal (20–35% → 16–28%), sát thương Mystic Flare cấp 2–3 và talent cấp 15/20/25. (Shield of the Scion thêm +1 Int/stack nhưng giảm thời gian)."
+    },
+    {
+      "id": 106,
+      "key": "ember_spirit",
+      "name": "Ember Spirit",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Sleight of Fist còn 80% Item Potency (giảm mana 75 → 60); giảm thời gian Flame Guard đầu trận (12–18 → 9–18s); giảm sát thương Fire Remnant và talent cấp 15/20."
+    },
+    {
+      "id": 107,
+      "key": "earth_spirit",
+      "name": "Earth Spirit",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Stone Remnant mất phần dmg cộng thêm khi bị Break; giảm làm chậm Boulder Smash (50% → 40%); giảm DPS Magnetize. (Tăng nhẹ talent cấp 15/20)."
+    },
+    {
+      "id": 112,
+      "key": "winter_wyvern",
+      "name": "Winter Wyvern",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Tăng mana Arctic Burn theo cấp (100 → 100–115); giảm hồi máu Cold Embrace đầu trận (40–55 → 32–56); giảm talent Splinter Blast cấp 20."
+    },
+    {
+      "id": 113,
+      "key": "arc_warden",
+      "name": "Arc Warden",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Tăng tiền thưởng khi giết Tempest Double (70 → 100 + 10/cấp); hoán đổi vị trí talent cấp 20 và 25."
+    },
+    {
+      "id": 119,
+      "key": "dark_willow",
+      "name": "Dark Willow",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm Str cơ bản (20 → 19), hồi máu cơ bản (-0.5) và sát thương Bedlam cấp 2–3 (70/120/170 → 70/110/150)."
+    },
+    {
+      "id": 123,
+      "key": "hoodwink",
+      "name": "Hoodwink",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Scurry không còn nhân né tránh/lệch đòn; giảm tầm/tốc độ/choáng Bushwhack; giảm dmg Sharpshooter và amp Hunter's Boomerang. (Mistwoods Wayfarer lệch cả đòn xuyên né vào cây)."
+    },
+    {
+      "id": 135,
+      "key": "dawnbreaker",
+      "name": "Dawnbreaker",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Break of Dawn giảm tầm nhìn cộng thêm (20% → 15%) và bị Break tắt; giảm sát thương cộng thêm Starbreaker và talent chí mạng cấp 10."
+    },
+    {
+      "id": 155,
+      "key": "largo",
+      "name": "Largo",
+      "category": "nerf",
+      "badges": [
+        "Nerf"
+      ],
+      "summary": "Giảm sát thương cơ bản (-2), hồi máu Catchy Lick, Reverb Croak of Genius và Spell Amp Bullbelly Blitz. (Amphibian Rhapsody giảm hồi chiêu 2 → 1.5s)."
+    },
+    {
+      "id": 1,
+      "key": "antimage",
+      "name": "Anti-Mage",
+      "category": "adjust",
+      "badges": [
+        "Đổi Talent"
+      ],
+      "summary": "Thay 3 talent cấp 10 và 15 sang hướng Mana Break đốt mana thành dmg, tăng thời gian debuff phản của Counterspell và +10% kháng phép."
+    },
+    {
+      "id": 2,
+      "key": "axe",
+      "name": "Axe",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Đòn đánh hụt vào Axe nay vẫn tính vào Counter Helix & Scepter tăng 6 → 7s; đổi lại giảm Agi mỗi cấp, giảm làm chậm Battle Hunger và talent AoE Call cấp 25."
+    },
+    {
+      "id": 3,
+      "key": "bane",
+      "name": "Bane",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Shard Brain Sap giảm thêm 1s CD và bóng Scepter Fiend's Grip nhận ít dmg hơn (225% → 200%); nhưng Scepter giảm ít CD hơn (40 → 35s)."
+    },
+    {
+      "id": 4,
+      "key": "bloodseeker",
+      "name": "Bloodseeker",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng tốc chạy cơ bản (285 → 290), Rupture gây % dmg đầu cao hơn và Scepter giảm 10s CD; nhưng Bloodrage giảm Spell Amp (15–30% → 12–24%) và Rupture ngắn hơn ở cấp 1–2."
+    },
+    {
+      "id": 7,
+      "key": "earthshaker",
+      "name": "Earthshaker",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng +2 dmg cơ bản, Scepter Enchant Totem 50% cleave và giảm 5s CD Echo Slam; nhưng giảm sát thương dội Echo Slam (70/90/110 → 60/80/100) và talent cấp 20."
+    },
+    {
+      "id": 9,
+      "key": "mirana",
+      "name": "Mirana",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Nerf phép"
+      ],
+      "summary": "Celestial Quiver có +20% Item Potency; giảm sát thương Starstorm từ Scepter Sacred Arrow (80% → 75%) và talent cấp 20."
+    },
+    {
+      "id": 11,
+      "key": "nevermore",
+      "name": "Shadow Fiend",
+      "category": "adjust",
+      "badges": [
+        "Điều chỉnh"
+      ],
+      "summary": "Chuyển hiệu ứng trừ kháng phép (4–10%) từ Requiem sang Presence of the Dark Lord; Requiem có thời gian sợ tối thiểu 1.2–1.8s không giới hạn trần; Shadowraze giảm dmg cộng dồn đầu trận."
+    },
+    {
+      "id": 13,
+      "key": "puck",
+      "name": "Puck",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng Agi cơ bản (14 → 16) và giảm 1s CD Waning Rift; Dream Coil chỉnh CD 75s → 80/75/70s; giảm talent Waning Rift cấp 20 (-2.5s → -2s)."
+    },
+    {
+      "id": 18,
+      "key": "sven",
+      "name": "Sven",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng tầm/tốc độ Scepter Storm Hammer (+25% → +30%) và barrier Shard Warcry (300 → 350); nhưng Warcry tốn cố định 45 mana và giảm talent thời gian Warcry cấp 10."
+    },
+    {
+      "id": 20,
+      "key": "vengefulspirit",
+      "name": "Vengeful Spirit",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng tốc đánh & Str cơ bản, bóng Scepter có 100% Item Potency; giảm Agi mỗi cấp và tăng mana Wave of Terror (40 → 50)."
+    },
+    {
+      "id": 21,
+      "key": "windrunner",
+      "name": "Windranger",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Focus Fire giảm phần bị trừ sát thương (25% → 18%) nhưng đòn đánh còn 75% Item Potency; Tailwind bị Break chặn tích điểm mới."
+    },
+    {
+      "id": 23,
+      "key": "kunkka",
+      "name": "Kunkka",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "X Marks tăng tầm cấp đầu; Ghostship Scepter bắn thêm 2 khẩu pháo thẳng phía trước; nhưng giảm dmg Ghostship cấp 2–3 và talent AoE cấp 25."
+    },
+    {
+      "id": 28,
+      "key": "slardar",
+      "name": "Slardar",
+      "category": "adjust",
+      "badges": [
+        "Đổi Talent"
+      ],
+      "summary": "Hoán đổi và điều chỉnh vị trí các talent Bash of the Deep, Máu và giảm hồi chiêu Slithereen Crush ở cấp 10, 15, 25."
+    },
+    {
+      "id": 29,
+      "key": "tidehunter",
+      "name": "Tidehunter",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Leviathan's Catch tăng +5 máu/cá và tầm nhặt 275; giảm thời gian làm chậm Gush (4.5 → 4s) và sát thương Ravage cấp 2–3."
+    },
+    {
+      "id": 31,
+      "key": "lich",
+      "name": "Lich",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Sacrifice tăng tối đa 3 charge và Frost Blast đạt 650 tầm ở mọi cấp; nhưng giảm làm chậm Frost Shield và sát thương Chain Frost."
+    },
+    {
+      "id": 32,
+      "key": "riki",
+      "name": "Riki",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Backstab cộng thêm Item Potency (10% + 10%/15 cấp); Smoke Screen thu hẹp bán kính (425 → 400) và ngắn hơn đầu trận nhưng tăng tỉ lệ đánh trượt cấp đầu (40% → 55%)."
+    },
+    {
+      "id": 35,
+      "key": "sniper",
+      "name": "Sniper",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Assassinate có +20/35/50% Item Potency; giảm làm chậm Shrapnel và tăng 2s hồi chiêu Take Aim."
+    },
+    {
+      "id": 39,
+      "key": "queenofpain",
+      "name": "Queen of Pain",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng Int mỗi cấp, hút máu Succubus, sát thương tick Shadow Strike và giảm 5s CD Sonic Wave; nhưng giảm sát thương Sonic Wave và talent cấp 20/25."
+    },
+    {
+      "id": 41,
+      "key": "faceless_void",
+      "name": "Faceless Void",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Time Dilation giảm hồi chiêu, nhảy dmg nhanh hơn (1s) và tăng mạnh tốc đánh Shard; nhưng giảm 1s thời gian hiệu lực và giảm talent AoE Chronosphere cấp 25."
+    },
+    {
+      "id": 42,
+      "key": "skeleton_king",
+      "name": "Wraith King",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Wraithfire Blast tăng +0.2s choáng và talent cấp 25 không mất slow; nhưng Bone Guard tăng CD, giảm max charge cấp cao và giảm talent choáng/tốc đánh."
+    },
+    {
+      "id": 44,
+      "key": "phantom_assassin",
+      "name": "Phantom Assassin",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Blur tàng hình chống True Sight ngoài bán kính 600 và giữ hiệu ứng tốt hơn (nhưng thời gian 30 → 20s); giảm 5% né tránh Immaterial và talent."
+    },
+    {
+      "id": 46,
+      "key": "templar_assassin",
+      "name": "Templar Assassin",
+      "category": "adjust",
+      "badges": [
+        "Pip Health",
+        "Buff"
+      ],
+      "summary": "Tăng Int mỗi cấp (2.0 → 2.2) và tầm đặt Psionic Trap cấp cuối lên 2000; Psionic Trap nay mang máu Pip Fragile."
+    },
+    {
+      "id": 56,
+      "key": "clinkz",
+      "name": "Clinkz",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Strafe giảm mana và hồi chiêu đầu trận; Burning Barrage tăng mana (40 → 75) và Infernal Shred bị Break chặn tích điểm mới."
+    },
+    {
+      "id": 59,
+      "key": "huskar",
+      "name": "Huskar",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng Agi mỗi cấp (1.5 → 1.8) nhưng giảm 1 giáp cơ bản."
+    },
+    {
+      "id": 64,
+      "key": "jakiro",
+      "name": "Jakiro",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng Str mỗi cấp, hồi mana cơ bản và giảm phạt sát thương Double Trouble; nhưng giảm DPS Macropyre cấp 2–3."
+    },
+    {
+      "id": 65,
+      "key": "batrider",
+      "name": "Batrider",
+      "category": "adjust",
+      "badges": [
+        "Điều chỉnh"
+      ],
+      "summary": "Sticky Napalm giảm giới hạn cộng dồn (20 → 10, 1 stack/lần) nhưng tăng mạnh sát thương và làm chậm mỗi cộng dồn; tăng sát thương Flamebreak."
+    },
+    {
+      "id": 67,
+      "key": "spectre",
+      "name": "Spectre",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Nerf Talent"
+      ],
+      "summary": "Bóng Shadow Step có 25% và Haunt có 40% Item Potency; giảm nhẹ giá trị các talent cấp 10, 15, 20."
+    },
+    {
+      "id": 68,
+      "key": "ancient_apparition",
+      "name": "Ancient Apparition",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng AS cơ bản, Cold Feet thêm slow, Ice Vortex tăng slow, Chilling Touch tăng dmg và Ice Blast thả được khi đang channel; nhưng giảm dmg Ice Blast và amp Ice Vortex."
+    },
+    {
+      "id": 70,
+      "key": "ursa",
+      "name": "Ursa",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Earthshock tăng sát thương (75–225 → 80–260) nhưng giảm thời gian slow (4 → 3.5s) và giảm slow ở cấp đầu."
+    },
+    {
+      "id": 72,
+      "key": "gyrocopter",
+      "name": "Gyrocopter",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Flak Cannon giảm bán kính (1250 → 1050) nhưng mang 50% Item Potency (Side Gunner 75%); Call Down tăng bán kính; Homing Missile dùng máu Pip."
+    },
+    {
+      "id": 75,
+      "key": "silencer",
+      "name": "Silencer",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng sát thương tối thiểu (+5), Str cơ bản và Shard cướp Int (+1 → +2); nhưng Suffer In Silence bị Break tắt phần khuếch đại sát thương."
+    },
+    {
+      "id": 79,
+      "key": "shadow_demon",
+      "name": "Shadow Demon",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Bóng Disruption áp dụng Menace; Demonic Cleanse giảm hồi chiêu (60 → 40s, hồi 450 → 425); Demonic Purge giảm sát thương cấp 2–3."
+    },
+    {
+      "id": 84,
+      "key": "ogre_magi",
+      "name": "Ogre Magi",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng tốc chạy cơ bản (290 → 295) và dmg Fireblast đầu trận (nhưng tăng mana & CD đầu); Ignite cố định 7s; giảm talent cấp 20."
+    },
+    {
+      "id": 100,
+      "key": "tusk",
+      "name": "Tusk",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng +2 dmg cơ bản, Int mỗi cấp và buff Drinking Buddies (7s, +30% MS); nhưng Bitter Chill bị Break tắt hoàn toàn."
+    },
+    {
+      "id": 103,
+      "key": "elder_titan",
+      "name": "Elder Titan",
+      "category": "adjust",
+      "badges": [
+        "Break",
+        "Đổi Talent"
+      ],
+      "summary": "Momentum bị Break tắt hoàn toàn; làm mới và hoán đổi các talent cấp 10, 15, 25."
+    },
+    {
+      "id": 104,
+      "key": "legion_commander",
+      "name": "Legion Commander",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Giảm Str mỗi cấp (3.0 → 2.8) và talent hồi chiêu Duel cấp 25; thay talent cấp 25 bằng Moment of Courage chí mạng 180%."
+    },
+    {
+      "id": 105,
+      "key": "techies",
+      "name": "Techies",
+      "category": "adjust",
+      "badges": [
+        "Pip Health",
+        "Điều chỉnh"
+      ],
+      "summary": "Sticky Bomb nổ nhanh hơn (1.5s), M.A.D. & Proximity Mines chuyển sang máu Pip (3 và 1 pip); bom nhỏ hồi charge nhanh hơn nhưng tốn thêm mana và giảm trừ kháng phép."
+    },
+    {
+      "id": 109,
+      "key": "terrorblade",
+      "name": "Terrorblade",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Bóng Reflection có 25% Item Potency và Terror Wave mạnh hơn; nhưng Dark Unity bị Break tắt và Demon Zeal giảm tốc đánh (100 → 90)."
+    },
+    {
+      "id": 120,
+      "key": "pangolier",
+      "name": "Pangolier",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Điều chỉnh"
+      ],
+      "summary": "Swashbuckle chém 4 nhát (trước 3), giảm sát thương mỗi nhát và áp 60% Item Potency."
+    },
+    {
+      "id": 121,
+      "key": "grimstroke",
+      "name": "Grimstroke",
+      "category": "adjust",
+      "badges": [
+        "Item Potency",
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng +2 dmg cơ bản và sát thương tối thiểu Ink Swell đầu trận; Dark Portrait tăng CD (35 → 40s) và bóng có 50% Item Potency."
+    },
+    {
+      "id": 128,
+      "key": "snapfire",
+      "name": "Snapfire",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Giảm hồi chiêu Lil' Shredder đầu trận và thêm talent đẩy lùi Scatterblast cấp 20; Boomstick bị Break tắt và Mortimer Kisses trễ tick đốt đầu 0,5s."
+    },
+    {
+      "id": 137,
+      "key": "primal_beast",
+      "name": "Primal Beast",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng sát thương tối đa cơ bản (+10) nhưng BAT chậm hơn (1.8 → 1.9); Onslaught không bị dispel tốc chạy; Rock Throw 300 + 1x Str."
+    },
+    {
+      "id": 138,
+      "key": "muerta",
+      "name": "Muerta",
+      "category": "adjust",
+      "badges": [
+        "Buff + Nerf"
+      ],
+      "summary": "Tăng tỉ lệ Gunslinger (tới 50%); Spectral Slug thành 2 charge với tầm xa hơn (575) nhưng giảm sát thương (225 → 125) và thời gian debuff (3 → 2.25s)."
+    }
+  ]
+}

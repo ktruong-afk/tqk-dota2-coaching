@@ -1,0 +1,698 @@
+{
+  "notes": "Item rừng: lời giải thích tiếng Việt (KHÔNG ghi con số — số luôn lấy từ file game của build hiện tại, data/game/<build>/items.json). Danh sách / tier / giờ mở / enchantment theo thuộc tính: neutral_items.txt của build (app/services/game-data.js). Trường fit / vs không còn dùng (đã bỏ chấm điểm gợi ý theo luật, 20/10/2026).",
+  "artifacts": {
+    "chipped_vest": {
+      "vi": "Bị đánh thường thì phản sát thương lại kẻ đánh (hero nhận nhiều hơn lính). Hợp đi lane cận chiến bị cấu nhiều.",
+      "fit": [
+        "tank",
+        "melee"
+      ],
+      "vs": [
+        "physical"
+      ]
+    },
+    "possessed_mask": {
+      "vi": "Hút máu mỗi đòn đánh: duy trì máu khi farm / đi lane bằng đánh tay.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "occult_bracelet": {
+      "vi": "Mỗi lần bị đánh được cộng dồn hồi mana trong thời gian ngắn: hợp hero dùng phép hay bị cấu ở lane.",
+      "fit": [
+        "caster",
+        "support"
+      ],
+      "vs": [
+        "physical"
+      ],
+      "retired": "7.42"
+    },
+    "dagger_of_ristul": {
+      "vi": "Đổi một ít máu lấy thêm sát thương đánh tay trong vài giây: last hit / kết liễu đầu trận.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "duelist_gloves": {
+      "vi": "Thêm tốc đánh khi có hero địch ở gần: đánh nhau, cấu máu ở lane.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "polliwog_charm": {
+      "vi": "Tăng hồi máu cho một đồng đội trong một lúc (chạy nhanh hơn khi đứng dưới nước).",
+      "fit": [
+        "support"
+      ]
+    },
+    "kobold_cup": {
+      "vi": "Tăng tốc chạy cho cả team quanh anh trong vài giây: đi gank / rút lui cùng nhau.",
+      "fit": [
+        "support"
+      ]
+    },
+    "dormant_curio": {
+      "vi": "Không có tác dụng ngay: artifact chế tạo lúc đang cầm Curio sẽ mạnh hơn.",
+      "fit": []
+    },
+    "weighted_dice": {
+      "vi": "Sát thương đánh tay gốc được đổ xúc xắc ưu tiên kết quả cao hơn: giúp đòn đánh và last hit ổn định hơn.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "ash_legion_shield": {
+      "vi": "Tự giảm tốc chạy để tạo khiên chặn sát thương vật lý cho đồng đội quanh anh.",
+      "fit": [
+        "support",
+        "tank"
+      ],
+      "vs": [
+        "physical"
+      ]
+    },
+    "stonefeather_satchel": {
+      "vi": "Đổi qua lại: lông vũ (thêm tốc chạy) hoặc đá (thêm giáp, ít bị đẩy lùi). Hợp mọi hero.",
+      "fit": [
+        "tank",
+        "escape"
+      ]
+    },
+    "foragers_kit": {
+      "vi": "Định kỳ có cây để hái ra đồ hồi phục hoặc túi vàng: hợp support nghèo vàng.",
+      "fit": [
+        "support"
+      ]
+    },
+    "poor_mans_shield": {
+      "vi": "Chặn bớt sát thương mỗi đòn đánh (cận chiến chặn nhiều hơn đánh xa): đi lane chống cấu máu.",
+      "fit": [
+        "carry",
+        "melee"
+      ],
+      "vs": [
+        "physical"
+      ],
+      "retired": "7.42"
+    },
+    "medallion_of_courage": {
+      "vi": "Tăng giáp cho đồng đội hoặc giảm giáp của địch trong vài giây: mở giao tranh, đánh Roshan.",
+      "fit": [
+        "support",
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "essence_ring": {
+      "vi": "Tạm thời tăng máu tối đa và máu hiện tại: sống sót khi bị dồn.",
+      "fit": [
+        "caster",
+        "support",
+        "tank"
+      ],
+      "vs": [
+        "magic",
+        "physical"
+      ],
+      "retired": "7.42"
+    },
+    "pogo_stick": {
+      "vi": "Nhảy tới trước một đoạn (bị khoá ngắn nếu vừa bị hero gây sát thương): thoát thân / áp sát nhanh.",
+      "fit": [
+        "escape",
+        "carry"
+      ]
+    },
+    "seeds_of_serenity": {
+      "vi": "Tạo vùng hồi máu cho đồng đội trong vài giây: giao tranh đứng yên, giữ trụ.",
+      "fit": [
+        "support"
+      ]
+    },
+    "defiant_shell": {
+      "vi": "Bị đánh thì tự đánh trả một phần sát thương (có hồi chiêu): carry cận chiến bị nhảy vào.",
+      "fit": [
+        "carry",
+        "melee",
+        "tank"
+      ]
+    },
+    "mana_draught": {
+      "vi": "Hồi mana theo thời gian (mất nếu bị hero đánh), dùng được cho đồng đội.",
+      "fit": [
+        "caster",
+        "support"
+      ]
+    },
+    "crippling_crossbow": {
+      "vi": "Bắn làm chậm và giảm hồi máu của mục tiêu trong vài giây: bắt lẻ, chống hero tự hồi máu.",
+      "fit": [
+        "support",
+        "caster",
+        "carry"
+      ]
+    },
+    "searing_signet": {
+      "vi": "Phép gây đủ lớn sát thương phép sẽ đốt thêm mục tiêu theo thời gian: hero dồn phép.",
+      "fit": [
+        "caster"
+      ],
+      "retired": "7.42"
+    },
+    "cloak_of_flames": {
+      "vi": "Liên tục đốt kẻ địch quanh anh: tank đứng giữa giao tranh, dọn lính.",
+      "fit": [
+        "tank",
+        "melee"
+      ],
+      "retired": "7.42"
+    },
+    "psychic_headband": {
+      "vi": "Đẩy một kẻ địch ra xa anh: tách carry địch đang dí, hoặc đẩy địch về phía team.",
+      "fit": [
+        "support",
+        "caster",
+        "escape"
+      ]
+    },
+    "stormcrafter": {
+      "vi": "Định kỳ tự giật điện vài kẻ địch gần đó (gây sát thương, làm chậm chốc lát). Bị động, hợp mọi hero.",
+      "fit": [
+        "caster",
+        "support"
+      ]
+    },
+    "unrelenting_eye": {
+      "vi": "Tăng kháng làm chậm, giảm dần khi có nhiều hero địch trong tầm đánh: đuổi theo / chống bị làm chậm.",
+      "fit": [
+        "carry",
+        "melee"
+      ],
+      "retired": "7.42"
+    },
+    "gunpowder_gauntlets": {
+      "vi": "Định kỳ đòn đánh kế tiếp thêm sát thương phép và lan ra xung quanh: farm nhanh, đánh nhau.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "serrated_shiv": {
+      "vi": "Có tỉ lệ đòn đánh chắc trúng và thêm sát thương theo % máu hiện tại: hạ hero máu dày, đánh Roshan.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "jidi_pollen_bag": {
+      "vi": "Rải phấn quanh anh: địch mất bớt hồi máu và chịu sát thương theo % máu tối đa mỗi giây. Chống hero tự hồi máu.",
+      "fit": [
+        "tank",
+        "support",
+        "caster"
+      ]
+    },
+    "spellslinger": {
+      "vi": "Hoàn lại một phần mana đã dùng cho phép: hero xả phép liên tục, thiếu mana.",
+      "fit": [
+        "caster"
+      ]
+    },
+    "partisans_brand": {
+      "vi": "Tăng sát thương phép gây lên hero: hero dồn phép.",
+      "fit": [
+        "caster"
+      ]
+    },
+    "dandelion_amulet": {
+      "vi": "Định kỳ chặn một lượng sát thương phép lớn: chống bị dồn phép bất ngờ.",
+      "fit": [
+        "carry",
+        "caster",
+        "support"
+      ],
+      "vs": [
+        "magic"
+      ]
+    },
+    "rattlecage": {
+      "vi": "Chịu đủ sát thương thì tự bắn trả vài kẻ địch gần đó và làm chúng khựng: tank đứng giữa giao tranh.",
+      "fit": [
+        "tank",
+        "melee"
+      ],
+      "vs": [
+        "physical"
+      ]
+    },
+    "giant_maul": {
+      "vi": "Định kỳ một đòn chí mạng làm chậm chạy / đánh / niệm phép của địch.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "metamorphic_mandible": {
+      "vi": "Hoá côn trùng vài giây: tăng mạnh kháng phép và tốc chạy nhưng giảm nhiều giáp. Thoát khỏi đội địch dồn phép.",
+      "fit": [
+        "escape",
+        "caster",
+        "support"
+      ],
+      "vs": [
+        "magic"
+      ]
+    },
+    "idol_of_screeauk": {
+      "vi": "Vài giây kháng làm chậm, đi xuyên vật cản và né đòn: thoát thân / áp sát.",
+      "fit": [
+        "escape",
+        "carry",
+        "melee"
+      ],
+      "vs": [
+        "physical"
+      ]
+    },
+    "flayers_bota": {
+      "vi": "Tăng sát thương gốc và tốc đánh trong vài giây; hồi chiêu ngay khi hero địch chết gần đó. Carry giao tranh.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "prophets_pendulum": {
+      "vi": "Một phần sát thương nhận vào bị trả chậm theo thời gian: không bị dồn chết tức thì.",
+      "fit": [
+        "tank",
+        "carry",
+        "caster"
+      ],
+      "vs": [
+        "magic",
+        "physical"
+      ]
+    },
+    "enchanters_bauble": {
+      "vi": "Nâng bậc của Enchantment đang gắn thêm một bậc: chọn khi Enchantment hiện tại rất hợp với tướng.",
+      "fit": []
+    },
+    "conjurers_catalyst": {
+      "vi": "Gây đủ sát thương phép lên một mục tiêu thì nó nổ lây sát thương sang đồng đội đứng gần nó: dồn phép vào nhóm.",
+      "fit": [
+        "caster"
+      ]
+    },
+    "desolator_2": {
+      "vi": "Đòn đánh giảm mạnh giáp mục tiêu trong vài giây: carry đánh tay, phá trụ nhanh.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "spider_legs": {
+      "vi": "Một lúc chạy nhanh hơn, xoay nhanh, đi xuyên cây (đạp đổ cây): chạy bản đồ, thoát qua rừng.",
+      "fit": [
+        "escape",
+        "support"
+      ],
+      "retired": "7.42"
+    },
+    "demonicon": {
+      "vi": "Gọi quỷ chiến binh và cung thủ tồn tại khá lâu (đốt mana, lộ tàng hình, xoá buff): đẩy trụ, giữ áp lực.",
+      "fit": [
+        "support",
+        "caster"
+      ]
+    },
+    "fallen_sky": {
+      "vi": "Hoá thiên thạch rơi xuống vùng chọn, làm choáng và đốt: mở giao tranh như Blink + choáng.",
+      "fit": [
+        "tank",
+        "caster",
+        "escape"
+      ]
+    },
+    "minotaur_horn": {
+      "vi": "Xoá hiệu ứng nhẹ, vài giây kháng phép cao và miễn hiệu ứng xấu từ phép địch: như BKB ngắn.",
+      "fit": [
+        "carry",
+        "tank"
+      ],
+      "vs": [
+        "magic"
+      ]
+    },
+    "heavy_blade": {
+      "vi": "Xoá buff / debuff quanh anh, đòn đánh thêm sát thương theo mana tối đa của mục tiêu: chống hero nhiều mana.",
+      "fit": [
+        "carry",
+        "support"
+      ]
+    },
+    "dezun_bloodrite": {
+      "vi": "Phép có vùng rộng hơn nhưng tốn thêm máu theo lượng mana: hero phép diện rộng nhiều máu.",
+      "fit": [
+        "caster",
+        "tank"
+      ]
+    },
+    "divine_regalia": {
+      "vi": "Tăng mọi sát thương gây ra, nhưng chết một lần là hỏng vĩnh viễn: chỉ khi chắc ít chết.",
+      "fit": [
+        "carry",
+        "caster"
+      ]
+    },
+    "riftshadow_prism": {
+      "vi": "Tốn một ít máu tạo ảo ảnh đủ máu tồn tại một lúc: carry đánh tay, ảo ảnh thừa hưởng đồ.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "harmonizer": {
+      "vi": "Phép đang hồi thì cho hút máu phép theo mỗi chiêu đang hồi, phép sẵn sàng thì giảm mana tiêu tốn: hero xả nhiều phép.",
+      "fit": [
+        "caster"
+      ]
+    },
+    "giants_maul": {
+      "vi": "Định kỳ một đòn chí mạng làm chậm chạy / đánh / niệm phép của địch.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "stygian_desolator": {
+      "vi": "Đòn đánh giảm mạnh giáp mục tiêu trong vài giây: carry đánh tay, phá trụ nhanh.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "red_ledger": {
+      "vi": "Tích điểm trả thù khi đồng đội gần đó nhận sát thương từ hero địch; kích hoạt tiêu điểm để tăng sát thương đánh tay và sát thương phép gây lên hero địch trong thời gian ngắn.",
+      "fit": [
+        "carry",
+        "caster",
+        "tank"
+      ]
+    },
+    "brick": {
+      "vi": "Đổi một phần tốc chạy lấy thêm giáp, kháng phép, kháng hiệu ứng và chống đẩy lùi: hợp tướng đỡ đòn tiền tuyến.",
+      "fit": [
+        "tank",
+        "melee"
+      ],
+      "vs": [
+        "physical",
+        "magic"
+      ]
+    },
+    "imp_claw": {
+      "vi": "Định kỳ đòn đánh kế tiếp chắc chắn gây chí mạng: hợp carry đánh tay và cấu máu.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "safety_bubble": {
+      "vi": "Tạo lớp khiên chặn sát thương tự hồi lại sau một lúc không nhận sát thương: đi lane và di chuyển chống cấu rỉa.",
+      "fit": [
+        "support",
+        "caster",
+        "carry"
+      ]
+    },
+    "balmhook": {
+      "vi": "Phóng móc vào kẻ địch hoặc cây để kéo bản thân tới điểm đó, nếu trúng cây sẽ phá cây và tạo bụi cỏ hồi máu: cơ động, mở giao tranh hoặc rút lui.",
+      "fit": [
+        "escape",
+        "support",
+        "tank"
+      ]
+    },
+    "ceremonial_robe": {
+      "vi": "Hào quang giảm kháng hiệu ứng và kháng phép của kẻ địch xung quanh: hợp tướng đứng gần địch hoặc đội hình nhiều phép khống chế.",
+      "fit": [
+        "support",
+        "caster",
+        "tank"
+      ]
+    },
+    "revenants_brooch": {
+      "vi": "Cho hút máu phép; đòn đánh có tỉ lệ gây thêm sát thương phép theo sát thương đòn đánh và làm lộ diện mục tiêu: hợp carry đánh tay kết hợp sát thương phép.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "vile_phial": {
+      "vi": "Tiêu hao một phần máu hiện tại để nhận hiệu ứng tăng tốc đánh, khuếch đại phép và liên tục đốt sát thương phép lên kẻ địch xung quanh.",
+      "fit": [
+        "caster",
+        "carry",
+        "tank"
+      ]
+    },
+    "flicker": {
+      "vi": "Xoá hiệu ứng xấu và dịch chuyển ngắn theo hướng đang di chuyển mà không bị khoá khi nhận sát thương: thoát khống chế, né kỹ năng.",
+      "fit": [
+        "escape",
+        "support",
+        "caster",
+        "carry"
+      ]
+    },
+    "giants_ring": {
+      "vi": "Phóng to kích thước, đi xuyên địa hình và giẫm sát thương lên kẻ địch dưới chân theo Sức mạnh của bản thân: tướng mở giao tranh, đỡ đòn nhiều Sức mạnh.",
+      "fit": [
+        "tank",
+        "melee",
+        "carry"
+      ]
+    },
+    "helm_of_the_hivemind": {
+      "vi": "Thu phục một quái không phải quái cổ đại làm đệ và nhận kinh nghiệm tương ứng; khi đệ chết sẽ gọi bầy bọ tấn công tiếp: đẩy đường, ép trụ.",
+      "fit": [
+        "support",
+        "caster"
+      ]
+    },
+    "mind_breaker": {
+      "vi": "Đòn đánh gây thêm sát thương phép; định kỳ đòn đánh kế tiếp làm câm lặng mục tiêu: bắt lẻ tướng dùng phép.",
+      "fit": [
+        "carry"
+      ]
+    }
+  },
+  "enchantments": {
+    "enhancement_vast": {
+      "vi": "Thêm tầm đánh và sát thương, nhưng giảm giáp.",
+      "fit": [
+        "carry"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_quickened": {
+      "vi": "Thêm tốc chạy, mana; bậc cao thêm né đòn.",
+      "fit": [
+        "support",
+        "caster",
+        "escape"
+      ]
+    },
+    "enhancement_audacious": {
+      "vi": "Thêm nhiều tốc đánh và sát thương phép mỗi đòn, nhưng nhận thêm sát thương.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "enhancement_mystical": {
+      "vi": "Thêm hồi mana, kháng phép; bậc cao giảm mana tiêu tốn.",
+      "fit": [
+        "caster",
+        "support"
+      ],
+      "vs": [
+        "magic"
+      ]
+    },
+    "enhancement_alert": {
+      "vi": "Thêm tốc đánh, tầm nhìn đêm; bậc cao thêm tầm đánh.",
+      "fit": [
+        "carry"
+      ]
+    },
+    "enhancement_brawny": {
+      "vi": "Thêm máu, hồi máu; bậc cao thêm hút máu.",
+      "fit": [
+        "tank",
+        "carry",
+        "support"
+      ],
+      "vs": [
+        "magic",
+        "physical"
+      ]
+    },
+    "enhancement_tough": {
+      "vi": "Thêm sát thương, giáp; bậc cao chống đẩy lùi.",
+      "fit": [
+        "tank",
+        "carry",
+        "melee"
+      ],
+      "vs": [
+        "physical"
+      ]
+    },
+    "enhancement_feverish": {
+      "vi": "Giảm hồi chiêu, đổi lại nhược điểm về mana.",
+      "fit": [
+        "caster"
+      ]
+    },
+    "enhancement_fleetfooted": {
+      "vi": "Thêm nhiều tốc chạy.",
+      "fit": [
+        "escape",
+        "support"
+      ]
+    },
+    "enhancement_crude": {
+      "vi": "Thêm hồi phục máu, đánh nhanh hơn, nhưng giảm Trí tuệ.",
+      "fit": [
+        "carry",
+        "tank"
+      ]
+    },
+    "enhancement_boundless": {
+      "vi": "Thêm tầm đánh và tầm phép.",
+      "fit": [
+        "caster",
+        "carry",
+        "ranged"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_wise": {
+      "vi": "Thêm kinh nghiệm theo thời gian và mana tối đa.",
+      "fit": [
+        "support",
+        "caster"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_timeless": {
+      "vi": "Kéo dài hiệu ứng xấu lên địch, thêm khuếch đại phép.",
+      "fit": [
+        "caster",
+        "support"
+      ]
+    },
+    "enhancement_greedy": {
+      "vi": "Thêm vàng theo thời gian và mana, nhưng giảm sát thương đánh tay.",
+      "fit": [
+        "support"
+      ]
+    },
+    "enhancement_vampiric": {
+      "vi": "Hút máu bằng đòn đánh và bằng phép, thêm tầm nhìn đêm.",
+      "fit": [
+        "carry",
+        "melee"
+      ]
+    },
+    "enhancement_keen_eyed": {
+      "vi": "Thêm tầm phép, hồi mana, nhưng giảm mana tối đa.",
+      "fit": [
+        "caster",
+        "support"
+      ]
+    },
+    "enhancement_evolved": {
+      "vi": "Thêm nhiều điểm thuộc tính chính và tăng hiệu lực trang bị (Item Potency).",
+      "fit": [
+        "carry",
+        "caster",
+        "tank"
+      ]
+    },
+    "enhancement_titanic": {
+      "vi": "Thêm % sát thương gốc, kháng hiệu ứng, nhưng giảm tốc đánh.",
+      "fit": [
+        "tank",
+        "carry",
+        "melee"
+      ]
+    },
+    "enhancement_fierce": {
+      "vi": "Thêm tốc chạy, tầm nhìn đêm, sát thương.",
+      "fit": [
+        "carry",
+        "escape"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_dominant": {
+      "vi": "Thêm tốc đánh, kháng phép, máu.",
+      "fit": [
+        "carry",
+        "tank"
+      ],
+      "vs": [
+        "magic"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_restorative": {
+      "vi": "Thêm mana, hồi máu, khuếch đại hồi máu.",
+      "fit": [
+        "support",
+        "tank"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_thick": {
+      "vi": "Thêm máu, hồi mana, giáp.",
+      "fit": [
+        "tank",
+        "support",
+        "caster"
+      ],
+      "vs": [
+        "physical"
+      ],
+      "retired": "7.42"
+    },
+    "enhancement_curious": {
+      "vi": "Tăng sức mạnh của Artifact đang cầm.",
+      "fit": [],
+      "retired": "7.42"
+    },
+    "enhancement_vital": {
+      "vi": "Thêm hồi máu; bậc cao thêm hồi mana.",
+      "fit": []
+    },
+    "enhancement_hulking": {
+      "vi": "Thêm máu theo % và hồi máu theo % máu tối đa, nhưng giảm tốc đánh.",
+      "fit": [
+        "tank"
+      ]
+    },
+    "enhancement_manic": {
+      "vi": "Đánh nhanh hơn, niệm phép nhanh hơn, nhưng giảm tầm nhìn.",
+      "fit": [
+        "carry",
+        "caster"
+      ]
+    },
+    "enhancement_nimble": {
+      "vi": "Thêm % tốc chạy, sát thương, nhưng giảm hồi máu.",
+      "fit": [
+        "carry",
+        "escape"
+      ]
+    }
+  }
+}

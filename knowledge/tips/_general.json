@@ -1,0 +1,41 @@
+{
+  "hero": null,
+  "source": { "name": "Tự soạn (Dota 2 Coaching)", "url": "", "license": "Dùng trong app" },
+  "notes": "Tips chung không gắn hero. level: beginner | intermediate | advanced. phase: lane (0–10 phút) | mid (10–25) | late (25+) | any.",
+  "tips": [
+    { "level": "beginner", "phase": "lane", "text": "Ưu tiên last hit: chỉ đánh lính khi máu nó đủ thấp để 1 đòn chết. Đánh lung tung làm lính đẩy về phía địch." },
+    { "level": "beginner", "phase": "lane", "text": "Đứng sau đợt lính của mình, đừng đứng trước. Lính địch và trụ địch sẽ đánh anh nếu anh lên quá sâu." },
+    { "level": "beginner", "phase": "lane", "text": "Mua 1 Town Portal Scroll và luôn mang theo. Bị gank thì TP về, đồng đội bị đánh thì TP tới." },
+    { "level": "beginner", "phase": "lane", "text": "Hết máu thì về giếng hoặc dùng Tango / Salve, đừng cố đứng lane với nửa thanh máu khi địch có skill dồn." },
+    { "level": "beginner", "phase": "any", "text": "Nhìn minimap mỗi vài giây. Không thấy địch trên bản đồ = có thể chúng đang tới chỗ anh." },
+    { "level": "beginner", "phase": "any", "text": "Chết ít quan trọng hơn giết nhiều. Mỗi lần chết anh mất vàng, mất thời gian farm, và địch được thưởng." },
+    { "level": "beginner", "phase": "mid", "text": "Đi theo đồng đội khi họ đánh nhau. Đứng farm một mình ở xa trong lúc team 4 đánh 5 thường thua cả hai." },
+    { "level": "beginner", "phase": "mid", "text": "Đừng vào rừng địch khi không thấy ai trên minimap và không có ward. Đó là chỗ dễ bị bắt nhất." },
+    { "level": "beginner", "phase": "late", "text": "Cuối trận chết 1 lần mất hơn 1 phút. Đi cùng team, đừng một mình đẩy lane xa khi địch đang mất tích." },
+    { "level": "beginner", "phase": "any", "text": "Học phím skill của hero trước khi lo combo. Bấm đúng phím ngay khi cần quan trọng hơn bấm nhanh." },
+
+    { "level": "intermediate", "phase": "lane", "text": "Deny lính của mình khi máu nó thấp: địch mất kinh nghiệm và vàng. Kết hợp last hit + deny là thắng lane." },
+    { "level": "intermediate", "phase": "lane", "text": "Giữ đợt lính gần trụ mình (đừng đẩy) để địch phải lên sâu mới farm được — dễ bị gank, anh farm an toàn." },
+    { "level": "intermediate", "phase": "lane", "text": "Cấu máu địch khi chúng vừa vào last hit: lúc đó chúng không đánh trả được mà vẫn phải đứng gần lính." },
+    { "level": "intermediate", "phase": "lane", "text": "Cấp 6 là mốc lớn của nhiều hero. Đếm cấp địch: chúng lên 6 trước anh thì lùi lại, đừng đánh tay đôi." },
+    { "level": "intermediate", "phase": "mid", "text": "Sau khi thắng giao tranh: đẩy trụ / lấy Roshan ngay, đừng quay về farm. Lợi thế không dùng thì mất." },
+    { "level": "intermediate", "phase": "mid", "text": "Farm hướng về phía đồng đội và vùng có ward. Trại rừng gần trụ mình an toàn hơn trại rừng giữa bản đồ." },
+    { "level": "intermediate", "phase": "mid", "text": "Đồ phòng thủ (BKB, Force Staff, Glimmer, Ghost) mua theo địch, không theo build cố định. Nhìn đồ địch rồi quyết định." },
+    { "level": "intermediate", "phase": "any", "text": "Buyback: cuối trận luôn giữ đủ vàng mua lại. Chết lúc địch đánh nhà mà không mua lại được thường là thua." },
+    { "level": "intermediate", "phase": "late", "text": "Đánh Roshan khi địch vừa chết 2–3 người hoặc khi đã có ward quanh hang. Aegis cho người chủ lực nhiều đồ nhất." },
+    { "level": "intermediate", "phase": "any", "text": "Dùng Smoke of Deceit để đi gank cả nhóm. Smoke + ward địch đã phá = địch không biết anh tới." },
+
+    { "level": "advanced", "phase": "lane", "text": "Kéo lính rừng (pull) lúc x:15 / x:45 để đợt lính chặn ở rừng: địch mất kinh nghiệm, lane trở về gần trụ mình." },
+    { "level": "advanced", "phase": "lane", "text": "Đếm cooldown skill quan trọng của địch (khống chế, thoát thân). Vừa thấy chúng dùng là cửa sổ để anh vào đánh." },
+    { "level": "advanced", "phase": "mid", "text": "Đẩy lane bên kia trước khi đánh Roshan / đánh nhau: địch phải chọn giữ trụ hay đánh với anh." },
+    { "level": "advanced", "phase": "mid", "text": "Stack trại rừng lúc x:53–x:55 (kéo quái ra khỏi trại đúng lúc) để chủ lực farm 2–3 trại một lần sau đó." },
+    { "level": "advanced", "phase": "mid", "text": "Theo dõi giờ hồi Roshan (lần đầu 8–11 phút, thời gian hồi sinh cơ bản giảm 1 phút mỗi lần Roshan chết, tối thiểu 5 phút) và giờ hết Aegis (5 phút). Đặt ward trước khi tới mốc đó." },
+    { "level": "advanced", "phase": "late", "text": "Cuối trận đừng đánh khi buyback của địch còn mà của mình hết. Chờ dụ chúng dùng buyback trước." },
+    { "level": "advanced", "phase": "late", "text": "Đánh nhau ở chỗ hẹp có lợi cho đội có AoE / khống chế diện rộng; đội đánh đơn mục tiêu nên đánh ở chỗ thoáng." },
+    { "level": "advanced", "phase": "any", "text": "Ưu tiên mục tiêu theo cái gì giết được nhanh và ảnh hưởng nhất (support khống chế, hero dồn phép), không phải ai gần nhất." },
+    { "level": "advanced", "phase": "any", "text": "Giữ khoảng cách đúng với vai trò: support đứng ngoài tầm initiator địch, chủ lực chờ địch dùng khống chế rồi mới vào." },
+    { "level": "advanced", "phase": "any", "text": "Nhìn đồ của địch trước khi đánh (bấm vào hero). Blink, BKB, Linken's thay đổi hoàn toàn cách anh nên vào giao tranh." },
+    { "level": "intermediate", "phase": "any", "text": "Cơ chế Item Potency (7.42): đòn đánh hero = 100%, ảo ảnh = 20% (Illusion Rune 40%, Manta Style 35%), phù phép Evolved T4 +20%. Hiệu ứng on-hit từ đồ (Desolator, Eye of Skadi, Skull Basher, Maelstrom…) nhân theo Item Potency; ảo ảnh nay áp được đa số on-hit." },
+    { "level": "intermediate", "phase": "any", "text": "Cơ chế Pip Health (7.42): mọi đơn vị đều đánh được ward, courier và summon tính máu theo nấc (pip). Hero/Roshan/trụ gây 1 nấc/đòn; ảo ảnh/lính gây 1/4 nấc. Đơn vị Fragile (Courier, Psionic Trap, Nimbus, Roshan's Banner) bị hero cận chiến đánh 2 nấc/đòn." }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "note": "Tip CHỈ hiện trong tooltip icon hub (panel none) theo giai đoạn. Không bật thông báo.",
+ "defaults": { "panel": "none", "category": "general" },
+ "rules": [
+  { "id": "hub.rune.watch", "phase": ["lane", "mid"], "hub": "rune", "text": "Ra sông trước mốc rune vài giây", "detail": "Vòng quanh icon đếm ngược tới mốc rune kế tiếp." },
+  { "id": "hub.rune.bounty", "phase": ["lane"], "hub": "rune", "text": "Nhặt bounty rune cho cả team", "detail": "Bounty cho vàng cả đội. Support đi lấy, mid canh rune sông." },
+  { "id": "hub.neutral.pick", "phase": ["mid", "late"], "hub": "neutral", "text": "Chọn đồ rừng ngay khi tier mới mở", "detail": "Đừng để trống ô đồ rừng. Ngọc tier của hero là cố định, xem gợi ý ở bảng trái." },
+  { "id": "hub.item.core", "phase": ["mid"], "hub": "item", "text": "Lên đồ chủ chốt trước, đồ tình huống sau", "detail": "Đồ tình huống mua khi địch buộc phải mua (tàng hình, dồn phép, né đòn)." },
+  { "id": "hub.item.early", "phase": ["lane"], "hub": "item", "text": "Mua giày và đồ hồi máu trước", "detail": "Support mua mắt, carry ưu tiên giày + Wand." },
+  { "id": "hub.farm.push", "phase": ["mid"], "hub": "farm", "text": "Đẩy lane rồi mới vào rừng", "detail": "Farm theo vòng lane → rừng gần → lane." },
+  { "id": "hub.warn.missing", "phase": ["mid", "late"], "hub": "warn", "text": "Lùi về phía mắt khi không thấy 3 địch", "detail": "Đừng farm sâu khi nhiều địch mất tích khỏi bản đồ." },
+  { "id": "hub.fight.rosh", "phase": ["late"], "hub": "fight", "text": "Cắm mắt quanh hang Roshan trước khi giao tranh", "detail": "Ai có mắt quanh hang người đó chủ động." },
+  { "id": "hub.fight.buyback", "phase": ["late"], "hub": "fight", "text": "Giữ vàng buyback cho carry", "detail": "Cuối trận carry chết không mua lại được là mất nhà." }
+ ]
+}

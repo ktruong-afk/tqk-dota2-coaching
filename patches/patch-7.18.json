@@ -1,0 +1,421 @@
+{
+  "patch": "7.18",
+  "id": 37,
+  "date": "2018-06-24T00:00:00.000Z",
+  "source": "https://api.opendota.com/api/constants/patchnotes#7_18",
+  "general": [],
+  "items": {
+    "aeon_disk": [
+      "Cooldown increased from 90 to 115"
+    ],
+    "echo_sabre": [
+      "Strength bonus increased from 10 to 12",
+      "Damage bonus reduced from 15 to 12",
+      "Slow duration increased from 0.7 to 0.8"
+    ],
+    "hand_of_midas": [
+      "Cooldown reduced from 95 to 90"
+    ],
+    "orb_of_venom": [
+      "Damage per second reduced from 5 to 3 on ranged heroes"
+    ],
+    "maelstrom": [
+      "Chain Lightning damage reduced from 170 to 160"
+    ]
+  },
+  "heroes": {
+    "abaddon": {
+      "general": [
+        "Base movement speed increased from 305 to 310"
+      ]
+    },
+    "alchemist": {
+      "alchemist_goblins_greed": [
+        "Gold Bonus Cap increased from 16/20/24/28 to 20/24/28/32",
+        "Stack Duration increased from 30 to 40"
+      ]
+    },
+    "ancient_apparition": {
+      "ancient_apparition_ice_blast": [
+        "Duration increased from 8/9/10 to 9/10/11"
+      ]
+    },
+    "bane": {
+      "bane_fiends_grip": [
+        "Cooldown increased from 100 to 120/110/100"
+      ]
+    },
+    "beastmaster": {
+      "beastmaster_wild_axes": [
+        "Manacost increased from 80 to 80/85/90/95"
+      ],
+      "beastmaster_primal_roar": [
+        "Cooldown increased from 80/75/70 to 90/80/70"
+      ],
+      "talents": [
+        "Level 10 Talent reduced from +25 Movement Speed to +20",
+        "Level 15 Talent reduced from +7 Armor to +6",
+        "Level 20 Talent reduced from +100 Wild Axes Damage to +80"
+      ]
+    },
+    "bloodseeker": {
+      "talents": [
+        "Level 10 Talent reduced from +8 Armor to +6",
+        "Level 15 Talent reduced from +300 Health to +275"
+      ]
+    },
+    "centaur": {
+      "general": [
+        "Base strength increased by 2"
+      ]
+    },
+    "chen": {
+      "chen_holy_persuasion": [
+        "Cast range reduced from 900 to 600",
+        "Send back delay rescaled from 6/5/4/3 to 6",
+        "Cooldown increased from 10 to 32/24/18/10"
+      ]
+    },
+    "clinkz": {
+      "clinkz_strafe": [
+        "Cooldown reduced from 45/35/25/15 to 30/25/20/15",
+        "Manacost reduced from 90 to 75/80/85/90"
+      ]
+    },
+    "rattletrap": {
+      "rattletrap_power_cogs": [
+        "Burn/damage reduced from 80/120/160/200 to 50/100/150/200"
+      ]
+    },
+    "crystal_maiden": {
+      "crystal_maiden_crystal_nova": [
+        "Damage increased from 100/150/200/250 to 130/170/210/260"
+      ],
+      "crystal_maiden_brilliance_aura": [
+        "Self mana regen increased from 1.6/2.4/3.2/4 to 1.8/2.6/3.4/4.2"
+      ]
+    },
+    "dark_willow": {
+      "dark_willow_bramble_maze": [
+        "Total damage increased from 100/150/200/250 to 140/180/220/260"
+      ],
+      "dark_willow_cursed_crown": [
+        "Manacost reduced from 100/120/140/160 to 80/100/120/140"
+      ]
+    },
+    "dazzle": {
+      "general": [
+        "Base damage spread reduced from 41-59 to 47-53"
+      ],
+      "dazzle_poison_touch": [
+        "Damage rescaled from 10/24/38/52 to 16/28/40/52"
+      ]
+    },
+    "death_prophet": {
+      "general": [
+        "Base armor reduced by 1"
+      ]
+    },
+    "doom_bringer": {
+      "general": [
+        "Base movement speed reduced from 285 to 280"
+      ]
+    },
+    "dragon_knight": {
+      "talents": [
+        "Level 15 Talent reduced from +35 Damage to +30"
+      ]
+    },
+    "earthshaker": {
+      "general": [
+        "Base HP regen increased from 2 to 2.5",
+        "Base movement speed increased from 305 to 310"
+      ],
+      "earthshaker_enchant_totem": [
+        "Scepter cast range increased from 900 to 1100"
+      ],
+      "earthshaker_echo_slam": [
+        "Echo damage increased from 60/85/110 to 70/90/110",
+        "Waves are no longer disjointable"
+      ]
+    },
+    "earth_spirit": {
+      "general": [
+        "Strength gain increased from 3.2 to 3.5"
+      ]
+    },
+    "ember_spirit": {
+      "ember_spirit_fire_remnant": [
+        "Charge restore time increased from 35 to 38"
+      ]
+    },
+    "enchantress": {
+      "general": [
+        "Attack range increased from 550 to 575"
+      ],
+      "enchantress_untouchable": [
+        "Attack slow increased from -20/60/100/140 to -20/70/120/170"
+      ],
+      "enchantress_impetus": [
+        "Damage increased from 14/18/22% to 16/20/24%"
+      ]
+    },
+    "enigma": {
+      "enigma_midnight_pulse": [
+        "Damage increased from 3/3.75/4.5/5.25% to 3.75/4.25/4.75/5.25%",
+        "Duration rescaled from 11 to 9/10/11/12",
+        "Cooldown rescaled from 35 to 50/45/40/35",
+        "Manacost rescaled from 95/110/125/140 to 75/95/115/135"
+      ],
+      "talents": [
+        "Level 15 Talent increased from +120 Gold/Min to +150",
+        "Level 20 Talent increased from +400 Health to +500 Health",
+        "Level 25 Talent increased from +4 Malefice Instance to +5"
+      ]
+    },
+    "invoker": {
+      "talents": [
+        "Level 10 Talent increased from +0.5s Tornado Lift Time to +1.25s",
+        "Level 15 Talent changed from +2.5s Cold Snap Duration to -12s Cold Snap Cooldown"
+      ]
+    },
+    "wisp": {
+      "wisp_relocate": [
+        "Now has channel time instead of a cast delay"
+      ]
+    },
+    "legion_commander": {
+      "legion_commander_duel": [
+        "Bonus damage increased from 10/14/18 to 10/18/26"
+      ]
+    },
+    "leshrac": {
+      "leshrac_split_earth": [
+        "Cast range reduced from 750 to 650"
+      ]
+    },
+    "lich": {
+      "lich_death_charge": [
+        "25 manacost removed"
+      ],
+      "general": [
+        "Ice Armor increased from 3/5/7/9 to 4/6/8/10"
+      ],
+      "lich_chain_frost": [
+        "Cast point reduced from 0.4 to 0.3"
+      ]
+    },
+    "lycan": {
+      "general": [
+        "Base armor reduced by 2",
+        "Base damage reduced by 3"
+      ]
+    },
+    "meepo": {
+      "general": [
+        "Base armor increased by 2"
+      ]
+    },
+    "mirana": {
+      "talents": [
+        "Level 10 Talent reduced from +20 Damage to +15",
+        "Level 25 Talent reduced from -75s Moonlight Shadow Cooldown to -70s"
+      ]
+    },
+    "morphling": {
+      "morphling_waveform": [
+        "Cooldown increased from 11 to 14/13/12/11"
+      ]
+    },
+    "naga_siren": {
+      "naga_siren_rip_tide": [
+        "Damage reduced from 120/160/200/240 to 80/130/180/230"
+      ],
+      "naga_siren_ensnare": [
+        "Cooldown increased from 12 to 14"
+      ]
+    },
+    "furion": {
+      "general": [
+        "Agility gain increased from 1.9 to 2.4"
+      ]
+    },
+    "necrolyte": {
+      "necrolyte_death_pulse": [
+        "Damage increased from 80/120/160/200 to 100/140/180/220",
+        "Unit kill regen duration increased from 6 to 7"
+      ]
+    },
+    "night_stalker": {
+      "night_stalker_void": [
+        "Now deals half damage during day"
+      ],
+      "general": [
+        "Base movement speed reduced from 290 to 285"
+      ]
+    },
+    "nyx_assassin": {
+      "nyx_assassin_vendetta": [
+        "Manacost decreased from 160/210/260 to 140/200/260"
+      ]
+    },
+    "oracle": {
+      "general": [
+        "Intelligence growth increased from 3.2 to 3.5"
+      ]
+    },
+    "phantom_lancer": {
+      "general": [
+        "Base strength reduced by 3"
+      ]
+    },
+    "pudge": {
+      "pudge_meat_hook": [
+        "Cast range increased from 1000/1100/1200/1300 to 1300"
+      ],
+      "pudge_innate_graft_flesh": [
+        "Magic resistance increased from 6/8/10/12% to 8/10/12/14%"
+      ]
+    },
+    "riki": {
+      "general": [
+        "Base damage increased by 3"
+      ],
+      "riki_blink_strike": [
+        "Damage rescaled from 55/70/85/100 to 100",
+        "Cast range rescaled from 800 to 500/600/700/800"
+      ],
+      "riki_smoke_screen": [
+        "AoE increased from 250/275/300/325 to 325",
+        "Cooldown increased from 11 to 17/15/13/11"
+      ]
+    },
+    "sand_king": {
+      "sandking_burrowstrike": [
+        "Cooldown increased from 11 to 14/13/12/11"
+      ]
+    },
+    "shadow_shaman": {
+      "shadow_shaman_mass_serpent_ward": [
+        "Damage increased from 40/70/100 to 50/75/100"
+      ]
+    },
+    "skywrath_mage": {
+      "skywrath_mage_arcane_bolt": [
+        "Manacost increased from 70 to 90"
+      ]
+    },
+    "slark": {
+      "talents": [
+        "Level 10 Talent reduced from +10 Agility to +8"
+      ]
+    },
+    "sniper": {
+      "sniper_headshot": [
+        "Physical damage no longer ignores Spell Immmune units",
+        "Damage increased from 15/40/65/90 to 20/50/80/110"
+      ]
+    },
+    "sven": {
+      "sven_great_cleave": [
+        "Damage increased from 30/42/54/66 to 40/50/60/70"
+      ]
+    },
+    "templar_assassin": {
+      "templar_assassin_psionic_trap": [
+        "bounty increased from 1 to 25"
+      ]
+    },
+    "terrorblade": {
+      "general": [
+        "Agility gain increased from 3.7 to 4.2"
+      ]
+    },
+    "tidehunter": {
+      "tidehunter_gush": [
+        "Armor reduction increased from 3/4/5/6 to 4/5/6/7"
+      ],
+      "tidehunter_ravage": [
+        "Duration increased from 2/2.4/2.8 to 2.4/2.6/2.8"
+      ],
+      "talents": [
+        "Level 20 Talent increased from -4 Gush Armor to -5",
+        "Level 20 Talent increased from +24 Kraken Shell Damage Block to +30"
+      ]
+    },
+    "shredder": {
+      "shredder_whirling_death": [
+        "Stat loss percentage increased from 13% to 15%"
+      ]
+    },
+    "tiny": {
+      "general": [
+        "Strength growth increased from 3.3 to 3.6"
+      ],
+      "tiny_tree_grab": [
+        "Unit attack damage bonus increased from 10/20/30/40% to 25/30/35/40%",
+        "Building attack damage rescaled from 90/120/150/180% to 80/120/160/200%"
+      ],
+      "tiny_toss": [
+        "Damage increased from 75/150/225/300 to 90/160/230/300"
+      ]
+    },
+    "ursa": {
+      "ursa_overpower": [
+        "Attack count increased from 3/4/5/6 to 4/5/6/7"
+      ],
+      "talents": [
+        "Level 20 Talent increased from +12 Fury Swipes Damage to +16"
+      ]
+    },
+    "vengefulspirit": {
+      "vengefulspirit_wave_of_terror": [
+        "Damage rescaled from 45/70/95/120 to 60/80/100/120"
+      ],
+      "vengefulspirit_magic_missile": [
+        "Stun duration rescaled from 1.2/1.4/1.6/1.8 to 1.5/1.6/1.7/1.8"
+      ]
+    },
+    "warlock": {
+      "warlock_shadow_word": [
+        "Manacost increased from 90/110/130/150 to 120/130/140/150",
+        "Cast range reduced from 525/600/675/750 to 450/550/650/750"
+      ]
+    },
+    "weaver": {
+      "general": [
+        "Agility gain increased from 2.8 to 3.1"
+      ],
+      "weaver_shukuchi": [
+        "Damage increased from 80/110/140/170 to 100/125/150/175"
+      ]
+    },
+    "windrunner": {
+      "windrunner_powershot": [
+        "Reduced from 180/270/360/450 to 150/250/350/450"
+      ],
+      "general": [
+        "Intelligence reduced by 2"
+      ]
+    },
+    "witch_doctor": {
+      "witch_doctor_voodoo_restoration": [
+        "Activation cost increased from 20/30/40/50 to 35/40/45/50"
+      ]
+    },
+    "skeleton_king": {
+      "skeleton_king_mortal_strike": [
+        "Skeletons magic resistance increased from 30% to 50%"
+      ],
+      "general": [
+        "Vampiric Aura increased from 15/20/25/30% to 18/22/26/30%"
+      ]
+    }
+  },
+  "counts": {
+    "general": 0,
+    "items": 5,
+    "heroes": 57,
+    "heroNotes": 107
+  }
+}

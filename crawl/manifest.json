@@ -1,0 +1,7364 @@
+{
+  "patch": "7.42",
+  "updatedAt": "2026-11-19T06:14:39.744Z",
+  "files": [
+    {
+      "path": "meta/ranked_CRUSADER_ARCHON.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.678Z"
+    },
+    {
+      "path": "meta/ranked_DIVINE_IMMORTAL.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.679Z"
+    },
+    {
+      "path": "meta/ranked_HERALD_GUARDIAN.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.680Z"
+    },
+    {
+      "path": "meta/ranked_LEGEND_ANCIENT.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.681Z"
+    },
+    {
+      "path": "meta/turbo_CRUSADER_ARCHON.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.681Z"
+    },
+    {
+      "path": "meta/turbo_DIVINE_IMMORTAL.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.681Z"
+    },
+    {
+      "path": "meta/turbo_HERALD_GUARDIAN.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.682Z"
+    },
+    {
+      "path": "meta/turbo_LEGEND_ANCIENT.json",
+      "type": "meta",
+      "lines": 3187,
+      "updatedAt": "2026-10-16T03:16:06.682Z"
+    },
+    {
+      "path": "matchups/ranked_CRUSADER_ARCHON.json",
+      "type": "matchups",
+      "lines": 156724,
+      "updatedAt": "2026-10-16T03:16:06.692Z"
+    },
+    {
+      "path": "matchups/ranked_DIVINE_IMMORTAL.json",
+      "type": "matchups",
+      "lines": 155732,
+      "updatedAt": "2026-10-16T03:16:06.709Z"
+    },
+    {
+      "path": "matchups/ranked_HERALD_GUARDIAN.json",
+      "type": "matchups",
+      "lines": 151942,
+      "updatedAt": "2026-10-16T03:16:06.718Z"
+    },
+    {
+      "path": "matchups/ranked_LEGEND_ANCIENT.json",
+      "type": "matchups",
+      "lines": 159652,
+      "updatedAt": "2026-10-16T03:16:06.725Z"
+    },
+    {
+      "path": "matchups/turbo_CRUSADER_ARCHON.json",
+      "type": "matchups",
+      "lines": 156724,
+      "updatedAt": "2026-10-16T03:16:06.731Z"
+    },
+    {
+      "path": "matchups/turbo_DIVINE_IMMORTAL.json",
+      "type": "matchups",
+      "lines": 155732,
+      "updatedAt": "2026-10-16T03:16:06.738Z"
+    },
+    {
+      "path": "matchups/turbo_HERALD_GUARDIAN.json",
+      "type": "matchups",
+      "lines": 151942,
+      "updatedAt": "2026-10-16T03:16:06.747Z"
+    },
+    {
+      "path": "matchups/turbo_LEGEND_ANCIENT.json",
+      "type": "matchups",
+      "lines": 159652,
+      "updatedAt": "2026-10-16T03:16:06.754Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/1.json",
+      "type": "items",
+      "lines": 2245,
+      "updatedAt": "2026-10-16T03:16:06.755Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/10.json",
+      "type": "items",
+      "lines": 2165,
+      "updatedAt": "2026-10-16T03:16:06.755Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/100.json",
+      "type": "items",
+      "lines": 1915,
+      "updatedAt": "2026-10-16T03:16:06.755Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/101.json",
+      "type": "items",
+      "lines": 2111,
+      "updatedAt": "2026-10-16T03:16:06.756Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/102.json",
+      "type": "items",
+      "lines": 2017,
+      "updatedAt": "2026-10-16T03:16:06.756Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/103.json",
+      "type": "items",
+      "lines": 1503,
+      "updatedAt": "2026-10-16T03:16:06.756Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/104.json",
+      "type": "items",
+      "lines": 2211,
+      "updatedAt": "2026-10-16T03:16:06.756Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/105.json",
+      "type": "items",
+      "lines": 1317,
+      "updatedAt": "2026-10-16T03:16:06.756Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/106.json",
+      "type": "items",
+      "lines": 1805,
+      "updatedAt": "2026-10-16T03:16:06.757Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/107.json",
+      "type": "items",
+      "lines": 1779,
+      "updatedAt": "2026-10-16T03:16:06.757Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/108.json",
+      "type": "items",
+      "lines": 1890,
+      "updatedAt": "2026-10-16T03:16:06.757Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/109.json",
+      "type": "items",
+      "lines": 2021,
+      "updatedAt": "2026-10-16T03:16:06.757Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/11.json",
+      "type": "items",
+      "lines": 2456,
+      "updatedAt": "2026-10-16T03:16:06.758Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/110.json",
+      "type": "items",
+      "lines": 1863,
+      "updatedAt": "2026-10-16T03:16:06.758Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/111.json",
+      "type": "items",
+      "lines": 1542,
+      "updatedAt": "2026-10-16T03:16:06.758Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/112.json",
+      "type": "items",
+      "lines": 1939,
+      "updatedAt": "2026-10-16T03:16:06.758Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/113.json",
+      "type": "items",
+      "lines": 1698,
+      "updatedAt": "2026-10-16T03:16:06.758Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/114.json",
+      "type": "items",
+      "lines": 1965,
+      "updatedAt": "2026-10-16T03:16:06.759Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/119.json",
+      "type": "items",
+      "lines": 1958,
+      "updatedAt": "2026-10-16T03:16:06.759Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/12.json",
+      "type": "items",
+      "lines": 1931,
+      "updatedAt": "2026-10-16T03:16:06.759Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/120.json",
+      "type": "items",
+      "lines": 1651,
+      "updatedAt": "2026-10-16T03:16:06.759Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/121.json",
+      "type": "items",
+      "lines": 1850,
+      "updatedAt": "2026-10-16T03:16:06.759Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/123.json",
+      "type": "items",
+      "lines": 2072,
+      "updatedAt": "2026-10-16T03:16:06.760Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/126.json",
+      "type": "items",
+      "lines": 1811,
+      "updatedAt": "2026-10-16T03:16:06.760Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/128.json",
+      "type": "items",
+      "lines": 2237,
+      "updatedAt": "2026-10-16T03:16:06.760Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/129.json",
+      "type": "items",
+      "lines": 1595,
+      "updatedAt": "2026-10-16T03:16:06.761Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/13.json",
+      "type": "items",
+      "lines": 1409,
+      "updatedAt": "2026-10-16T03:16:06.761Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/131.json",
+      "type": "items",
+      "lines": 1501,
+      "updatedAt": "2026-10-16T03:16:06.761Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/135.json",
+      "type": "items",
+      "lines": 1806,
+      "updatedAt": "2026-10-16T03:16:06.761Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/136.json",
+      "type": "items",
+      "lines": 2070,
+      "updatedAt": "2026-10-16T03:16:06.762Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/137.json",
+      "type": "items",
+      "lines": 1662,
+      "updatedAt": "2026-10-16T03:16:06.762Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/138.json",
+      "type": "items",
+      "lines": 2035,
+      "updatedAt": "2026-10-16T03:16:06.762Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/14.json",
+      "type": "items",
+      "lines": 2745,
+      "updatedAt": "2026-10-16T03:16:06.762Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/145.json",
+      "type": "items",
+      "lines": 1838,
+      "updatedAt": "2026-10-16T03:16:06.763Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/15.json",
+      "type": "items",
+      "lines": 2158,
+      "updatedAt": "2026-10-16T03:16:06.763Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/155.json",
+      "type": "items",
+      "lines": 1577,
+      "updatedAt": "2026-10-16T03:16:06.763Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/16.json",
+      "type": "items",
+      "lines": 1917,
+      "updatedAt": "2026-10-16T03:16:06.768Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/17.json",
+      "type": "items",
+      "lines": 1661,
+      "updatedAt": "2026-10-16T03:16:06.769Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/18.json",
+      "type": "items",
+      "lines": 2222,
+      "updatedAt": "2026-10-16T03:16:06.769Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/19.json",
+      "type": "items",
+      "lines": 2233,
+      "updatedAt": "2026-10-16T03:16:06.769Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/2.json",
+      "type": "items",
+      "lines": 2095,
+      "updatedAt": "2026-10-16T03:16:06.769Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/20.json",
+      "type": "items",
+      "lines": 2366,
+      "updatedAt": "2026-10-16T03:16:06.770Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/21.json",
+      "type": "items",
+      "lines": 2734,
+      "updatedAt": "2026-10-16T03:16:06.770Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/22.json",
+      "type": "items",
+      "lines": 2411,
+      "updatedAt": "2026-10-16T03:16:06.770Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/23.json",
+      "type": "items",
+      "lines": 1944,
+      "updatedAt": "2026-10-16T03:16:06.770Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/25.json",
+      "type": "items",
+      "lines": 2361,
+      "updatedAt": "2026-10-16T03:16:06.771Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/26.json",
+      "type": "items",
+      "lines": 2363,
+      "updatedAt": "2026-10-16T03:16:06.771Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/27.json",
+      "type": "items",
+      "lines": 2150,
+      "updatedAt": "2026-10-16T03:16:06.771Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/28.json",
+      "type": "items",
+      "lines": 1830,
+      "updatedAt": "2026-10-16T03:16:06.771Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/29.json",
+      "type": "items",
+      "lines": 2234,
+      "updatedAt": "2026-10-16T03:16:06.771Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/3.json",
+      "type": "items",
+      "lines": 1614,
+      "updatedAt": "2026-10-16T03:16:06.772Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/30.json",
+      "type": "items",
+      "lines": 1863,
+      "updatedAt": "2026-10-16T03:16:06.772Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/31.json",
+      "type": "items",
+      "lines": 1916,
+      "updatedAt": "2026-10-16T03:16:06.772Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/32.json",
+      "type": "items",
+      "lines": 2219,
+      "updatedAt": "2026-10-16T03:16:06.772Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/33.json",
+      "type": "items",
+      "lines": 1923,
+      "updatedAt": "2026-10-16T03:16:06.772Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/34.json",
+      "type": "items",
+      "lines": 1625,
+      "updatedAt": "2026-10-16T03:16:06.772Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/35.json",
+      "type": "items",
+      "lines": 2888,
+      "updatedAt": "2026-10-16T03:16:06.773Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/36.json",
+      "type": "items",
+      "lines": 2284,
+      "updatedAt": "2026-10-16T03:16:06.773Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/37.json",
+      "type": "items",
+      "lines": 1934,
+      "updatedAt": "2026-10-16T03:16:06.773Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/38.json",
+      "type": "items",
+      "lines": 1393,
+      "updatedAt": "2026-10-16T03:16:06.773Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/39.json",
+      "type": "items",
+      "lines": 2160,
+      "updatedAt": "2026-10-16T03:16:06.773Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/4.json",
+      "type": "items",
+      "lines": 1933,
+      "updatedAt": "2026-10-16T03:16:06.774Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/40.json",
+      "type": "items",
+      "lines": 2090,
+      "updatedAt": "2026-10-16T03:16:06.774Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/41.json",
+      "type": "items",
+      "lines": 2111,
+      "updatedAt": "2026-10-16T03:16:06.774Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/42.json",
+      "type": "items",
+      "lines": 2421,
+      "updatedAt": "2026-10-16T03:16:06.774Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/43.json",
+      "type": "items",
+      "lines": 1969,
+      "updatedAt": "2026-10-16T03:16:06.774Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/44.json",
+      "type": "items",
+      "lines": 2168,
+      "updatedAt": "2026-10-16T03:16:06.775Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/45.json",
+      "type": "items",
+      "lines": 1777,
+      "updatedAt": "2026-10-16T03:16:06.775Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/46.json",
+      "type": "items",
+      "lines": 1802,
+      "updatedAt": "2026-10-16T03:16:06.775Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/47.json",
+      "type": "items",
+      "lines": 2205,
+      "updatedAt": "2026-10-16T03:16:06.775Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/48.json",
+      "type": "items",
+      "lines": 2389,
+      "updatedAt": "2026-10-16T03:16:06.775Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/49.json",
+      "type": "items",
+      "lines": 2224,
+      "updatedAt": "2026-10-16T03:16:06.775Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/5.json",
+      "type": "items",
+      "lines": 300,
+      "updatedAt": "2026-10-16T03:16:06.776Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/50.json",
+      "type": "items",
+      "lines": 1681,
+      "updatedAt": "2026-10-16T03:16:06.776Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/51.json",
+      "type": "items",
+      "lines": 1717,
+      "updatedAt": "2026-10-16T03:16:06.776Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/52.json",
+      "type": "items",
+      "lines": 1781,
+      "updatedAt": "2026-10-16T03:16:06.776Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/53.json",
+      "type": "items",
+      "lines": 2780,
+      "updatedAt": "2026-10-16T03:16:06.776Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/54.json",
+      "type": "items",
+      "lines": 2186,
+      "updatedAt": "2026-10-16T03:16:06.776Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/55.json",
+      "type": "items",
+      "lines": 1709,
+      "updatedAt": "2026-10-16T03:16:06.777Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/56.json",
+      "type": "items",
+      "lines": 1964,
+      "updatedAt": "2026-10-16T03:16:06.777Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/57.json",
+      "type": "items",
+      "lines": 1734,
+      "updatedAt": "2026-10-16T03:16:06.777Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/58.json",
+      "type": "items",
+      "lines": 1751,
+      "updatedAt": "2026-10-16T03:16:06.777Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/59.json",
+      "type": "items",
+      "lines": 1716,
+      "updatedAt": "2026-10-16T03:16:06.777Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/6.json",
+      "type": "items",
+      "lines": 2257,
+      "updatedAt": "2026-10-16T03:16:06.778Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/60.json",
+      "type": "items",
+      "lines": 1818,
+      "updatedAt": "2026-10-16T03:16:06.778Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/61.json",
+      "type": "items",
+      "lines": 1615,
+      "updatedAt": "2026-10-16T03:16:06.778Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/62.json",
+      "type": "items",
+      "lines": 1962,
+      "updatedAt": "2026-10-16T03:16:06.778Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/63.json",
+      "type": "items",
+      "lines": 2189,
+      "updatedAt": "2026-10-16T03:16:06.778Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/64.json",
+      "type": "items",
+      "lines": 2277,
+      "updatedAt": "2026-10-16T03:16:06.779Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/65.json",
+      "type": "items",
+      "lines": 1364,
+      "updatedAt": "2026-10-16T03:16:06.779Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/66.json",
+      "type": "items",
+      "lines": 1208,
+      "updatedAt": "2026-10-16T03:16:06.779Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/67.json",
+      "type": "items",
+      "lines": 2070,
+      "updatedAt": "2026-10-16T03:16:06.779Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/68.json",
+      "type": "items",
+      "lines": 2097,
+      "updatedAt": "2026-10-16T03:16:06.779Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/69.json",
+      "type": "items",
+      "lines": 1847,
+      "updatedAt": "2026-10-16T03:16:06.779Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/7.json",
+      "type": "items",
+      "lines": 2432,
+      "updatedAt": "2026-10-16T03:16:06.780Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/70.json",
+      "type": "items",
+      "lines": 1705,
+      "updatedAt": "2026-10-16T03:16:06.780Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/71.json",
+      "type": "items",
+      "lines": 2316,
+      "updatedAt": "2026-10-16T03:16:06.780Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/72.json",
+      "type": "items",
+      "lines": 2154,
+      "updatedAt": "2026-10-16T03:16:06.780Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/73.json",
+      "type": "items",
+      "lines": 2024,
+      "updatedAt": "2026-10-16T03:16:06.780Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/74.json",
+      "type": "items",
+      "lines": 2543,
+      "updatedAt": "2026-10-16T03:16:06.781Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/75.json",
+      "type": "items",
+      "lines": 2417,
+      "updatedAt": "2026-10-16T03:16:06.781Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/76.json",
+      "type": "items",
+      "lines": 1877,
+      "updatedAt": "2026-10-16T03:16:06.781Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/77.json",
+      "type": "items",
+      "lines": 1474,
+      "updatedAt": "2026-10-16T03:16:06.781Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/78.json",
+      "type": "items",
+      "lines": 1534,
+      "updatedAt": "2026-10-16T03:16:06.781Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/79.json",
+      "type": "items",
+      "lines": 1606,
+      "updatedAt": "2026-10-16T03:16:06.782Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/8.json",
+      "type": "items",
+      "lines": 2389,
+      "updatedAt": "2026-10-16T03:16:06.782Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/80.json",
+      "type": "items",
+      "lines": 1759,
+      "updatedAt": "2026-10-16T03:16:06.782Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/81.json",
+      "type": "items",
+      "lines": 1944,
+      "updatedAt": "2026-10-16T03:16:06.785Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/82.json",
+      "type": "items",
+      "lines": 1650,
+      "updatedAt": "2026-10-16T03:16:06.786Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/83.json",
+      "type": "items",
+      "lines": 1819,
+      "updatedAt": "2026-10-16T03:16:06.786Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/84.json",
+      "type": "items",
+      "lines": 2582,
+      "updatedAt": "2026-10-16T03:16:06.786Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/85.json",
+      "type": "items",
+      "lines": 2381,
+      "updatedAt": "2026-10-16T03:16:06.786Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/86.json",
+      "type": "items",
+      "lines": 2267,
+      "updatedAt": "2026-10-16T03:16:06.787Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/87.json",
+      "type": "items",
+      "lines": 1479,
+      "updatedAt": "2026-10-16T03:16:06.787Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/88.json",
+      "type": "items",
+      "lines": 2208,
+      "updatedAt": "2026-10-16T03:16:06.787Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/89.json",
+      "type": "items",
+      "lines": 1757,
+      "updatedAt": "2026-10-16T03:16:06.787Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/9.json",
+      "type": "items",
+      "lines": 2386,
+      "updatedAt": "2026-10-16T03:16:06.787Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/90.json",
+      "type": "items",
+      "lines": 1698,
+      "updatedAt": "2026-10-16T03:16:06.787Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/91.json",
+      "type": "items",
+      "lines": 1886,
+      "updatedAt": "2026-10-16T03:16:06.788Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/92.json",
+      "type": "items",
+      "lines": 1570,
+      "updatedAt": "2026-10-16T03:16:06.788Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/93.json",
+      "type": "items",
+      "lines": 2440,
+      "updatedAt": "2026-10-16T03:16:06.788Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/94.json",
+      "type": "items",
+      "lines": 2047,
+      "updatedAt": "2026-10-16T03:16:06.788Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/95.json",
+      "type": "items",
+      "lines": 1685,
+      "updatedAt": "2026-10-16T03:16:06.788Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/96.json",
+      "type": "items",
+      "lines": 1950,
+      "updatedAt": "2026-10-16T03:16:06.788Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/97.json",
+      "type": "items",
+      "lines": 2298,
+      "updatedAt": "2026-10-16T03:16:06.789Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/98.json",
+      "type": "items",
+      "lines": 1680,
+      "updatedAt": "2026-10-16T03:16:06.789Z"
+    },
+    {
+      "path": "items/ranked_CRUSADER_ARCHON/99.json",
+      "type": "items",
+      "lines": 1907,
+      "updatedAt": "2026-10-16T03:16:06.789Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/1.json",
+      "type": "items",
+      "lines": 1847,
+      "updatedAt": "2026-10-16T03:16:06.789Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/10.json",
+      "type": "items",
+      "lines": 1655,
+      "updatedAt": "2026-10-16T03:16:06.789Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/100.json",
+      "type": "items",
+      "lines": 1706,
+      "updatedAt": "2026-10-16T03:16:06.790Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/101.json",
+      "type": "items",
+      "lines": 1366,
+      "updatedAt": "2026-10-16T03:16:06.790Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/102.json",
+      "type": "items",
+      "lines": 1557,
+      "updatedAt": "2026-10-16T03:16:06.790Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/103.json",
+      "type": "items",
+      "lines": 1244,
+      "updatedAt": "2026-10-16T03:16:06.790Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/104.json",
+      "type": "items",
+      "lines": 1626,
+      "updatedAt": "2026-10-16T03:16:06.790Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/105.json",
+      "type": "items",
+      "lines": 903,
+      "updatedAt": "2026-10-16T03:16:06.790Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/106.json",
+      "type": "items",
+      "lines": 1583,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/107.json",
+      "type": "items",
+      "lines": 1377,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/108.json",
+      "type": "items",
+      "lines": 1265,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/109.json",
+      "type": "items",
+      "lines": 1739,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/11.json",
+      "type": "items",
+      "lines": 1904,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/110.json",
+      "type": "items",
+      "lines": 1347,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/111.json",
+      "type": "items",
+      "lines": 1056,
+      "updatedAt": "2026-10-16T03:16:06.791Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/112.json",
+      "type": "items",
+      "lines": 1651,
+      "updatedAt": "2026-10-16T03:16:06.792Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/113.json",
+      "type": "items",
+      "lines": 1403,
+      "updatedAt": "2026-10-16T03:16:06.792Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/114.json",
+      "type": "items",
+      "lines": 1770,
+      "updatedAt": "2026-10-16T03:16:06.792Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/119.json",
+      "type": "items",
+      "lines": 1603,
+      "updatedAt": "2026-10-16T03:16:06.792Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/12.json",
+      "type": "items",
+      "lines": 1242,
+      "updatedAt": "2026-10-16T03:16:06.792Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/120.json",
+      "type": "items",
+      "lines": 1369,
+      "updatedAt": "2026-10-16T03:16:06.792Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/121.json",
+      "type": "items",
+      "lines": 1518,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/123.json",
+      "type": "items",
+      "lines": 1554,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/126.json",
+      "type": "items",
+      "lines": 1589,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/128.json",
+      "type": "items",
+      "lines": 1876,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/129.json",
+      "type": "items",
+      "lines": 1337,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/13.json",
+      "type": "items",
+      "lines": 989,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/131.json",
+      "type": "items",
+      "lines": 752,
+      "updatedAt": "2026-10-16T03:16:06.793Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/135.json",
+      "type": "items",
+      "lines": 1541,
+      "updatedAt": "2026-10-16T03:16:06.794Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/136.json",
+      "type": "items",
+      "lines": 1729,
+      "updatedAt": "2026-10-16T03:16:06.794Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/137.json",
+      "type": "items",
+      "lines": 1266,
+      "updatedAt": "2026-10-16T03:16:06.794Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/138.json",
+      "type": "items",
+      "lines": 1655,
+      "updatedAt": "2026-10-16T03:16:06.794Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/14.json",
+      "type": "items",
+      "lines": 2072,
+      "updatedAt": "2026-10-16T03:16:06.794Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/145.json",
+      "type": "items",
+      "lines": 1327,
+      "updatedAt": "2026-10-16T03:16:06.794Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/15.json",
+      "type": "items",
+      "lines": 1729,
+      "updatedAt": "2026-10-16T03:16:06.795Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/155.json",
+      "type": "items",
+      "lines": 1180,
+      "updatedAt": "2026-10-16T03:16:06.795Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/16.json",
+      "type": "items",
+      "lines": 1301,
+      "updatedAt": "2026-10-16T03:16:06.795Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/17.json",
+      "type": "items",
+      "lines": 1229,
+      "updatedAt": "2026-10-16T03:16:06.795Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/18.json",
+      "type": "items",
+      "lines": 1739,
+      "updatedAt": "2026-10-16T03:16:06.795Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/19.json",
+      "type": "items",
+      "lines": 1846,
+      "updatedAt": "2026-10-16T03:16:06.796Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/2.json",
+      "type": "items",
+      "lines": 1637,
+      "updatedAt": "2026-10-16T03:16:06.796Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/20.json",
+      "type": "items",
+      "lines": 1880,
+      "updatedAt": "2026-10-16T03:16:06.796Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/21.json",
+      "type": "items",
+      "lines": 2229,
+      "updatedAt": "2026-10-16T03:16:06.796Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/22.json",
+      "type": "items",
+      "lines": 1762,
+      "updatedAt": "2026-10-16T03:16:06.797Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/23.json",
+      "type": "items",
+      "lines": 1440,
+      "updatedAt": "2026-10-16T03:16:06.797Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/25.json",
+      "type": "items",
+      "lines": 1913,
+      "updatedAt": "2026-10-16T03:16:06.797Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/26.json",
+      "type": "items",
+      "lines": 1864,
+      "updatedAt": "2026-10-16T03:16:06.797Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/27.json",
+      "type": "items",
+      "lines": 1561,
+      "updatedAt": "2026-10-16T03:16:06.797Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/28.json",
+      "type": "items",
+      "lines": 1374,
+      "updatedAt": "2026-10-16T03:16:06.798Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/29.json",
+      "type": "items",
+      "lines": 1835,
+      "updatedAt": "2026-10-16T03:16:06.798Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/3.json",
+      "type": "items",
+      "lines": 1282,
+      "updatedAt": "2026-10-16T03:16:06.798Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/30.json",
+      "type": "items",
+      "lines": 1309,
+      "updatedAt": "2026-10-16T03:16:06.798Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/31.json",
+      "type": "items",
+      "lines": 1399,
+      "updatedAt": "2026-10-16T03:16:06.798Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/32.json",
+      "type": "items",
+      "lines": 1638,
+      "updatedAt": "2026-10-16T03:16:06.798Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/33.json",
+      "type": "items",
+      "lines": 1427,
+      "updatedAt": "2026-10-16T03:16:06.799Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/34.json",
+      "type": "items",
+      "lines": 1223,
+      "updatedAt": "2026-10-16T03:16:06.799Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/35.json",
+      "type": "items",
+      "lines": 2034,
+      "updatedAt": "2026-10-16T03:16:06.799Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/36.json",
+      "type": "items",
+      "lines": 1660,
+      "updatedAt": "2026-10-16T03:16:06.799Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/37.json",
+      "type": "items",
+      "lines": 1236,
+      "updatedAt": "2026-10-16T03:16:06.799Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/38.json",
+      "type": "items",
+      "lines": 1198,
+      "updatedAt": "2026-10-16T03:16:06.799Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/39.json",
+      "type": "items",
+      "lines": 1715,
+      "updatedAt": "2026-10-16T03:16:06.800Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/4.json",
+      "type": "items",
+      "lines": 1408,
+      "updatedAt": "2026-10-16T03:16:06.800Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/40.json",
+      "type": "items",
+      "lines": 1624,
+      "updatedAt": "2026-10-16T03:16:06.800Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/41.json",
+      "type": "items",
+      "lines": 1721,
+      "updatedAt": "2026-10-16T03:16:06.800Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/42.json",
+      "type": "items",
+      "lines": 1694,
+      "updatedAt": "2026-10-16T03:16:06.800Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/43.json",
+      "type": "items",
+      "lines": 1438,
+      "updatedAt": "2026-10-16T03:16:06.801Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/44.json",
+      "type": "items",
+      "lines": 1469,
+      "updatedAt": "2026-10-16T03:16:06.801Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/45.json",
+      "type": "items",
+      "lines": 1321,
+      "updatedAt": "2026-10-16T03:16:06.801Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/46.json",
+      "type": "items",
+      "lines": 1331,
+      "updatedAt": "2026-10-16T03:16:06.801Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/47.json",
+      "type": "items",
+      "lines": 1786,
+      "updatedAt": "2026-10-16T03:16:06.801Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/48.json",
+      "type": "items",
+      "lines": 1949,
+      "updatedAt": "2026-10-16T03:16:06.801Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/49.json",
+      "type": "items",
+      "lines": 1713,
+      "updatedAt": "2026-10-16T03:16:06.802Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/5.json",
+      "type": "items",
+      "lines": 1634,
+      "updatedAt": "2026-10-16T03:16:06.802Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/50.json",
+      "type": "items",
+      "lines": 1318,
+      "updatedAt": "2026-10-16T03:16:06.802Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/51.json",
+      "type": "items",
+      "lines": 1210,
+      "updatedAt": "2026-10-16T03:16:06.802Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/52.json",
+      "type": "items",
+      "lines": 1559,
+      "updatedAt": "2026-10-16T03:16:06.802Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/53.json",
+      "type": "items",
+      "lines": 2108,
+      "updatedAt": "2026-10-16T03:16:06.802Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/54.json",
+      "type": "items",
+      "lines": 1511,
+      "updatedAt": "2026-10-16T03:16:06.803Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/55.json",
+      "type": "items",
+      "lines": 1193,
+      "updatedAt": "2026-10-16T03:16:06.803Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/56.json",
+      "type": "items",
+      "lines": 1331,
+      "updatedAt": "2026-10-16T03:16:06.803Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/57.json",
+      "type": "items",
+      "lines": 1425,
+      "updatedAt": "2026-10-16T03:16:06.803Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/58.json",
+      "type": "items",
+      "lines": 1454,
+      "updatedAt": "2026-10-16T03:16:06.804Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/59.json",
+      "type": "items",
+      "lines": 1373,
+      "updatedAt": "2026-10-16T03:16:06.804Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/6.json",
+      "type": "items",
+      "lines": 1434,
+      "updatedAt": "2026-10-16T03:16:06.804Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/60.json",
+      "type": "items",
+      "lines": 1523,
+      "updatedAt": "2026-10-16T03:16:06.804Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/61.json",
+      "type": "items",
+      "lines": 1185,
+      "updatedAt": "2026-10-16T03:16:06.804Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/62.json",
+      "type": "items",
+      "lines": 1775,
+      "updatedAt": "2026-10-16T03:16:06.804Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/63.json",
+      "type": "items",
+      "lines": 1631,
+      "updatedAt": "2026-10-16T03:16:06.805Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/64.json",
+      "type": "items",
+      "lines": 1703,
+      "updatedAt": "2026-10-16T03:16:06.805Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/65.json",
+      "type": "items",
+      "lines": 1268,
+      "updatedAt": "2026-10-16T03:16:06.805Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/66.json",
+      "type": "items",
+      "lines": 885,
+      "updatedAt": "2026-10-16T03:16:06.805Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/67.json",
+      "type": "items",
+      "lines": 1427,
+      "updatedAt": "2026-10-16T03:16:06.806Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/68.json",
+      "type": "items",
+      "lines": 1541,
+      "updatedAt": "2026-10-16T03:16:06.806Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/69.json",
+      "type": "items",
+      "lines": 1619,
+      "updatedAt": "2026-10-16T03:16:06.806Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/7.json",
+      "type": "items",
+      "lines": 1975,
+      "updatedAt": "2026-10-16T03:16:06.806Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/70.json",
+      "type": "items",
+      "lines": 1427,
+      "updatedAt": "2026-10-16T03:16:06.806Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/71.json",
+      "type": "items",
+      "lines": 1657,
+      "updatedAt": "2026-10-16T03:16:06.806Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/72.json",
+      "type": "items",
+      "lines": 1852,
+      "updatedAt": "2026-10-16T03:16:06.807Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/73.json",
+      "type": "items",
+      "lines": 1563,
+      "updatedAt": "2026-10-16T03:16:06.807Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/74.json",
+      "type": "items",
+      "lines": 2210,
+      "updatedAt": "2026-10-16T03:16:06.807Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/75.json",
+      "type": "items",
+      "lines": 2011,
+      "updatedAt": "2026-10-16T03:16:06.807Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/76.json",
+      "type": "items",
+      "lines": 1620,
+      "updatedAt": "2026-10-16T03:16:06.807Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/77.json",
+      "type": "items",
+      "lines": 998,
+      "updatedAt": "2026-10-16T03:16:06.807Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/78.json",
+      "type": "items",
+      "lines": 1487,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/79.json",
+      "type": "items",
+      "lines": 1270,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/8.json",
+      "type": "items",
+      "lines": 1847,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/80.json",
+      "type": "items",
+      "lines": 1289,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/81.json",
+      "type": "items",
+      "lines": 1408,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/82.json",
+      "type": "items",
+      "lines": 1293,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/83.json",
+      "type": "items",
+      "lines": 1150,
+      "updatedAt": "2026-10-16T03:16:06.808Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/84.json",
+      "type": "items",
+      "lines": 1815,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/85.json",
+      "type": "items",
+      "lines": 1784,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/86.json",
+      "type": "items",
+      "lines": 1638,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/87.json",
+      "type": "items",
+      "lines": 1315,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/88.json",
+      "type": "items",
+      "lines": 1460,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/89.json",
+      "type": "items",
+      "lines": 1162,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/9.json",
+      "type": "items",
+      "lines": 1797,
+      "updatedAt": "2026-10-16T03:16:06.809Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/90.json",
+      "type": "items",
+      "lines": 1186,
+      "updatedAt": "2026-10-16T03:16:06.810Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/91.json",
+      "type": "items",
+      "lines": 1590,
+      "updatedAt": "2026-10-16T03:16:06.810Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/92.json",
+      "type": "items",
+      "lines": 1359,
+      "updatedAt": "2026-10-16T03:16:06.810Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/93.json",
+      "type": "items",
+      "lines": 2065,
+      "updatedAt": "2026-10-16T03:16:06.810Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/94.json",
+      "type": "items",
+      "lines": 1421,
+      "updatedAt": "2026-10-16T03:16:06.810Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/95.json",
+      "type": "items",
+      "lines": 1210,
+      "updatedAt": "2026-10-16T03:16:06.810Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/96.json",
+      "type": "items",
+      "lines": 1403,
+      "updatedAt": "2026-10-16T03:16:06.811Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/97.json",
+      "type": "items",
+      "lines": 2142,
+      "updatedAt": "2026-10-16T03:16:06.811Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/98.json",
+      "type": "items",
+      "lines": 1464,
+      "updatedAt": "2026-10-16T03:16:06.811Z"
+    },
+    {
+      "path": "items/ranked_DIVINE_IMMORTAL/99.json",
+      "type": "items",
+      "lines": 1281,
+      "updatedAt": "2026-10-16T03:16:06.811Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/1.json",
+      "type": "items",
+      "lines": 1805,
+      "updatedAt": "2026-10-16T03:16:06.811Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/10.json",
+      "type": "items",
+      "lines": 1870,
+      "updatedAt": "2026-10-16T03:16:06.812Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/100.json",
+      "type": "items",
+      "lines": 1689,
+      "updatedAt": "2026-10-16T03:16:06.812Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/101.json",
+      "type": "items",
+      "lines": 1942,
+      "updatedAt": "2026-10-16T03:16:06.812Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/102.json",
+      "type": "items",
+      "lines": 1683,
+      "updatedAt": "2026-10-16T03:16:06.812Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/103.json",
+      "type": "items",
+      "lines": 1352,
+      "updatedAt": "2026-10-16T03:16:06.812Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/104.json",
+      "type": "items",
+      "lines": 1848,
+      "updatedAt": "2026-10-16T03:16:06.812Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/105.json",
+      "type": "items",
+      "lines": 1244,
+      "updatedAt": "2026-10-16T03:16:06.813Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/106.json",
+      "type": "items",
+      "lines": 1553,
+      "updatedAt": "2026-10-16T03:16:06.813Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/107.json",
+      "type": "items",
+      "lines": 1509,
+      "updatedAt": "2026-10-16T03:16:06.813Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/108.json",
+      "type": "items",
+      "lines": 1665,
+      "updatedAt": "2026-10-16T03:16:06.813Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/109.json",
+      "type": "items",
+      "lines": 1733,
+      "updatedAt": "2026-10-16T03:16:06.813Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/11.json",
+      "type": "items",
+      "lines": 2017,
+      "updatedAt": "2026-10-16T03:16:06.814Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/110.json",
+      "type": "items",
+      "lines": 1610,
+      "updatedAt": "2026-10-16T03:16:06.814Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/111.json",
+      "type": "items",
+      "lines": 1391,
+      "updatedAt": "2026-10-16T03:16:06.814Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/112.json",
+      "type": "items",
+      "lines": 1781,
+      "updatedAt": "2026-10-16T03:16:06.814Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/113.json",
+      "type": "items",
+      "lines": 1367,
+      "updatedAt": "2026-10-16T03:16:06.814Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/114.json",
+      "type": "items",
+      "lines": 1822,
+      "updatedAt": "2026-10-16T03:16:06.814Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/119.json",
+      "type": "items",
+      "lines": 1750,
+      "updatedAt": "2026-10-16T03:16:06.815Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/12.json",
+      "type": "items",
+      "lines": 1787,
+      "updatedAt": "2026-10-16T03:16:06.815Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/120.json",
+      "type": "items",
+      "lines": 1425,
+      "updatedAt": "2026-10-16T03:16:06.815Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/121.json",
+      "type": "items",
+      "lines": 1678,
+      "updatedAt": "2026-10-16T03:16:06.815Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/123.json",
+      "type": "items",
+      "lines": 1704,
+      "updatedAt": "2026-10-16T03:16:06.815Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/126.json",
+      "type": "items",
+      "lines": 1485,
+      "updatedAt": "2026-10-16T03:16:06.816Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/128.json",
+      "type": "items",
+      "lines": 1739,
+      "updatedAt": "2026-10-16T03:16:06.816Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/129.json",
+      "type": "items",
+      "lines": 1426,
+      "updatedAt": "2026-10-16T03:16:06.816Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/13.json",
+      "type": "items",
+      "lines": 1216,
+      "updatedAt": "2026-10-16T03:16:06.816Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/131.json",
+      "type": "items",
+      "lines": 1337,
+      "updatedAt": "2026-10-16T03:16:06.816Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/135.json",
+      "type": "items",
+      "lines": 1541,
+      "updatedAt": "2026-10-16T03:16:06.816Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/136.json",
+      "type": "items",
+      "lines": 1890,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/137.json",
+      "type": "items",
+      "lines": 1515,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/138.json",
+      "type": "items",
+      "lines": 1780,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/14.json",
+      "type": "items",
+      "lines": 2214,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/145.json",
+      "type": "items",
+      "lines": 1738,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/15.json",
+      "type": "items",
+      "lines": 1902,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/155.json",
+      "type": "items",
+      "lines": 1358,
+      "updatedAt": "2026-10-16T03:16:06.817Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/16.json",
+      "type": "items",
+      "lines": 1756,
+      "updatedAt": "2026-10-16T03:16:06.818Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/17.json",
+      "type": "items",
+      "lines": 1462,
+      "updatedAt": "2026-10-16T03:16:06.818Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/18.json",
+      "type": "items",
+      "lines": 1879,
+      "updatedAt": "2026-10-16T03:16:06.818Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/19.json",
+      "type": "items",
+      "lines": 1798,
+      "updatedAt": "2026-10-16T03:16:06.818Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/2.json",
+      "type": "items",
+      "lines": 1889,
+      "updatedAt": "2026-10-16T03:16:06.818Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/20.json",
+      "type": "items",
+      "lines": 1926,
+      "updatedAt": "2026-10-16T03:16:06.818Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/21.json",
+      "type": "items",
+      "lines": 2245,
+      "updatedAt": "2026-10-16T03:16:06.819Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/22.json",
+      "type": "items",
+      "lines": 2081,
+      "updatedAt": "2026-10-16T03:16:06.819Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/23.json",
+      "type": "items",
+      "lines": 1756,
+      "updatedAt": "2026-10-16T03:16:06.819Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/25.json",
+      "type": "items",
+      "lines": 2016,
+      "updatedAt": "2026-10-16T03:16:06.819Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/26.json",
+      "type": "items",
+      "lines": 2031,
+      "updatedAt": "2026-10-16T03:16:06.819Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/27.json",
+      "type": "items",
+      "lines": 1976,
+      "updatedAt": "2026-10-16T03:16:06.820Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/28.json",
+      "type": "items",
+      "lines": 1691,
+      "updatedAt": "2026-10-16T03:16:06.820Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/29.json",
+      "type": "items",
+      "lines": 1829,
+      "updatedAt": "2026-10-16T03:16:06.820Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/3.json",
+      "type": "items",
+      "lines": 1437,
+      "updatedAt": "2026-10-16T03:16:06.820Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/30.json",
+      "type": "items",
+      "lines": 1892,
+      "updatedAt": "2026-10-16T03:16:06.820Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/31.json",
+      "type": "items",
+      "lines": 1741,
+      "updatedAt": "2026-10-16T03:16:06.820Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/32.json",
+      "type": "items",
+      "lines": 1872,
+      "updatedAt": "2026-10-16T03:16:06.821Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/33.json",
+      "type": "items",
+      "lines": 1634,
+      "updatedAt": "2026-10-16T03:16:06.821Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/34.json",
+      "type": "items",
+      "lines": 1408,
+      "updatedAt": "2026-10-16T03:16:06.821Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/35.json",
+      "type": "items",
+      "lines": 2446,
+      "updatedAt": "2026-10-16T03:16:06.822Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/36.json",
+      "type": "items",
+      "lines": 1903,
+      "updatedAt": "2026-10-16T03:16:06.822Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/37.json",
+      "type": "items",
+      "lines": 1789,
+      "updatedAt": "2026-10-16T03:16:06.822Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/38.json",
+      "type": "items",
+      "lines": 1208,
+      "updatedAt": "2026-10-16T03:16:06.822Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/39.json",
+      "type": "items",
+      "lines": 1811,
+      "updatedAt": "2026-10-16T03:16:06.822Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/4.json",
+      "type": "items",
+      "lines": 1798,
+      "updatedAt": "2026-10-16T03:16:06.822Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/40.json",
+      "type": "items",
+      "lines": 1938,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/41.json",
+      "type": "items",
+      "lines": 1805,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/42.json",
+      "type": "items",
+      "lines": 1993,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/43.json",
+      "type": "items",
+      "lines": 1756,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/44.json",
+      "type": "items",
+      "lines": 1932,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/45.json",
+      "type": "items",
+      "lines": 1678,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/46.json",
+      "type": "items",
+      "lines": 1626,
+      "updatedAt": "2026-10-16T03:16:06.823Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/47.json",
+      "type": "items",
+      "lines": 1956,
+      "updatedAt": "2026-10-16T03:16:06.824Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/48.json",
+      "type": "items",
+      "lines": 2034,
+      "updatedAt": "2026-10-16T03:16:06.824Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/49.json",
+      "type": "items",
+      "lines": 1812,
+      "updatedAt": "2026-10-16T03:16:06.824Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/5.json",
+      "type": "items",
+      "lines": 1922,
+      "updatedAt": "2026-10-16T03:16:06.824Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/50.json",
+      "type": "items",
+      "lines": 1553,
+      "updatedAt": "2026-10-16T03:16:06.824Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/51.json",
+      "type": "items",
+      "lines": 1568,
+      "updatedAt": "2026-10-16T03:16:06.824Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/52.json",
+      "type": "items",
+      "lines": 1562,
+      "updatedAt": "2026-10-16T03:16:06.825Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/53.json",
+      "type": "items",
+      "lines": 2179,
+      "updatedAt": "2026-10-16T03:16:06.825Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/54.json",
+      "type": "items",
+      "lines": 1800,
+      "updatedAt": "2026-10-16T03:16:06.825Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/55.json",
+      "type": "items",
+      "lines": 1569,
+      "updatedAt": "2026-10-16T03:16:06.825Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/56.json",
+      "type": "items",
+      "lines": 1752,
+      "updatedAt": "2026-10-16T03:16:06.825Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/57.json",
+      "type": "items",
+      "lines": 1448,
+      "updatedAt": "2026-10-16T03:16:06.825Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/58.json",
+      "type": "items",
+      "lines": 1730,
+      "updatedAt": "2026-10-16T03:16:06.826Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/59.json",
+      "type": "items",
+      "lines": 1582,
+      "updatedAt": "2026-10-16T03:16:06.826Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/6.json",
+      "type": "items",
+      "lines": 2095,
+      "updatedAt": "2026-10-16T03:16:06.826Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/60.json",
+      "type": "items",
+      "lines": 1499,
+      "updatedAt": "2026-10-16T03:16:06.826Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/61.json",
+      "type": "items",
+      "lines": 1505,
+      "updatedAt": "2026-10-16T03:16:06.826Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/62.json",
+      "type": "items",
+      "lines": 1713,
+      "updatedAt": "2026-10-16T03:16:06.826Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/63.json",
+      "type": "items",
+      "lines": 1864,
+      "updatedAt": "2026-10-16T03:16:06.827Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/64.json",
+      "type": "items",
+      "lines": 2021,
+      "updatedAt": "2026-10-16T03:16:06.827Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/65.json",
+      "type": "items",
+      "lines": 1304,
+      "updatedAt": "2026-10-16T03:16:06.827Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/66.json",
+      "type": "items",
+      "lines": 1160,
+      "updatedAt": "2026-10-16T03:16:06.827Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/67.json",
+      "type": "items",
+      "lines": 1793,
+      "updatedAt": "2026-10-16T03:16:06.828Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/68.json",
+      "type": "items",
+      "lines": 1864,
+      "updatedAt": "2026-10-16T03:16:06.828Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/69.json",
+      "type": "items",
+      "lines": 1618,
+      "updatedAt": "2026-10-16T03:16:06.828Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/7.json",
+      "type": "items",
+      "lines": 1810,
+      "updatedAt": "2026-10-16T03:16:06.828Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/70.json",
+      "type": "items",
+      "lines": 1553,
+      "updatedAt": "2026-10-16T03:16:06.828Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/71.json",
+      "type": "items",
+      "lines": 1971,
+      "updatedAt": "2026-10-16T03:16:06.829Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/72.json",
+      "type": "items",
+      "lines": 1850,
+      "updatedAt": "2026-10-16T03:16:06.829Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/73.json",
+      "type": "items",
+      "lines": 1682,
+      "updatedAt": "2026-10-16T03:16:06.829Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/74.json",
+      "type": "items",
+      "lines": 2227,
+      "updatedAt": "2026-10-16T03:16:06.829Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/75.json",
+      "type": "items",
+      "lines": 2011,
+      "updatedAt": "2026-10-16T03:16:06.829Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/76.json",
+      "type": "items",
+      "lines": 1601,
+      "updatedAt": "2026-10-16T03:16:06.830Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/77.json",
+      "type": "items",
+      "lines": 1226,
+      "updatedAt": "2026-10-16T03:16:06.830Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/78.json",
+      "type": "items",
+      "lines": 1413,
+      "updatedAt": "2026-10-16T03:16:06.830Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/79.json",
+      "type": "items",
+      "lines": 1460,
+      "updatedAt": "2026-10-16T03:16:06.830Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/8.json",
+      "type": "items",
+      "lines": 2123,
+      "updatedAt": "2026-10-16T03:16:06.830Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/80.json",
+      "type": "items",
+      "lines": 1407,
+      "updatedAt": "2026-10-16T03:16:06.830Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/81.json",
+      "type": "items",
+      "lines": 1727,
+      "updatedAt": "2026-10-16T03:16:06.831Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/82.json",
+      "type": "items",
+      "lines": 1354,
+      "updatedAt": "2026-10-16T03:16:06.831Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/83.json",
+      "type": "items",
+      "lines": 1647,
+      "updatedAt": "2026-10-16T03:16:06.831Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/84.json",
+      "type": "items",
+      "lines": 2165,
+      "updatedAt": "2026-10-16T03:16:06.831Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/85.json",
+      "type": "items",
+      "lines": 1962,
+      "updatedAt": "2026-10-16T03:16:06.831Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/86.json",
+      "type": "items",
+      "lines": 1844,
+      "updatedAt": "2026-10-16T03:16:06.832Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/87.json",
+      "type": "items",
+      "lines": 1606,
+      "updatedAt": "2026-10-16T03:16:06.832Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/88.json",
+      "type": "items",
+      "lines": 1769,
+      "updatedAt": "2026-10-16T03:16:06.832Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/89.json",
+      "type": "items",
+      "lines": 1588,
+      "updatedAt": "2026-10-16T03:16:06.832Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/9.json",
+      "type": "items",
+      "lines": 1870,
+      "updatedAt": "2026-10-16T03:16:06.832Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/90.json",
+      "type": "items",
+      "lines": 1587,
+      "updatedAt": "2026-10-16T03:16:06.832Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/91.json",
+      "type": "items",
+      "lines": 1539,
+      "updatedAt": "2026-10-16T03:16:06.833Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/92.json",
+      "type": "items",
+      "lines": 1137,
+      "updatedAt": "2026-10-16T03:16:06.833Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/93.json",
+      "type": "items",
+      "lines": 1920,
+      "updatedAt": "2026-10-16T03:16:06.833Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/94.json",
+      "type": "items",
+      "lines": 1846,
+      "updatedAt": "2026-10-16T03:16:06.833Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/95.json",
+      "type": "items",
+      "lines": 1642,
+      "updatedAt": "2026-10-16T03:16:06.833Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/96.json",
+      "type": "items",
+      "lines": 1600,
+      "updatedAt": "2026-10-16T03:16:06.833Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/97.json",
+      "type": "items",
+      "lines": 1750,
+      "updatedAt": "2026-10-16T03:16:06.834Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/98.json",
+      "type": "items",
+      "lines": 1534,
+      "updatedAt": "2026-10-16T03:16:06.834Z"
+    },
+    {
+      "path": "items/ranked_HERALD_GUARDIAN/99.json",
+      "type": "items",
+      "lines": 1823,
+      "updatedAt": "2026-10-16T03:16:06.834Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/1.json",
+      "type": "items",
+      "lines": 1174,
+      "updatedAt": "2026-10-16T03:16:06.834Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/10.json",
+      "type": "items",
+      "lines": 1190,
+      "updatedAt": "2026-10-16T03:16:06.834Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/100.json",
+      "type": "items",
+      "lines": 1697,
+      "updatedAt": "2026-10-16T03:16:06.835Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/101.json",
+      "type": "items",
+      "lines": 1465,
+      "updatedAt": "2026-10-16T03:16:06.835Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/102.json",
+      "type": "items",
+      "lines": 1646,
+      "updatedAt": "2026-10-16T03:16:06.835Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/103.json",
+      "type": "items",
+      "lines": 1503,
+      "updatedAt": "2026-10-16T03:16:06.835Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/104.json",
+      "type": "items",
+      "lines": 1445,
+      "updatedAt": "2026-10-16T03:16:06.835Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/105.json",
+      "type": "items",
+      "lines": 978,
+      "updatedAt": "2026-10-16T03:16:06.835Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/106.json",
+      "type": "items",
+      "lines": 1291,
+      "updatedAt": "2026-10-16T03:16:06.836Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/107.json",
+      "type": "items",
+      "lines": 1614,
+      "updatedAt": "2026-10-16T03:16:06.836Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/108.json",
+      "type": "items",
+      "lines": 968,
+      "updatedAt": "2026-10-16T03:16:06.836Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/109.json",
+      "type": "items",
+      "lines": 675,
+      "updatedAt": "2026-10-16T03:16:06.836Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/11.json",
+      "type": "items",
+      "lines": 1433,
+      "updatedAt": "2026-10-16T03:16:06.836Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/110.json",
+      "type": "items",
+      "lines": 1639,
+      "updatedAt": "2026-10-16T03:16:06.836Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/111.json",
+      "type": "items",
+      "lines": 1095,
+      "updatedAt": "2026-10-16T03:16:06.837Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/112.json",
+      "type": "items",
+      "lines": 1695,
+      "updatedAt": "2026-10-16T03:16:06.837Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/113.json",
+      "type": "items",
+      "lines": 1017,
+      "updatedAt": "2026-10-16T03:16:06.837Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/114.json",
+      "type": "items",
+      "lines": 2169,
+      "updatedAt": "2026-10-16T03:16:06.837Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/119.json",
+      "type": "items",
+      "lines": 1420,
+      "updatedAt": "2026-10-16T03:16:06.837Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/12.json",
+      "type": "items",
+      "lines": 729,
+      "updatedAt": "2026-10-16T03:16:06.837Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/120.json",
+      "type": "items",
+      "lines": 887,
+      "updatedAt": "2026-10-16T03:16:06.838Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/121.json",
+      "type": "items",
+      "lines": 977,
+      "updatedAt": "2026-10-16T03:16:06.838Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/123.json",
+      "type": "items",
+      "lines": 1450,
+      "updatedAt": "2026-10-16T03:16:06.838Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/126.json",
+      "type": "items",
+      "lines": 1663,
+      "updatedAt": "2026-10-16T03:16:06.838Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/128.json",
+      "type": "items",
+      "lines": 2126,
+      "updatedAt": "2026-10-16T03:16:06.838Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/129.json",
+      "type": "items",
+      "lines": 1171,
+      "updatedAt": "2026-10-16T03:16:06.838Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/13.json",
+      "type": "items",
+      "lines": 471,
+      "updatedAt": "2026-10-16T03:16:06.839Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/131.json",
+      "type": "items",
+      "lines": 898,
+      "updatedAt": "2026-10-16T03:16:06.839Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/135.json",
+      "type": "items",
+      "lines": 1639,
+      "updatedAt": "2026-10-16T03:16:06.839Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/136.json",
+      "type": "items",
+      "lines": 2083,
+      "updatedAt": "2026-10-16T03:16:06.840Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/137.json",
+      "type": "items",
+      "lines": 1119,
+      "updatedAt": "2026-10-16T03:16:06.840Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/138.json",
+      "type": "items",
+      "lines": 1669,
+      "updatedAt": "2026-10-16T03:16:06.840Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/14.json",
+      "type": "items",
+      "lines": 2734,
+      "updatedAt": "2026-10-16T03:16:06.840Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/145.json",
+      "type": "items",
+      "lines": 1426,
+      "updatedAt": "2026-10-16T03:16:06.840Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/15.json",
+      "type": "items",
+      "lines": 2261,
+      "updatedAt": "2026-10-16T03:16:06.840Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/155.json",
+      "type": "items",
+      "lines": 1381,
+      "updatedAt": "2026-10-16T03:16:06.841Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/16.json",
+      "type": "items",
+      "lines": 1191,
+      "updatedAt": "2026-10-16T03:16:06.841Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/17.json",
+      "type": "items",
+      "lines": 848,
+      "updatedAt": "2026-10-16T03:16:06.841Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/18.json",
+      "type": "items",
+      "lines": 1138,
+      "updatedAt": "2026-10-16T03:16:06.841Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/19.json",
+      "type": "items",
+      "lines": 2301,
+      "updatedAt": "2026-10-16T03:16:06.841Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/2.json",
+      "type": "items",
+      "lines": 1797,
+      "updatedAt": "2026-10-16T03:16:06.841Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/20.json",
+      "type": "items",
+      "lines": 2457,
+      "updatedAt": "2026-10-16T03:16:06.842Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/21.json",
+      "type": "items",
+      "lines": 2999,
+      "updatedAt": "2026-10-16T03:16:06.842Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/22.json",
+      "type": "items",
+      "lines": 1735,
+      "updatedAt": "2026-10-16T03:16:06.842Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/23.json",
+      "type": "items",
+      "lines": 1342,
+      "updatedAt": "2026-10-16T03:16:06.842Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/25.json",
+      "type": "items",
+      "lines": 2075,
+      "updatedAt": "2026-10-16T03:16:06.842Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/26.json",
+      "type": "items",
+      "lines": 1813,
+      "updatedAt": "2026-10-16T03:16:06.843Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/27.json",
+      "type": "items",
+      "lines": 1193,
+      "updatedAt": "2026-10-16T03:16:06.843Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/28.json",
+      "type": "items",
+      "lines": 971,
+      "updatedAt": "2026-10-16T03:16:06.843Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/29.json",
+      "type": "items",
+      "lines": 723,
+      "updatedAt": "2026-10-16T03:16:06.843Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/3.json",
+      "type": "items",
+      "lines": 1148,
+      "updatedAt": "2026-10-16T03:16:06.843Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/30.json",
+      "type": "items",
+      "lines": 1163,
+      "updatedAt": "2026-10-16T03:16:06.843Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/31.json",
+      "type": "items",
+      "lines": 1067,
+      "updatedAt": "2026-10-16T03:16:06.844Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/32.json",
+      "type": "items",
+      "lines": 2171,
+      "updatedAt": "2026-10-16T03:16:06.844Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/33.json",
+      "type": "items",
+      "lines": 1595,
+      "updatedAt": "2026-10-16T03:16:06.844Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/34.json",
+      "type": "items",
+      "lines": 1201,
+      "updatedAt": "2026-10-16T03:16:06.844Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/35.json",
+      "type": "items",
+      "lines": 2792,
+      "updatedAt": "2026-10-16T03:16:06.844Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/36.json",
+      "type": "items",
+      "lines": 1657,
+      "updatedAt": "2026-10-16T03:16:06.845Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/37.json",
+      "type": "items",
+      "lines": 959,
+      "updatedAt": "2026-10-16T03:16:06.845Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/38.json",
+      "type": "items",
+      "lines": 951,
+      "updatedAt": "2026-10-16T03:16:06.845Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/39.json",
+      "type": "items",
+      "lines": 1946,
+      "updatedAt": "2026-10-16T03:16:06.845Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/4.json",
+      "type": "items",
+      "lines": 1556,
+      "updatedAt": "2026-10-16T03:16:06.845Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/40.json",
+      "type": "items",
+      "lines": 1366,
+      "updatedAt": "2026-10-16T03:16:06.846Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/41.json",
+      "type": "items",
+      "lines": 1142,
+      "updatedAt": "2026-10-16T03:16:06.846Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/42.json",
+      "type": "items",
+      "lines": 1415,
+      "updatedAt": "2026-10-16T03:16:06.846Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/43.json",
+      "type": "items",
+      "lines": 1665,
+      "updatedAt": "2026-10-16T03:16:06.846Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/44.json",
+      "type": "items",
+      "lines": 1077,
+      "updatedAt": "2026-10-16T03:16:06.847Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/45.json",
+      "type": "items",
+      "lines": 1461,
+      "updatedAt": "2026-10-16T03:16:06.847Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/46.json",
+      "type": "items",
+      "lines": 1097,
+      "updatedAt": "2026-10-16T03:16:06.847Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/47.json",
+      "type": "items",
+      "lines": 2259,
+      "updatedAt": "2026-10-16T03:16:06.847Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/48.json",
+      "type": "items",
+      "lines": 1215,
+      "updatedAt": "2026-10-16T03:16:06.847Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/49.json",
+      "type": "items",
+      "lines": 1717,
+      "updatedAt": "2026-10-16T03:16:06.848Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/5.json",
+      "type": "items",
+      "lines": 1139,
+      "updatedAt": "2026-10-16T03:16:06.848Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/50.json",
+      "type": "items",
+      "lines": 880,
+      "updatedAt": "2026-10-16T03:16:06.848Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/51.json",
+      "type": "items",
+      "lines": 1208,
+      "updatedAt": "2026-10-16T03:16:06.848Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/52.json",
+      "type": "items",
+      "lines": 1878,
+      "updatedAt": "2026-10-16T03:16:06.848Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/53.json",
+      "type": "items",
+      "lines": 2804,
+      "updatedAt": "2026-10-16T03:16:06.849Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/54.json",
+      "type": "items",
+      "lines": 1132,
+      "updatedAt": "2026-10-16T03:16:06.849Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/55.json",
+      "type": "items",
+      "lines": 1416,
+      "updatedAt": "2026-10-16T03:16:06.849Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/56.json",
+      "type": "items",
+      "lines": 1288,
+      "updatedAt": "2026-10-16T03:16:06.849Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/57.json",
+      "type": "items",
+      "lines": 1465,
+      "updatedAt": "2026-10-16T03:16:06.849Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/58.json",
+      "type": "items",
+      "lines": 1470,
+      "updatedAt": "2026-10-16T03:16:06.849Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/59.json",
+      "type": "items",
+      "lines": 1729,
+      "updatedAt": "2026-10-16T03:16:06.850Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/6.json",
+      "type": "items",
+      "lines": 1101,
+      "updatedAt": "2026-10-16T03:16:06.850Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/60.json",
+      "type": "items",
+      "lines": 957,
+      "updatedAt": "2026-10-16T03:16:06.850Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/61.json",
+      "type": "items",
+      "lines": 1065,
+      "updatedAt": "2026-10-16T03:16:06.850Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/62.json",
+      "type": "items",
+      "lines": 1711,
+      "updatedAt": "2026-10-16T03:16:06.850Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/63.json",
+      "type": "items",
+      "lines": 2080,
+      "updatedAt": "2026-10-16T03:16:06.850Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/64.json",
+      "type": "items",
+      "lines": 1571,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/65.json",
+      "type": "items",
+      "lines": 1191,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/66.json",
+      "type": "items",
+      "lines": 599,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/67.json",
+      "type": "items",
+      "lines": 729,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/68.json",
+      "type": "items",
+      "lines": 1451,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/69.json",
+      "type": "items",
+      "lines": 1602,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/7.json",
+      "type": "items",
+      "lines": 2229,
+      "updatedAt": "2026-10-16T03:16:06.851Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/70.json",
+      "type": "items",
+      "lines": 1287,
+      "updatedAt": "2026-10-16T03:16:06.852Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/71.json",
+      "type": "items",
+      "lines": 2024,
+      "updatedAt": "2026-10-16T03:16:06.852Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/72.json",
+      "type": "items",
+      "lines": 2137,
+      "updatedAt": "2026-10-16T03:16:06.852Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/73.json",
+      "type": "items",
+      "lines": 2067,
+      "updatedAt": "2026-10-16T03:16:06.852Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/74.json",
+      "type": "items",
+      "lines": 1789,
+      "updatedAt": "2026-10-16T03:16:06.852Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/75.json",
+      "type": "items",
+      "lines": 1843,
+      "updatedAt": "2026-10-16T03:16:06.852Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/76.json",
+      "type": "items",
+      "lines": 1017,
+      "updatedAt": "2026-10-16T03:16:06.853Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/77.json",
+      "type": "items",
+      "lines": 938,
+      "updatedAt": "2026-10-16T03:16:06.853Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/78.json",
+      "type": "items",
+      "lines": 1386,
+      "updatedAt": "2026-10-16T03:16:06.853Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/79.json",
+      "type": "items",
+      "lines": 842,
+      "updatedAt": "2026-10-16T03:16:06.853Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/8.json",
+      "type": "items",
+      "lines": 795,
+      "updatedAt": "2026-10-16T03:16:06.853Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/80.json",
+      "type": "items",
+      "lines": 1143,
+      "updatedAt": "2026-10-16T03:16:06.853Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/81.json",
+      "type": "items",
+      "lines": 1520,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/82.json",
+      "type": "items",
+      "lines": 1184,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/83.json",
+      "type": "items",
+      "lines": 1155,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/84.json",
+      "type": "items",
+      "lines": 2223,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/85.json",
+      "type": "items",
+      "lines": 1717,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/86.json",
+      "type": "items",
+      "lines": 1747,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/87.json",
+      "type": "items",
+      "lines": 995,
+      "updatedAt": "2026-10-16T03:16:06.854Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/88.json",
+      "type": "items",
+      "lines": 1976,
+      "updatedAt": "2026-10-16T03:16:06.855Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/89.json",
+      "type": "items",
+      "lines": 1625,
+      "updatedAt": "2026-10-16T03:16:06.855Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/9.json",
+      "type": "items",
+      "lines": 2393,
+      "updatedAt": "2026-10-16T03:16:06.855Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/90.json",
+      "type": "items",
+      "lines": 1411,
+      "updatedAt": "2026-10-16T03:16:06.855Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/91.json",
+      "type": "items",
+      "lines": 1539,
+      "updatedAt": "2026-10-16T03:16:06.855Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/92.json",
+      "type": "items",
+      "lines": 1331,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/93.json",
+      "type": "items",
+      "lines": 2542,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/94.json",
+      "type": "items",
+      "lines": 1399,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/95.json",
+      "type": "items",
+      "lines": 1075,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/96.json",
+      "type": "items",
+      "lines": 693,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/97.json",
+      "type": "items",
+      "lines": 2503,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/98.json",
+      "type": "items",
+      "lines": 969,
+      "updatedAt": "2026-10-16T03:16:06.856Z"
+    },
+    {
+      "path": "items/ranked_LEGEND_ANCIENT/99.json",
+      "type": "items",
+      "lines": 1201,
+      "updatedAt": "2026-10-16T03:16:06.857Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/1.json",
+      "type": "items",
+      "lines": 2245,
+      "updatedAt": "2026-10-16T03:16:06.857Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/10.json",
+      "type": "items",
+      "lines": 2165,
+      "updatedAt": "2026-10-16T03:16:06.857Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/100.json",
+      "type": "items",
+      "lines": 1915,
+      "updatedAt": "2026-10-16T03:16:06.857Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/101.json",
+      "type": "items",
+      "lines": 2111,
+      "updatedAt": "2026-10-16T03:16:06.858Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/102.json",
+      "type": "items",
+      "lines": 2017,
+      "updatedAt": "2026-10-16T03:16:06.858Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/103.json",
+      "type": "items",
+      "lines": 1503,
+      "updatedAt": "2026-10-16T03:16:06.858Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/104.json",
+      "type": "items",
+      "lines": 2211,
+      "updatedAt": "2026-10-16T03:16:06.858Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/105.json",
+      "type": "items",
+      "lines": 1317,
+      "updatedAt": "2026-10-16T03:16:06.859Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/106.json",
+      "type": "items",
+      "lines": 1805,
+      "updatedAt": "2026-10-16T03:16:06.859Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/107.json",
+      "type": "items",
+      "lines": 1779,
+      "updatedAt": "2026-10-16T03:16:06.859Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/108.json",
+      "type": "items",
+      "lines": 1890,
+      "updatedAt": "2026-10-16T03:16:06.859Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/109.json",
+      "type": "items",
+      "lines": 2021,
+      "updatedAt": "2026-10-16T03:16:06.859Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/11.json",
+      "type": "items",
+      "lines": 2456,
+      "updatedAt": "2026-10-16T03:16:06.859Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/110.json",
+      "type": "items",
+      "lines": 1863,
+      "updatedAt": "2026-10-16T03:16:06.860Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/111.json",
+      "type": "items",
+      "lines": 1542,
+      "updatedAt": "2026-10-16T03:16:06.860Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/112.json",
+      "type": "items",
+      "lines": 1939,
+      "updatedAt": "2026-10-16T03:16:06.860Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/113.json",
+      "type": "items",
+      "lines": 1698,
+      "updatedAt": "2026-10-16T03:16:06.860Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/114.json",
+      "type": "items",
+      "lines": 1965,
+      "updatedAt": "2026-10-16T03:16:06.860Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/119.json",
+      "type": "items",
+      "lines": 1958,
+      "updatedAt": "2026-10-16T03:16:06.860Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/12.json",
+      "type": "items",
+      "lines": 1931,
+      "updatedAt": "2026-10-16T03:16:06.861Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/120.json",
+      "type": "items",
+      "lines": 1651,
+      "updatedAt": "2026-10-16T03:16:06.861Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/121.json",
+      "type": "items",
+      "lines": 1850,
+      "updatedAt": "2026-10-16T03:16:06.861Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/123.json",
+      "type": "items",
+      "lines": 2072,
+      "updatedAt": "2026-10-16T03:16:06.861Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/126.json",
+      "type": "items",
+      "lines": 1811,
+      "updatedAt": "2026-10-16T03:16:06.862Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/128.json",
+      "type": "items",
+      "lines": 2237,
+      "updatedAt": "2026-10-16T03:16:06.862Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/129.json",
+      "type": "items",
+      "lines": 1595,
+      "updatedAt": "2026-10-16T03:16:06.862Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/13.json",
+      "type": "items",
+      "lines": 1409,
+      "updatedAt": "2026-10-16T03:16:06.862Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/131.json",
+      "type": "items",
+      "lines": 1501,
+      "updatedAt": "2026-10-16T03:16:06.862Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/135.json",
+      "type": "items",
+      "lines": 1806,
+      "updatedAt": "2026-10-16T03:16:06.862Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/136.json",
+      "type": "items",
+      "lines": 2070,
+      "updatedAt": "2026-10-16T03:16:06.863Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/137.json",
+      "type": "items",
+      "lines": 1662,
+      "updatedAt": "2026-10-16T03:16:06.863Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/138.json",
+      "type": "items",
+      "lines": 2035,
+      "updatedAt": "2026-10-16T03:16:06.863Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/14.json",
+      "type": "items",
+      "lines": 2745,
+      "updatedAt": "2026-10-16T03:16:06.863Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/145.json",
+      "type": "items",
+      "lines": 1838,
+      "updatedAt": "2026-10-16T03:16:06.864Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/15.json",
+      "type": "items",
+      "lines": 2158,
+      "updatedAt": "2026-10-16T03:16:06.864Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/155.json",
+      "type": "items",
+      "lines": 1577,
+      "updatedAt": "2026-10-16T03:16:06.864Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/16.json",
+      "type": "items",
+      "lines": 1917,
+      "updatedAt": "2026-10-16T03:16:06.864Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/17.json",
+      "type": "items",
+      "lines": 1661,
+      "updatedAt": "2026-10-16T03:16:06.864Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/18.json",
+      "type": "items",
+      "lines": 2222,
+      "updatedAt": "2026-10-16T03:16:06.864Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/19.json",
+      "type": "items",
+      "lines": 2233,
+      "updatedAt": "2026-10-16T03:16:06.865Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/2.json",
+      "type": "items",
+      "lines": 2095,
+      "updatedAt": "2026-10-16T03:16:06.865Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/20.json",
+      "type": "items",
+      "lines": 2366,
+      "updatedAt": "2026-10-16T03:16:06.865Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/21.json",
+      "type": "items",
+      "lines": 2734,
+      "updatedAt": "2026-10-16T03:16:06.865Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/22.json",
+      "type": "items",
+      "lines": 2411,
+      "updatedAt": "2026-10-16T03:16:06.865Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/23.json",
+      "type": "items",
+      "lines": 1944,
+      "updatedAt": "2026-10-16T03:16:06.865Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/25.json",
+      "type": "items",
+      "lines": 2361,
+      "updatedAt": "2026-10-16T03:16:06.866Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/26.json",
+      "type": "items",
+      "lines": 2363,
+      "updatedAt": "2026-10-16T03:16:06.866Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/27.json",
+      "type": "items",
+      "lines": 2150,
+      "updatedAt": "2026-10-16T03:16:06.866Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/28.json",
+      "type": "items",
+      "lines": 1830,
+      "updatedAt": "2026-10-16T03:16:06.866Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/29.json",
+      "type": "items",
+      "lines": 2234,
+      "updatedAt": "2026-10-16T03:16:06.866Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/3.json",
+      "type": "items",
+      "lines": 1614,
+      "updatedAt": "2026-10-16T03:16:06.867Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/30.json",
+      "type": "items",
+      "lines": 1863,
+      "updatedAt": "2026-10-16T03:16:06.867Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/31.json",
+      "type": "items",
+      "lines": 1916,
+      "updatedAt": "2026-10-16T03:16:06.867Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/32.json",
+      "type": "items",
+      "lines": 2219,
+      "updatedAt": "2026-10-16T03:16:06.867Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/33.json",
+      "type": "items",
+      "lines": 1923,
+      "updatedAt": "2026-10-16T03:16:06.867Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/34.json",
+      "type": "items",
+      "lines": 1625,
+      "updatedAt": "2026-10-16T03:16:06.867Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/35.json",
+      "type": "items",
+      "lines": 2888,
+      "updatedAt": "2026-10-16T03:16:06.868Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/36.json",
+      "type": "items",
+      "lines": 2284,
+      "updatedAt": "2026-10-16T03:16:06.868Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/37.json",
+      "type": "items",
+      "lines": 1934,
+      "updatedAt": "2026-10-16T03:16:06.868Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/38.json",
+      "type": "items",
+      "lines": 1393,
+      "updatedAt": "2026-10-16T03:16:06.868Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/39.json",
+      "type": "items",
+      "lines": 2160,
+      "updatedAt": "2026-10-16T03:16:06.868Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/4.json",
+      "type": "items",
+      "lines": 1933,
+      "updatedAt": "2026-10-16T03:16:06.868Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/40.json",
+      "type": "items",
+      "lines": 2090,
+      "updatedAt": "2026-10-16T03:16:06.869Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/41.json",
+      "type": "items",
+      "lines": 2111,
+      "updatedAt": "2026-10-16T03:16:06.869Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/42.json",
+      "type": "items",
+      "lines": 2421,
+      "updatedAt": "2026-10-16T03:16:06.869Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/43.json",
+      "type": "items",
+      "lines": 1969,
+      "updatedAt": "2026-10-16T03:16:06.869Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/44.json",
+      "type": "items",
+      "lines": 2168,
+      "updatedAt": "2026-10-16T03:16:06.869Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/45.json",
+      "type": "items",
+      "lines": 1777,
+      "updatedAt": "2026-10-16T03:16:06.870Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/46.json",
+      "type": "items",
+      "lines": 1802,
+      "updatedAt": "2026-10-16T03:16:06.870Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/47.json",
+      "type": "items",
+      "lines": 2205,
+      "updatedAt": "2026-10-16T03:16:06.870Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/48.json",
+      "type": "items",
+      "lines": 2389,
+      "updatedAt": "2026-10-16T03:16:06.870Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/49.json",
+      "type": "items",
+      "lines": 2224,
+      "updatedAt": "2026-10-16T03:16:06.870Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/5.json",
+      "type": "items",
+      "lines": 300,
+      "updatedAt": "2026-10-16T03:16:06.870Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/50.json",
+      "type": "items",
+      "lines": 1681,
+      "updatedAt": "2026-10-16T03:16:06.871Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/51.json",
+      "type": "items",
+      "lines": 1717,
+      "updatedAt": "2026-10-16T03:16:06.871Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/52.json",
+      "type": "items",
+      "lines": 1781,
+      "updatedAt": "2026-10-16T03:16:06.871Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/53.json",
+      "type": "items",
+      "lines": 2780,
+      "updatedAt": "2026-10-16T03:16:06.871Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/54.json",
+      "type": "items",
+      "lines": 2186,
+      "updatedAt": "2026-10-16T03:16:06.871Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/55.json",
+      "type": "items",
+      "lines": 1709,
+      "updatedAt": "2026-10-16T03:16:06.872Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/56.json",
+      "type": "items",
+      "lines": 1964,
+      "updatedAt": "2026-10-16T03:16:06.872Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/57.json",
+      "type": "items",
+      "lines": 1734,
+      "updatedAt": "2026-10-16T03:16:06.872Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/58.json",
+      "type": "items",
+      "lines": 1751,
+      "updatedAt": "2026-10-16T03:16:06.872Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/59.json",
+      "type": "items",
+      "lines": 1716,
+      "updatedAt": "2026-10-16T03:16:06.872Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/6.json",
+      "type": "items",
+      "lines": 2257,
+      "updatedAt": "2026-10-16T03:16:06.872Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/60.json",
+      "type": "items",
+      "lines": 1818,
+      "updatedAt": "2026-10-16T03:16:06.873Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/61.json",
+      "type": "items",
+      "lines": 1615,
+      "updatedAt": "2026-10-16T03:16:06.873Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/62.json",
+      "type": "items",
+      "lines": 1962,
+      "updatedAt": "2026-10-16T03:16:06.873Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/63.json",
+      "type": "items",
+      "lines": 2189,
+      "updatedAt": "2026-10-16T03:16:06.873Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/64.json",
+      "type": "items",
+      "lines": 2277,
+      "updatedAt": "2026-10-16T03:16:06.873Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/65.json",
+      "type": "items",
+      "lines": 1364,
+      "updatedAt": "2026-10-16T03:16:06.874Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/66.json",
+      "type": "items",
+      "lines": 1208,
+      "updatedAt": "2026-10-16T03:16:06.874Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/67.json",
+      "type": "items",
+      "lines": 2070,
+      "updatedAt": "2026-10-16T03:16:06.874Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/68.json",
+      "type": "items",
+      "lines": 2097,
+      "updatedAt": "2026-10-16T03:16:06.874Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/69.json",
+      "type": "items",
+      "lines": 1847,
+      "updatedAt": "2026-10-16T03:16:06.874Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/7.json",
+      "type": "items",
+      "lines": 2432,
+      "updatedAt": "2026-10-16T03:16:06.875Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/70.json",
+      "type": "items",
+      "lines": 1705,
+      "updatedAt": "2026-10-16T03:16:06.875Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/71.json",
+      "type": "items",
+      "lines": 2316,
+      "updatedAt": "2026-10-16T03:16:06.875Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/72.json",
+      "type": "items",
+      "lines": 2154,
+      "updatedAt": "2026-10-16T03:16:06.875Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/73.json",
+      "type": "items",
+      "lines": 2024,
+      "updatedAt": "2026-10-16T03:16:06.876Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/74.json",
+      "type": "items",
+      "lines": 2543,
+      "updatedAt": "2026-10-16T03:16:06.876Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/75.json",
+      "type": "items",
+      "lines": 2417,
+      "updatedAt": "2026-10-16T03:16:06.876Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/76.json",
+      "type": "items",
+      "lines": 1877,
+      "updatedAt": "2026-10-16T03:16:06.876Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/77.json",
+      "type": "items",
+      "lines": 1474,
+      "updatedAt": "2026-10-16T03:16:06.876Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/78.json",
+      "type": "items",
+      "lines": 1534,
+      "updatedAt": "2026-10-16T03:16:06.877Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/79.json",
+      "type": "items",
+      "lines": 1606,
+      "updatedAt": "2026-10-16T03:16:06.877Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/8.json",
+      "type": "items",
+      "lines": 2389,
+      "updatedAt": "2026-10-16T03:16:06.877Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/80.json",
+      "type": "items",
+      "lines": 1759,
+      "updatedAt": "2026-10-16T03:16:06.877Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/81.json",
+      "type": "items",
+      "lines": 1944,
+      "updatedAt": "2026-10-16T03:16:06.878Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/82.json",
+      "type": "items",
+      "lines": 1650,
+      "updatedAt": "2026-10-16T03:16:06.878Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/83.json",
+      "type": "items",
+      "lines": 1819,
+      "updatedAt": "2026-10-16T03:16:06.878Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/84.json",
+      "type": "items",
+      "lines": 2582,
+      "updatedAt": "2026-10-16T03:16:06.878Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/85.json",
+      "type": "items",
+      "lines": 2381,
+      "updatedAt": "2026-10-16T03:16:06.878Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/86.json",
+      "type": "items",
+      "lines": 2267,
+      "updatedAt": "2026-10-16T03:16:06.879Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/87.json",
+      "type": "items",
+      "lines": 1479,
+      "updatedAt": "2026-10-16T03:16:06.879Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/88.json",
+      "type": "items",
+      "lines": 2208,
+      "updatedAt": "2026-10-16T03:16:06.879Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/89.json",
+      "type": "items",
+      "lines": 1757,
+      "updatedAt": "2026-10-16T03:16:06.879Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/9.json",
+      "type": "items",
+      "lines": 2386,
+      "updatedAt": "2026-10-16T03:16:06.879Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/90.json",
+      "type": "items",
+      "lines": 1698,
+      "updatedAt": "2026-10-16T03:16:06.879Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/91.json",
+      "type": "items",
+      "lines": 1886,
+      "updatedAt": "2026-10-16T03:16:06.880Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/92.json",
+      "type": "items",
+      "lines": 1570,
+      "updatedAt": "2026-10-16T03:16:06.880Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/93.json",
+      "type": "items",
+      "lines": 2440,
+      "updatedAt": "2026-10-16T03:16:06.880Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/94.json",
+      "type": "items",
+      "lines": 2047,
+      "updatedAt": "2026-10-16T03:16:06.880Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/95.json",
+      "type": "items",
+      "lines": 1685,
+      "updatedAt": "2026-10-16T03:16:06.880Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/96.json",
+      "type": "items",
+      "lines": 1950,
+      "updatedAt": "2026-10-16T03:16:06.880Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/97.json",
+      "type": "items",
+      "lines": 2298,
+      "updatedAt": "2026-10-16T03:16:06.881Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/98.json",
+      "type": "items",
+      "lines": 1680,
+      "updatedAt": "2026-10-16T03:16:06.881Z"
+    },
+    {
+      "path": "items/turbo_CRUSADER_ARCHON/99.json",
+      "type": "items",
+      "lines": 1907,
+      "updatedAt": "2026-10-16T03:16:06.881Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/1.json",
+      "type": "items",
+      "lines": 1847,
+      "updatedAt": "2026-10-16T03:16:06.881Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/10.json",
+      "type": "items",
+      "lines": 1655,
+      "updatedAt": "2026-10-16T03:16:06.881Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/100.json",
+      "type": "items",
+      "lines": 1706,
+      "updatedAt": "2026-10-16T03:16:06.881Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/101.json",
+      "type": "items",
+      "lines": 1366,
+      "updatedAt": "2026-10-16T03:16:06.882Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/102.json",
+      "type": "items",
+      "lines": 1557,
+      "updatedAt": "2026-10-16T03:16:06.882Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/103.json",
+      "type": "items",
+      "lines": 1244,
+      "updatedAt": "2026-10-16T03:16:06.882Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/104.json",
+      "type": "items",
+      "lines": 1626,
+      "updatedAt": "2026-10-16T03:16:06.882Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/105.json",
+      "type": "items",
+      "lines": 903,
+      "updatedAt": "2026-10-16T03:16:06.882Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/106.json",
+      "type": "items",
+      "lines": 1583,
+      "updatedAt": "2026-10-16T03:16:06.882Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/107.json",
+      "type": "items",
+      "lines": 1377,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/108.json",
+      "type": "items",
+      "lines": 1265,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/109.json",
+      "type": "items",
+      "lines": 1739,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/11.json",
+      "type": "items",
+      "lines": 1904,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/110.json",
+      "type": "items",
+      "lines": 1347,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/111.json",
+      "type": "items",
+      "lines": 1056,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/112.json",
+      "type": "items",
+      "lines": 1651,
+      "updatedAt": "2026-10-16T03:16:06.883Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/113.json",
+      "type": "items",
+      "lines": 1403,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/114.json",
+      "type": "items",
+      "lines": 1770,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/119.json",
+      "type": "items",
+      "lines": 1603,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/12.json",
+      "type": "items",
+      "lines": 1242,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/120.json",
+      "type": "items",
+      "lines": 1369,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/121.json",
+      "type": "items",
+      "lines": 1518,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/123.json",
+      "type": "items",
+      "lines": 1554,
+      "updatedAt": "2026-10-16T03:16:06.884Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/126.json",
+      "type": "items",
+      "lines": 1589,
+      "updatedAt": "2026-10-16T03:16:06.885Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/128.json",
+      "type": "items",
+      "lines": 1876,
+      "updatedAt": "2026-10-16T03:16:06.885Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/129.json",
+      "type": "items",
+      "lines": 1337,
+      "updatedAt": "2026-10-16T03:16:06.885Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/13.json",
+      "type": "items",
+      "lines": 989,
+      "updatedAt": "2026-10-16T03:16:06.885Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/131.json",
+      "type": "items",
+      "lines": 752,
+      "updatedAt": "2026-10-16T03:16:06.885Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/135.json",
+      "type": "items",
+      "lines": 1541,
+      "updatedAt": "2026-10-16T03:16:06.885Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/136.json",
+      "type": "items",
+      "lines": 1729,
+      "updatedAt": "2026-10-16T03:16:06.886Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/137.json",
+      "type": "items",
+      "lines": 1266,
+      "updatedAt": "2026-10-16T03:16:06.886Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/138.json",
+      "type": "items",
+      "lines": 1655,
+      "updatedAt": "2026-10-16T03:16:06.886Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/14.json",
+      "type": "items",
+      "lines": 2072,
+      "updatedAt": "2026-10-16T03:16:06.886Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/145.json",
+      "type": "items",
+      "lines": 1327,
+      "updatedAt": "2026-10-16T03:16:06.886Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/15.json",
+      "type": "items",
+      "lines": 1729,
+      "updatedAt": "2026-10-16T03:16:06.886Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/155.json",
+      "type": "items",
+      "lines": 1180,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/16.json",
+      "type": "items",
+      "lines": 1301,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/17.json",
+      "type": "items",
+      "lines": 1229,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/18.json",
+      "type": "items",
+      "lines": 1739,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/19.json",
+      "type": "items",
+      "lines": 1846,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/2.json",
+      "type": "items",
+      "lines": 1637,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/20.json",
+      "type": "items",
+      "lines": 1880,
+      "updatedAt": "2026-10-16T03:16:06.887Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/21.json",
+      "type": "items",
+      "lines": 2229,
+      "updatedAt": "2026-10-16T03:16:06.888Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/22.json",
+      "type": "items",
+      "lines": 1762,
+      "updatedAt": "2026-10-16T03:16:06.888Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/23.json",
+      "type": "items",
+      "lines": 1440,
+      "updatedAt": "2026-10-16T03:16:06.888Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/25.json",
+      "type": "items",
+      "lines": 1913,
+      "updatedAt": "2026-10-16T03:16:06.888Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/26.json",
+      "type": "items",
+      "lines": 1864,
+      "updatedAt": "2026-10-16T03:16:06.888Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/27.json",
+      "type": "items",
+      "lines": 1561,
+      "updatedAt": "2026-10-16T03:16:06.888Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/28.json",
+      "type": "items",
+      "lines": 1374,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/29.json",
+      "type": "items",
+      "lines": 1835,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/3.json",
+      "type": "items",
+      "lines": 1282,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/30.json",
+      "type": "items",
+      "lines": 1309,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/31.json",
+      "type": "items",
+      "lines": 1399,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/32.json",
+      "type": "items",
+      "lines": 1638,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/33.json",
+      "type": "items",
+      "lines": 1427,
+      "updatedAt": "2026-10-16T03:16:06.889Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/34.json",
+      "type": "items",
+      "lines": 1223,
+      "updatedAt": "2026-10-16T03:16:06.890Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/35.json",
+      "type": "items",
+      "lines": 2034,
+      "updatedAt": "2026-10-16T03:16:06.890Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/36.json",
+      "type": "items",
+      "lines": 1660,
+      "updatedAt": "2026-10-16T03:16:06.890Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/37.json",
+      "type": "items",
+      "lines": 1236,
+      "updatedAt": "2026-10-16T03:16:06.890Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/38.json",
+      "type": "items",
+      "lines": 1198,
+      "updatedAt": "2026-10-16T03:16:06.890Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/39.json",
+      "type": "items",
+      "lines": 1715,
+      "updatedAt": "2026-10-16T03:16:06.890Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/4.json",
+      "type": "items",
+      "lines": 1408,
+      "updatedAt": "2026-10-16T03:16:06.891Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/40.json",
+      "type": "items",
+      "lines": 1624,
+      "updatedAt": "2026-10-16T03:16:06.891Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/41.json",
+      "type": "items",
+      "lines": 1721,
+      "updatedAt": "2026-10-16T03:16:06.891Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/42.json",
+      "type": "items",
+      "lines": 1694,
+      "updatedAt": "2026-10-16T03:16:06.891Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/43.json",
+      "type": "items",
+      "lines": 1438,
+      "updatedAt": "2026-10-16T03:16:06.892Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/44.json",
+      "type": "items",
+      "lines": 1469,
+      "updatedAt": "2026-10-16T03:16:06.892Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/45.json",
+      "type": "items",
+      "lines": 1321,
+      "updatedAt": "2026-10-16T03:16:06.892Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/46.json",
+      "type": "items",
+      "lines": 1331,
+      "updatedAt": "2026-10-16T03:16:06.893Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/47.json",
+      "type": "items",
+      "lines": 1786,
+      "updatedAt": "2026-10-16T03:16:06.893Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/48.json",
+      "type": "items",
+      "lines": 1949,
+      "updatedAt": "2026-10-16T03:16:06.893Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/49.json",
+      "type": "items",
+      "lines": 1713,
+      "updatedAt": "2026-10-16T03:16:06.893Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/5.json",
+      "type": "items",
+      "lines": 1634,
+      "updatedAt": "2026-10-16T03:16:06.893Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/50.json",
+      "type": "items",
+      "lines": 1318,
+      "updatedAt": "2026-10-16T03:16:06.894Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/51.json",
+      "type": "items",
+      "lines": 1210,
+      "updatedAt": "2026-10-16T03:16:06.894Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/52.json",
+      "type": "items",
+      "lines": 1559,
+      "updatedAt": "2026-10-16T03:16:06.894Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/53.json",
+      "type": "items",
+      "lines": 2108,
+      "updatedAt": "2026-10-16T03:16:06.894Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/54.json",
+      "type": "items",
+      "lines": 1511,
+      "updatedAt": "2026-10-16T03:16:06.894Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/55.json",
+      "type": "items",
+      "lines": 1193,
+      "updatedAt": "2026-10-16T03:16:06.894Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/56.json",
+      "type": "items",
+      "lines": 1331,
+      "updatedAt": "2026-10-16T03:16:06.895Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/57.json",
+      "type": "items",
+      "lines": 1425,
+      "updatedAt": "2026-10-16T03:16:06.895Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/58.json",
+      "type": "items",
+      "lines": 1454,
+      "updatedAt": "2026-10-16T03:16:06.895Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/59.json",
+      "type": "items",
+      "lines": 1373,
+      "updatedAt": "2026-10-16T03:16:06.895Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/6.json",
+      "type": "items",
+      "lines": 1434,
+      "updatedAt": "2026-10-16T03:16:06.896Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/60.json",
+      "type": "items",
+      "lines": 1523,
+      "updatedAt": "2026-10-16T03:16:06.896Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/61.json",
+      "type": "items",
+      "lines": 1185,
+      "updatedAt": "2026-10-16T03:16:06.896Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/62.json",
+      "type": "items",
+      "lines": 1775,
+      "updatedAt": "2026-10-16T03:16:06.896Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/63.json",
+      "type": "items",
+      "lines": 1631,
+      "updatedAt": "2026-10-16T03:16:06.896Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/64.json",
+      "type": "items",
+      "lines": 1703,
+      "updatedAt": "2026-10-16T03:16:06.896Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/65.json",
+      "type": "items",
+      "lines": 1268,
+      "updatedAt": "2026-10-16T03:16:06.897Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/66.json",
+      "type": "items",
+      "lines": 885,
+      "updatedAt": "2026-10-16T03:16:06.897Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/67.json",
+      "type": "items",
+      "lines": 1427,
+      "updatedAt": "2026-10-16T03:16:06.897Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/68.json",
+      "type": "items",
+      "lines": 1541,
+      "updatedAt": "2026-10-16T03:16:06.897Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/69.json",
+      "type": "items",
+      "lines": 1619,
+      "updatedAt": "2026-10-16T03:16:06.897Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/7.json",
+      "type": "items",
+      "lines": 1975,
+      "updatedAt": "2026-10-16T03:16:06.897Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/70.json",
+      "type": "items",
+      "lines": 1427,
+      "updatedAt": "2026-10-16T03:16:06.898Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/71.json",
+      "type": "items",
+      "lines": 1657,
+      "updatedAt": "2026-10-16T03:16:06.898Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/72.json",
+      "type": "items",
+      "lines": 1852,
+      "updatedAt": "2026-10-16T03:16:06.898Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/73.json",
+      "type": "items",
+      "lines": 1563,
+      "updatedAt": "2026-10-16T03:16:06.898Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/74.json",
+      "type": "items",
+      "lines": 2210,
+      "updatedAt": "2026-10-16T03:16:06.898Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/75.json",
+      "type": "items",
+      "lines": 2011,
+      "updatedAt": "2026-10-16T03:16:06.898Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/76.json",
+      "type": "items",
+      "lines": 1620,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/77.json",
+      "type": "items",
+      "lines": 998,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/78.json",
+      "type": "items",
+      "lines": 1487,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/79.json",
+      "type": "items",
+      "lines": 1270,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/8.json",
+      "type": "items",
+      "lines": 1847,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/80.json",
+      "type": "items",
+      "lines": 1289,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/81.json",
+      "type": "items",
+      "lines": 1408,
+      "updatedAt": "2026-10-16T03:16:06.899Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/82.json",
+      "type": "items",
+      "lines": 1293,
+      "updatedAt": "2026-10-16T03:16:06.900Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/83.json",
+      "type": "items",
+      "lines": 1150,
+      "updatedAt": "2026-10-16T03:16:06.900Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/84.json",
+      "type": "items",
+      "lines": 1815,
+      "updatedAt": "2026-10-16T03:16:06.900Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/85.json",
+      "type": "items",
+      "lines": 1784,
+      "updatedAt": "2026-10-16T03:16:06.900Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/86.json",
+      "type": "items",
+      "lines": 1638,
+      "updatedAt": "2026-10-16T03:16:06.900Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/87.json",
+      "type": "items",
+      "lines": 1315,
+      "updatedAt": "2026-10-16T03:16:06.900Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/88.json",
+      "type": "items",
+      "lines": 1460,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/89.json",
+      "type": "items",
+      "lines": 1162,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/9.json",
+      "type": "items",
+      "lines": 1797,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/90.json",
+      "type": "items",
+      "lines": 1186,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/91.json",
+      "type": "items",
+      "lines": 1590,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/92.json",
+      "type": "items",
+      "lines": 1359,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/93.json",
+      "type": "items",
+      "lines": 2065,
+      "updatedAt": "2026-10-16T03:16:06.901Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/94.json",
+      "type": "items",
+      "lines": 1421,
+      "updatedAt": "2026-10-16T03:16:06.902Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/95.json",
+      "type": "items",
+      "lines": 1210,
+      "updatedAt": "2026-10-16T03:16:06.902Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/96.json",
+      "type": "items",
+      "lines": 1403,
+      "updatedAt": "2026-10-16T03:16:06.902Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/97.json",
+      "type": "items",
+      "lines": 2142,
+      "updatedAt": "2026-10-16T03:16:06.902Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/98.json",
+      "type": "items",
+      "lines": 1464,
+      "updatedAt": "2026-10-16T03:16:06.902Z"
+    },
+    {
+      "path": "items/turbo_DIVINE_IMMORTAL/99.json",
+      "type": "items",
+      "lines": 1281,
+      "updatedAt": "2026-10-16T03:16:06.903Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/1.json",
+      "type": "items",
+      "lines": 1805,
+      "updatedAt": "2026-10-16T03:16:06.903Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/10.json",
+      "type": "items",
+      "lines": 1870,
+      "updatedAt": "2026-10-16T03:16:06.903Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/100.json",
+      "type": "items",
+      "lines": 1689,
+      "updatedAt": "2026-10-16T03:16:06.903Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/101.json",
+      "type": "items",
+      "lines": 1942,
+      "updatedAt": "2026-10-16T03:16:06.903Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/102.json",
+      "type": "items",
+      "lines": 1683,
+      "updatedAt": "2026-10-16T03:16:06.904Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/103.json",
+      "type": "items",
+      "lines": 1352,
+      "updatedAt": "2026-10-16T03:16:06.904Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/104.json",
+      "type": "items",
+      "lines": 1848,
+      "updatedAt": "2026-10-16T03:16:06.904Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/105.json",
+      "type": "items",
+      "lines": 1244,
+      "updatedAt": "2026-10-16T03:16:06.904Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/106.json",
+      "type": "items",
+      "lines": 1553,
+      "updatedAt": "2026-10-16T03:16:06.904Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/107.json",
+      "type": "items",
+      "lines": 1509,
+      "updatedAt": "2026-10-16T03:16:06.905Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/108.json",
+      "type": "items",
+      "lines": 1665,
+      "updatedAt": "2026-10-16T03:16:06.905Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/109.json",
+      "type": "items",
+      "lines": 1733,
+      "updatedAt": "2026-10-16T03:16:06.905Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/11.json",
+      "type": "items",
+      "lines": 2017,
+      "updatedAt": "2026-10-16T03:16:06.905Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/110.json",
+      "type": "items",
+      "lines": 1610,
+      "updatedAt": "2026-10-16T03:16:06.905Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/111.json",
+      "type": "items",
+      "lines": 1391,
+      "updatedAt": "2026-10-16T03:16:06.905Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/112.json",
+      "type": "items",
+      "lines": 1781,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/113.json",
+      "type": "items",
+      "lines": 1367,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/114.json",
+      "type": "items",
+      "lines": 1822,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/119.json",
+      "type": "items",
+      "lines": 1750,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/12.json",
+      "type": "items",
+      "lines": 1787,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/120.json",
+      "type": "items",
+      "lines": 1425,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/121.json",
+      "type": "items",
+      "lines": 1678,
+      "updatedAt": "2026-10-16T03:16:06.906Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/123.json",
+      "type": "items",
+      "lines": 1704,
+      "updatedAt": "2026-10-16T03:16:06.907Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/126.json",
+      "type": "items",
+      "lines": 1485,
+      "updatedAt": "2026-10-16T03:16:06.907Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/128.json",
+      "type": "items",
+      "lines": 1739,
+      "updatedAt": "2026-10-16T03:16:06.907Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/129.json",
+      "type": "items",
+      "lines": 1426,
+      "updatedAt": "2026-10-16T03:16:06.907Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/13.json",
+      "type": "items",
+      "lines": 1216,
+      "updatedAt": "2026-10-16T03:16:06.907Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/131.json",
+      "type": "items",
+      "lines": 1337,
+      "updatedAt": "2026-10-16T03:16:06.908Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/135.json",
+      "type": "items",
+      "lines": 1541,
+      "updatedAt": "2026-10-16T03:16:06.908Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/136.json",
+      "type": "items",
+      "lines": 1890,
+      "updatedAt": "2026-10-16T03:16:06.908Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/137.json",
+      "type": "items",
+      "lines": 1515,
+      "updatedAt": "2026-10-16T03:16:06.909Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/138.json",
+      "type": "items",
+      "lines": 1780,
+      "updatedAt": "2026-10-16T03:16:06.909Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/14.json",
+      "type": "items",
+      "lines": 2214,
+      "updatedAt": "2026-10-16T03:16:06.909Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/145.json",
+      "type": "items",
+      "lines": 1738,
+      "updatedAt": "2026-10-16T03:16:06.909Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/15.json",
+      "type": "items",
+      "lines": 1902,
+      "updatedAt": "2026-10-16T03:16:06.909Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/155.json",
+      "type": "items",
+      "lines": 1358,
+      "updatedAt": "2026-10-16T03:16:06.909Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/16.json",
+      "type": "items",
+      "lines": 1756,
+      "updatedAt": "2026-10-16T03:16:06.910Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/17.json",
+      "type": "items",
+      "lines": 1462,
+      "updatedAt": "2026-10-16T03:16:06.910Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/18.json",
+      "type": "items",
+      "lines": 1879,
+      "updatedAt": "2026-10-16T03:16:06.910Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/19.json",
+      "type": "items",
+      "lines": 1798,
+      "updatedAt": "2026-10-16T03:16:06.910Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/2.json",
+      "type": "items",
+      "lines": 1889,
+      "updatedAt": "2026-10-16T03:16:06.911Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/20.json",
+      "type": "items",
+      "lines": 1926,
+      "updatedAt": "2026-10-16T03:16:06.911Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/21.json",
+      "type": "items",
+      "lines": 2245,
+      "updatedAt": "2026-10-16T03:16:06.911Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/22.json",
+      "type": "items",
+      "lines": 2081,
+      "updatedAt": "2026-10-16T03:16:06.911Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/23.json",
+      "type": "items",
+      "lines": 1756,
+      "updatedAt": "2026-10-16T03:16:06.912Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/25.json",
+      "type": "items",
+      "lines": 2016,
+      "updatedAt": "2026-10-16T03:16:06.912Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/26.json",
+      "type": "items",
+      "lines": 2031,
+      "updatedAt": "2026-10-16T03:16:06.912Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/27.json",
+      "type": "items",
+      "lines": 1976,
+      "updatedAt": "2026-10-16T03:16:06.912Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/28.json",
+      "type": "items",
+      "lines": 1691,
+      "updatedAt": "2026-10-16T03:16:06.913Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/29.json",
+      "type": "items",
+      "lines": 1829,
+      "updatedAt": "2026-10-16T03:16:06.913Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/3.json",
+      "type": "items",
+      "lines": 1437,
+      "updatedAt": "2026-10-16T03:16:06.913Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/30.json",
+      "type": "items",
+      "lines": 1892,
+      "updatedAt": "2026-10-16T03:16:06.913Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/31.json",
+      "type": "items",
+      "lines": 1741,
+      "updatedAt": "2026-10-16T03:16:06.913Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/32.json",
+      "type": "items",
+      "lines": 1872,
+      "updatedAt": "2026-10-16T03:16:06.914Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/33.json",
+      "type": "items",
+      "lines": 1634,
+      "updatedAt": "2026-10-16T03:16:06.914Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/34.json",
+      "type": "items",
+      "lines": 1408,
+      "updatedAt": "2026-10-16T03:16:06.914Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/35.json",
+      "type": "items",
+      "lines": 2446,
+      "updatedAt": "2026-10-16T03:16:06.914Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/36.json",
+      "type": "items",
+      "lines": 1903,
+      "updatedAt": "2026-10-16T03:16:06.914Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/37.json",
+      "type": "items",
+      "lines": 1789,
+      "updatedAt": "2026-10-16T03:16:06.915Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/38.json",
+      "type": "items",
+      "lines": 1208,
+      "updatedAt": "2026-10-16T03:16:06.915Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/39.json",
+      "type": "items",
+      "lines": 1811,
+      "updatedAt": "2026-10-16T03:16:06.915Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/4.json",
+      "type": "items",
+      "lines": 1798,
+      "updatedAt": "2026-10-16T03:16:06.915Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/40.json",
+      "type": "items",
+      "lines": 1938,
+      "updatedAt": "2026-10-16T03:16:06.915Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/41.json",
+      "type": "items",
+      "lines": 1805,
+      "updatedAt": "2026-10-16T03:16:06.915Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/42.json",
+      "type": "items",
+      "lines": 1993,
+      "updatedAt": "2026-10-16T03:16:06.916Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/43.json",
+      "type": "items",
+      "lines": 1756,
+      "updatedAt": "2026-10-16T03:16:06.916Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/44.json",
+      "type": "items",
+      "lines": 1932,
+      "updatedAt": "2026-10-16T03:16:06.916Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/45.json",
+      "type": "items",
+      "lines": 1678,
+      "updatedAt": "2026-10-16T03:16:06.916Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/46.json",
+      "type": "items",
+      "lines": 1626,
+      "updatedAt": "2026-10-16T03:16:06.916Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/47.json",
+      "type": "items",
+      "lines": 1956,
+      "updatedAt": "2026-10-16T03:16:06.917Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/48.json",
+      "type": "items",
+      "lines": 2034,
+      "updatedAt": "2026-10-16T03:16:06.917Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/49.json",
+      "type": "items",
+      "lines": 1812,
+      "updatedAt": "2026-10-16T03:16:06.917Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/5.json",
+      "type": "items",
+      "lines": 1922,
+      "updatedAt": "2026-10-16T03:16:06.917Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/50.json",
+      "type": "items",
+      "lines": 1553,
+      "updatedAt": "2026-10-16T03:16:06.917Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/51.json",
+      "type": "items",
+      "lines": 1568,
+      "updatedAt": "2026-10-16T03:16:06.917Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/52.json",
+      "type": "items",
+      "lines": 1562,
+      "updatedAt": "2026-10-16T03:16:06.918Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/53.json",
+      "type": "items",
+      "lines": 2179,
+      "updatedAt": "2026-10-16T03:16:06.918Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/54.json",
+      "type": "items",
+      "lines": 1800,
+      "updatedAt": "2026-10-16T03:16:06.918Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/55.json",
+      "type": "items",
+      "lines": 1569,
+      "updatedAt": "2026-10-16T03:16:06.918Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/56.json",
+      "type": "items",
+      "lines": 1752,
+      "updatedAt": "2026-10-16T03:16:06.918Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/57.json",
+      "type": "items",
+      "lines": 1448,
+      "updatedAt": "2026-10-16T03:16:06.918Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/58.json",
+      "type": "items",
+      "lines": 1730,
+      "updatedAt": "2026-10-16T03:16:06.919Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/59.json",
+      "type": "items",
+      "lines": 1582,
+      "updatedAt": "2026-10-16T03:16:06.919Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/6.json",
+      "type": "items",
+      "lines": 2095,
+      "updatedAt": "2026-10-16T03:16:06.919Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/60.json",
+      "type": "items",
+      "lines": 1499,
+      "updatedAt": "2026-10-16T03:16:06.919Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/61.json",
+      "type": "items",
+      "lines": 1505,
+      "updatedAt": "2026-10-16T03:16:06.919Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/62.json",
+      "type": "items",
+      "lines": 1713,
+      "updatedAt": "2026-10-16T03:16:06.919Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/63.json",
+      "type": "items",
+      "lines": 1864,
+      "updatedAt": "2026-10-16T03:16:06.920Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/64.json",
+      "type": "items",
+      "lines": 2021,
+      "updatedAt": "2026-10-16T03:16:06.920Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/65.json",
+      "type": "items",
+      "lines": 1304,
+      "updatedAt": "2026-10-16T03:16:06.920Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/66.json",
+      "type": "items",
+      "lines": 1160,
+      "updatedAt": "2026-10-16T03:16:06.920Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/67.json",
+      "type": "items",
+      "lines": 1793,
+      "updatedAt": "2026-10-16T03:16:06.920Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/68.json",
+      "type": "items",
+      "lines": 1864,
+      "updatedAt": "2026-10-16T03:16:06.920Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/69.json",
+      "type": "items",
+      "lines": 1618,
+      "updatedAt": "2026-10-16T03:16:06.921Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/7.json",
+      "type": "items",
+      "lines": 1810,
+      "updatedAt": "2026-10-16T03:16:06.921Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/70.json",
+      "type": "items",
+      "lines": 1553,
+      "updatedAt": "2026-10-16T03:16:06.921Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/71.json",
+      "type": "items",
+      "lines": 1971,
+      "updatedAt": "2026-10-16T03:16:06.921Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/72.json",
+      "type": "items",
+      "lines": 1850,
+      "updatedAt": "2026-10-16T03:16:06.921Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/73.json",
+      "type": "items",
+      "lines": 1682,
+      "updatedAt": "2026-10-16T03:16:06.921Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/74.json",
+      "type": "items",
+      "lines": 2227,
+      "updatedAt": "2026-10-16T03:16:06.922Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/75.json",
+      "type": "items",
+      "lines": 2011,
+      "updatedAt": "2026-10-16T03:16:06.922Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/76.json",
+      "type": "items",
+      "lines": 1601,
+      "updatedAt": "2026-10-16T03:16:06.922Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/77.json",
+      "type": "items",
+      "lines": 1226,
+      "updatedAt": "2026-10-16T03:16:06.922Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/78.json",
+      "type": "items",
+      "lines": 1413,
+      "updatedAt": "2026-10-16T03:16:06.922Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/79.json",
+      "type": "items",
+      "lines": 1460,
+      "updatedAt": "2026-10-16T03:16:06.922Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/8.json",
+      "type": "items",
+      "lines": 2123,
+      "updatedAt": "2026-10-16T03:16:06.923Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/80.json",
+      "type": "items",
+      "lines": 1407,
+      "updatedAt": "2026-10-16T03:16:06.923Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/81.json",
+      "type": "items",
+      "lines": 1727,
+      "updatedAt": "2026-10-16T03:16:06.923Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/82.json",
+      "type": "items",
+      "lines": 1354,
+      "updatedAt": "2026-10-16T03:16:06.923Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/83.json",
+      "type": "items",
+      "lines": 1647,
+      "updatedAt": "2026-10-16T03:16:06.923Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/84.json",
+      "type": "items",
+      "lines": 2165,
+      "updatedAt": "2026-10-16T03:16:06.923Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/85.json",
+      "type": "items",
+      "lines": 1962,
+      "updatedAt": "2026-10-16T03:16:06.924Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/86.json",
+      "type": "items",
+      "lines": 1844,
+      "updatedAt": "2026-10-16T03:16:06.924Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/87.json",
+      "type": "items",
+      "lines": 1606,
+      "updatedAt": "2026-10-16T03:16:06.924Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/88.json",
+      "type": "items",
+      "lines": 1769,
+      "updatedAt": "2026-10-16T03:16:06.924Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/89.json",
+      "type": "items",
+      "lines": 1588,
+      "updatedAt": "2026-10-16T03:16:06.924Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/9.json",
+      "type": "items",
+      "lines": 1870,
+      "updatedAt": "2026-10-16T03:16:06.924Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/90.json",
+      "type": "items",
+      "lines": 1587,
+      "updatedAt": "2026-10-16T03:16:06.925Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/91.json",
+      "type": "items",
+      "lines": 1539,
+      "updatedAt": "2026-10-16T03:16:06.925Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/92.json",
+      "type": "items",
+      "lines": 1137,
+      "updatedAt": "2026-10-16T03:16:06.925Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/93.json",
+      "type": "items",
+      "lines": 1920,
+      "updatedAt": "2026-10-16T03:16:06.925Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/94.json",
+      "type": "items",
+      "lines": 1846,
+      "updatedAt": "2026-10-16T03:16:06.925Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/95.json",
+      "type": "items",
+      "lines": 1642,
+      "updatedAt": "2026-10-16T03:16:06.926Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/96.json",
+      "type": "items",
+      "lines": 1600,
+      "updatedAt": "2026-10-16T03:16:06.926Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/97.json",
+      "type": "items",
+      "lines": 1750,
+      "updatedAt": "2026-10-16T03:16:06.926Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/98.json",
+      "type": "items",
+      "lines": 1534,
+      "updatedAt": "2026-10-16T03:16:06.926Z"
+    },
+    {
+      "path": "items/turbo_HERALD_GUARDIAN/99.json",
+      "type": "items",
+      "lines": 1823,
+      "updatedAt": "2026-10-16T03:16:06.926Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/1.json",
+      "type": "items",
+      "lines": 1174,
+      "updatedAt": "2026-10-16T03:16:06.927Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/10.json",
+      "type": "items",
+      "lines": 1190,
+      "updatedAt": "2026-10-16T03:16:06.927Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/100.json",
+      "type": "items",
+      "lines": 1697,
+      "updatedAt": "2026-10-16T03:16:06.927Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/101.json",
+      "type": "items",
+      "lines": 1465,
+      "updatedAt": "2026-10-16T03:16:06.927Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/102.json",
+      "type": "items",
+      "lines": 1646,
+      "updatedAt": "2026-10-16T03:16:06.927Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/103.json",
+      "type": "items",
+      "lines": 1503,
+      "updatedAt": "2026-10-16T03:16:06.928Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/104.json",
+      "type": "items",
+      "lines": 1445,
+      "updatedAt": "2026-10-16T03:16:06.928Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/105.json",
+      "type": "items",
+      "lines": 978,
+      "updatedAt": "2026-10-16T03:16:06.928Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/106.json",
+      "type": "items",
+      "lines": 1291,
+      "updatedAt": "2026-10-16T03:16:06.928Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/107.json",
+      "type": "items",
+      "lines": 1614,
+      "updatedAt": "2026-10-16T03:16:06.928Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/108.json",
+      "type": "items",
+      "lines": 968,
+      "updatedAt": "2026-10-16T03:16:06.928Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/109.json",
+      "type": "items",
+      "lines": 675,
+      "updatedAt": "2026-10-16T03:16:06.929Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/11.json",
+      "type": "items",
+      "lines": 1433,
+      "updatedAt": "2026-10-16T03:16:06.929Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/110.json",
+      "type": "items",
+      "lines": 1639,
+      "updatedAt": "2026-10-16T03:16:06.929Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/111.json",
+      "type": "items",
+      "lines": 1095,
+      "updatedAt": "2026-10-16T03:16:06.929Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/112.json",
+      "type": "items",
+      "lines": 1695,
+      "updatedAt": "2026-10-16T03:16:06.929Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/113.json",
+      "type": "items",
+      "lines": 1017,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/114.json",
+      "type": "items",
+      "lines": 2169,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/119.json",
+      "type": "items",
+      "lines": 1420,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/12.json",
+      "type": "items",
+      "lines": 729,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/120.json",
+      "type": "items",
+      "lines": 887,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/121.json",
+      "type": "items",
+      "lines": 977,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/123.json",
+      "type": "items",
+      "lines": 1450,
+      "updatedAt": "2026-10-16T03:16:06.930Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/126.json",
+      "type": "items",
+      "lines": 1663,
+      "updatedAt": "2026-10-16T03:16:06.931Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/128.json",
+      "type": "items",
+      "lines": 2126,
+      "updatedAt": "2026-10-16T03:16:06.931Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/129.json",
+      "type": "items",
+      "lines": 1171,
+      "updatedAt": "2026-10-16T03:16:06.931Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/13.json",
+      "type": "items",
+      "lines": 471,
+      "updatedAt": "2026-10-16T03:16:06.931Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/131.json",
+      "type": "items",
+      "lines": 898,
+      "updatedAt": "2026-10-16T03:16:06.931Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/135.json",
+      "type": "items",
+      "lines": 1639,
+      "updatedAt": "2026-10-16T03:16:06.931Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/136.json",
+      "type": "items",
+      "lines": 2083,
+      "updatedAt": "2026-10-16T03:16:06.932Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/137.json",
+      "type": "items",
+      "lines": 1119,
+      "updatedAt": "2026-10-16T03:16:06.932Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/138.json",
+      "type": "items",
+      "lines": 1669,
+      "updatedAt": "2026-10-16T03:16:06.932Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/14.json",
+      "type": "items",
+      "lines": 2734,
+      "updatedAt": "2026-10-16T03:16:06.932Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/145.json",
+      "type": "items",
+      "lines": 1426,
+      "updatedAt": "2026-10-16T03:16:06.932Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/15.json",
+      "type": "items",
+      "lines": 2261,
+      "updatedAt": "2026-10-16T03:16:06.933Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/155.json",
+      "type": "items",
+      "lines": 1381,
+      "updatedAt": "2026-10-16T03:16:06.933Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/16.json",
+      "type": "items",
+      "lines": 1191,
+      "updatedAt": "2026-10-16T03:16:06.933Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/17.json",
+      "type": "items",
+      "lines": 848,
+      "updatedAt": "2026-10-16T03:16:06.933Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/18.json",
+      "type": "items",
+      "lines": 1138,
+      "updatedAt": "2026-10-16T03:16:06.933Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/19.json",
+      "type": "items",
+      "lines": 2301,
+      "updatedAt": "2026-10-16T03:16:06.933Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/2.json",
+      "type": "items",
+      "lines": 1797,
+      "updatedAt": "2026-10-16T03:16:06.934Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/20.json",
+      "type": "items",
+      "lines": 2457,
+      "updatedAt": "2026-10-16T03:16:06.934Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/21.json",
+      "type": "items",
+      "lines": 2999,
+      "updatedAt": "2026-10-16T03:16:06.934Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/22.json",
+      "type": "items",
+      "lines": 1735,
+      "updatedAt": "2026-10-16T03:16:06.934Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/23.json",
+      "type": "items",
+      "lines": 1342,
+      "updatedAt": "2026-10-16T03:16:06.934Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/25.json",
+      "type": "items",
+      "lines": 2075,
+      "updatedAt": "2026-10-16T03:16:06.934Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/26.json",
+      "type": "items",
+      "lines": 1813,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/27.json",
+      "type": "items",
+      "lines": 1193,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/28.json",
+      "type": "items",
+      "lines": 971,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/29.json",
+      "type": "items",
+      "lines": 723,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/3.json",
+      "type": "items",
+      "lines": 1148,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/30.json",
+      "type": "items",
+      "lines": 1163,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/31.json",
+      "type": "items",
+      "lines": 1067,
+      "updatedAt": "2026-10-16T03:16:06.935Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/32.json",
+      "type": "items",
+      "lines": 2171,
+      "updatedAt": "2026-10-16T03:16:06.936Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/33.json",
+      "type": "items",
+      "lines": 1595,
+      "updatedAt": "2026-10-16T03:16:06.936Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/34.json",
+      "type": "items",
+      "lines": 1201,
+      "updatedAt": "2026-10-16T03:16:06.936Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/35.json",
+      "type": "items",
+      "lines": 2792,
+      "updatedAt": "2026-10-16T03:16:06.936Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/36.json",
+      "type": "items",
+      "lines": 1657,
+      "updatedAt": "2026-10-16T03:16:06.936Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/37.json",
+      "type": "items",
+      "lines": 959,
+      "updatedAt": "2026-10-16T03:16:06.936Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/38.json",
+      "type": "items",
+      "lines": 951,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/39.json",
+      "type": "items",
+      "lines": 1946,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/4.json",
+      "type": "items",
+      "lines": 1556,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/40.json",
+      "type": "items",
+      "lines": 1366,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/41.json",
+      "type": "items",
+      "lines": 1142,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/42.json",
+      "type": "items",
+      "lines": 1415,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/43.json",
+      "type": "items",
+      "lines": 1665,
+      "updatedAt": "2026-10-16T03:16:06.937Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/44.json",
+      "type": "items",
+      "lines": 1077,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/45.json",
+      "type": "items",
+      "lines": 1461,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/46.json",
+      "type": "items",
+      "lines": 1097,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/47.json",
+      "type": "items",
+      "lines": 2259,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/48.json",
+      "type": "items",
+      "lines": 1215,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/49.json",
+      "type": "items",
+      "lines": 1717,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/5.json",
+      "type": "items",
+      "lines": 1139,
+      "updatedAt": "2026-10-16T03:16:06.938Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/50.json",
+      "type": "items",
+      "lines": 880,
+      "updatedAt": "2026-10-16T03:16:06.939Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/51.json",
+      "type": "items",
+      "lines": 1208,
+      "updatedAt": "2026-10-16T03:16:06.939Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/52.json",
+      "type": "items",
+      "lines": 1878,
+      "updatedAt": "2026-10-16T03:16:06.939Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/53.json",
+      "type": "items",
+      "lines": 2804,
+      "updatedAt": "2026-10-16T03:16:06.939Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/54.json",
+      "type": "items",
+      "lines": 1132,
+      "updatedAt": "2026-10-16T03:16:06.939Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/55.json",
+      "type": "items",
+      "lines": 1416,
+      "updatedAt": "2026-10-16T03:16:06.939Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/56.json",
+      "type": "items",
+      "lines": 1288,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/57.json",
+      "type": "items",
+      "lines": 1465,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/58.json",
+      "type": "items",
+      "lines": 1470,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/59.json",
+      "type": "items",
+      "lines": 1729,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/6.json",
+      "type": "items",
+      "lines": 1101,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/60.json",
+      "type": "items",
+      "lines": 957,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/61.json",
+      "type": "items",
+      "lines": 1065,
+      "updatedAt": "2026-10-16T03:16:06.940Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/62.json",
+      "type": "items",
+      "lines": 1711,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/63.json",
+      "type": "items",
+      "lines": 2080,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/64.json",
+      "type": "items",
+      "lines": 1571,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/65.json",
+      "type": "items",
+      "lines": 1191,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/66.json",
+      "type": "items",
+      "lines": 599,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/67.json",
+      "type": "items",
+      "lines": 729,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/68.json",
+      "type": "items",
+      "lines": 1451,
+      "updatedAt": "2026-10-16T03:16:06.941Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/69.json",
+      "type": "items",
+      "lines": 1602,
+      "updatedAt": "2026-10-16T03:16:06.942Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/7.json",
+      "type": "items",
+      "lines": 2229,
+      "updatedAt": "2026-10-16T03:16:06.942Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/70.json",
+      "type": "items",
+      "lines": 1287,
+      "updatedAt": "2026-10-16T03:16:06.942Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/71.json",
+      "type": "items",
+      "lines": 2024,
+      "updatedAt": "2026-10-16T03:16:06.942Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/72.json",
+      "type": "items",
+      "lines": 2137,
+      "updatedAt": "2026-10-16T03:16:06.942Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/73.json",
+      "type": "items",
+      "lines": 2067,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/74.json",
+      "type": "items",
+      "lines": 1789,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/75.json",
+      "type": "items",
+      "lines": 1843,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/76.json",
+      "type": "items",
+      "lines": 1017,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/77.json",
+      "type": "items",
+      "lines": 938,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/78.json",
+      "type": "items",
+      "lines": 1386,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/79.json",
+      "type": "items",
+      "lines": 842,
+      "updatedAt": "2026-10-16T03:16:06.943Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/8.json",
+      "type": "items",
+      "lines": 795,
+      "updatedAt": "2026-10-16T03:16:06.944Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/80.json",
+      "type": "items",
+      "lines": 1143,
+      "updatedAt": "2026-10-16T03:16:06.944Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/81.json",
+      "type": "items",
+      "lines": 1520,
+      "updatedAt": "2026-10-16T03:16:06.944Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/82.json",
+      "type": "items",
+      "lines": 1184,
+      "updatedAt": "2026-10-16T03:16:06.944Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/83.json",
+      "type": "items",
+      "lines": 1155,
+      "updatedAt": "2026-10-16T03:16:06.944Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/84.json",
+      "type": "items",
+      "lines": 2223,
+      "updatedAt": "2026-10-16T03:16:06.944Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/85.json",
+      "type": "items",
+      "lines": 1717,
+      "updatedAt": "2026-10-16T03:16:06.945Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/86.json",
+      "type": "items",
+      "lines": 1747,
+      "updatedAt": "2026-10-16T03:16:06.945Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/87.json",
+      "type": "items",
+      "lines": 995,
+      "updatedAt": "2026-10-16T03:16:06.945Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/88.json",
+      "type": "items",
+      "lines": 1976,
+      "updatedAt": "2026-10-16T03:16:06.945Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/89.json",
+      "type": "items",
+      "lines": 1625,
+      "updatedAt": "2026-10-16T03:16:06.945Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/9.json",
+      "type": "items",
+      "lines": 2393,
+      "updatedAt": "2026-10-16T03:16:06.946Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/90.json",
+      "type": "items",
+      "lines": 1411,
+      "updatedAt": "2026-10-16T03:16:06.946Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/91.json",
+      "type": "items",
+      "lines": 1539,
+      "updatedAt": "2026-10-16T03:16:06.946Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/92.json",
+      "type": "items",
+      "lines": 1331,
+      "updatedAt": "2026-10-16T03:16:06.947Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/93.json",
+      "type": "items",
+      "lines": 2542,
+      "updatedAt": "2026-10-16T03:16:06.947Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/94.json",
+      "type": "items",
+      "lines": 1399,
+      "updatedAt": "2026-10-16T03:16:06.947Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/95.json",
+      "type": "items",
+      "lines": 1075,
+      "updatedAt": "2026-10-16T03:16:06.947Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/96.json",
+      "type": "items",
+      "lines": 693,
+      "updatedAt": "2026-10-16T03:16:06.947Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/97.json",
+      "type": "items",
+      "lines": 2503,
+      "updatedAt": "2026-10-16T03:16:06.947Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/98.json",
+      "type": "items",
+      "lines": 969,
+      "updatedAt": "2026-10-16T03:16:06.948Z"
+    },
+    {
+      "path": "items/turbo_LEGEND_ANCIENT/99.json",
+      "type": "items",
+      "lines": 1201,
+      "updatedAt": "2026-10-16T03:16:06.948Z"
+    },
+    {
+      "path": "timing/LEGEND_ANCIENT.json",
+      "type": "timing",
+      "lines": 14604,
+      "updatedAt": "2026-10-22T15:13:32.982Z",
+      "bracket": "LEGEND_ANCIENT",
+      "heroCount": 127,
+      "sampleMatches": 6173764
+    },
+    {
+      "path": "timing/CRUSADER_ARCHON.json",
+      "type": "timing",
+      "lines": 12948,
+      "updatedAt": "2026-10-22T15:14:51.352Z",
+      "bracket": "CRUSADER_ARCHON",
+      "heroCount": 127,
+      "sampleMatches": 5219454
+    },
+    {
+      "path": "timing/DIVINE_IMMORTAL.json",
+      "type": "timing",
+      "lines": 8011,
+      "updatedAt": "2026-10-22T15:15:50.360Z",
+      "bracket": "DIVINE_IMMORTAL",
+      "heroCount": 127,
+      "sampleMatches": 1974915
+    },
+    {
+      "path": "timing/HERALD_GUARDIAN.json",
+      "type": "timing",
+      "lines": 6408,
+      "updatedAt": "2026-10-22T15:16:46.667Z",
+      "bracket": "HERALD_GUARDIAN",
+      "heroCount": 127,
+      "sampleMatches": 1431262
+    },
+    {
+      "path": "role_inference/LEGEND_ANCIENT.json",
+      "type": "role_inference",
+      "lines": 3299,
+      "updatedAt": "2026-10-22T15:27:29.753Z",
+      "bracket": "LEGEND_ANCIENT",
+      "offMetaCount": 287
+    },
+    {
+      "path": "role_inference/CRUSADER_ARCHON.json",
+      "type": "role_inference",
+      "lines": 3319,
+      "updatedAt": "2026-10-22T15:27:43.924Z",
+      "bracket": "CRUSADER_ARCHON",
+      "offMetaCount": 289
+    },
+    {
+      "path": "role_inference/DIVINE_IMMORTAL.json",
+      "type": "role_inference",
+      "lines": 3369,
+      "updatedAt": "2026-10-22T15:27:45.474Z",
+      "bracket": "DIVINE_IMMORTAL",
+      "offMetaCount": 294
+    },
+    {
+      "path": "role_inference/HERALD_GUARDIAN.json",
+      "type": "role_inference",
+      "lines": 2929,
+      "updatedAt": "2026-10-22T15:27:47.101Z",
+      "bracket": "HERALD_GUARDIAN",
+      "offMetaCount": 250
+    },
+    {
+      "path": "heroes/1.json",
+      "type": "heroes",
+      "lines": 587,
+      "updatedAt": "2026-11-19T06:14:38.533Z",
+      "hero_id": 1,
+      "name": "antimage"
+    },
+    {
+      "path": "heroes/2.json",
+      "type": "heroes",
+      "lines": 539,
+      "updatedAt": "2026-11-19T06:14:38.546Z",
+      "hero_id": 2,
+      "name": "axe"
+    },
+    {
+      "path": "heroes/3.json",
+      "type": "heroes",
+      "lines": 582,
+      "updatedAt": "2026-11-19T06:14:38.558Z",
+      "hero_id": 3,
+      "name": "bane"
+    },
+    {
+      "path": "heroes/4.json",
+      "type": "heroes",
+      "lines": 630,
+      "updatedAt": "2026-11-19T06:14:38.568Z",
+      "hero_id": 4,
+      "name": "bloodseeker"
+    },
+    {
+      "path": "heroes/5.json",
+      "type": "heroes",
+      "lines": 706,
+      "updatedAt": "2026-11-19T06:14:38.577Z",
+      "hero_id": 5,
+      "name": "crystal_maiden"
+    },
+    {
+      "path": "heroes/6.json",
+      "type": "heroes",
+      "lines": 702,
+      "updatedAt": "2026-11-19T06:14:38.584Z",
+      "hero_id": 6,
+      "name": "drow_ranger"
+    },
+    {
+      "path": "heroes/7.json",
+      "type": "heroes",
+      "lines": 611,
+      "updatedAt": "2026-11-19T06:14:38.593Z",
+      "hero_id": 7,
+      "name": "earthshaker"
+    },
+    {
+      "path": "heroes/8.json",
+      "type": "heroes",
+      "lines": 553,
+      "updatedAt": "2026-11-19T06:14:38.601Z",
+      "hero_id": 8,
+      "name": "juggernaut"
+    },
+    {
+      "path": "heroes/9.json",
+      "type": "heroes",
+      "lines": 629,
+      "updatedAt": "2026-11-19T06:14:38.612Z",
+      "hero_id": 9,
+      "name": "mirana"
+    },
+    {
+      "path": "heroes/10.json",
+      "type": "heroes",
+      "lines": 663,
+      "updatedAt": "2026-11-19T06:14:38.624Z",
+      "hero_id": 10,
+      "name": "morphling"
+    },
+    {
+      "path": "heroes/11.json",
+      "type": "heroes",
+      "lines": 866,
+      "updatedAt": "2026-11-19T06:14:38.635Z",
+      "hero_id": 11,
+      "name": "nevermore"
+    },
+    {
+      "path": "heroes/12.json",
+      "type": "heroes",
+      "lines": 623,
+      "updatedAt": "2026-11-19T06:14:38.644Z",
+      "hero_id": 12,
+      "name": "phantom_lancer"
+    },
+    {
+      "path": "heroes/13.json",
+      "type": "heroes",
+      "lines": 652,
+      "updatedAt": "2026-11-19T06:14:38.652Z",
+      "hero_id": 13,
+      "name": "puck"
+    },
+    {
+      "path": "heroes/14.json",
+      "type": "heroes",
+      "lines": 546,
+      "updatedAt": "2026-11-19T06:14:38.662Z",
+      "hero_id": 14,
+      "name": "pudge"
+    },
+    {
+      "path": "heroes/15.json",
+      "type": "heroes",
+      "lines": 607,
+      "updatedAt": "2026-11-19T06:14:38.671Z",
+      "hero_id": 15,
+      "name": "razor"
+    },
+    {
+      "path": "heroes/16.json",
+      "type": "heroes",
+      "lines": 660,
+      "updatedAt": "2026-11-19T06:14:38.680Z",
+      "hero_id": 16,
+      "name": "sand_king"
+    },
+    {
+      "path": "heroes/17.json",
+      "type": "heroes",
+      "lines": 583,
+      "updatedAt": "2026-11-19T06:14:38.692Z",
+      "hero_id": 17,
+      "name": "storm_spirit"
+    },
+    {
+      "path": "heroes/18.json",
+      "type": "heroes",
+      "lines": 505,
+      "updatedAt": "2026-11-19T06:14:38.700Z",
+      "hero_id": 18,
+      "name": "sven"
+    },
+    {
+      "path": "heroes/19.json",
+      "type": "heroes",
+      "lines": 736,
+      "updatedAt": "2026-11-19T06:14:38.710Z",
+      "hero_id": 19,
+      "name": "tiny"
+    },
+    {
+      "path": "heroes/20.json",
+      "type": "heroes",
+      "lines": 545,
+      "updatedAt": "2026-11-19T06:14:38.717Z",
+      "hero_id": 20,
+      "name": "vengefulspirit"
+    },
+    {
+      "path": "heroes/21.json",
+      "type": "heroes",
+      "lines": 716,
+      "updatedAt": "2026-11-19T06:14:38.727Z",
+      "hero_id": 21,
+      "name": "windrunner"
+    },
+    {
+      "path": "heroes/22.json",
+      "type": "heroes",
+      "lines": 680,
+      "updatedAt": "2026-11-19T06:14:38.734Z",
+      "hero_id": 22,
+      "name": "zuus"
+    },
+    {
+      "path": "heroes/23.json",
+      "type": "heroes",
+      "lines": 756,
+      "updatedAt": "2026-11-19T06:14:38.749Z",
+      "hero_id": 23,
+      "name": "kunkka"
+    },
+    {
+      "path": "heroes/25.json",
+      "type": "heroes",
+      "lines": 612,
+      "updatedAt": "2026-11-19T06:14:38.756Z",
+      "hero_id": 25,
+      "name": "lina"
+    },
+    {
+      "path": "heroes/26.json",
+      "type": "heroes",
+      "lines": 631,
+      "updatedAt": "2026-11-19T06:14:38.764Z",
+      "hero_id": 26,
+      "name": "lion"
+    },
+    {
+      "path": "heroes/27.json",
+      "type": "heroes",
+      "lines": 715,
+      "updatedAt": "2026-11-19T06:14:38.775Z",
+      "hero_id": 27,
+      "name": "shadow_shaman"
+    },
+    {
+      "path": "heroes/28.json",
+      "type": "heroes",
+      "lines": 552,
+      "updatedAt": "2026-11-19T06:14:38.784Z",
+      "hero_id": 28,
+      "name": "slardar"
+    },
+    {
+      "path": "heroes/29.json",
+      "type": "heroes",
+      "lines": 663,
+      "updatedAt": "2026-11-19T06:14:38.793Z",
+      "hero_id": 29,
+      "name": "tidehunter"
+    },
+    {
+      "path": "heroes/30.json",
+      "type": "heroes",
+      "lines": 634,
+      "updatedAt": "2026-11-19T06:14:38.801Z",
+      "hero_id": 30,
+      "name": "witch_doctor"
+    },
+    {
+      "path": "heroes/31.json",
+      "type": "heroes",
+      "lines": 766,
+      "updatedAt": "2026-11-19T06:14:38.809Z",
+      "hero_id": 31,
+      "name": "lich"
+    },
+    {
+      "path": "heroes/32.json",
+      "type": "heroes",
+      "lines": 565,
+      "updatedAt": "2026-11-19T06:14:38.817Z",
+      "hero_id": 32,
+      "name": "riki"
+    },
+    {
+      "path": "heroes/33.json",
+      "type": "heroes",
+      "lines": 727,
+      "updatedAt": "2026-11-19T06:14:38.827Z",
+      "hero_id": 33,
+      "name": "enigma"
+    },
+    {
+      "path": "heroes/34.json",
+      "type": "heroes",
+      "lines": 846,
+      "updatedAt": "2026-11-19T06:14:38.834Z",
+      "hero_id": 34,
+      "name": "tinker"
+    },
+    {
+      "path": "heroes/35.json",
+      "type": "heroes",
+      "lines": 666,
+      "updatedAt": "2026-11-19T06:14:38.847Z",
+      "hero_id": 35,
+      "name": "sniper"
+    },
+    {
+      "path": "heroes/36.json",
+      "type": "heroes",
+      "lines": 575,
+      "updatedAt": "2026-11-19T06:14:38.854Z",
+      "hero_id": 36,
+      "name": "necrolyte"
+    },
+    {
+      "path": "heroes/37.json",
+      "type": "heroes",
+      "lines": 667,
+      "updatedAt": "2026-11-19T06:14:38.868Z",
+      "hero_id": 37,
+      "name": "warlock"
+    },
+    {
+      "path": "heroes/38.json",
+      "type": "heroes",
+      "lines": 803,
+      "updatedAt": "2026-11-19T06:14:38.877Z",
+      "hero_id": 38,
+      "name": "beastmaster"
+    },
+    {
+      "path": "heroes/39.json",
+      "type": "heroes",
+      "lines": 580,
+      "updatedAt": "2026-11-19T06:14:38.884Z",
+      "hero_id": 39,
+      "name": "queenofpain"
+    },
+    {
+      "path": "heroes/40.json",
+      "type": "heroes",
+      "lines": 707,
+      "updatedAt": "2026-11-19T06:14:38.892Z",
+      "hero_id": 40,
+      "name": "venomancer"
+    },
+    {
+      "path": "heroes/41.json",
+      "type": "heroes",
+      "lines": 603,
+      "updatedAt": "2026-11-19T06:14:38.903Z",
+      "hero_id": 41,
+      "name": "faceless_void"
+    },
+    {
+      "path": "heroes/42.json",
+      "type": "heroes",
+      "lines": 575,
+      "updatedAt": "2026-11-19T06:14:38.913Z",
+      "hero_id": 42,
+      "name": "skeleton_king"
+    },
+    {
+      "path": "heroes/43.json",
+      "type": "heroes",
+      "lines": 680,
+      "updatedAt": "2026-11-19T06:14:38.923Z",
+      "hero_id": 43,
+      "name": "death_prophet"
+    },
+    {
+      "path": "heroes/44.json",
+      "type": "heroes",
+      "lines": 611,
+      "updatedAt": "2026-11-19T06:14:38.932Z",
+      "hero_id": 44,
+      "name": "phantom_assassin"
+    },
+    {
+      "path": "heroes/45.json",
+      "type": "heroes",
+      "lines": 616,
+      "updatedAt": "2026-11-19T06:14:38.940Z",
+      "hero_id": 45,
+      "name": "pugna"
+    },
+    {
+      "path": "heroes/46.json",
+      "type": "heroes",
+      "lines": 638,
+      "updatedAt": "2026-11-19T06:14:38.949Z",
+      "hero_id": 46,
+      "name": "templar_assassin"
+    },
+    {
+      "path": "heroes/47.json",
+      "type": "heroes",
+      "lines": 661,
+      "updatedAt": "2026-11-19T06:14:38.959Z",
+      "hero_id": 47,
+      "name": "viper"
+    },
+    {
+      "path": "heroes/48.json",
+      "type": "heroes",
+      "lines": 568,
+      "updatedAt": "2026-11-19T06:14:38.968Z",
+      "hero_id": 48,
+      "name": "luna"
+    },
+    {
+      "path": "heroes/49.json",
+      "type": "heroes",
+      "lines": 726,
+      "updatedAt": "2026-11-19T06:14:38.975Z",
+      "hero_id": 49,
+      "name": "dragon_knight"
+    },
+    {
+      "path": "heroes/50.json",
+      "type": "heroes",
+      "lines": 776,
+      "updatedAt": "2026-11-19T06:14:38.983Z",
+      "hero_id": 50,
+      "name": "dazzle"
+    },
+    {
+      "path": "heroes/51.json",
+      "type": "heroes",
+      "lines": 906,
+      "updatedAt": "2026-11-19T06:14:38.990Z",
+      "hero_id": 51,
+      "name": "rattletrap"
+    },
+    {
+      "path": "heroes/52.json",
+      "type": "heroes",
+      "lines": 578,
+      "updatedAt": "2026-11-19T06:14:38.997Z",
+      "hero_id": 52,
+      "name": "leshrac"
+    },
+    {
+      "path": "heroes/53.json",
+      "type": "heroes",
+      "lines": 669,
+      "updatedAt": "2026-11-19T06:14:39.005Z",
+      "hero_id": 53,
+      "name": "furion"
+    },
+    {
+      "path": "heroes/54.json",
+      "type": "heroes",
+      "lines": 666,
+      "updatedAt": "2026-11-19T06:14:39.015Z",
+      "hero_id": 54,
+      "name": "life_stealer"
+    },
+    {
+      "path": "heroes/55.json",
+      "type": "heroes",
+      "lines": 642,
+      "updatedAt": "2026-11-19T06:14:39.023Z",
+      "hero_id": 55,
+      "name": "dark_seer"
+    },
+    {
+      "path": "heroes/56.json",
+      "type": "heroes",
+      "lines": 711,
+      "updatedAt": "2026-11-19T06:14:39.034Z",
+      "hero_id": 56,
+      "name": "clinkz"
+    },
+    {
+      "path": "heroes/57.json",
+      "type": "heroes",
+      "lines": 573,
+      "updatedAt": "2026-11-19T06:14:39.044Z",
+      "hero_id": 57,
+      "name": "omniknight"
+    },
+    {
+      "path": "heroes/58.json",
+      "type": "heroes",
+      "lines": 707,
+      "updatedAt": "2026-11-19T06:14:39.052Z",
+      "hero_id": 58,
+      "name": "enchantress"
+    },
+    {
+      "path": "heroes/59.json",
+      "type": "heroes",
+      "lines": 675,
+      "updatedAt": "2026-11-19T06:14:39.063Z",
+      "hero_id": 59,
+      "name": "huskar"
+    },
+    {
+      "path": "heroes/60.json",
+      "type": "heroes",
+      "lines": 559,
+      "updatedAt": "2026-11-19T06:14:39.069Z",
+      "hero_id": 60,
+      "name": "night_stalker"
+    },
+    {
+      "path": "heroes/61.json",
+      "type": "heroes",
+      "lines": 665,
+      "updatedAt": "2026-11-19T06:14:39.079Z",
+      "hero_id": 61,
+      "name": "broodmother"
+    },
+    {
+      "path": "heroes/62.json",
+      "type": "heroes",
+      "lines": 589,
+      "updatedAt": "2026-11-19T06:14:39.085Z",
+      "hero_id": 62,
+      "name": "bounty_hunter"
+    },
+    {
+      "path": "heroes/63.json",
+      "type": "heroes",
+      "lines": 590,
+      "updatedAt": "2026-11-19T06:14:39.092Z",
+      "hero_id": 63,
+      "name": "weaver"
+    },
+    {
+      "path": "heroes/64.json",
+      "type": "heroes",
+      "lines": 760,
+      "updatedAt": "2026-11-19T06:14:39.100Z",
+      "hero_id": 64,
+      "name": "jakiro"
+    },
+    {
+      "path": "heroes/65.json",
+      "type": "heroes",
+      "lines": 670,
+      "updatedAt": "2026-11-19T06:14:39.116Z",
+      "hero_id": 65,
+      "name": "batrider"
+    },
+    {
+      "path": "heroes/66.json",
+      "type": "heroes",
+      "lines": 638,
+      "updatedAt": "2026-11-19T06:14:39.128Z",
+      "hero_id": 66,
+      "name": "chen"
+    },
+    {
+      "path": "heroes/67.json",
+      "type": "heroes",
+      "lines": 682,
+      "updatedAt": "2026-11-19T06:14:39.137Z",
+      "hero_id": 67,
+      "name": "spectre"
+    },
+    {
+      "path": "heroes/68.json",
+      "type": "heroes",
+      "lines": 680,
+      "updatedAt": "2026-11-19T06:14:39.146Z",
+      "hero_id": 68,
+      "name": "ancient_apparition"
+    },
+    {
+      "path": "heroes/69.json",
+      "type": "heroes",
+      "lines": 654,
+      "updatedAt": "2026-11-19T06:14:39.154Z",
+      "hero_id": 69,
+      "name": "doom_bringer"
+    },
+    {
+      "path": "heroes/70.json",
+      "type": "heroes",
+      "lines": 516,
+      "updatedAt": "2026-11-19T06:14:39.163Z",
+      "hero_id": 70,
+      "name": "ursa"
+    },
+    {
+      "path": "heroes/71.json",
+      "type": "heroes",
+      "lines": 704,
+      "updatedAt": "2026-11-19T06:14:39.172Z",
+      "hero_id": 71,
+      "name": "spirit_breaker"
+    },
+    {
+      "path": "heroes/72.json",
+      "type": "heroes",
+      "lines": 654,
+      "updatedAt": "2026-11-19T06:14:39.183Z",
+      "hero_id": 72,
+      "name": "gyrocopter"
+    },
+    {
+      "path": "heroes/73.json",
+      "type": "heroes",
+      "lines": 795,
+      "updatedAt": "2026-11-19T06:14:39.190Z",
+      "hero_id": 73,
+      "name": "alchemist"
+    },
+    {
+      "path": "heroes/74.json",
+      "type": "heroes",
+      "lines": 1695,
+      "updatedAt": "2026-11-19T06:14:39.200Z",
+      "hero_id": 74,
+      "name": "invoker"
+    },
+    {
+      "path": "heroes/75.json",
+      "type": "heroes",
+      "lines": 601,
+      "updatedAt": "2026-11-19T06:14:39.210Z",
+      "hero_id": 75,
+      "name": "silencer"
+    },
+    {
+      "path": "heroes/76.json",
+      "type": "heroes",
+      "lines": 557,
+      "updatedAt": "2026-11-19T06:14:39.217Z",
+      "hero_id": 76,
+      "name": "obsidian_destroyer"
+    },
+    {
+      "path": "heroes/77.json",
+      "type": "heroes",
+      "lines": 635,
+      "updatedAt": "2026-11-19T06:14:39.224Z",
+      "hero_id": 77,
+      "name": "lycan"
+    },
+    {
+      "path": "heroes/78.json",
+      "type": "heroes",
+      "lines": 796,
+      "updatedAt": "2026-11-19T06:14:39.235Z",
+      "hero_id": 78,
+      "name": "brewmaster"
+    },
+    {
+      "path": "heroes/79.json",
+      "type": "heroes",
+      "lines": 664,
+      "updatedAt": "2026-11-19T06:14:39.245Z",
+      "hero_id": 79,
+      "name": "shadow_demon"
+    },
+    {
+      "path": "heroes/80.json",
+      "type": "heroes",
+      "lines": 715,
+      "updatedAt": "2026-11-19T06:14:39.253Z",
+      "hero_id": 80,
+      "name": "lone_druid"
+    },
+    {
+      "path": "heroes/81.json",
+      "type": "heroes",
+      "lines": 769,
+      "updatedAt": "2026-11-19T06:14:39.263Z",
+      "hero_id": 81,
+      "name": "chaos_knight"
+    },
+    {
+      "path": "heroes/82.json",
+      "type": "heroes",
+      "lines": 639,
+      "updatedAt": "2026-11-19T06:14:39.272Z",
+      "hero_id": 82,
+      "name": "meepo"
+    },
+    {
+      "path": "heroes/83.json",
+      "type": "heroes",
+      "lines": 703,
+      "updatedAt": "2026-11-19T06:14:39.283Z",
+      "hero_id": 83,
+      "name": "treant"
+    },
+    {
+      "path": "heroes/84.json",
+      "type": "heroes",
+      "lines": 681,
+      "updatedAt": "2026-11-19T06:14:39.294Z",
+      "hero_id": 84,
+      "name": "ogre_magi"
+    },
+    {
+      "path": "heroes/85.json",
+      "type": "heroes",
+      "lines": 716,
+      "updatedAt": "2026-11-19T06:14:39.301Z",
+      "hero_id": 85,
+      "name": "undying"
+    },
+    {
+      "path": "heroes/86.json",
+      "type": "heroes",
+      "lines": 733,
+      "updatedAt": "2026-11-19T06:14:39.312Z",
+      "hero_id": 86,
+      "name": "rubick"
+    },
+    {
+      "path": "heroes/87.json",
+      "type": "heroes",
+      "lines": 738,
+      "updatedAt": "2026-11-19T06:14:39.320Z",
+      "hero_id": 87,
+      "name": "disruptor"
+    },
+    {
+      "path": "heroes/88.json",
+      "type": "heroes",
+      "lines": 655,
+      "updatedAt": "2026-11-19T06:14:39.330Z",
+      "hero_id": 88,
+      "name": "nyx_assassin"
+    },
+    {
+      "path": "heroes/89.json",
+      "type": "heroes",
+      "lines": 629,
+      "updatedAt": "2026-11-19T06:14:39.342Z",
+      "hero_id": 89,
+      "name": "naga_siren"
+    },
+    {
+      "path": "heroes/90.json",
+      "type": "heroes",
+      "lines": 778,
+      "updatedAt": "2026-11-19T06:14:39.352Z",
+      "hero_id": 90,
+      "name": "keeper_of_the_light"
+    },
+    {
+      "path": "heroes/91.json",
+      "type": "heroes",
+      "lines": 698,
+      "updatedAt": "2026-11-19T06:14:39.362Z",
+      "hero_id": 91,
+      "name": "wisp"
+    },
+    {
+      "path": "heroes/92.json",
+      "type": "heroes",
+      "lines": 875,
+      "updatedAt": "2026-11-19T06:14:39.376Z",
+      "hero_id": 92,
+      "name": "visage"
+    },
+    {
+      "path": "heroes/93.json",
+      "type": "heroes",
+      "lines": 635,
+      "updatedAt": "2026-11-19T06:14:39.387Z",
+      "hero_id": 93,
+      "name": "slark"
+    },
+    {
+      "path": "heroes/94.json",
+      "type": "heroes",
+      "lines": 726,
+      "updatedAt": "2026-11-19T06:14:39.396Z",
+      "hero_id": 94,
+      "name": "medusa"
+    },
+    {
+      "path": "heroes/95.json",
+      "type": "heroes",
+      "lines": 681,
+      "updatedAt": "2026-11-19T06:14:39.404Z",
+      "hero_id": 95,
+      "name": "troll_warlord"
+    },
+    {
+      "path": "heroes/96.json",
+      "type": "heroes",
+      "lines": 596,
+      "updatedAt": "2026-11-19T06:14:39.412Z",
+      "hero_id": 96,
+      "name": "centaur"
+    },
+    {
+      "path": "heroes/97.json",
+      "type": "heroes",
+      "lines": 810,
+      "updatedAt": "2026-11-19T06:14:39.420Z",
+      "hero_id": 97,
+      "name": "magnataur"
+    },
+    {
+      "path": "heroes/98.json",
+      "type": "heroes",
+      "lines": 665,
+      "updatedAt": "2026-11-19T06:14:39.430Z",
+      "hero_id": 98,
+      "name": "shredder"
+    },
+    {
+      "path": "heroes/99.json",
+      "type": "heroes",
+      "lines": 679,
+      "updatedAt": "2026-11-19T06:14:39.438Z",
+      "hero_id": 99,
+      "name": "bristleback"
+    },
+    {
+      "path": "heroes/100.json",
+      "type": "heroes",
+      "lines": 760,
+      "updatedAt": "2026-11-19T06:14:39.445Z",
+      "hero_id": 100,
+      "name": "tusk"
+    },
+    {
+      "path": "heroes/101.json",
+      "type": "heroes",
+      "lines": 561,
+      "updatedAt": "2026-11-19T06:14:39.453Z",
+      "hero_id": 101,
+      "name": "skywrath_mage"
+    },
+    {
+      "path": "heroes/102.json",
+      "type": "heroes",
+      "lines": 580,
+      "updatedAt": "2026-11-19T06:14:39.463Z",
+      "hero_id": 102,
+      "name": "abaddon"
+    },
+    {
+      "path": "heroes/103.json",
+      "type": "heroes",
+      "lines": 683,
+      "updatedAt": "2026-11-19T06:14:39.469Z",
+      "hero_id": 103,
+      "name": "elder_titan"
+    },
+    {
+      "path": "heroes/104.json",
+      "type": "heroes",
+      "lines": 604,
+      "updatedAt": "2026-11-19T06:14:39.476Z",
+      "hero_id": 104,
+      "name": "legion_commander"
+    },
+    {
+      "path": "heroes/105.json",
+      "type": "heroes",
+      "lines": 827,
+      "updatedAt": "2026-11-19T06:14:39.483Z",
+      "hero_id": 105,
+      "name": "techies"
+    },
+    {
+      "path": "heroes/106.json",
+      "type": "heroes",
+      "lines": 690,
+      "updatedAt": "2026-11-19T06:14:39.489Z",
+      "hero_id": 106,
+      "name": "ember_spirit"
+    },
+    {
+      "path": "heroes/107.json",
+      "type": "heroes",
+      "lines": 827,
+      "updatedAt": "2026-11-19T06:14:39.503Z",
+      "hero_id": 107,
+      "name": "earth_spirit"
+    },
+    {
+      "path": "heroes/108.json",
+      "type": "heroes",
+      "lines": 644,
+      "updatedAt": "2026-11-19T06:14:39.514Z",
+      "hero_id": 108,
+      "name": "abyssal_underlord"
+    },
+    {
+      "path": "heroes/109.json",
+      "type": "heroes",
+      "lines": 726,
+      "updatedAt": "2026-11-19T06:14:39.523Z",
+      "hero_id": 109,
+      "name": "terrorblade"
+    },
+    {
+      "path": "heroes/110.json",
+      "type": "heroes",
+      "lines": 811,
+      "updatedAt": "2026-11-19T06:14:39.534Z",
+      "hero_id": 110,
+      "name": "phoenix"
+    },
+    {
+      "path": "heroes/111.json",
+      "type": "heroes",
+      "lines": 647,
+      "updatedAt": "2026-11-19T06:14:39.545Z",
+      "hero_id": 111,
+      "name": "oracle"
+    },
+    {
+      "path": "heroes/112.json",
+      "type": "heroes",
+      "lines": 655,
+      "updatedAt": "2026-11-19T06:14:39.553Z",
+      "hero_id": 112,
+      "name": "winter_wyvern"
+    },
+    {
+      "path": "heroes/113.json",
+      "type": "heroes",
+      "lines": 698,
+      "updatedAt": "2026-11-19T06:14:39.561Z",
+      "hero_id": 113,
+      "name": "arc_warden"
+    },
+    {
+      "path": "heroes/114.json",
+      "type": "heroes",
+      "lines": 864,
+      "updatedAt": "2026-11-19T06:14:39.571Z",
+      "hero_id": 114,
+      "name": "monkey_king"
+    },
+    {
+      "path": "heroes/119.json",
+      "type": "heroes",
+      "lines": 711,
+      "updatedAt": "2026-11-19T06:14:39.583Z",
+      "hero_id": 119,
+      "name": "dark_willow"
+    },
+    {
+      "path": "heroes/120.json",
+      "type": "heroes",
+      "lines": 872,
+      "updatedAt": "2026-11-19T06:14:39.594Z",
+      "hero_id": 120,
+      "name": "pangolier"
+    },
+    {
+      "path": "heroes/121.json",
+      "type": "heroes",
+      "lines": 823,
+      "updatedAt": "2026-11-19T06:14:39.603Z",
+      "hero_id": 121,
+      "name": "grimstroke"
+    },
+    {
+      "path": "heroes/123.json",
+      "type": "heroes",
+      "lines": 894,
+      "updatedAt": "2026-11-19T06:14:39.614Z",
+      "hero_id": 123,
+      "name": "hoodwink"
+    },
+    {
+      "path": "heroes/126.json",
+      "type": "heroes",
+      "lines": 724,
+      "updatedAt": "2026-11-19T06:14:39.629Z",
+      "hero_id": 126,
+      "name": "void_spirit"
+    },
+    {
+      "path": "heroes/128.json",
+      "type": "heroes",
+      "lines": 943,
+      "updatedAt": "2026-11-19T06:14:39.639Z",
+      "hero_id": 128,
+      "name": "snapfire"
+    },
+    {
+      "path": "heroes/129.json",
+      "type": "heroes",
+      "lines": 687,
+      "updatedAt": "2026-11-19T06:14:39.654Z",
+      "hero_id": 129,
+      "name": "mars"
+    },
+    {
+      "path": "heroes/131.json",
+      "type": "heroes",
+      "lines": 946,
+      "updatedAt": "2026-11-19T06:14:39.668Z",
+      "hero_id": 131,
+      "name": "ringmaster"
+    },
+    {
+      "path": "heroes/135.json",
+      "type": "heroes",
+      "lines": 823,
+      "updatedAt": "2026-11-19T06:14:39.680Z",
+      "hero_id": 135,
+      "name": "dawnbreaker"
+    },
+    {
+      "path": "heroes/136.json",
+      "type": "heroes",
+      "lines": 821,
+      "updatedAt": "2026-11-19T06:14:39.694Z",
+      "hero_id": 136,
+      "name": "marci"
+    },
+    {
+      "path": "heroes/137.json",
+      "type": "heroes",
+      "lines": 775,
+      "updatedAt": "2026-11-19T06:14:39.705Z",
+      "hero_id": 137,
+      "name": "primal_beast"
+    },
+    {
+      "path": "heroes/138.json",
+      "type": "heroes",
+      "lines": 677,
+      "updatedAt": "2026-11-19T06:14:39.716Z",
+      "hero_id": 138,
+      "name": "muerta"
+    },
+    {
+      "path": "heroes/145.json",
+      "type": "heroes",
+      "lines": 1104,
+      "updatedAt": "2026-11-19T06:14:39.724Z",
+      "hero_id": 145,
+      "name": "kez"
+    },
+    {
+      "path": "heroes/155.json",
+      "type": "heroes",
+      "lines": 873,
+      "updatedAt": "2026-11-19T06:14:39.734Z",
+      "hero_id": 155,
+      "name": "largo"
+    },
+    {
+      "path": "heroes_summary.json",
+      "type": "heroes_summary",
+      "lines": 9121,
+      "updatedAt": "2026-11-19T06:14:39.744Z",
+      "heroCount": 127
+    }
+  ],
+  "errors": [
+    {
+      "task": "init:auth",
+      "error": "STRATZ token missing in storage/settings.json",
+      "timestamp": "2026-10-16T02:01:27.003Z"
+    },
+    {
+      "task": "init:auth",
+      "error": "STRATZ token missing in storage/settings.json",
+      "timestamp": "2026-10-16T02:01:57.444Z"
+    },
+    {
+      "task": "items:turbo_HERALD_GUARDIAN:hero_92_pos1",
+      "error": "GraphQL Error: Statistics are temporarily unavailable - the analytics database is at capacity. Please retry in a moment.",
+      "timestamp": "2026-10-16T02:24:26.156Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_126",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:24.919Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_128",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:25.234Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_129",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:25.563Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_131",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:25.875Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_135",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:26.184Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_136",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:26.513Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_137",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:26.818Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_138",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:27.127Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_145",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:27.449Z"
+    },
+    {
+      "task": "matchup:turbo_HERALD_GUARDIAN:hero_155",
+      "error": "Đã dùng hết hạn mức 1500 request/giờ của STRATZ. Quota sẽ reset sau 46 phút.",
+      "timestamp": "2026-10-16T03:14:27.776Z"
+    }
+  ],
+  "summary": {
+    "totalFiles": 1168,
+    "metaFiles": 8,
+    "matchupFiles": 8,
+    "itemFiles": 1016,
+    "timingFiles": 4,
+    "errorCount": 13
+  }
+}

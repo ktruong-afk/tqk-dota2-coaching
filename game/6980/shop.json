@@ -1,0 +1,424 @@
+{
+ "build": "6980",
+ "generatedBy": "tools/merge/shop.js",
+ "note": "Cơ bản: thứ tự đúng theo shop 7.42. Nâng cấp: thứ tự shops.txt cũ + món mới chèn theo giá (approx).",
+ "tabs": [
+  {
+   "id": "basic",
+   "groups": [
+    {
+     "id": "consumables",
+     "items": [
+      "tpscroll",
+      "clarity",
+      "faerie_fire",
+      "smoke_of_deceit",
+      "ward_observer",
+      "ward_sentry",
+      "enchanted_mango",
+      "flask",
+      "tango",
+      "blood_grenade",
+      "dust",
+      "bottle",
+      "infused_raindrop",
+      "aghanims_shard"
+     ],
+     "source": "screenshot-7.42"
+    },
+    {
+     "id": "attributes",
+     "items": [
+      "branches",
+      "gauntlets",
+      "slippers",
+      "mantle",
+      "circlet",
+      "belt_of_strength",
+      "boots_of_elves",
+      "robe",
+      "crown",
+      "ogre_axe",
+      "blade_of_alacrity",
+      "staff_of_wizardry",
+      "diadem",
+      "ghost"
+     ],
+     "source": "screenshot-7.42"
+    },
+    {
+     "id": "equipment",
+     "items": [
+      "quelling_blade",
+      "ring_of_protection",
+      "blades_of_attack",
+      "orb_of_frost",
+      "gloves",
+      "chainmail",
+      "broadsword",
+      "blight_stone",
+      "quarterstaff",
+      "splintmail",
+      "claymore",
+      "orb_of_venom",
+      "blitz_knuckles",
+      "helm_of_iron_will",
+      "mithril_hammer"
+     ],
+     "source": "screenshot-7.42"
+    },
+    {
+     "id": "misc",
+     "items": [
+      "ring_of_regen",
+      "sobi_mask",
+      "wind_lace",
+      "magic_stick",
+      "fluffy_hat",
+      "wizard_hat",
+      "boots",
+      "voodoo_mask",
+      "shawl",
+      "shadow_amulet",
+      "gem",
+      "lifesteal",
+      "cloak",
+      "chasm_stone",
+      "blink"
+     ],
+     "source": "screenshot-7.42"
+    },
+    {
+     "id": "secretshop",
+     "items": [
+      "ring_of_health",
+      "void_stone",
+      "talisman_of_evasion",
+      "platemail",
+      "ring_of_tarrasque",
+      "tiara_of_selemene",
+      "hyperstone",
+      "demon_edge",
+      "vitality_booster",
+      "energy_booster",
+      "point_booster",
+      "relic",
+      "reaver",
+      "eagle",
+      "mystic_staff",
+      "ultimate_orb"
+     ],
+     "source": "screenshot-7.42"
+    }
+   ]
+  },
+  {
+   "id": "upgrades",
+   "groups": [
+    {
+     "id": "accessories",
+     "items": [
+      "magic_wand",
+      "null_talisman",
+      "wraith_band",
+      "bracer",
+      "soul_ring",
+      "orb_of_corrosion",
+      "bloodslinger",
+      "falcon_blade",
+      "power_treads",
+      "phase_boots",
+      "oblivion_staff",
+      "pers",
+      "mask_of_madness",
+      "hand_of_midas",
+      "helm_of_the_dominator",
+      "travel_boots",
+      "moon_shard",
+      "travel_boots_2"
+     ],
+     "source": "shops.txt(overthrow)+cost",
+     "approx": true,
+     "added": [
+      "bloodslinger",
+      "travel_boots_2"
+     ]
+    },
+    {
+     "id": "support",
+     "items": [
+      "buckler",
+      "ring_of_basilius",
+      "headdress",
+      "urn_of_shadows",
+      "tranquil_boots",
+      "pavise",
+      "arcane_boots",
+      "ancient_janggo",
+      "mekansm",
+      "essence_distiller",
+      "holy_locket",
+      "vladmir",
+      "spirit_vessel",
+      "pipe",
+      "ristuls_devotion",
+      "guardian_greaves",
+      "boots_of_bearing"
+     ],
+     "source": "shops.txt(overthrow)+cost",
+     "approx": true,
+     "added": [
+      "pavise",
+      "essence_distiller",
+      "ristuls_devotion"
+     ]
+    },
+    {
+     "id": "magics",
+     "items": [
+      "veil_of_discord",
+      "glimmer_cape",
+      "force_staff",
+      "aether_lens",
+      "phylactery",
+      "witch_blade",
+      "cyclone",
+      "rod_of_atos",
+      "dagon",
+      "orchid",
+      "solar_crest",
+      "ultimate_scepter",
+      "crellas_crozier",
+      "refresher",
+      "octarine_core",
+      "sheepstick",
+      "gungir",
+      "caduceus",
+      "devastator",
+      "starforge",
+      "wind_waker"
+     ],
+     "source": "shops.txt(overthrow)+cost",
+     "approx": true,
+     "added": [
+      "phylactery",
+      "crellas_crozier",
+      "caduceus",
+      "devastator",
+      "starforge"
+     ]
+    },
+    {
+     "id": "defense",
+     "items": [
+      "vanguard",
+      "blade_mail",
+      "consecrated_wraps",
+      "aeon_disk",
+      "soul_booster",
+      "crimson_guard",
+      "lotus_orb",
+      "black_king_bar",
+      "hurricane_pike",
+      "manta",
+      "sphere",
+      "shivas_guard",
+      "heart",
+      "assault",
+      "bloodstone"
+     ],
+     "source": "shops.txt(overthrow)+cost",
+     "approx": true,
+     "added": [
+      "consecrated_wraps"
+     ]
+    },
+    {
+     "id": "weapons",
+     "items": [
+      "lesser_crit",
+      "specialists_array",
+      "meteor_hammer",
+      "armlet",
+      "basher",
+      "invis_sword",
+      "desolator",
+      "bfury",
+      "ethereal_blade",
+      "nullifier",
+      "monkey_king_bar",
+      "butterfly",
+      "radiance",
+      "greater_crit",
+      "silver_edge",
+      "rapier",
+      "hydras_breath",
+      "berserkers_sabatons",
+      "bloodthorn",
+      "abyssal_blade"
+     ],
+     "source": "shops.txt(overthrow)+cost",
+     "approx": true,
+     "added": [
+      "specialists_array",
+      "hydras_breath",
+      "berserkers_sabatons"
+     ]
+    },
+    {
+     "id": "artifacts",
+     "items": [
+      "dragon_lance",
+      "sange",
+      "yasha",
+      "kaya",
+      "echo_sabre",
+      "maelstrom",
+      "diffusal_blade",
+      "mage_slayer",
+      "heavens_halberd",
+      "kaya_and_sange",
+      "sange_and_yasha",
+      "yasha_and_kaya",
+      "harpoon",
+      "satanic",
+      "skadi",
+      "mjollnir",
+      "skypiercer",
+      "disperser",
+      "overwhelming_blink",
+      "swift_blink",
+      "arcane_blink"
+     ],
+     "source": "shops.txt(overthrow)+cost",
+     "approx": true,
+     "added": [
+      "harpoon",
+      "disperser",
+      "skypiercer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neutral",
+   "tiers": [
+    {
+     "tier": 1,
+     "startAt": 0,
+     "artifacts": [
+      "chipped_vest",
+      "ash_legion_shield",
+      "possessed_mask",
+      "dormant_curio",
+      "red_ledger",
+      "weighted_dice",
+      "polliwog_charm",
+      "seeds_of_serenity",
+      "foragers_kit",
+      "kobold_cup",
+      "stonefeather_satchel",
+      "pogo_stick"
+     ],
+     "enchantments": [
+      "enhancement_quickened",
+      "enhancement_vital",
+      "enhancement_brawny",
+      "enhancement_tough",
+      "enhancement_alert",
+      "enhancement_mystical"
+     ]
+    },
+    {
+     "tier": 2,
+     "startAt": 900,
+     "artifacts": [
+      "psychic_headband",
+      "safety_bubble",
+      "metamorphic_mandible",
+      "jidi_pollen_bag",
+      "brick",
+      "crippling_crossbow",
+      "imp_claw",
+      "gunpowder_gauntlets",
+      "defiant_shell",
+      "partisans_brand",
+      "spellslinger",
+      "mana_draught"
+     ],
+     "enchantments": [
+      "enhancement_quickened",
+      "enhancement_vital",
+      "enhancement_brawny",
+      "enhancement_tough",
+      "enhancement_crude",
+      "enhancement_alert",
+      "enhancement_nimble",
+      "enhancement_mystical",
+      "enhancement_keen_eyed",
+      "enhancement_titanic"
+     ]
+    },
+    {
+     "tier": 3,
+     "startAt": 1800,
+     "artifacts": [
+      "prophets_pendulum",
+      "dandelion_amulet",
+      "idol_of_screeauk",
+      "balmhook",
+      "rattlecage",
+      "stormcrafter",
+      "enchanters_bauble",
+      "ceremonial_robe",
+      "harmonizer",
+      "vile_phial",
+      "serrated_shiv",
+      "revenants_brooch"
+     ],
+     "enchantments": [
+      "enhancement_quickened",
+      "enhancement_greedy",
+      "enhancement_brawny",
+      "enhancement_tough",
+      "enhancement_crude",
+      "enhancement_alert",
+      "enhancement_nimble",
+      "enhancement_mystical",
+      "enhancement_keen_eyed",
+      "enhancement_titanic"
+     ]
+    },
+    {
+     "tier": 4,
+     "startAt": 3000,
+     "artifacts": [
+      "fallen_sky",
+      "flicker",
+      "minotaur_horn",
+      "mind_breaker",
+      "divine_regalia",
+      "heavy_blade",
+      "helm_of_the_hivemind",
+      "dezun_bloodrite",
+      "conjurers_catalyst",
+      "giants_ring",
+      "demonicon",
+      "riftshadow_prism"
+     ],
+     "enchantments": [
+      "enhancement_timeless",
+      "enhancement_evolved",
+      "enhancement_fleetfooted",
+      "enhancement_vampiric",
+      "enhancement_hulking",
+      "enhancement_audacious",
+      "enhancement_feverish",
+      "enhancement_manic"
+     ]
+    }
+   ]
+  }
+ ],
+ "unplaced": []
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "note": "Luật theo VAI TRÒ (Cài đặt → Vai trò muốn chơi). Mốc x:15/x:45/x:53 dùng clock.every.",
+ "defaults": { "panel": "auto", "ttl": 7000 },
+ "rules": [
+  { "id": "role.sup.pull", "category": "lane", "roles": ["Support"], "levels": ["intermediate", "advanced"], "phase": ["lane"], "trigger": { "clock": { "from": 120, "to": 600, "every": 30, "offset": 10, "window": 6 } }, "priority": 30, "cooldown": 240, "hub": "farm",
+    "text": "Kéo lính rừng lúc x:15 hoặc x:45", "say": "Kéo lính rừng", "detail": "Kéo đợt lính địch vào trại rừng để lane trở về gần trụ mình." },
+  { "id": "role.sup.stack", "category": "farm", "roles": ["Support"], "levels": ["intermediate", "advanced"], "trigger": { "clock": { "from": 170, "to": 1500, "every": 60, "offset": 46, "window": 5 } }, "priority": 30, "cooldown": 300, "hub": "farm",
+    "text": "Stack trại rừng lúc x:53 cho chủ lực", "say": "Stack rừng", "detail": "Đánh 1 đòn rồi chạy khỏi trại đúng x:53–x:55. Chủ lực farm 2–3 trại một lần." },
+  { "id": "role.sup.reward", "category": "lane", "roles": ["Support"], "trigger": { "clock": { "from": 300, "to": 2400, "every": 360, "offset": 0, "window": 10 } }, "priority": 25, "cooldown": 300, "hub": "warn",
+    "text": "Cắm lại mắt: mắt cũ sắp hết", "detail": "Mắt Observer sống 6 phút. Ưu tiên lối vào rừng và quanh Roshan." },
+  { "id": "role.carry.jungle", "category": "farm", "roles": ["Carry"], "levels": ["beginner", "intermediate"], "trigger": { "clock": { "at": 600, "window": 15 } }, "priority": 25, "once": true, "hub": "farm",
+    "text": "Farm rừng gần trụ giữa hai đợt lính", "detail": "Đẩy lane xong vào trại gần nhất, quay ra khi đợt lính mới tới." },
+  { "id": "role.mid.rune", "category": "lane", "roles": ["Mid"], "levels": ["beginner"], "trigger": { "clock": { "from": 350, "to": 1200, "every": 120, "offset": -10, "window": 6 } }, "priority": 20, "cooldown": 240, "hub": "rune",
+    "text": "Đẩy lính rồi ra sông nhặt rune", "detail": "Đẩy đợt lính trước để không mất kinh nghiệm khi đi rune." },
+  { "id": "role.off.pressure", "category": "lane", "roles": ["Offlane"], "levels": ["intermediate", "advanced"], "phase": ["lane"], "trigger": { "clock": { "at": 90, "window": 20 } }, "priority": 20, "once": true, "hub": "lane",
+    "text": "Cấu máu carry địch khi nó đi last hit", "detail": "Offlane thắng lane bằng cách làm carry địch mất last hit, không cần giết." }
+ ]
+}

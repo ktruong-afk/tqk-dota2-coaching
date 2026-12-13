@@ -1,0 +1,3319 @@
+{
+  "meta": {
+    "source": "stratz",
+    "patch": "7.41",
+    "bracket": "CRUSADER_ARCHON",
+    "fetchedAt": "2026-10-22T15:27:43.911Z",
+    "notes": "Hiệu chỉnh vai trò thật 1-5 và thống kê pick lệch off-meta (< 5% và >= 0.3%) từ STRATZ stats và meta",
+    "off_meta_count": 289
+  },
+  "roles": {
+    "pos1": {
+      "role_name": "Safe Lane Core / Carry",
+      "sample_matches": 1037800,
+      "networth_rank_in_team": 1,
+      "last_hits_10": {
+        "median": 37.5,
+        "p25": 34.8,
+        "p75": 39.3
+      },
+      "denies_10": {
+        "median": 6.5,
+        "p25": 5.7,
+        "p75": 7.4
+      },
+      "gold_per_min": {
+        "median": 324.2,
+        "p25": 322.1,
+        "p75": 332.8
+      },
+      "xp_per_min": {
+        "median": 263.9,
+        "p25": 258.2,
+        "p75": 268.2
+      },
+      "networth_10": {
+        "median": 3241.9,
+        "p25": 3220.6,
+        "p75": 3327.7
+      },
+      "networth_15": {
+        "median": 5389.6,
+        "p25": 5128.7,
+        "p75": 5482.2
+      },
+      "lane_distribution_pct": {
+        "safe_lane": 94.2,
+        "mid_lane": 3.8,
+        "off_lane": 1.9,
+        "jungle": 0.1
+      },
+      "common_starting_items": [
+        {
+          "key": "branches",
+          "name": "branches",
+          "count": 1658423
+        },
+        {
+          "key": "tango",
+          "name": "tango",
+          "count": 875813
+        },
+        {
+          "key": "quelling_blade",
+          "name": "quelling_blade",
+          "count": 758924
+        },
+        {
+          "key": "magic_stick",
+          "name": "magic_stick",
+          "count": 541544
+        },
+        {
+          "key": "faerie_fire",
+          "name": "faerie_fire",
+          "count": 483596
+        },
+        {
+          "key": "circlet",
+          "name": "circlet",
+          "count": 392722
+        },
+        {
+          "key": "slippers",
+          "name": "slippers",
+          "count": 212985
+        },
+        {
+          "key": "gauntlets",
+          "name": "gauntlets",
+          "count": 208736
+        }
+      ]
+    },
+    "pos2": {
+      "role_name": "Mid Lane",
+      "sample_matches": 1048841,
+      "networth_rank_in_team": 2,
+      "last_hits_10": {
+        "median": 39,
+        "p25": 34.8,
+        "p75": 40.9
+      },
+      "denies_10": {
+        "median": 6.8,
+        "p25": 5.7,
+        "p75": 7.9
+      },
+      "gold_per_min": {
+        "median": 330.2,
+        "p25": 316.5,
+        "p75": 339.2
+      },
+      "xp_per_min": {
+        "median": 398.4,
+        "p25": 390.3,
+        "p75": 410.6
+      },
+      "networth_10": {
+        "median": 3302.2,
+        "p25": 3164.6,
+        "p75": 3392
+      },
+      "networth_15": {
+        "median": 5327.6,
+        "p25": 5129.4,
+        "p75": 5546
+      },
+      "lane_distribution_pct": {
+        "safe_lane": 2.1,
+        "mid_lane": 95.8,
+        "off_lane": 2,
+        "jungle": 0.1
+      },
+      "common_starting_items": [
+        {
+          "key": "branches",
+          "name": "branches",
+          "count": 1948229
+        },
+        {
+          "key": "tango",
+          "name": "tango",
+          "count": 898128
+        },
+        {
+          "key": "circlet",
+          "name": "circlet",
+          "count": 536074
+        },
+        {
+          "key": "faerie_fire",
+          "name": "faerie_fire",
+          "count": 528747
+        },
+        {
+          "key": "ward_observer",
+          "name": "ward_observer",
+          "count": 266186
+        },
+        {
+          "key": "mantle",
+          "name": "mantle",
+          "count": 197297
+        },
+        {
+          "key": "quelling_blade",
+          "name": "quelling_blade",
+          "count": 169810
+        },
+        {
+          "key": "magic_stick",
+          "name": "magic_stick",
+          "count": 159147
+        }
+      ]
+    },
+    "pos3": {
+      "role_name": "Offlane Core",
+      "sample_matches": 1072547,
+      "networth_rank_in_team": 3,
+      "last_hits_10": {
+        "median": 33.8,
+        "p25": 31.6,
+        "p75": 35.6
+      },
+      "denies_10": {
+        "median": 5.2,
+        "p25": 4.8,
+        "p75": 5.7
+      },
+      "gold_per_min": {
+        "median": 315.7,
+        "p25": 298.8,
+        "p75": 320.9
+      },
+      "xp_per_min": {
+        "median": 255.1,
+        "p25": 250.7,
+        "p75": 261
+      },
+      "networth_10": {
+        "median": 3156.8,
+        "p25": 2987.6,
+        "p75": 3208.8
+      },
+      "networth_15": {
+        "median": 5049.8,
+        "p25": 4807.4,
+        "p75": 5156.1
+      },
+      "lane_distribution_pct": {
+        "safe_lane": 3.5,
+        "mid_lane": 2.1,
+        "off_lane": 94.2,
+        "jungle": 0.2
+      },
+      "common_starting_items": [
+        {
+          "key": "branches",
+          "name": "branches",
+          "count": 1506356
+        },
+        {
+          "key": "tango",
+          "name": "tango",
+          "count": 959496
+        },
+        {
+          "key": "gauntlets",
+          "name": "gauntlets",
+          "count": 924125
+        },
+        {
+          "key": "quelling_blade",
+          "name": "quelling_blade",
+          "count": 630642
+        },
+        {
+          "key": "circlet",
+          "name": "circlet",
+          "count": 499575
+        },
+        {
+          "key": "magic_stick",
+          "name": "magic_stick",
+          "count": 362693
+        },
+        {
+          "key": "faerie_fire",
+          "name": "faerie_fire",
+          "count": 175467
+        },
+        {
+          "key": "enchanted_mango",
+          "name": "enchanted_mango",
+          "count": 79957
+        }
+      ]
+    },
+    "pos4": {
+      "role_name": "Soft Support",
+      "sample_matches": 1117137,
+      "networth_rank_in_team": 4,
+      "last_hits_10": {
+        "median": 5.5,
+        "p25": 5,
+        "p75": 7.2
+      },
+      "denies_10": {
+        "median": 1.6,
+        "p25": 1.4,
+        "p75": 2
+      },
+      "gold_per_min": {
+        "median": 189.5,
+        "p25": 182.6,
+        "p75": 199.1
+      },
+      "xp_per_min": {
+        "median": 212.4,
+        "p25": 205.9,
+        "p75": 214.2
+      },
+      "networth_10": {
+        "median": 1894.6,
+        "p25": 1825.9,
+        "p75": 1991.5
+      },
+      "networth_15": {
+        "median": 3093.6,
+        "p25": 3001.7,
+        "p75": 3252.7
+      },
+      "lane_distribution_pct": {
+        "safe_lane": 8.4,
+        "mid_lane": 5.2,
+        "off_lane": 85.8,
+        "jungle": 0.6
+      },
+      "common_starting_items": [
+        {
+          "key": "branches",
+          "name": "branches",
+          "count": 1018973
+        },
+        {
+          "key": "tango",
+          "name": "tango",
+          "count": 963822
+        },
+        {
+          "key": "blood_grenade",
+          "name": "blood_grenade",
+          "count": 603349
+        },
+        {
+          "key": "magic_stick",
+          "name": "magic_stick",
+          "count": 451993
+        },
+        {
+          "key": "ward_sentry",
+          "name": "ward_sentry",
+          "count": 355821
+        },
+        {
+          "key": "ward_dispenser",
+          "name": "ward_dispenser",
+          "count": 345939
+        },
+        {
+          "key": "circlet",
+          "name": "circlet",
+          "count": 230440
+        },
+        {
+          "key": "enchanted_mango",
+          "name": "enchanted_mango",
+          "count": 205613
+        }
+      ]
+    },
+    "pos5": {
+      "role_name": "Hard Support",
+      "sample_matches": 1122692,
+      "networth_rank_in_team": 5,
+      "last_hits_10": {
+        "median": 5.7,
+        "p25": 5.3,
+        "p75": 6.7
+      },
+      "denies_10": {
+        "median": 1.7,
+        "p25": 1.5,
+        "p75": 2.2
+      },
+      "gold_per_min": {
+        "median": 182.8,
+        "p25": 177.5,
+        "p75": 191.5
+      },
+      "xp_per_min": {
+        "median": 212.7,
+        "p25": 210.4,
+        "p75": 215.7
+      },
+      "networth_10": {
+        "median": 1828.5,
+        "p25": 1774.5,
+        "p75": 1915.1
+      },
+      "networth_15": {
+        "median": 2959.2,
+        "p25": 2864.4,
+        "p75": 3060.2
+      },
+      "lane_distribution_pct": {
+        "safe_lane": 91.5,
+        "mid_lane": 2.3,
+        "off_lane": 5.8,
+        "jungle": 0.4
+      },
+      "common_starting_items": [
+        {
+          "key": "branches",
+          "name": "branches",
+          "count": 1062155
+        },
+        {
+          "key": "tango",
+          "name": "tango",
+          "count": 963267
+        },
+        {
+          "key": "blood_grenade",
+          "name": "blood_grenade",
+          "count": 651740
+        },
+        {
+          "key": "magic_stick",
+          "name": "magic_stick",
+          "count": 521815
+        },
+        {
+          "key": "ward_dispenser",
+          "name": "ward_dispenser",
+          "count": 437780
+        },
+        {
+          "key": "ward_sentry",
+          "name": "ward_sentry",
+          "count": 342044
+        },
+        {
+          "key": "enchanted_mango",
+          "name": "enchanted_mango",
+          "count": 233559
+        },
+        {
+          "key": "faerie_fire",
+          "name": "faerie_fire",
+          "count": 189832
+        }
+      ]
+    }
+  },
+  "off_meta": [
+    {
+      "hero_id": 2,
+      "hero_key": "axe",
+      "hero_name": "Hero 2",
+      "pos": "pos4",
+      "matches": 8050,
+      "winrate": 49.6,
+      "play_rate_pct": 3.66,
+      "median_networth_15": 3731
+    },
+    {
+      "hero_id": 104,
+      "hero_key": "legion_commander",
+      "hero_name": "Hero 104",
+      "pos": "pos1",
+      "matches": 6766,
+      "winrate": 48.6,
+      "play_rate_pct": 4.01,
+      "median_networth_15": 5098
+    },
+    {
+      "hero_id": 35,
+      "hero_key": "sniper",
+      "hero_name": "Hero 35",
+      "pos": "pos3",
+      "matches": 6672,
+      "winrate": 46.8,
+      "play_rate_pct": 2.86,
+      "median_networth_15": 4831
+    },
+    {
+      "hero_id": 14,
+      "hero_key": "pudge",
+      "hero_name": "Hero 14",
+      "pos": "pos1",
+      "matches": 6422,
+      "winrate": 48.5,
+      "play_rate_pct": 2.24,
+      "median_networth_15": 5197
+    },
+    {
+      "hero_id": 71,
+      "hero_key": "spirit_breaker",
+      "hero_name": "Hero 71",
+      "pos": "pos2",
+      "matches": 6389,
+      "winrate": 47.5,
+      "play_rate_pct": 4.14,
+      "median_networth_15": 4901
+    },
+    {
+      "hero_id": 2,
+      "hero_key": "axe",
+      "hero_name": "Hero 2",
+      "pos": "pos2",
+      "matches": 6321,
+      "winrate": 52.6,
+      "play_rate_pct": 2.87,
+      "median_networth_15": 5243
+    },
+    {
+      "hero_id": 44,
+      "hero_key": "phantom_assassin",
+      "hero_name": "Hero 44",
+      "pos": "pos2",
+      "matches": 6118,
+      "winrate": 49.5,
+      "play_rate_pct": 4.28,
+      "median_networth_15": 4911
+    },
+    {
+      "hero_id": 36,
+      "hero_key": "necrolyte",
+      "hero_name": "Hero 36",
+      "pos": "pos4",
+      "matches": 5709,
+      "winrate": 47.8,
+      "play_rate_pct": 2.96,
+      "median_networth_15": 3617
+    },
+    {
+      "hero_id": 93,
+      "hero_key": "slark",
+      "hero_name": "Hero 93",
+      "pos": "pos3",
+      "matches": 5312,
+      "winrate": 51.8,
+      "play_rate_pct": 4.23,
+      "median_networth_15": 4791
+    },
+    {
+      "hero_id": 135,
+      "hero_key": "dawnbreaker",
+      "hero_name": "Hero 135",
+      "pos": "pos2",
+      "matches": 5125,
+      "winrate": 54.7,
+      "play_rate_pct": 4.74,
+      "median_networth_15": 5454
+    },
+    {
+      "hero_id": 41,
+      "hero_key": "faceless_void",
+      "hero_name": "Hero 41",
+      "pos": "pos3",
+      "matches": 5029,
+      "winrate": 49.2,
+      "play_rate_pct": 3.13,
+      "median_networth_15": 4538
+    },
+    {
+      "hero_id": 2,
+      "hero_key": "axe",
+      "hero_name": "Hero 2",
+      "pos": "pos5",
+      "matches": 4625,
+      "winrate": 50.5,
+      "play_rate_pct": 2.1,
+      "median_networth_15": 3400
+    },
+    {
+      "hero_id": 39,
+      "hero_key": "queenofpain",
+      "hero_name": "Hero 39",
+      "pos": "pos3",
+      "matches": 4561,
+      "winrate": 45.5,
+      "play_rate_pct": 3.27,
+      "median_networth_15": 4705
+    },
+    {
+      "hero_id": 123,
+      "hero_key": "hoodwink",
+      "hero_name": "Hero 123",
+      "pos": "pos2",
+      "matches": 4304,
+      "winrate": 42.9,
+      "play_rate_pct": 3.63,
+      "median_networth_15": 4953
+    },
+    {
+      "hero_id": 86,
+      "hero_key": "rubick",
+      "hero_name": "Hero 86",
+      "pos": "pos3",
+      "matches": 4170,
+      "winrate": 45.4,
+      "play_rate_pct": 1.79,
+      "median_networth_15": 4225
+    },
+    {
+      "hero_id": 25,
+      "hero_key": "lina",
+      "hero_name": "Hero 25",
+      "pos": "pos1",
+      "matches": 3996,
+      "winrate": 44,
+      "play_rate_pct": 3.09,
+      "median_networth_15": 5389
+    },
+    {
+      "hero_id": 135,
+      "hero_key": "dawnbreaker",
+      "hero_name": "Hero 135",
+      "pos": "pos4",
+      "matches": 3918,
+      "winrate": 51.5,
+      "play_rate_pct": 3.62,
+      "median_networth_15": 3481
+    },
+    {
+      "hero_id": 26,
+      "hero_key": "lion",
+      "hero_name": "Hero 26",
+      "pos": "pos3",
+      "matches": 3904,
+      "winrate": 47.8,
+      "play_rate_pct": 1.24,
+      "median_networth_15": 4030
+    },
+    {
+      "hero_id": 60,
+      "hero_key": "night_stalker",
+      "hero_name": "Hero 60",
+      "pos": "pos2",
+      "matches": 3627,
+      "winrate": 55.9,
+      "play_rate_pct": 4.79,
+      "median_networth_15": 5288
+    },
+    {
+      "hero_id": 47,
+      "hero_key": "viper",
+      "hero_name": "Hero 47",
+      "pos": "pos5",
+      "matches": 3546,
+      "winrate": 49.9,
+      "play_rate_pct": 4.8,
+      "median_networth_15": 3350
+    },
+    {
+      "hero_id": 93,
+      "hero_key": "slark",
+      "hero_name": "Hero 93",
+      "pos": "pos5",
+      "matches": 3490,
+      "winrate": 42.9,
+      "play_rate_pct": 2.78,
+      "median_networth_15": 3599
+    },
+    {
+      "hero_id": 70,
+      "hero_key": "ursa",
+      "hero_name": "Hero 70",
+      "pos": "pos2",
+      "matches": 3470,
+      "winrate": 51.5,
+      "play_rate_pct": 4.59,
+      "median_networth_15": 5501
+    },
+    {
+      "hero_id": 74,
+      "hero_key": "invoker",
+      "hero_name": "Hero 74",
+      "pos": "pos3",
+      "matches": 3459,
+      "winrate": 47.8,
+      "play_rate_pct": 1.57,
+      "median_networth_15": 4334
+    },
+    {
+      "hero_id": 67,
+      "hero_key": "spectre",
+      "hero_name": "Hero 67",
+      "pos": "pos3",
+      "matches": 3377,
+      "winrate": 54.2,
+      "play_rate_pct": 3.03,
+      "median_networth_15": 4725
+    },
+    {
+      "hero_id": 22,
+      "hero_key": "zuus",
+      "hero_name": "Hero 22",
+      "pos": "pos3",
+      "matches": 3189,
+      "winrate": 45.8,
+      "play_rate_pct": 1.7,
+      "median_networth_15": 4363
+    },
+    {
+      "hero_id": 40,
+      "hero_key": "venomancer",
+      "hero_name": "Hero 40",
+      "pos": "pos3",
+      "matches": 3136,
+      "winrate": 40.9,
+      "play_rate_pct": 3.51,
+      "median_networth_15": 4541
+    },
+    {
+      "hero_id": 29,
+      "hero_key": "tidehunter",
+      "hero_name": "Hero 29",
+      "pos": "pos4",
+      "matches": 3131,
+      "winrate": 44.3,
+      "play_rate_pct": 3.14,
+      "median_networth_15": 3303
+    },
+    {
+      "hero_id": 104,
+      "hero_key": "legion_commander",
+      "hero_name": "Hero 104",
+      "pos": "pos4",
+      "matches": 3064,
+      "winrate": 45.2,
+      "play_rate_pct": 1.82,
+      "median_networth_15": 3534
+    },
+    {
+      "hero_id": 36,
+      "hero_key": "necrolyte",
+      "hero_name": "Hero 36",
+      "pos": "pos5",
+      "matches": 3020,
+      "winrate": 48.4,
+      "play_rate_pct": 1.57,
+      "median_networth_15": 3570
+    },
+    {
+      "hero_id": 93,
+      "hero_key": "slark",
+      "hero_name": "Hero 93",
+      "pos": "pos4",
+      "matches": 2946,
+      "winrate": 47.3,
+      "play_rate_pct": 2.35,
+      "median_networth_15": 3254
+    },
+    {
+      "hero_id": 129,
+      "hero_key": "mars",
+      "hero_name": "Hero 129",
+      "pos": "pos2",
+      "matches": 2823,
+      "winrate": 47.1,
+      "play_rate_pct": 4.19,
+      "median_networth_15": 5222
+    },
+    {
+      "hero_id": 8,
+      "hero_key": "juggernaut",
+      "hero_name": "Hero 8",
+      "pos": "pos2",
+      "matches": 2781,
+      "winrate": 48.8,
+      "play_rate_pct": 1.72,
+      "median_networth_15": 5260
+    },
+    {
+      "hero_id": 128,
+      "hero_key": "snapfire",
+      "hero_name": "Hero 128",
+      "pos": "pos1",
+      "matches": 2763,
+      "winrate": 39.3,
+      "play_rate_pct": 1.39,
+      "median_networth_15": 4872
+    },
+    {
+      "hero_id": 41,
+      "hero_key": "faceless_void",
+      "hero_name": "Hero 41",
+      "pos": "pos2",
+      "matches": 2750,
+      "winrate": 49.6,
+      "play_rate_pct": 1.71,
+      "median_networth_15": 4734
+    },
+    {
+      "hero_id": 99,
+      "hero_key": "bristleback",
+      "hero_name": "Hero 99",
+      "pos": "pos2",
+      "matches": 2707,
+      "winrate": 49.8,
+      "play_rate_pct": 3.32,
+      "median_networth_15": 5319
+    },
+    {
+      "hero_id": 42,
+      "hero_key": "skeleton_king",
+      "hero_name": "Hero 42",
+      "pos": "pos2",
+      "matches": 2690,
+      "winrate": 55.2,
+      "play_rate_pct": 2.19,
+      "median_networth_15": 5360
+    },
+    {
+      "hero_id": 32,
+      "hero_key": "riki",
+      "hero_name": "Hero 32",
+      "pos": "pos5",
+      "matches": 2686,
+      "winrate": 46.6,
+      "play_rate_pct": 4.77,
+      "median_networth_15": 3151
+    },
+    {
+      "hero_id": 26,
+      "hero_key": "lion",
+      "hero_name": "Hero 26",
+      "pos": "pos1",
+      "matches": 2625,
+      "winrate": 46.1,
+      "play_rate_pct": 0.83,
+      "median_networth_15": 4314
+    },
+    {
+      "hero_id": 97,
+      "hero_key": "magnataur",
+      "hero_name": "Hero 97",
+      "pos": "pos1",
+      "matches": 2516,
+      "winrate": 43.9,
+      "play_rate_pct": 2.32,
+      "median_networth_15": 5477
+    },
+    {
+      "hero_id": 9,
+      "hero_key": "mirana",
+      "hero_name": "Hero 9",
+      "pos": "pos3",
+      "matches": 2456,
+      "winrate": 45.7,
+      "play_rate_pct": 3.82,
+      "median_networth_15": 4335
+    },
+    {
+      "hero_id": 8,
+      "hero_key": "juggernaut",
+      "hero_name": "Hero 8",
+      "pos": "pos3",
+      "matches": 2454,
+      "winrate": 47.6,
+      "play_rate_pct": 1.51,
+      "median_networth_15": 4991
+    },
+    {
+      "hero_id": 145,
+      "hero_key": "kez",
+      "hero_name": "Hero 145",
+      "pos": "pos3",
+      "matches": 2421,
+      "winrate": 50.3,
+      "play_rate_pct": 3.68,
+      "median_networth_15": 5027
+    },
+    {
+      "hero_id": 23,
+      "hero_key": "kunkka",
+      "hero_name": "Hero 23",
+      "pos": "pos4",
+      "matches": 2402,
+      "winrate": 50.4,
+      "play_rate_pct": 4.72,
+      "median_networth_15": 3300
+    },
+    {
+      "hero_id": 67,
+      "hero_key": "spectre",
+      "hero_name": "Hero 67",
+      "pos": "pos2",
+      "matches": 2399,
+      "winrate": 55.6,
+      "play_rate_pct": 2.15,
+      "median_networth_15": 4760
+    },
+    {
+      "hero_id": 69,
+      "hero_key": "doom_bringer",
+      "hero_name": "Hero 69",
+      "pos": "pos1",
+      "matches": 2388,
+      "winrate": 43.2,
+      "play_rate_pct": 4.27,
+      "median_networth_15": 5540
+    },
+    {
+      "hero_id": 11,
+      "hero_key": "nevermore",
+      "hero_name": "Hero 11",
+      "pos": "pos3",
+      "matches": 2370,
+      "winrate": 46.6,
+      "play_rate_pct": 1.61,
+      "median_networth_15": 5153
+    },
+    {
+      "hero_id": 1,
+      "hero_key": "antimage",
+      "hero_name": "Hero 1",
+      "pos": "pos3",
+      "matches": 2348,
+      "winrate": 48.5,
+      "play_rate_pct": 1.83,
+      "median_networth_15": 5062
+    },
+    {
+      "hero_id": 69,
+      "hero_key": "doom_bringer",
+      "hero_name": "Hero 69",
+      "pos": "pos2",
+      "matches": 2337,
+      "winrate": 43.6,
+      "play_rate_pct": 4.18,
+      "median_networth_15": 5529
+    },
+    {
+      "hero_id": 11,
+      "hero_key": "nevermore",
+      "hero_name": "Hero 11",
+      "pos": "pos4",
+      "matches": 2286,
+      "winrate": 43.7,
+      "play_rate_pct": 1.55,
+      "median_networth_15": 3524
+    },
+    {
+      "hero_id": 106,
+      "hero_key": "ember_spirit",
+      "hero_name": "Hero 106",
+      "pos": "pos1",
+      "matches": 2258,
+      "winrate": 41.6,
+      "play_rate_pct": 3.77,
+      "median_networth_15": 5267
+    },
+    {
+      "hero_id": 30,
+      "hero_key": "witch_doctor",
+      "hero_name": "Hero 30",
+      "pos": "pos2",
+      "matches": 2209,
+      "winrate": 46,
+      "play_rate_pct": 1.14,
+      "median_networth_15": 4674
+    },
+    {
+      "hero_id": 40,
+      "hero_key": "venomancer",
+      "hero_name": "Hero 40",
+      "pos": "pos2",
+      "matches": 2183,
+      "winrate": 39.3,
+      "play_rate_pct": 2.44,
+      "median_networth_15": 4997
+    },
+    {
+      "hero_id": 99,
+      "hero_key": "bristleback",
+      "hero_name": "Hero 99",
+      "pos": "pos1",
+      "matches": 2159,
+      "winrate": 48.3,
+      "play_rate_pct": 2.65,
+      "median_networth_15": 5545
+    },
+    {
+      "hero_id": 34,
+      "hero_key": "tinker",
+      "hero_name": "Hero 34",
+      "pos": "pos4",
+      "matches": 2144,
+      "winrate": 39.6,
+      "play_rate_pct": 4.79,
+      "median_networth_15": 3421
+    },
+    {
+      "hero_id": 105,
+      "hero_key": "techies",
+      "hero_name": "Hero 105",
+      "pos": "pos3",
+      "matches": 2142,
+      "winrate": 45.5,
+      "play_rate_pct": 1.9,
+      "median_networth_15": 5020
+    },
+    {
+      "hero_id": 42,
+      "hero_key": "skeleton_king",
+      "hero_name": "Hero 42",
+      "pos": "pos4",
+      "matches": 2083,
+      "winrate": 43.6,
+      "play_rate_pct": 1.7,
+      "median_networth_15": 3744
+    },
+    {
+      "hero_id": 112,
+      "hero_key": "winter_wyvern",
+      "hero_name": "Hero 112",
+      "pos": "pos3",
+      "matches": 2057,
+      "winrate": 53.3,
+      "play_rate_pct": 4.79,
+      "median_networth_15": 4414
+    },
+    {
+      "hero_id": 17,
+      "hero_key": "storm_spirit",
+      "hero_name": "Hero 17",
+      "pos": "pos1",
+      "matches": 2055,
+      "winrate": 47.4,
+      "play_rate_pct": 2.57,
+      "median_networth_15": 5376
+    },
+    {
+      "hero_id": 28,
+      "hero_key": "slardar",
+      "hero_name": "Hero 28",
+      "pos": "pos4",
+      "matches": 1966,
+      "winrate": 43.4,
+      "play_rate_pct": 2.11,
+      "median_networth_15": 3285
+    },
+    {
+      "hero_id": 85,
+      "hero_key": "undying",
+      "hero_name": "Hero 85",
+      "pos": "pos2",
+      "matches": 1962,
+      "winrate": 46.2,
+      "play_rate_pct": 1.86,
+      "median_networth_15": 5253
+    },
+    {
+      "hero_id": 138,
+      "hero_key": "muerta",
+      "hero_name": "Hero 138",
+      "pos": "pos5",
+      "matches": 1959,
+      "winrate": 46.2,
+      "play_rate_pct": 3.81,
+      "median_networth_15": 3068
+    },
+    {
+      "hero_id": 75,
+      "hero_key": "silencer",
+      "hero_name": "Hero 75",
+      "pos": "pos3",
+      "matches": 1925,
+      "winrate": 46,
+      "play_rate_pct": 1.43,
+      "median_networth_15": 4344
+    },
+    {
+      "hero_id": 62,
+      "hero_key": "bounty_hunter",
+      "hero_name": "Hero 62",
+      "pos": "pos3",
+      "matches": 1892,
+      "winrate": 46.6,
+      "play_rate_pct": 4.71,
+      "median_networth_15": 4622
+    },
+    {
+      "hero_id": 108,
+      "hero_key": "abyssal_underlord",
+      "hero_name": "Hero 108",
+      "pos": "pos5",
+      "matches": 1882,
+      "winrate": 52.2,
+      "play_rate_pct": 2.79,
+      "median_networth_15": 3292
+    },
+    {
+      "hero_id": 129,
+      "hero_key": "mars",
+      "hero_name": "Hero 129",
+      "pos": "pos4",
+      "matches": 1879,
+      "winrate": 42.9,
+      "play_rate_pct": 2.79,
+      "median_networth_15": 3243
+    },
+    {
+      "hero_id": 114,
+      "hero_key": "monkey_king",
+      "hero_name": "Hero 114",
+      "pos": "pos5",
+      "matches": 1861,
+      "winrate": 38.5,
+      "play_rate_pct": 2.91,
+      "median_networth_15": 3039
+    },
+    {
+      "hero_id": 75,
+      "hero_key": "silencer",
+      "hero_name": "Hero 75",
+      "pos": "pos1",
+      "matches": 1858,
+      "winrate": 46.6,
+      "play_rate_pct": 1.38,
+      "median_networth_15": 4866
+    },
+    {
+      "hero_id": 44,
+      "hero_key": "phantom_assassin",
+      "hero_name": "Hero 44",
+      "pos": "pos3",
+      "matches": 1842,
+      "winrate": 43.2,
+      "play_rate_pct": 1.29,
+      "median_networth_15": 4639
+    },
+    {
+      "hero_id": 22,
+      "hero_key": "zuus",
+      "hero_name": "Hero 22",
+      "pos": "pos1",
+      "matches": 1829,
+      "winrate": 45.3,
+      "play_rate_pct": 0.97,
+      "median_networth_15": 4715
+    },
+    {
+      "hero_id": 29,
+      "hero_key": "tidehunter",
+      "hero_name": "Hero 29",
+      "pos": "pos2",
+      "matches": 1813,
+      "winrate": 51.2,
+      "play_rate_pct": 1.82,
+      "median_networth_15": 5176
+    },
+    {
+      "hero_id": 135,
+      "hero_key": "dawnbreaker",
+      "hero_name": "Hero 135",
+      "pos": "pos5",
+      "matches": 1807,
+      "winrate": 52.3,
+      "play_rate_pct": 1.67,
+      "median_networth_15": 3295
+    },
+    {
+      "hero_id": 59,
+      "hero_key": "huskar",
+      "hero_name": "Hero 59",
+      "pos": "pos1",
+      "matches": 1773,
+      "winrate": 45.9,
+      "play_rate_pct": 3.25,
+      "median_networth_15": 5518
+    },
+    {
+      "hero_id": 69,
+      "hero_key": "doom_bringer",
+      "hero_name": "Hero 69",
+      "pos": "pos4",
+      "matches": 1747,
+      "winrate": 45.2,
+      "play_rate_pct": 3.12,
+      "median_networth_15": 3820
+    },
+    {
+      "hero_id": 28,
+      "hero_key": "slardar",
+      "hero_name": "Hero 28",
+      "pos": "pos1",
+      "matches": 1746,
+      "winrate": 47.7,
+      "play_rate_pct": 1.87,
+      "median_networth_15": 4757
+    },
+    {
+      "hero_id": 11,
+      "hero_key": "nevermore",
+      "hero_name": "Hero 11",
+      "pos": "pos5",
+      "matches": 1736,
+      "winrate": 41.8,
+      "play_rate_pct": 1.18,
+      "median_networth_15": 3606
+    },
+    {
+      "hero_id": 16,
+      "hero_key": "sand_king",
+      "hero_name": "Hero 16",
+      "pos": "pos5",
+      "matches": 1719,
+      "winrate": 43.3,
+      "play_rate_pct": 4.3,
+      "median_networth_15": 3044
+    },
+    {
+      "hero_id": 126,
+      "hero_key": "void_spirit",
+      "hero_name": "Hero 126",
+      "pos": "pos4",
+      "matches": 1717,
+      "winrate": 46.9,
+      "play_rate_pct": 3.81,
+      "median_networth_15": 3171
+    },
+    {
+      "hero_id": 108,
+      "hero_key": "abyssal_underlord",
+      "hero_name": "Hero 108",
+      "pos": "pos2",
+      "matches": 1698,
+      "winrate": 46.8,
+      "play_rate_pct": 2.52,
+      "median_networth_15": 5324
+    },
+    {
+      "hero_id": 34,
+      "hero_key": "tinker",
+      "hero_name": "Hero 34",
+      "pos": "pos5",
+      "matches": 1685,
+      "winrate": 41.7,
+      "play_rate_pct": 3.77,
+      "median_networth_15": 3438
+    },
+    {
+      "hero_id": 106,
+      "hero_key": "ember_spirit",
+      "hero_name": "Hero 106",
+      "pos": "pos3",
+      "matches": 1678,
+      "winrate": 49.5,
+      "play_rate_pct": 2.8,
+      "median_networth_15": 4934
+    },
+    {
+      "hero_id": 15,
+      "hero_key": "razor",
+      "hero_name": "Hero 15",
+      "pos": "pos4",
+      "matches": 1669,
+      "winrate": 49,
+      "play_rate_pct": 3.73,
+      "median_networth_15": 3801
+    },
+    {
+      "hero_id": 5,
+      "hero_key": "crystal_maiden",
+      "hero_name": "Hero 5",
+      "pos": "pos2",
+      "matches": 1664,
+      "winrate": 48.3,
+      "play_rate_pct": 1.34,
+      "median_networth_15": 4868
+    },
+    {
+      "hero_id": 43,
+      "hero_key": "death_prophet",
+      "hero_name": "Hero 43",
+      "pos": "pos5",
+      "matches": 1649,
+      "winrate": 47.8,
+      "play_rate_pct": 4.15,
+      "median_networth_15": 3469
+    },
+    {
+      "hero_id": 25,
+      "hero_key": "lina",
+      "hero_name": "Hero 25",
+      "pos": "pos3",
+      "matches": 1615,
+      "winrate": 43,
+      "play_rate_pct": 1.25,
+      "median_networth_15": 4859
+    },
+    {
+      "hero_id": 39,
+      "hero_key": "queenofpain",
+      "hero_name": "Hero 39",
+      "pos": "pos1",
+      "matches": 1609,
+      "winrate": 42.3,
+      "play_rate_pct": 1.15,
+      "median_networth_15": 5070
+    },
+    {
+      "hero_id": 111,
+      "hero_key": "oracle",
+      "hero_name": "Hero 111",
+      "pos": "pos2",
+      "matches": 1604,
+      "winrate": 43.4,
+      "play_rate_pct": 4.7,
+      "median_networth_15": 5284
+    },
+    {
+      "hero_id": 94,
+      "hero_key": "medusa",
+      "hero_name": "Hero 94",
+      "pos": "pos3",
+      "matches": 1597,
+      "winrate": 42.8,
+      "play_rate_pct": 3.97,
+      "median_networth_15": 4614
+    },
+    {
+      "hero_id": 27,
+      "hero_key": "shadow_shaman",
+      "hero_name": "Hero 27",
+      "pos": "pos2",
+      "matches": 1590,
+      "winrate": 47.6,
+      "play_rate_pct": 0.95,
+      "median_networth_15": 5138
+    },
+    {
+      "hero_id": 99,
+      "hero_key": "bristleback",
+      "hero_name": "Hero 99",
+      "pos": "pos4",
+      "matches": 1588,
+      "winrate": 36.3,
+      "play_rate_pct": 1.95,
+      "median_networth_15": 3844
+    },
+    {
+      "hero_id": 44,
+      "hero_key": "phantom_assassin",
+      "hero_name": "Hero 44",
+      "pos": "pos5",
+      "matches": 1572,
+      "winrate": 39.8,
+      "play_rate_pct": 1.1,
+      "median_networth_15": 3734
+    },
+    {
+      "hero_id": 41,
+      "hero_key": "faceless_void",
+      "hero_name": "Hero 41",
+      "pos": "pos5",
+      "matches": 1494,
+      "winrate": 44.4,
+      "play_rate_pct": 0.93,
+      "median_networth_15": 3566
+    },
+    {
+      "hero_id": 123,
+      "hero_key": "hoodwink",
+      "hero_name": "Hero 123",
+      "pos": "pos3",
+      "matches": 1452,
+      "winrate": 40,
+      "play_rate_pct": 1.23,
+      "median_networth_15": 4144
+    },
+    {
+      "hero_id": 84,
+      "hero_key": "ogre_magi",
+      "hero_name": "Hero 84",
+      "pos": "pos1",
+      "matches": 1396,
+      "winrate": 41.4,
+      "play_rate_pct": 0.8,
+      "median_networth_15": 5129
+    },
+    {
+      "hero_id": 48,
+      "hero_key": "luna",
+      "hero_name": "Hero 48",
+      "pos": "pos4",
+      "matches": 1382,
+      "winrate": 47.7,
+      "play_rate_pct": 2,
+      "median_networth_15": 3731
+    },
+    {
+      "hero_id": 90,
+      "hero_key": "keeper_of_the_light",
+      "hero_name": "Hero 90",
+      "pos": "pos3",
+      "matches": 1362,
+      "winrate": 47.3,
+      "play_rate_pct": 2.77,
+      "median_networth_15": 4543
+    },
+    {
+      "hero_id": 12,
+      "hero_key": "phantom_lancer",
+      "hero_name": "Hero 12",
+      "pos": "pos2",
+      "matches": 1332,
+      "winrate": 52.3,
+      "play_rate_pct": 1.3,
+      "median_networth_15": 5079
+    },
+    {
+      "hero_id": 6,
+      "hero_key": "drow_ranger",
+      "hero_name": "Hero 6",
+      "pos": "pos5",
+      "matches": 1306,
+      "winrate": 46.6,
+      "play_rate_pct": 0.8,
+      "median_networth_15": 3700
+    },
+    {
+      "hero_id": 126,
+      "hero_key": "void_spirit",
+      "hero_name": "Hero 126",
+      "pos": "pos1",
+      "matches": 1275,
+      "winrate": 48.1,
+      "play_rate_pct": 2.83,
+      "median_networth_15": 5291
+    },
+    {
+      "hero_id": 2,
+      "hero_key": "axe",
+      "hero_name": "Hero 2",
+      "pos": "pos1",
+      "matches": 1268,
+      "winrate": 47.6,
+      "play_rate_pct": 0.58,
+      "median_networth_15": 5179
+    },
+    {
+      "hero_id": 123,
+      "hero_key": "hoodwink",
+      "hero_name": "Hero 123",
+      "pos": "pos1",
+      "matches": 1244,
+      "winrate": 40,
+      "play_rate_pct": 1.05,
+      "median_networth_15": 4783
+    },
+    {
+      "hero_id": 1,
+      "hero_key": "antimage",
+      "hero_name": "Hero 1",
+      "pos": "pos5",
+      "matches": 1228,
+      "winrate": 39.1,
+      "play_rate_pct": 0.96,
+      "median_networth_15": 3734
+    },
+    {
+      "hero_id": 74,
+      "hero_key": "invoker",
+      "hero_name": "Hero 74",
+      "pos": "pos1",
+      "matches": 1224,
+      "winrate": 43.8,
+      "play_rate_pct": 0.56,
+      "median_networth_15": 4920
+    },
+    {
+      "hero_id": 8,
+      "hero_key": "juggernaut",
+      "hero_name": "Hero 8",
+      "pos": "pos5",
+      "matches": 1216,
+      "winrate": 41.5,
+      "play_rate_pct": 0.75,
+      "median_networth_15": 4093
+    },
+    {
+      "hero_id": 12,
+      "hero_key": "phantom_lancer",
+      "hero_name": "Hero 12",
+      "pos": "pos3",
+      "matches": 1198,
+      "winrate": 50.2,
+      "play_rate_pct": 1.17,
+      "median_networth_15": 4875
+    },
+    {
+      "hero_id": 96,
+      "hero_key": "centaur",
+      "hero_name": "Hero 96",
+      "pos": "pos4",
+      "matches": 1198,
+      "winrate": 44.5,
+      "play_rate_pct": 2.18,
+      "median_networth_15": 3541
+    },
+    {
+      "hero_id": 121,
+      "hero_key": "grimstroke",
+      "hero_name": "Hero 121",
+      "pos": "pos2",
+      "matches": 1191,
+      "winrate": 51.1,
+      "play_rate_pct": 1.99,
+      "median_networth_15": 5030
+    },
+    {
+      "hero_id": 7,
+      "hero_key": "earthshaker",
+      "hero_name": "Hero 7",
+      "pos": "pos1",
+      "matches": 1159,
+      "winrate": 40.9,
+      "play_rate_pct": 0.93,
+      "median_networth_15": 4690
+    },
+    {
+      "hero_id": 60,
+      "hero_key": "night_stalker",
+      "hero_name": "Hero 60",
+      "pos": "pos4",
+      "matches": 1159,
+      "winrate": 44.7,
+      "play_rate_pct": 1.53,
+      "median_networth_15": 3706
+    },
+    {
+      "hero_id": 29,
+      "hero_key": "tidehunter",
+      "hero_name": "Hero 29",
+      "pos": "pos5",
+      "matches": 1158,
+      "winrate": 45.9,
+      "play_rate_pct": 1.16,
+      "median_networth_15": 3060
+    },
+    {
+      "hero_id": 48,
+      "hero_key": "luna",
+      "hero_name": "Hero 48",
+      "pos": "pos3",
+      "matches": 1144,
+      "winrate": 47.1,
+      "play_rate_pct": 1.65,
+      "median_networth_15": 4860
+    },
+    {
+      "hero_id": 33,
+      "hero_key": "enigma",
+      "hero_name": "Hero 33",
+      "pos": "pos2",
+      "matches": 1127,
+      "winrate": 49.8,
+      "play_rate_pct": 3.85,
+      "median_networth_15": 5356
+    },
+    {
+      "hero_id": 56,
+      "hero_key": "clinkz",
+      "hero_name": "Hero 56",
+      "pos": "pos3",
+      "matches": 1126,
+      "winrate": 45.6,
+      "play_rate_pct": 2.73,
+      "median_networth_15": 4924
+    },
+    {
+      "hero_id": 23,
+      "hero_key": "kunkka",
+      "hero_name": "Hero 23",
+      "pos": "pos5",
+      "matches": 1120,
+      "winrate": 49.3,
+      "play_rate_pct": 2.2,
+      "median_networth_15": 3184
+    },
+    {
+      "hero_id": 64,
+      "hero_key": "jakiro",
+      "hero_name": "Hero 64",
+      "pos": "pos3",
+      "matches": 1116,
+      "winrate": 40.1,
+      "play_rate_pct": 1.22,
+      "median_networth_15": 4265
+    },
+    {
+      "hero_id": 57,
+      "hero_key": "omniknight",
+      "hero_name": "Hero 57",
+      "pos": "pos2",
+      "matches": 1087,
+      "winrate": 47.2,
+      "play_rate_pct": 4.81,
+      "median_networth_15": 5219
+    },
+    {
+      "hero_id": 60,
+      "hero_key": "night_stalker",
+      "hero_name": "Hero 60",
+      "pos": "pos1",
+      "matches": 1085,
+      "winrate": 47.8,
+      "play_rate_pct": 1.43,
+      "median_networth_15": 5178
+    },
+    {
+      "hero_id": 72,
+      "hero_key": "gyrocopter",
+      "hero_name": "Hero 72",
+      "pos": "pos3",
+      "matches": 1083,
+      "winrate": 41,
+      "play_rate_pct": 4.01,
+      "median_networth_15": 4530
+    },
+    {
+      "hero_id": 13,
+      "hero_key": "puck",
+      "hero_name": "Hero 13",
+      "pos": "pos4",
+      "matches": 1068,
+      "winrate": 43.4,
+      "play_rate_pct": 2.45,
+      "median_networth_15": 3191
+    },
+    {
+      "hero_id": 120,
+      "hero_key": "pangolier",
+      "hero_name": "Hero 120",
+      "pos": "pos4",
+      "matches": 1064,
+      "winrate": 41.5,
+      "play_rate_pct": 2,
+      "median_networth_15": 3145
+    },
+    {
+      "hero_id": 17,
+      "hero_key": "storm_spirit",
+      "hero_name": "Hero 17",
+      "pos": "pos4",
+      "matches": 1053,
+      "winrate": 42,
+      "play_rate_pct": 1.32,
+      "median_networth_15": 3415
+    },
+    {
+      "hero_id": 23,
+      "hero_key": "kunkka",
+      "hero_name": "Hero 23",
+      "pos": "pos1",
+      "matches": 1041,
+      "winrate": 40.7,
+      "play_rate_pct": 2.04,
+      "median_networth_15": 5496
+    },
+    {
+      "hero_id": 104,
+      "hero_key": "legion_commander",
+      "hero_name": "Hero 104",
+      "pos": "pos5",
+      "matches": 1038,
+      "winrate": 48.7,
+      "play_rate_pct": 0.62,
+      "median_networth_15": 3323
+    },
+    {
+      "hero_id": 95,
+      "hero_key": "troll_warlord",
+      "hero_name": "Hero 95",
+      "pos": "pos2",
+      "matches": 1035,
+      "winrate": 46.7,
+      "play_rate_pct": 4.82,
+      "median_networth_15": 5015
+    },
+    {
+      "hero_id": 81,
+      "hero_key": "chaos_knight",
+      "hero_name": "Hero 81",
+      "pos": "pos2",
+      "matches": 1032,
+      "winrate": 51.8,
+      "play_rate_pct": 3.14,
+      "median_networth_15": 5161
+    },
+    {
+      "hero_id": 137,
+      "hero_key": "primal_beast",
+      "hero_name": "Hero 137",
+      "pos": "pos4",
+      "matches": 1030,
+      "winrate": 41.7,
+      "play_rate_pct": 3.13,
+      "median_networth_15": 3256
+    },
+    {
+      "hero_id": 6,
+      "hero_key": "drow_ranger",
+      "hero_name": "Hero 6",
+      "pos": "pos3",
+      "matches": 1023,
+      "winrate": 43,
+      "play_rate_pct": 0.62,
+      "median_networth_15": 4725
+    },
+    {
+      "hero_id": 135,
+      "hero_key": "dawnbreaker",
+      "hero_name": "Hero 135",
+      "pos": "pos1",
+      "matches": 1020,
+      "winrate": 52.3,
+      "play_rate_pct": 0.94,
+      "median_networth_15": 5292
+    },
+    {
+      "hero_id": 76,
+      "hero_key": "obsidian_destroyer",
+      "hero_name": "Hero 76",
+      "pos": "pos4",
+      "matches": 1008,
+      "winrate": 42.6,
+      "play_rate_pct": 2.42,
+      "median_networth_15": 3140
+    },
+    {
+      "hero_id": 27,
+      "hero_key": "shadow_shaman",
+      "hero_name": "Hero 27",
+      "pos": "pos3",
+      "matches": 1001,
+      "winrate": 46,
+      "play_rate_pct": 0.6,
+      "median_networth_15": 3879
+    },
+    {
+      "hero_id": 54,
+      "hero_key": "life_stealer",
+      "hero_name": "Hero 54",
+      "pos": "pos2",
+      "matches": 989,
+      "winrate": 49.4,
+      "play_rate_pct": 0.93,
+      "median_networth_15": 4819
+    },
+    {
+      "hero_id": 44,
+      "hero_key": "phantom_assassin",
+      "hero_name": "Hero 44",
+      "pos": "pos4",
+      "matches": 988,
+      "winrate": 40.9,
+      "play_rate_pct": 0.69,
+      "median_networth_15": 3512
+    },
+    {
+      "hero_id": 30,
+      "hero_key": "witch_doctor",
+      "hero_name": "Hero 30",
+      "pos": "pos3",
+      "matches": 981,
+      "winrate": 45.5,
+      "play_rate_pct": 0.51,
+      "median_networth_15": 3941
+    },
+    {
+      "hero_id": 54,
+      "hero_key": "life_stealer",
+      "hero_name": "Hero 54",
+      "pos": "pos4",
+      "matches": 966,
+      "winrate": 39.5,
+      "play_rate_pct": 0.91,
+      "median_networth_15": 3497
+    },
+    {
+      "hero_id": 45,
+      "hero_key": "pugna",
+      "hero_name": "Hero 45",
+      "pos": "pos3",
+      "matches": 961,
+      "winrate": 47.7,
+      "play_rate_pct": 2.41,
+      "median_networth_15": 4307
+    },
+    {
+      "hero_id": 86,
+      "hero_key": "rubick",
+      "hero_name": "Hero 86",
+      "pos": "pos1",
+      "matches": 926,
+      "winrate": 37.7,
+      "play_rate_pct": 0.4,
+      "median_networth_15": 4021
+    },
+    {
+      "hero_id": 101,
+      "hero_key": "skywrath_mage",
+      "hero_name": "Hero 101",
+      "pos": "pos3",
+      "matches": 926,
+      "winrate": 42.4,
+      "play_rate_pct": 0.73,
+      "median_networth_15": 4127
+    },
+    {
+      "hero_id": 41,
+      "hero_key": "faceless_void",
+      "hero_name": "Hero 41",
+      "pos": "pos4",
+      "matches": 925,
+      "winrate": 45.8,
+      "play_rate_pct": 0.57,
+      "median_networth_15": 3267
+    },
+    {
+      "hero_id": 56,
+      "hero_key": "clinkz",
+      "hero_name": "Hero 56",
+      "pos": "pos5",
+      "matches": 920,
+      "winrate": 41.1,
+      "play_rate_pct": 2.23,
+      "median_networth_15": 3592
+    },
+    {
+      "hero_id": 106,
+      "hero_key": "ember_spirit",
+      "hero_name": "Hero 106",
+      "pos": "pos4",
+      "matches": 918,
+      "winrate": 41.6,
+      "play_rate_pct": 1.53,
+      "median_networth_15": 3327
+    },
+    {
+      "hero_id": 81,
+      "hero_key": "chaos_knight",
+      "hero_name": "Hero 81",
+      "pos": "pos4",
+      "matches": 916,
+      "winrate": 41.2,
+      "play_rate_pct": 2.79,
+      "median_networth_15": 3563
+    },
+    {
+      "hero_id": 98,
+      "hero_key": "shredder",
+      "hero_name": "Hero 98",
+      "pos": "pos4",
+      "matches": 905,
+      "winrate": 40.1,
+      "play_rate_pct": 2.14,
+      "median_networth_15": 3552
+    },
+    {
+      "hero_id": 40,
+      "hero_key": "venomancer",
+      "hero_name": "Hero 40",
+      "pos": "pos1",
+      "matches": 898,
+      "winrate": 35.4,
+      "play_rate_pct": 1.01,
+      "median_networth_15": 4420
+    },
+    {
+      "hero_id": 138,
+      "hero_key": "muerta",
+      "hero_name": "Hero 138",
+      "pos": "pos3",
+      "matches": 886,
+      "winrate": 43.1,
+      "play_rate_pct": 1.72,
+      "median_networth_15": 4646
+    },
+    {
+      "hero_id": 54,
+      "hero_key": "life_stealer",
+      "hero_name": "Hero 54",
+      "pos": "pos5",
+      "matches": 885,
+      "winrate": 43.2,
+      "play_rate_pct": 0.83,
+      "median_networth_15": 3753
+    },
+    {
+      "hero_id": 4,
+      "hero_key": "bloodseeker",
+      "hero_name": "Hero 4",
+      "pos": "pos4",
+      "matches": 870,
+      "winrate": 48.3,
+      "play_rate_pct": 2.76,
+      "median_networth_15": 3227
+    },
+    {
+      "hero_id": 15,
+      "hero_key": "razor",
+      "hero_name": "Hero 15",
+      "pos": "pos5",
+      "matches": 866,
+      "winrate": 49.1,
+      "play_rate_pct": 1.94,
+      "median_networth_15": 3643
+    },
+    {
+      "hero_id": 48,
+      "hero_key": "luna",
+      "hero_name": "Hero 48",
+      "pos": "pos5",
+      "matches": 866,
+      "winrate": 44.3,
+      "play_rate_pct": 1.25,
+      "median_networth_15": 3783
+    },
+    {
+      "hero_id": 67,
+      "hero_key": "spectre",
+      "hero_name": "Hero 67",
+      "pos": "pos5",
+      "matches": 855,
+      "winrate": 48.2,
+      "play_rate_pct": 0.77,
+      "median_networth_15": 3820
+    },
+    {
+      "hero_id": 76,
+      "hero_key": "obsidian_destroyer",
+      "hero_name": "Hero 76",
+      "pos": "pos3",
+      "matches": 840,
+      "winrate": 45.7,
+      "play_rate_pct": 2.02,
+      "median_networth_15": 4800
+    },
+    {
+      "hero_id": 38,
+      "hero_key": "beastmaster",
+      "hero_name": "Hero 38",
+      "pos": "pos4",
+      "matches": 826,
+      "winrate": 37.3,
+      "play_rate_pct": 2.49,
+      "median_networth_15": 3717
+    },
+    {
+      "hero_id": 18,
+      "hero_key": "sven",
+      "hero_name": "Hero 18",
+      "pos": "pos2",
+      "matches": 812,
+      "winrate": 50.1,
+      "play_rate_pct": 2.21,
+      "median_networth_15": 5493
+    },
+    {
+      "hero_id": 129,
+      "hero_key": "mars",
+      "hero_name": "Hero 129",
+      "pos": "pos5",
+      "matches": 805,
+      "winrate": 45.5,
+      "play_rate_pct": 1.19,
+      "median_networth_15": 3016
+    },
+    {
+      "hero_id": 42,
+      "hero_key": "skeleton_king",
+      "hero_name": "Hero 42",
+      "pos": "pos5",
+      "matches": 800,
+      "winrate": 46.6,
+      "play_rate_pct": 0.65,
+      "median_networth_15": 3578
+    },
+    {
+      "hero_id": 17,
+      "hero_key": "storm_spirit",
+      "hero_name": "Hero 17",
+      "pos": "pos3",
+      "matches": 799,
+      "winrate": 43.1,
+      "play_rate_pct": 1,
+      "median_networth_15": 4803
+    },
+    {
+      "hero_id": 29,
+      "hero_key": "tidehunter",
+      "hero_name": "Hero 29",
+      "pos": "pos1",
+      "matches": 796,
+      "winrate": 48.9,
+      "play_rate_pct": 0.8,
+      "median_networth_15": 5239
+    },
+    {
+      "hero_id": 62,
+      "hero_key": "bounty_hunter",
+      "hero_name": "Hero 62",
+      "pos": "pos1",
+      "matches": 774,
+      "winrate": 39.1,
+      "play_rate_pct": 1.93,
+      "median_networth_15": 4990
+    },
+    {
+      "hero_id": 96,
+      "hero_key": "centaur",
+      "hero_name": "Hero 96",
+      "pos": "pos2",
+      "matches": 768,
+      "winrate": 52.6,
+      "play_rate_pct": 1.4,
+      "median_networth_15": 5165
+    },
+    {
+      "hero_id": 1,
+      "hero_key": "antimage",
+      "hero_name": "Hero 1",
+      "pos": "pos4",
+      "matches": 762,
+      "winrate": 43.4,
+      "play_rate_pct": 0.6,
+      "median_networth_15": 3489
+    },
+    {
+      "hero_id": 69,
+      "hero_key": "doom_bringer",
+      "hero_name": "Hero 69",
+      "pos": "pos5",
+      "matches": 762,
+      "winrate": 49.9,
+      "play_rate_pct": 1.36,
+      "median_networth_15": 3624
+    },
+    {
+      "hero_id": 51,
+      "hero_key": "rattletrap",
+      "hero_name": "Hero 51",
+      "pos": "pos2",
+      "matches": 757,
+      "winrate": 45.4,
+      "play_rate_pct": 1.56,
+      "median_networth_15": 4541
+    },
+    {
+      "hero_id": 8,
+      "hero_key": "juggernaut",
+      "hero_name": "Hero 8",
+      "pos": "pos4",
+      "matches": 746,
+      "winrate": 41.3,
+      "play_rate_pct": 0.46,
+      "median_networth_15": 3996
+    },
+    {
+      "hero_id": 126,
+      "hero_key": "void_spirit",
+      "hero_name": "Hero 126",
+      "pos": "pos5",
+      "matches": 744,
+      "winrate": 47.4,
+      "play_rate_pct": 1.65,
+      "median_networth_15": 3126
+    },
+    {
+      "hero_id": 50,
+      "hero_key": "dazzle",
+      "hero_name": "Hero 50",
+      "pos": "pos2",
+      "matches": 739,
+      "winrate": 41.9,
+      "play_rate_pct": 1.71,
+      "median_networth_15": 5217
+    },
+    {
+      "hero_id": 71,
+      "hero_key": "spirit_breaker",
+      "hero_name": "Hero 71",
+      "pos": "pos1",
+      "matches": 721,
+      "winrate": 42.7,
+      "play_rate_pct": 0.47,
+      "median_networth_15": 4575
+    },
+    {
+      "hero_id": 55,
+      "hero_key": "dark_seer",
+      "hero_name": "Hero 55",
+      "pos": "pos2",
+      "matches": 715,
+      "winrate": 45.6,
+      "play_rate_pct": 4.64,
+      "median_networth_15": 5465
+    },
+    {
+      "hero_id": 82,
+      "hero_key": "meepo",
+      "hero_name": "Hero 82",
+      "pos": "pos3",
+      "matches": 706,
+      "winrate": 44.6,
+      "play_rate_pct": 4.75,
+      "median_networth_15": 5502
+    },
+    {
+      "hero_id": 109,
+      "hero_key": "terrorblade",
+      "hero_name": "Hero 109",
+      "pos": "pos4",
+      "matches": 692,
+      "winrate": 40.8,
+      "play_rate_pct": 2.25,
+      "median_networth_15": 3230
+    },
+    {
+      "hero_id": 155,
+      "hero_key": "largo",
+      "hero_name": "Hero 155",
+      "pos": "pos2",
+      "matches": 691,
+      "winrate": 47.9,
+      "play_rate_pct": 4.17,
+      "median_networth_15": 5253
+    },
+    {
+      "hero_id": 27,
+      "hero_key": "shadow_shaman",
+      "hero_name": "Hero 27",
+      "pos": "pos1",
+      "matches": 683,
+      "winrate": 36,
+      "play_rate_pct": 0.41,
+      "median_networth_15": 3597
+    },
+    {
+      "hero_id": 6,
+      "hero_key": "drow_ranger",
+      "hero_name": "Hero 6",
+      "pos": "pos4",
+      "matches": 676,
+      "winrate": 44.1,
+      "play_rate_pct": 0.41,
+      "median_networth_15": 3373
+    },
+    {
+      "hero_id": 17,
+      "hero_key": "storm_spirit",
+      "hero_name": "Hero 17",
+      "pos": "pos5",
+      "matches": 673,
+      "winrate": 45,
+      "play_rate_pct": 0.84,
+      "median_networth_15": 3279
+    },
+    {
+      "hero_id": 34,
+      "hero_key": "tinker",
+      "hero_name": "Hero 34",
+      "pos": "pos3",
+      "matches": 666,
+      "winrate": 42.9,
+      "play_rate_pct": 1.49,
+      "median_networth_15": 4873
+    },
+    {
+      "hero_id": 34,
+      "hero_key": "tinker",
+      "hero_name": "Hero 34",
+      "pos": "pos1",
+      "matches": 647,
+      "winrate": 36.9,
+      "play_rate_pct": 1.45,
+      "median_networth_15": 5452
+    },
+    {
+      "hero_id": 31,
+      "hero_key": "lich",
+      "hero_name": "Hero 31",
+      "pos": "pos2",
+      "matches": 640,
+      "winrate": 46.4,
+      "play_rate_pct": 0.51,
+      "median_networth_15": 4793
+    },
+    {
+      "hero_id": 120,
+      "hero_key": "pangolier",
+      "hero_name": "Hero 120",
+      "pos": "pos1",
+      "matches": 635,
+      "winrate": 37.3,
+      "play_rate_pct": 1.19,
+      "median_networth_15": 4907
+    },
+    {
+      "hero_id": 70,
+      "hero_key": "ursa",
+      "hero_name": "Hero 70",
+      "pos": "pos5",
+      "matches": 633,
+      "winrate": 38.7,
+      "play_rate_pct": 0.84,
+      "median_networth_15": 3964
+    },
+    {
+      "hero_id": 76,
+      "hero_key": "obsidian_destroyer",
+      "hero_name": "Hero 76",
+      "pos": "pos5",
+      "matches": 630,
+      "winrate": 44.8,
+      "play_rate_pct": 1.51,
+      "median_networth_15": 3048
+    },
+    {
+      "hero_id": 28,
+      "hero_key": "slardar",
+      "hero_name": "Hero 28",
+      "pos": "pos5",
+      "matches": 626,
+      "winrate": 44.6,
+      "play_rate_pct": 0.67,
+      "median_networth_15": 3093
+    },
+    {
+      "hero_id": 76,
+      "hero_key": "obsidian_destroyer",
+      "hero_name": "Hero 76",
+      "pos": "pos1",
+      "matches": 622,
+      "winrate": 43.4,
+      "play_rate_pct": 1.5,
+      "median_networth_15": 5322
+    },
+    {
+      "hero_id": 87,
+      "hero_key": "disruptor",
+      "hero_name": "Hero 87",
+      "pos": "pos2",
+      "matches": 622,
+      "winrate": 45.8,
+      "play_rate_pct": 0.87,
+      "median_networth_15": 4884
+    },
+    {
+      "hero_id": 37,
+      "hero_key": "warlock",
+      "hero_name": "Hero 37",
+      "pos": "pos2",
+      "matches": 618,
+      "winrate": 46,
+      "play_rate_pct": 0.84,
+      "median_networth_15": 5001
+    },
+    {
+      "hero_id": 85,
+      "hero_key": "undying",
+      "hero_name": "Hero 85",
+      "pos": "pos1",
+      "matches": 607,
+      "winrate": 45.3,
+      "play_rate_pct": 0.58,
+      "median_networth_15": 4541
+    },
+    {
+      "hero_id": 89,
+      "hero_key": "naga_siren",
+      "hero_name": "Hero 89",
+      "pos": "pos3",
+      "matches": 600,
+      "winrate": 48.7,
+      "play_rate_pct": 4.6,
+      "median_networth_15": 4849
+    },
+    {
+      "hero_id": 37,
+      "hero_key": "warlock",
+      "hero_name": "Hero 37",
+      "pos": "pos3",
+      "matches": 590,
+      "winrate": 40.5,
+      "play_rate_pct": 0.8,
+      "median_networth_15": 4077
+    },
+    {
+      "hero_id": 119,
+      "hero_key": "dark_willow",
+      "hero_name": "Hero 119",
+      "pos": "pos3",
+      "matches": 589,
+      "winrate": 43.8,
+      "play_rate_pct": 1.5,
+      "median_networth_15": 4301
+    },
+    {
+      "hero_id": 5,
+      "hero_key": "crystal_maiden",
+      "hero_name": "Hero 5",
+      "pos": "pos3",
+      "matches": 587,
+      "winrate": 44.6,
+      "play_rate_pct": 0.47,
+      "median_networth_15": 3917
+    },
+    {
+      "hero_id": 13,
+      "hero_key": "puck",
+      "hero_name": "Hero 13",
+      "pos": "pos5",
+      "matches": 577,
+      "winrate": 42.8,
+      "play_rate_pct": 1.32,
+      "median_networth_15": 3043
+    },
+    {
+      "hero_id": 79,
+      "hero_key": "shadow_demon",
+      "hero_name": "Hero 79",
+      "pos": "pos2",
+      "matches": 577,
+      "winrate": 42.3,
+      "play_rate_pct": 3.04,
+      "median_networth_15": 5012
+    },
+    {
+      "hero_id": 91,
+      "hero_key": "wisp",
+      "hero_name": "Hero 91",
+      "pos": "pos1",
+      "matches": 575,
+      "winrate": 48.9,
+      "play_rate_pct": 1.83,
+      "median_networth_15": 5291
+    },
+    {
+      "hero_id": 12,
+      "hero_key": "phantom_lancer",
+      "hero_name": "Hero 12",
+      "pos": "pos5",
+      "matches": 572,
+      "winrate": 41.6,
+      "play_rate_pct": 0.56,
+      "median_networth_15": 3996
+    },
+    {
+      "hero_id": 100,
+      "hero_key": "tusk",
+      "hero_name": "Hero 100",
+      "pos": "pos1",
+      "matches": 566,
+      "winrate": 41.5,
+      "play_rate_pct": 1.08,
+      "median_networth_15": 4893
+    },
+    {
+      "hero_id": 64,
+      "hero_key": "jakiro",
+      "hero_name": "Hero 64",
+      "pos": "pos1",
+      "matches": 563,
+      "winrate": 41.2,
+      "play_rate_pct": 0.62,
+      "median_networth_15": 4585
+    },
+    {
+      "hero_id": 89,
+      "hero_key": "naga_siren",
+      "hero_name": "Hero 89",
+      "pos": "pos5",
+      "matches": 561,
+      "winrate": 40.6,
+      "play_rate_pct": 4.3,
+      "median_networth_15": 3082
+    },
+    {
+      "hero_id": 91,
+      "hero_key": "wisp",
+      "hero_name": "Hero 91",
+      "pos": "pos3",
+      "matches": 556,
+      "winrate": 45.7,
+      "play_rate_pct": 1.77,
+      "median_networth_15": 4699
+    },
+    {
+      "hero_id": 109,
+      "hero_key": "terrorblade",
+      "hero_name": "Hero 109",
+      "pos": "pos3",
+      "matches": 556,
+      "winrate": 45.1,
+      "play_rate_pct": 1.81,
+      "median_networth_15": 4998
+    },
+    {
+      "hero_id": 18,
+      "hero_key": "sven",
+      "hero_name": "Hero 18",
+      "pos": "pos4",
+      "matches": 547,
+      "winrate": 45.7,
+      "play_rate_pct": 1.49,
+      "median_networth_15": 3496
+    },
+    {
+      "hero_id": 80,
+      "hero_key": "lone_druid",
+      "hero_name": "Hero 80",
+      "pos": "pos4",
+      "matches": 544,
+      "winrate": 44.7,
+      "play_rate_pct": 1.87,
+      "median_networth_15": 3905
+    },
+    {
+      "hero_id": 89,
+      "hero_key": "naga_siren",
+      "hero_name": "Hero 89",
+      "pos": "pos4",
+      "matches": 544,
+      "winrate": 42.3,
+      "play_rate_pct": 4.17,
+      "median_networth_15": 3186
+    },
+    {
+      "hero_id": 31,
+      "hero_key": "lich",
+      "hero_name": "Hero 31",
+      "pos": "pos3",
+      "matches": 542,
+      "winrate": 43.2,
+      "play_rate_pct": 0.44,
+      "median_networth_15": 3694
+    },
+    {
+      "hero_id": 96,
+      "hero_key": "centaur",
+      "hero_name": "Hero 96",
+      "pos": "pos5",
+      "matches": 534,
+      "winrate": 47.8,
+      "play_rate_pct": 0.97,
+      "median_networth_15": 3252
+    },
+    {
+      "hero_id": 68,
+      "hero_key": "ancient_apparition",
+      "hero_name": "Hero 68",
+      "pos": "pos3",
+      "matches": 532,
+      "winrate": 43.8,
+      "play_rate_pct": 0.86,
+      "median_networth_15": 3749
+    },
+    {
+      "hero_id": 109,
+      "hero_key": "terrorblade",
+      "hero_name": "Hero 109",
+      "pos": "pos5",
+      "matches": 526,
+      "winrate": 42,
+      "play_rate_pct": 1.71,
+      "median_networth_15": 3372
+    },
+    {
+      "hero_id": 49,
+      "hero_key": "dragon_knight",
+      "hero_name": "Hero 49",
+      "pos": "pos4",
+      "matches": 519,
+      "winrate": 43,
+      "play_rate_pct": 1.3,
+      "median_networth_15": 3636
+    },
+    {
+      "hero_id": 106,
+      "hero_key": "ember_spirit",
+      "hero_name": "Hero 106",
+      "pos": "pos5",
+      "matches": 517,
+      "winrate": 46.2,
+      "play_rate_pct": 0.86,
+      "median_networth_15": 3244
+    },
+    {
+      "hero_id": 145,
+      "hero_key": "kez",
+      "hero_name": "Hero 145",
+      "pos": "pos4",
+      "matches": 501,
+      "winrate": 40.3,
+      "play_rate_pct": 0.76,
+      "median_networth_15": 3330
+    },
+    {
+      "hero_id": 94,
+      "hero_key": "medusa",
+      "hero_name": "Hero 94",
+      "pos": "pos5",
+      "matches": 493,
+      "winrate": 42.6,
+      "play_rate_pct": 1.23,
+      "median_networth_15": 3876
+    },
+    {
+      "hero_id": 70,
+      "hero_key": "ursa",
+      "hero_name": "Hero 70",
+      "pos": "pos4",
+      "matches": 487,
+      "winrate": 40.5,
+      "play_rate_pct": 0.64,
+      "median_networth_15": 3822
+    },
+    {
+      "hero_id": 89,
+      "hero_key": "naga_siren",
+      "hero_name": "Hero 89",
+      "pos": "pos2",
+      "matches": 487,
+      "winrate": 48.9,
+      "play_rate_pct": 3.74,
+      "median_networth_15": 5211
+    },
+    {
+      "hero_id": 113,
+      "hero_key": "arc_warden",
+      "hero_name": "Hero 113",
+      "pos": "pos4",
+      "matches": 485,
+      "winrate": 43.5,
+      "play_rate_pct": 1.83,
+      "median_networth_15": 3389
+    },
+    {
+      "hero_id": 80,
+      "hero_key": "lone_druid",
+      "hero_name": "Hero 80",
+      "pos": "pos5",
+      "matches": 482,
+      "winrate": 44,
+      "play_rate_pct": 1.66,
+      "median_networth_15": 3775
+    },
+    {
+      "hero_id": 57,
+      "hero_key": "omniknight",
+      "hero_name": "Hero 57",
+      "pos": "pos1",
+      "matches": 480,
+      "winrate": 48.5,
+      "play_rate_pct": 2.12,
+      "median_networth_15": 5125
+    },
+    {
+      "hero_id": 4,
+      "hero_key": "bloodseeker",
+      "hero_name": "Hero 4",
+      "pos": "pos5",
+      "matches": 477,
+      "winrate": 45.3,
+      "play_rate_pct": 1.51,
+      "median_networth_15": 3325
+    },
+    {
+      "hero_id": 18,
+      "hero_key": "sven",
+      "hero_name": "Hero 18",
+      "pos": "pos5",
+      "matches": 472,
+      "winrate": 41.9,
+      "play_rate_pct": 1.28,
+      "median_networth_15": 3584
+    },
+    {
+      "hero_id": 38,
+      "hero_key": "beastmaster",
+      "hero_name": "Hero 38",
+      "pos": "pos5",
+      "matches": 465,
+      "winrate": 45.6,
+      "play_rate_pct": 1.4,
+      "median_networth_15": 3356
+    },
+    {
+      "hero_id": 99,
+      "hero_key": "bristleback",
+      "hero_name": "Hero 99",
+      "pos": "pos5",
+      "matches": 462,
+      "winrate": 40.5,
+      "play_rate_pct": 0.57,
+      "median_networth_15": 3456
+    },
+    {
+      "hero_id": 78,
+      "hero_key": "brewmaster",
+      "hero_name": "Hero 78",
+      "pos": "pos4",
+      "matches": 460,
+      "winrate": 50.2,
+      "play_rate_pct": 3.97,
+      "median_networth_15": 3272
+    },
+    {
+      "hero_id": 129,
+      "hero_key": "mars",
+      "hero_name": "Hero 129",
+      "pos": "pos1",
+      "matches": 454,
+      "winrate": 38.8,
+      "play_rate_pct": 0.67,
+      "median_networth_15": 4956
+    },
+    {
+      "hero_id": 120,
+      "hero_key": "pangolier",
+      "hero_name": "Hero 120",
+      "pos": "pos5",
+      "matches": 451,
+      "winrate": 45,
+      "play_rate_pct": 0.85,
+      "median_networth_15": 3061
+    },
+    {
+      "hero_id": 121,
+      "hero_key": "grimstroke",
+      "hero_name": "Hero 121",
+      "pos": "pos3",
+      "matches": 448,
+      "winrate": 44,
+      "play_rate_pct": 0.75,
+      "median_networth_15": 3736
+    },
+    {
+      "hero_id": 119,
+      "hero_key": "dark_willow",
+      "hero_name": "Hero 119",
+      "pos": "pos1",
+      "matches": 445,
+      "winrate": 38.7,
+      "play_rate_pct": 1.13,
+      "median_networth_15": 4853
+    },
+    {
+      "hero_id": 113,
+      "hero_key": "arc_warden",
+      "hero_name": "Hero 113",
+      "pos": "pos5",
+      "matches": 440,
+      "winrate": 40.5,
+      "play_rate_pct": 1.66,
+      "median_networth_15": 3411
+    },
+    {
+      "hero_id": 13,
+      "hero_key": "puck",
+      "hero_name": "Hero 13",
+      "pos": "pos3",
+      "matches": 439,
+      "winrate": 50.3,
+      "play_rate_pct": 1.01,
+      "median_networth_15": 4495
+    },
+    {
+      "hero_id": 145,
+      "hero_key": "kez",
+      "hero_name": "Hero 145",
+      "pos": "pos5",
+      "matches": 439,
+      "winrate": 36.4,
+      "play_rate_pct": 0.67,
+      "median_networth_15": 3555
+    },
+    {
+      "hero_id": 50,
+      "hero_key": "dazzle",
+      "hero_name": "Hero 50",
+      "pos": "pos3",
+      "matches": 437,
+      "winrate": 47.6,
+      "play_rate_pct": 1.01,
+      "median_networth_15": 4217
+    },
+    {
+      "hero_id": 94,
+      "hero_key": "medusa",
+      "hero_name": "Hero 94",
+      "pos": "pos4",
+      "matches": 437,
+      "winrate": 43.5,
+      "play_rate_pct": 1.09,
+      "median_networth_15": 3514
+    },
+    {
+      "hero_id": 112,
+      "hero_key": "winter_wyvern",
+      "hero_name": "Hero 112",
+      "pos": "pos1",
+      "matches": 414,
+      "winrate": 47.1,
+      "play_rate_pct": 0.96,
+      "median_networth_15": 4408
+    },
+    {
+      "hero_id": 67,
+      "hero_key": "spectre",
+      "hero_name": "Hero 67",
+      "pos": "pos4",
+      "matches": 408,
+      "winrate": 46.8,
+      "play_rate_pct": 0.37,
+      "median_networth_15": 3622
+    },
+    {
+      "hero_id": 102,
+      "hero_key": "abaddon",
+      "hero_name": "Hero 102",
+      "pos": "pos2",
+      "matches": 408,
+      "winrate": 41.9,
+      "play_rate_pct": 1.31,
+      "median_networth_15": 4776
+    },
+    {
+      "hero_id": 81,
+      "hero_key": "chaos_knight",
+      "hero_name": "Hero 81",
+      "pos": "pos5",
+      "matches": 407,
+      "winrate": 45.5,
+      "play_rate_pct": 1.24,
+      "median_networth_15": 3392
+    },
+    {
+      "hero_id": 105,
+      "hero_key": "techies",
+      "hero_name": "Hero 105",
+      "pos": "pos1",
+      "matches": 405,
+      "winrate": 37.5,
+      "play_rate_pct": 0.36,
+      "median_networth_15": 4953
+    },
+    {
+      "hero_id": 98,
+      "hero_key": "shredder",
+      "hero_name": "Hero 98",
+      "pos": "pos1",
+      "matches": 397,
+      "winrate": 49.6,
+      "play_rate_pct": 0.94,
+      "median_networth_15": 5246
+    },
+    {
+      "hero_id": 90,
+      "hero_key": "keeper_of_the_light",
+      "hero_name": "Hero 90",
+      "pos": "pos1",
+      "matches": 385,
+      "winrate": 41.6,
+      "play_rate_pct": 0.78,
+      "median_networth_15": 4265
+    },
+    {
+      "hero_id": 88,
+      "hero_key": "nyx_assassin",
+      "hero_name": "Hero 88",
+      "pos": "pos1",
+      "matches": 371,
+      "winrate": 40.2,
+      "play_rate_pct": 0.61,
+      "median_networth_15": 4544
+    },
+    {
+      "hero_id": 137,
+      "hero_key": "primal_beast",
+      "hero_name": "Hero 137",
+      "pos": "pos5",
+      "matches": 356,
+      "winrate": 42.7,
+      "play_rate_pct": 1.08,
+      "median_networth_15": 2922
+    },
+    {
+      "hero_id": 10,
+      "hero_key": "morphling",
+      "hero_name": "Hero 10",
+      "pos": "pos5",
+      "matches": 349,
+      "winrate": 35.5,
+      "play_rate_pct": 1.18,
+      "median_networth_15": 3730
+    },
+    {
+      "hero_id": 43,
+      "hero_key": "death_prophet",
+      "hero_name": "Hero 43",
+      "pos": "pos1",
+      "matches": 347,
+      "winrate": 45.8,
+      "play_rate_pct": 0.87,
+      "median_networth_15": 5428
+    },
+    {
+      "hero_id": 109,
+      "hero_key": "terrorblade",
+      "hero_name": "Hero 109",
+      "pos": "pos2",
+      "matches": 345,
+      "winrate": 43.5,
+      "play_rate_pct": 1.12,
+      "median_networth_15": 4966
+    },
+    {
+      "hero_id": 95,
+      "hero_key": "troll_warlord",
+      "hero_name": "Hero 95",
+      "pos": "pos4",
+      "matches": 344,
+      "winrate": 47.1,
+      "play_rate_pct": 1.6,
+      "median_networth_15": 3634
+    },
+    {
+      "hero_id": 98,
+      "hero_key": "shredder",
+      "hero_name": "Hero 98",
+      "pos": "pos5",
+      "matches": 327,
+      "winrate": 50.5,
+      "play_rate_pct": 0.77,
+      "median_networth_15": 3371
+    },
+    {
+      "hero_id": 113,
+      "hero_key": "arc_warden",
+      "hero_name": "Hero 113",
+      "pos": "pos3",
+      "matches": 325,
+      "winrate": 43.4,
+      "play_rate_pct": 1.23,
+      "median_networth_15": 5414
+    },
+    {
+      "hero_id": 46,
+      "hero_key": "templar_assassin",
+      "hero_name": "Hero 46",
+      "pos": "pos3",
+      "matches": 316,
+      "winrate": 38.6,
+      "play_rate_pct": 0.88,
+      "median_networth_15": 4890
+    },
+    {
+      "hero_id": 77,
+      "hero_key": "lycan",
+      "hero_name": "Hero 77",
+      "pos": "pos4",
+      "matches": 305,
+      "winrate": 39,
+      "play_rate_pct": 2.69,
+      "median_networth_15": 3629
+    },
+    {
+      "hero_id": 52,
+      "hero_key": "leshrac",
+      "hero_name": "Hero 52",
+      "pos": "pos1",
+      "matches": 303,
+      "winrate": 50.2,
+      "play_rate_pct": 1.98,
+      "median_networth_15": 6208
+    },
+    {
+      "hero_id": 83,
+      "hero_key": "treant",
+      "hero_name": "Hero 83",
+      "pos": "pos2",
+      "matches": 296,
+      "winrate": 39.2,
+      "play_rate_pct": 1.1,
+      "median_networth_15": 4533
+    },
+    {
+      "hero_id": 33,
+      "hero_key": "enigma",
+      "hero_name": "Hero 33",
+      "pos": "pos1",
+      "matches": 290,
+      "winrate": 40.3,
+      "play_rate_pct": 0.99,
+      "median_networth_15": 4205
+    },
+    {
+      "hero_id": 13,
+      "hero_key": "puck",
+      "hero_name": "Hero 13",
+      "pos": "pos1",
+      "matches": 289,
+      "winrate": 43.9,
+      "play_rate_pct": 0.66,
+      "median_networth_15": 5112
+    },
+    {
+      "hero_id": 58,
+      "hero_key": "enchantress",
+      "hero_name": "Hero 58",
+      "pos": "pos1",
+      "matches": 279,
+      "winrate": 41.9,
+      "play_rate_pct": 1.4,
+      "median_networth_15": 4513
+    },
+    {
+      "hero_id": 108,
+      "hero_key": "abyssal_underlord",
+      "hero_name": "Hero 108",
+      "pos": "pos1",
+      "matches": 278,
+      "winrate": 43.5,
+      "play_rate_pct": 0.41,
+      "median_networth_15": 4758
+    },
+    {
+      "hero_id": 10,
+      "hero_key": "morphling",
+      "hero_name": "Hero 10",
+      "pos": "pos3",
+      "matches": 276,
+      "winrate": 36.6,
+      "play_rate_pct": 0.93,
+      "median_networth_15": 4700
+    },
+    {
+      "hero_id": 95,
+      "hero_key": "troll_warlord",
+      "hero_name": "Hero 95",
+      "pos": "pos5",
+      "matches": 276,
+      "winrate": 38,
+      "play_rate_pct": 1.29,
+      "median_networth_15": 3934
+    },
+    {
+      "hero_id": 87,
+      "hero_key": "disruptor",
+      "hero_name": "Hero 87",
+      "pos": "pos3",
+      "matches": 272,
+      "winrate": 41.5,
+      "play_rate_pct": 0.38,
+      "median_networth_15": 3497
+    },
+    {
+      "hero_id": 37,
+      "hero_key": "warlock",
+      "hero_name": "Hero 37",
+      "pos": "pos1",
+      "matches": 270,
+      "winrate": 32.2,
+      "play_rate_pct": 0.37,
+      "median_networth_15": 3724
+    },
+    {
+      "hero_id": 83,
+      "hero_key": "treant",
+      "hero_name": "Hero 83",
+      "pos": "pos1",
+      "matches": 270,
+      "winrate": 35.9,
+      "play_rate_pct": 1,
+      "median_networth_15": 4339
+    },
+    {
+      "hero_id": 103,
+      "hero_key": "elder_titan",
+      "hero_name": "Hero 103",
+      "pos": "pos2",
+      "matches": 270,
+      "winrate": 47.4,
+      "play_rate_pct": 3.55,
+      "median_networth_15": 4476
+    },
+    {
+      "hero_id": 16,
+      "hero_key": "sand_king",
+      "hero_name": "Hero 16",
+      "pos": "pos1",
+      "matches": 269,
+      "winrate": 37.2,
+      "play_rate_pct": 0.67,
+      "median_networth_15": 4381
+    },
+    {
+      "hero_id": 82,
+      "hero_key": "meepo",
+      "hero_name": "Hero 82",
+      "pos": "pos4",
+      "matches": 269,
+      "winrate": 42,
+      "play_rate_pct": 1.81,
+      "median_networth_15": 3618
+    },
+    {
+      "hero_id": 46,
+      "hero_key": "templar_assassin",
+      "hero_name": "Hero 46",
+      "pos": "pos4",
+      "matches": 264,
+      "winrate": 37.1,
+      "play_rate_pct": 0.74,
+      "median_networth_15": 3994
+    },
+    {
+      "hero_id": 60,
+      "hero_key": "night_stalker",
+      "hero_name": "Hero 60",
+      "pos": "pos5",
+      "matches": 264,
+      "winrate": 48.5,
+      "play_rate_pct": 0.35,
+      "median_networth_15": 3348
+    },
+    {
+      "hero_id": 131,
+      "hero_key": "ringmaster",
+      "hero_name": "Hero 131",
+      "pos": "pos2",
+      "matches": 264,
+      "winrate": 36.4,
+      "play_rate_pct": 0.71,
+      "median_networth_15": 4549
+    },
+    {
+      "hero_id": 68,
+      "hero_key": "ancient_apparition",
+      "hero_name": "Hero 68",
+      "pos": "pos1",
+      "matches": 258,
+      "winrate": 41.1,
+      "play_rate_pct": 0.42,
+      "median_networth_15": 4056
+    },
+    {
+      "hero_id": 3,
+      "hero_key": "bane",
+      "hero_name": "Hero 3",
+      "pos": "pos3",
+      "matches": 252,
+      "winrate": 43.7,
+      "play_rate_pct": 0.92,
+      "median_networth_15": 4164
+    },
+    {
+      "hero_id": 103,
+      "hero_key": "elder_titan",
+      "hero_name": "Hero 103",
+      "pos": "pos1",
+      "matches": 232,
+      "winrate": 45.3,
+      "play_rate_pct": 3.05,
+      "median_networth_15": 4839
+    },
+    {
+      "hero_id": 78,
+      "hero_key": "brewmaster",
+      "hero_name": "Hero 78",
+      "pos": "pos5",
+      "matches": 230,
+      "winrate": 45.2,
+      "play_rate_pct": 1.98,
+      "median_networth_15": 3069
+    },
+    {
+      "hero_id": 46,
+      "hero_key": "templar_assassin",
+      "hero_name": "Hero 46",
+      "pos": "pos5",
+      "matches": 226,
+      "winrate": 31.4,
+      "play_rate_pct": 0.63,
+      "median_networth_15": 3679
+    },
+    {
+      "hero_id": 111,
+      "hero_key": "oracle",
+      "hero_name": "Hero 111",
+      "pos": "pos3",
+      "matches": 225,
+      "winrate": 40.4,
+      "play_rate_pct": 0.66,
+      "median_networth_15": 4032
+    },
+    {
+      "hero_id": 49,
+      "hero_key": "dragon_knight",
+      "hero_name": "Hero 49",
+      "pos": "pos5",
+      "matches": 224,
+      "winrate": 42.9,
+      "play_rate_pct": 0.56,
+      "median_networth_15": 3532
+    },
+    {
+      "hero_id": 50,
+      "hero_key": "dazzle",
+      "hero_name": "Hero 50",
+      "pos": "pos1",
+      "matches": 219,
+      "winrate": 38.4,
+      "play_rate_pct": 0.51,
+      "median_networth_15": 4152
+    },
+    {
+      "hero_id": 61,
+      "hero_key": "broodmother",
+      "hero_name": "Hero 61",
+      "pos": "pos4",
+      "matches": 216,
+      "winrate": 31.5,
+      "play_rate_pct": 1.11,
+      "median_networth_15": 3444
+    },
+    {
+      "hero_id": 96,
+      "hero_key": "centaur",
+      "hero_name": "Hero 96",
+      "pos": "pos1",
+      "matches": 215,
+      "winrate": 48.8,
+      "play_rate_pct": 0.39,
+      "median_networth_15": 4636
+    },
+    {
+      "hero_id": 55,
+      "hero_key": "dark_seer",
+      "hero_name": "Hero 55",
+      "pos": "pos1",
+      "matches": 213,
+      "winrate": 38.5,
+      "play_rate_pct": 1.38,
+      "median_networth_15": 4673
+    },
+    {
+      "hero_id": 131,
+      "hero_key": "ringmaster",
+      "hero_name": "Hero 131",
+      "pos": "pos3",
+      "matches": 204,
+      "winrate": 39.2,
+      "play_rate_pct": 0.54,
+      "median_networth_15": 3552
+    },
+    {
+      "hero_id": 82,
+      "hero_key": "meepo",
+      "hero_name": "Hero 82",
+      "pos": "pos5",
+      "matches": 197,
+      "winrate": 34,
+      "play_rate_pct": 1.32,
+      "median_networth_15": 3580
+    },
+    {
+      "hero_id": 10,
+      "hero_key": "morphling",
+      "hero_name": "Hero 10",
+      "pos": "pos4",
+      "matches": 180,
+      "winrate": 37.2,
+      "play_rate_pct": 0.61,
+      "median_networth_15": 3100
+    },
+    {
+      "hero_id": 61,
+      "hero_key": "broodmother",
+      "hero_name": "Hero 61",
+      "pos": "pos5",
+      "matches": 161,
+      "winrate": 28.6,
+      "play_rate_pct": 0.83,
+      "median_networth_15": 3300
+    },
+    {
+      "hero_id": 79,
+      "hero_key": "shadow_demon",
+      "hero_name": "Hero 79",
+      "pos": "pos3",
+      "matches": 159,
+      "winrate": 36.5,
+      "play_rate_pct": 0.84,
+      "median_networth_15": 3874
+    },
+    {
+      "hero_id": 65,
+      "hero_key": "batrider",
+      "hero_name": "Hero 65",
+      "pos": "pos1",
+      "matches": 158,
+      "winrate": 43.7,
+      "play_rate_pct": 1.22,
+      "median_networth_15": 4625
+    },
+    {
+      "hero_id": 78,
+      "hero_key": "brewmaster",
+      "hero_name": "Hero 78",
+      "pos": "pos1",
+      "matches": 155,
+      "winrate": 47.7,
+      "play_rate_pct": 1.34,
+      "median_networth_15": 5142
+    },
+    {
+      "hero_id": 45,
+      "hero_key": "pugna",
+      "hero_name": "Hero 45",
+      "pos": "pos1",
+      "matches": 146,
+      "winrate": 37,
+      "play_rate_pct": 0.37,
+      "median_networth_15": 4085
+    },
+    {
+      "hero_id": 77,
+      "hero_key": "lycan",
+      "hero_name": "Hero 77",
+      "pos": "pos5",
+      "matches": 136,
+      "winrate": 45.6,
+      "play_rate_pct": 1.2,
+      "median_networth_15": 3319
+    },
+    {
+      "hero_id": 107,
+      "hero_key": "earth_spirit",
+      "hero_name": "Hero 107",
+      "pos": "pos1",
+      "matches": 131,
+      "winrate": 38.2,
+      "play_rate_pct": 0.41,
+      "median_networth_15": 4582
+    },
+    {
+      "hero_id": 92,
+      "hero_key": "visage",
+      "hero_name": "Hero 92",
+      "pos": "pos1",
+      "matches": 128,
+      "winrate": 46.9,
+      "play_rate_pct": 0.95,
+      "median_networth_15": 5321
+    },
+    {
+      "hero_id": 111,
+      "hero_key": "oracle",
+      "hero_name": "Hero 111",
+      "pos": "pos1",
+      "matches": 121,
+      "winrate": 27.3,
+      "play_rate_pct": 0.35,
+      "median_networth_15": 3559
+    },
+    {
+      "hero_id": 79,
+      "hero_key": "shadow_demon",
+      "hero_name": "Hero 79",
+      "pos": "pos1",
+      "matches": 108,
+      "winrate": 41.7,
+      "play_rate_pct": 0.57,
+      "median_networth_15": 3950
+    },
+    {
+      "hero_id": 137,
+      "hero_key": "primal_beast",
+      "hero_name": "Hero 137",
+      "pos": "pos1",
+      "matches": 105,
+      "winrate": 41.9,
+      "play_rate_pct": 0.32,
+      "median_networth_15": 4744
+    },
+    {
+      "hero_id": 66,
+      "hero_key": "chen",
+      "hero_name": "Hero 66",
+      "pos": "pos2",
+      "matches": 103,
+      "winrate": 30.1,
+      "play_rate_pct": 2.45,
+      "median_networth_15": 4434
+    },
+    {
+      "hero_id": 3,
+      "hero_key": "bane",
+      "hero_name": "Hero 3",
+      "pos": "pos1",
+      "matches": 85,
+      "winrate": 29.4,
+      "play_rate_pct": 0.31,
+      "median_networth_15": 4069
+    },
+    {
+      "hero_id": 155,
+      "hero_key": "largo",
+      "hero_name": "Hero 155",
+      "pos": "pos1",
+      "matches": 84,
+      "winrate": 40.5,
+      "play_rate_pct": 0.51,
+      "median_networth_15": 4666
+    },
+    {
+      "hero_id": 66,
+      "hero_key": "chen",
+      "hero_name": "Hero 66",
+      "pos": "pos3",
+      "matches": 72,
+      "winrate": 37.5,
+      "play_rate_pct": 1.71,
+      "median_networth_15": 4067
+    },
+    {
+      "hero_id": 66,
+      "hero_key": "chen",
+      "hero_name": "Hero 66",
+      "pos": "pos1",
+      "matches": 70,
+      "winrate": 35.7,
+      "play_rate_pct": 1.66,
+      "median_networth_15": 4258
+    }
+  ]
+}

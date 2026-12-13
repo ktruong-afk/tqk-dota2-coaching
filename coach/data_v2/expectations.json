@@ -1,0 +1,1036 @@
+{
+  "_note": "Bài kiểm tra kiến thức Dota 2 kinh điển (Hero vs Hero & Item vs Hero) phục vụ kiểm chứng tự động cho Counter Engine và LoRA Coach",
+  "pairs": [
+    {
+      "target": "antimage",
+      "phase": "giữa",
+      "strong": [
+        "silencer",
+        "lion",
+        "death_prophet",
+        "legion_commander",
+        "bloodseeker"
+      ],
+      "weak": [
+        "medusa",
+        "storm_spirit",
+        "leshrac",
+        "tinker"
+      ],
+      "why": "Câm, choáng và Duel ngắt Blink trước khi AM bật Counterspell; AM khắc cứng hero phụ thuộc mana lớn.",
+      "confidence": "high"
+    },
+    {
+      "target": "huskar",
+      "phase": "đầu",
+      "strong": [
+        "viper",
+        "ancient_apparition",
+        "necrolyte",
+        "axe"
+      ],
+      "weak": [
+        "templar_assassin",
+        "dragon_knight",
+        "ember_spirit"
+      ],
+      "why": "Viper có Nethertoxin Break tắt Berserker's Blood, AA chặn hoàn toàn hồi máu; Huskar đè nẹp tướng cận chiến và đánh lan.",
+      "confidence": "high"
+    },
+    {
+      "target": "axe",
+      "phase": "đầu",
+      "strong": [
+        "venomancer",
+        "viper",
+        "necrolyte",
+        "ursa"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "broodmother",
+        "dazzle",
+        "marci"
+      ],
+      "why": "Sát thương phép và đánh xa thả diều Axe không cho tiếp cận; Axe đè bẹp các hero tạo nhiều ảo ảnh / đệ nhờ Counter Helix.",
+      "confidence": "high"
+    },
+    {
+      "target": "phantom_assassin",
+      "phase": "giữa",
+      "strong": [
+        "axe",
+        "tinker",
+        "lion",
+        "lina",
+        "centaur"
+      ],
+      "weak": [
+        "sniper",
+        "drow_ranger",
+        "crystal_maiden"
+      ],
+      "why": "Burst phép lớn hạ PA trước khi BKB; Axe Call buộc PA tự đánh mình chết; PA lao vào oneshot tướng tầm xa mỏng máu.",
+      "confidence": "high"
+    },
+    {
+      "target": "slark",
+      "phase": "giữa",
+      "strong": [
+        "bloodseeker",
+        "disruptor",
+        "ancient_apparition",
+        "legion_commander"
+      ],
+      "weak": [
+        "drow_ranger",
+        "spectre",
+        "medusa"
+      ],
+      "why": "Bloodseeker Rupture và Thirst lộ tàng hình triệt tiêu nội tại Shadow Dance; Disruptor Static Storm chặn Dark Pact.",
+      "confidence": "high"
+    },
+    {
+      "target": "medusa",
+      "phase": "cuối",
+      "strong": [
+        "antimage",
+        "nyx_assassin",
+        "invoker"
+      ],
+      "weak": [
+        "chaos_knight",
+        "phantom_lancer",
+        "enigma"
+      ],
+      "why": "Mana Burn đốt cạn bể mana của Mana Shield khiến Medusa chết cực nhanh; Medusa khắc cứng hero phân bóng nhờ Split Shot.",
+      "confidence": "high"
+    },
+    {
+      "target": "bristleback",
+      "phase": "giữa",
+      "strong": [
+        "viper",
+        "slark",
+        "legion_commander"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "chaos_knight",
+        "pudge"
+      ],
+      "why": "Break từ Nethertoxin hoặc Silver Edge tắt hoàn toàn giảm sát thương lưng và Quill Spray tự động.",
+      "confidence": "high"
+    },
+    {
+      "target": "storm_spirit",
+      "phase": "giữa",
+      "strong": [
+        "silencer",
+        "disruptor",
+        "doom_bringer",
+        "puck"
+      ],
+      "weak": [
+        "sniper",
+        "tinker",
+        "zuus"
+      ],
+      "why": "Silence tức thì ngăn Ball Lightning bay lượn; Doom khóa vĩnh viễn trong giao tranh.",
+      "confidence": "high"
+    },
+    {
+      "target": "morphling",
+      "phase": "giữa",
+      "strong": [
+        "ancient_apparition",
+        "lion",
+        "lina",
+        "axe"
+      ],
+      "weak": [
+        "life_stealer",
+        "drow_ranger",
+        "sniper"
+      ],
+      "why": "AA Ice Blast khóa cứng Attribute Shift khiến Morphling không thể chuyển máu; Axe Culling Blade chặt ngay khi hạ máu thấp.",
+      "confidence": "high"
+    },
+    {
+      "target": "ursa",
+      "phase": "đầu",
+      "strong": [
+        "venomancer",
+        "viper",
+        "razor",
+        "windrunner"
+      ],
+      "weak": [
+        "life_stealer",
+        "pudge",
+        "abyssal_underlord"
+      ],
+      "why": "Kite làm chậm và tước sát thương (Razor Static Link) hoặc né đòn đánh (Windrun) vô hiệu hóa Fury Swipes.",
+      "confidence": "high"
+    },
+    {
+      "target": "meepo",
+      "phase": "giữa",
+      "strong": [
+        "winter_wyvern",
+        "earthshaker",
+        "sven",
+        "elder_titan"
+      ],
+      "weak": [
+        "antimage",
+        "storm_spirit",
+        "clinkz"
+      ],
+      "why": "Winter's Curse bắt đàn Meepo tự đập chết lẫn nhau; Echo Slam khuếch đại sát thương theo số lượng đệ.",
+      "confidence": "high"
+    },
+    {
+      "target": "spectre",
+      "phase": "cuối",
+      "strong": [
+        "viper",
+        "slark",
+        "necrolyte",
+        "undying"
+      ],
+      "weak": [
+        "sniper",
+        "drow_ranger",
+        "tinker"
+      ],
+      "why": "Break tắt phản sát thương Dispersion; Reaper's Scythe kết liễu khi máu trâu giảm; Spectre Haunt săn lùng tướng mỏng manh phía sau.",
+      "confidence": "high"
+    },
+    {
+      "target": "tinker",
+      "phase": "giữa",
+      "strong": [
+        "spectre",
+        "storm_spirit",
+        "rattletrap",
+        "nyx_assassin"
+      ],
+      "weak": [
+        "broodmother",
+        "lycan",
+        "venomancer"
+      ],
+      "why": "Clockwerk Hookshot và Spectre Haunt áp sát bắt bớ trong lùm cây ngắt Rearm liên tục.",
+      "confidence": "high"
+    },
+    {
+      "target": "faceless_void",
+      "phase": "cuối",
+      "strong": [
+        "vengefulspirit",
+        "shadow_demon",
+        "obsidian_destroyer",
+        "pudge"
+      ],
+      "weak": [
+        "antimage",
+        "weaver",
+        "storm_spirit"
+      ],
+      "why": "Vengeful Swap cứu đồng đội bị nhốt trong Chronosphere; OD banish đồng đội ra khỏi tầm chém của Void.",
+      "confidence": "high"
+    },
+    {
+      "target": "sniper",
+      "phase": "giữa",
+      "strong": [
+        "spirit_breaker",
+        "spectre",
+        "storm_spirit",
+        "rattletrap"
+      ],
+      "weak": [
+        "drow_ranger",
+        "medusa",
+        "viper"
+      ],
+      "why": "Tướng lao vào áp sát chớp nhoáng (Charge, Haunt, Hookshot) bắt chết Sniper đứng từ xa xả đạn.",
+      "confidence": "high"
+    },
+    {
+      "target": "drow_ranger",
+      "phase": "giữa",
+      "strong": [
+        "phantom_assassin",
+        "slark",
+        "axe",
+        "mars"
+      ],
+      "weak": [
+        "terrorblade",
+        "morphling",
+        "viper"
+      ],
+      "why": "Khi kẻ địch đứng sát trong 400 range, Marksmanship bị tắt mất toàn bộ xuyên giáp và bonus Agility.",
+      "confidence": "high"
+    },
+    {
+      "target": "troll_warlord",
+      "phase": "cuối",
+      "strong": [
+        "axe",
+        "winter_wyvern",
+        "bane",
+        "shadow_demon"
+      ],
+      "weak": [
+        "antimage",
+        "huskar",
+        "life_stealer"
+      ],
+      "why": "Battle Trance không thể dừng đánh; Axe hú hoặc Winter Curse ép Troll đập đồng đội hoặc bị khống chế xuyên suốt.",
+      "confidence": "high"
+    },
+    {
+      "target": "necrolyte",
+      "phase": "giữa",
+      "strong": [
+        "ancient_apparition",
+        "antimage",
+        "silencer"
+      ],
+      "weak": [
+        "huskar",
+        "axe",
+        "pudge"
+      ],
+      "why": "Ghost Shroud tự biến thành Ethereal khiến Necro bị dính thêm 40% sát thương phép và dễ bị Nullifier gỡ sạch.",
+      "confidence": "high"
+    },
+    {
+      "target": "alchemist",
+      "phase": "giữa",
+      "strong": [
+        "ancient_apparition",
+        "slardar",
+        "ursa"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "spectre",
+        "chaos_knight"
+      ],
+      "why": "Chemical Rage dựa hoàn toàn vào hồi máu khủng khiếp; AA và Vessel triệt tiêu sạch lượng máu hồi.",
+      "confidence": "high"
+    },
+    {
+      "target": "enigma",
+      "phase": "cuối",
+      "strong": [
+        "silencer",
+        "rubick",
+        "vengefulspirit",
+        "sniper"
+      ],
+      "weak": [
+        "meepo",
+        "chaos_knight",
+        "phantom_lancer"
+      ],
+      "why": "Global Silence ngắt Black Hole ngay lập tức từ bất kỳ đâu trên bản đồ xuyên cả BKB.",
+      "confidence": "high"
+    },
+    {
+      "target": "weaver",
+      "phase": "giữa",
+      "strong": [
+        "bloodseeker",
+        "slardar",
+        "bounty_hunter",
+        "disruptor"
+      ],
+      "weak": [
+        "life_stealer",
+        "ursa",
+        "skeleton_king"
+      ],
+      "why": "Rupture ngăn Shukuchi chạy trốn; True Sight từ Corrosive Haze và Track tước bỏ hoàn toàn tàng hình.",
+      "confidence": "high"
+    },
+    {
+      "target": "pudge",
+      "phase": "đầu",
+      "strong": [
+        "life_stealer",
+        "ursa",
+        "slark",
+        "viper"
+      ],
+      "weak": [
+        "sniper",
+        "crystal_maiden",
+        "drow_ranger"
+      ],
+      "why": "Lifestealer Feast hút máu theo % máu tối đa cực lớn của Pudge; Rot làm Pudge tự thiêu máu mình.",
+      "confidence": "high"
+    },
+    {
+      "target": "invoker",
+      "phase": "giữa",
+      "strong": [
+        "nyx_assassin",
+        "silencer",
+        "faceless_void"
+      ],
+      "weak": [
+        "obsidian_destroyer",
+        "nevermore",
+        "queenofpain"
+      ],
+      "why": "Nyx Spiked Carapace chặn combo AOE; Mana Burn phản sát thương lớn theo lượng Int khổng lồ của Invoker.",
+      "confidence": "high"
+    },
+    {
+      "target": "legion_commander",
+      "phase": "giữa",
+      "strong": [
+        "dazzle",
+        "winter_wyvern",
+        "shadow_demon",
+        "oracle"
+      ],
+      "weak": [
+        "antimage",
+        "clinkz",
+        "weaver"
+      ],
+      "why": "Shallow Grave và False Promise ngăn kẻ địch chết trong Duel, làm LC mất cơ hội cộng sát thương vĩnh viễn.",
+      "confidence": "high"
+    },
+    {
+      "target": "windrunner",
+      "phase": "giữa",
+      "strong": [
+        "axe",
+        "centaur"
+      ],
+      "weak": [
+        "ursa",
+        "troll_warlord",
+        "sven"
+      ],
+      "why": "Focus Fire bắn cực nhanh tự sát trước Blade Mail của Axe / Centaur; True Strike từ MKB xuyên qua Windrun.",
+      "confidence": "high"
+    },
+    {
+      "target": "life_stealer",
+      "phase": "cuối",
+      "strong": [
+        "ursa",
+        "slardar",
+        "razor",
+        "bane"
+      ],
+      "weak": [
+        "pudge",
+        "spectre",
+        "centaur"
+      ],
+      "why": "Rage chỉ miễn phép; sát thương vật lý vượt trội và trừ giáp của Slardar/Ursa xé xác Lifestealer.",
+      "confidence": "high"
+    },
+    {
+      "target": "chaos_knight",
+      "phase": "giữa",
+      "strong": [
+        "sven",
+        "earthshaker",
+        "medusa",
+        "sand_king"
+      ],
+      "weak": [
+        "bane",
+        "doom_bringer"
+      ],
+      "why": "Đòn đánh lan chém quét (Great Cleave) và Echo Slam dọn sạch toàn bộ dàn bóng Phantasm trong 1 nốt nhạc.",
+      "confidence": "high"
+    },
+    {
+      "target": "terrorblade",
+      "phase": "cuối",
+      "strong": [
+        "tinker",
+        "zuus",
+        "lina",
+        "axe"
+      ],
+      "weak": [
+        "antimage",
+        "drow_ranger",
+        "templar_assassin"
+      ],
+      "why": "TB giáp vật lý cực cao nhưng kháng phép cơ bản thấp, cực sợ dồn sát thương phép lớn và Axe Call.",
+      "confidence": "high"
+    },
+    {
+      "target": "zuus",
+      "phase": "giữa",
+      "strong": [
+        "antimage",
+        "phantom_assassin",
+        "spectre"
+      ],
+      "weak": [
+        "tinker",
+        "pugna",
+        "necrolyte"
+      ],
+      "why": "Kháng phép và thu hẹp khoảng cách nhanh khiến Zeus mỏng máu bị hạ gục trước khi kịp xả chiêu.",
+      "confidence": "high"
+    },
+    {
+      "target": "pugna",
+      "phase": "giữa",
+      "strong": [
+        "nyx_assassin",
+        "antimage",
+        "rattletrap"
+      ],
+      "weak": [
+        "skywrath_mage",
+        "leshrac",
+        "lina"
+      ],
+      "why": "Nether Ward trừng phạt những hero dùng mana liên tục; nhưng Pugna cực mỏng trước sát thương áp sát vật lý.",
+      "confidence": "high"
+    },
+    {
+      "target": "shredder",
+      "phase": "đầu",
+      "strong": [
+        "viper",
+        "silencer",
+        "ursa"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "broodmother",
+        "naga_siren"
+      ],
+      "why": "Break tắt Reactive Armor; sát thương thuần và phép từ xa cấu rỉa khiến Timber không tích được giáp.",
+      "confidence": "high"
+    },
+    {
+      "target": "sven",
+      "phase": "giữa",
+      "strong": [
+        "razor",
+        "winter_wyvern",
+        "troll_warlord"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "meepo",
+        "chaos_knight"
+      ],
+      "why": "Static Link hút sạch damage God's Strength; Disarm từ Halberd khiến Sven bị thả diều suốt thời gian bật ulti.",
+      "confidence": "high"
+    },
+    {
+      "target": "clinkz",
+      "phase": "giữa",
+      "strong": [
+        "bounty_hunter",
+        "slardar"
+      ],
+      "weak": [
+        "sniper",
+        "drow_ranger",
+        "shadow_shaman"
+      ],
+      "why": "Track và Corrosive Haze tước đi khả năng tàng hình bắt lẻ; Ghost Scepter vô hiệu hóa loạt đòn bắn Tar Bomb.",
+      "confidence": "high"
+    },
+    {
+      "target": "ursa",
+      "phase": "giữa",
+      "strong": [
+        "windrunner",
+        "viper"
+      ],
+      "weak": [
+        "abyssal_underlord",
+        "tidehunter",
+        "pudge"
+      ],
+      "why": "Halberd Disarm 3.5s và Ghost Scepter làm Ursa không thể tích Overpower / Fury Swipes.",
+      "confidence": "high"
+    },
+    {
+      "target": "riki",
+      "phase": "giữa",
+      "strong": [
+        "slardar",
+        "bounty_hunter"
+      ],
+      "weak": [
+        "antimage",
+        "storm_spirit",
+        "queenofpain"
+      ],
+      "why": "True sight liên tục triệt tiêu Cloak and Dagger; Force Staff đẩy đồng đội thoát khỏi Smoke Screen dễ dàng.",
+      "confidence": "high"
+    },
+    {
+      "target": "queenofpain",
+      "phase": "đầu",
+      "strong": [
+        "puck",
+        "silencer",
+        "disruptor"
+      ],
+      "weak": [
+        "nevermore",
+        "invoker",
+        "storm_spirit"
+      ],
+      "why": "Silence khóa chặt Blink khiến QoP không thể lao vào xả chiêu hay rút lui an toàn.",
+      "confidence": "high"
+    },
+    {
+      "target": "ember_spirit",
+      "phase": "giữa",
+      "strong": [
+        "lion",
+        "shadow_shaman",
+        "silencer"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "terrorblade",
+        "naga_siren"
+      ],
+      "why": "Khống chế chuỗi tức thì (Hex, Silence) ngăn Remnant tẩu thoát; Ember rất mỏng máu nếu dính stun.",
+      "confidence": "high"
+    },
+    {
+      "target": "void_spirit",
+      "phase": "giữa",
+      "strong": [
+        "silencer",
+        "disruptor",
+        "lion"
+      ],
+      "weak": [
+        "sniper",
+        "zuus",
+        "lina"
+      ],
+      "why": "Cơ động dựa vào 4 skill lướt và biến mất; chỉ cần dính Silence hoặc Hex là bốc hơi.",
+      "confidence": "high"
+    },
+    {
+      "target": "razor",
+      "phase": "đầu",
+      "strong": [
+        "queenofpain",
+        "weaver",
+        "antimage"
+      ],
+      "weak": [
+        "ursa",
+        "troll_warlord",
+        "life_stealer"
+      ],
+      "why": "Kỹ năng cơ động phá vỡ sợi dây hút sát thương Static Link dễ dàng.",
+      "confidence": "high"
+    },
+    {
+      "target": "dragon_knight",
+      "phase": "giữa",
+      "strong": [
+        "viper",
+        "slardar",
+        "necrolyte"
+      ],
+      "weak": [
+        "templar_assassin",
+        "windrunner",
+        "clinkz"
+      ],
+      "why": "Corrosive Skin và Break từ Nethertoxin xóa bỏ hồi máu và giáp khủng của Dragon Blood.",
+      "confidence": "high"
+    },
+    {
+      "target": "templar_assassin",
+      "phase": "đầu",
+      "strong": [
+        "venomancer",
+        "viper",
+        "jakiro",
+        "batrider"
+      ],
+      "weak": [
+        "lion",
+        "lina",
+        "zuus"
+      ],
+      "why": "Sát thương theo thời gian (DoT) nhiều đợt bóc sạch toàn bộ các lớp khiên Refraction trong nháy mắt.",
+      "confidence": "high"
+    },
+    {
+      "target": "bloodseeker",
+      "phase": "giữa",
+      "strong": [
+        "medusa",
+        "morphling",
+        "omniknight"
+      ],
+      "weak": [
+        "slark",
+        "weaver",
+        "clinkz"
+      ],
+      "why": "Khi dính Rupture đứng yên hoặc dùng Town Portal Scroll dịch chuyển về hồ máu ngay trước mặt BS.",
+      "confidence": "high"
+    },
+    {
+      "target": "skeleton_king",
+      "phase": "cuối",
+      "strong": [
+        "antimage",
+        "phantom_lancer",
+        "invoker"
+      ],
+      "weak": [
+        "doom_bringer",
+        "legion_commander",
+        "bane"
+      ],
+      "why": "Đốt sạch mana khiến Reincarnation không đủ 180 mana để hồi sinh (khi chưa có level 20 không tốn mana).",
+      "confidence": "high"
+    },
+    {
+      "target": "enchantress",
+      "phase": "đầu",
+      "strong": [
+        "lina",
+        "lion",
+        "tinker"
+      ],
+      "weak": [
+        "ursa",
+        "troll_warlord",
+        "sniper"
+      ],
+      "why": "Untouchable chỉ làm chậm tốc đánh thường; sát thương phép dồn hạ gục Enchantress cực nhanh.",
+      "confidence": "high"
+    },
+    {
+      "target": "batrider",
+      "phase": "giữa",
+      "strong": [
+        "abaddon",
+        "legion_commander"
+      ],
+      "weak": [
+        "crystal_maiden",
+        "dragon_knight",
+        "pudge"
+      ],
+      "why": "Strong dispel từ Aphotic Shield và Press the Attack gỡ đứt sợi dây kéo Flaming Lasso ngay tức thì.",
+      "confidence": "high"
+    },
+    {
+      "target": "bane",
+      "phase": "giữa",
+      "strong": [
+        "rubick",
+        "silencer",
+        "abaddon"
+      ],
+      "weak": [
+        "storm_spirit",
+        "weaver",
+        "slark"
+      ],
+      "why": "Fiend's Grip là kỹ năng channel đơn mục tiêu kéo dài; Silence hoặc Strong dispel ngắt chiêu lập tức.",
+      "confidence": "high"
+    },
+    {
+      "target": "rubick",
+      "phase": "giữa",
+      "strong": [
+        "clinkz",
+        "riki",
+        "phantom_assassin"
+      ],
+      "weak": [
+        "tidehunter",
+        "enigma",
+        "magnataur"
+      ],
+      "why": "Rubick máu mỏng, cực kỳ dễ bị các sát thủ tàng hình bắt lẻ trước khi kịp cướp phép quan trọng.",
+      "confidence": "high"
+    },
+    {
+      "target": "magnataur",
+      "phase": "cuối",
+      "strong": [
+        "rubick",
+        "silencer",
+        "spirit_breaker"
+      ],
+      "weak": [
+        "phantom_lancer",
+        "meepo",
+        "chaos_knight"
+      ],
+      "why": "Reverse Polarity có động tác vung tay; Silence hoặc khống chế nhanh ngắt chiêu hoặc cướp ngược lại.",
+      "confidence": "high"
+    },
+    {
+      "target": "dark_seer",
+      "phase": "giữa",
+      "strong": [
+        "oracle",
+        "shadow_demon"
+      ],
+      "weak": [
+        "treant",
+        "rattletrap",
+        "tidehunter"
+      ],
+      "why": "Dispel gỡ sạch Ion Shell và Surge khiến Dark Seer mất toàn bộ công cụ đẩy đường và tăng tốc.",
+      "confidence": "high"
+    },
+    {
+      "target": "abaddon",
+      "phase": "cuối",
+      "strong": [
+        "shadow_demon",
+        "obsidian_destroyer"
+      ],
+      "weak": [
+        "lion",
+        "lina",
+        "necrolyte"
+      ],
+      "why": "Khi Borrowed Time tự bật, Banish hoặc lốc Eul giam giữ Abaddon trong 2.5s không cho đánh hồi máu.",
+      "confidence": "high"
+    }
+  ],
+  "item_facts": [
+    {
+      "item": "black_king_bar",
+      "vs": "axe",
+      "helps": false,
+      "why": "Berserker's Call, Counter Helix và Culling Blade đều là kỹ năng xuyên BKB hoàn toàn.",
+      "confidence": "high"
+    },
+    {
+      "item": "black_king_bar",
+      "vs": "bane",
+      "helps": false,
+      "why": "Fiend's Grip xuyên BKB giữ chân nạn nhân suốt 6 giây.",
+      "confidence": "high"
+    },
+    {
+      "item": "black_king_bar",
+      "vs": "beastmaster",
+      "helps": false,
+      "why": "Primal Roar là choáng xuyên BKB kéo dài tới 4 giây.",
+      "confidence": "high"
+    },
+    {
+      "item": "black_king_bar",
+      "vs": "magnataur",
+      "helps": false,
+      "why": "Reverse Polarity gom và làm choáng nạn nhân xuyên qua miễn nhiễm phép.",
+      "confidence": "high"
+    },
+    {
+      "item": "black_king_bar",
+      "vs": "legion_commander",
+      "helps": false,
+      "why": "Duel ép buộc tấn công và xuyên hoàn toàn miễn nhiễm phép BKB.",
+      "confidence": "high"
+    },
+    {
+      "item": "black_king_bar",
+      "vs": "faceless_void",
+      "helps": false,
+      "why": "Chronosphere nhốt bất kỳ đơn vị nào bên trong kể cả khi đang bật BKB.",
+      "confidence": "high"
+    },
+    {
+      "item": "silver_edge",
+      "vs": "bristleback",
+      "helps": true,
+      "why": "Đòn đánh sau tàng hình áp dụng Break tắt hoàn toàn nội tại giảm sát thương lưng Bristleback.",
+      "confidence": "high"
+    },
+    {
+      "item": "silver_edge",
+      "vs": "phantom_assassin",
+      "helps": true,
+      "why": "Break tắt sạch nội tại né đòn Blur và chí mạng Coup de Grace của PA.",
+      "confidence": "high"
+    },
+    {
+      "item": "silver_edge",
+      "vs": "spectre",
+      "helps": true,
+      "why": "Break tắt phản sát thương Dispersion và cô lập sát thương Desolate.",
+      "confidence": "high"
+    },
+    {
+      "item": "silver_edge",
+      "vs": "huskar",
+      "helps": true,
+      "why": "Break tắt Berserker's Blood khiến Huskar mất toàn bộ tốc đánh và kháng phép khi thấp máu.",
+      "confidence": "high"
+    },
+    {
+      "item": "silver_edge",
+      "vs": "shredder",
+      "helps": true,
+      "why": "Break tắt Reactive Armor ngăn Timber tích giáp và hồi phục máu.",
+      "confidence": "high"
+    },
+    {
+      "item": "spirit_vessel",
+      "vs": "huskar",
+      "helps": true,
+      "why": "Giảm 45% hồi máu và rút 4% máu hiện tại mỗi giây triệt tiêu khả năng lật kèo của Huskar.",
+      "confidence": "high"
+    },
+    {
+      "item": "spirit_vessel",
+      "vs": "morphling",
+      "helps": true,
+      "why": "Cắt giảm hồi máu khiến Morphling chuyển máu cực chậm và dễ bị sốc chết.",
+      "confidence": "high"
+    },
+    {
+      "item": "spirit_vessel",
+      "vs": "alchemist",
+      "helps": true,
+      "why": "Khắc chế trực tiếp lượng máu hồi khổng lồ từ chiêu cuối Chemical Rage.",
+      "confidence": "high"
+    },
+    {
+      "item": "spirit_vessel",
+      "vs": "slark",
+      "helps": true,
+      "why": "Ngăn Slark hồi phục thần tốc trong bóng tối của Shadow Dance.",
+      "confidence": "high"
+    },
+    {
+      "item": "diffusal_blade",
+      "vs": "medusa",
+      "helps": true,
+      "why": "Đốt cạn mana phá nát lớp lá chắn Mana Shield của Medusa.",
+      "confidence": "high"
+    },
+    {
+      "item": "diffusal_blade",
+      "vs": "skeleton_king",
+      "helps": true,
+      "why": "Đốt mana không cho WK đủ 180 mana kích hoạt hồi sinh Reincarnation.",
+      "confidence": "high"
+    },
+    {
+      "item": "ghost",
+      "vs": "phantom_assassin",
+      "helps": true,
+      "why": "Bật Ghost Scepter biến thành thể Ethereal miễn nhiễm 100% đòn đánh vật lý của PA.",
+      "confidence": "high"
+    },
+    {
+      "item": "ghost",
+      "vs": "ursa",
+      "helps": true,
+      "why": "Ngăn Ursa cào tích điểm Fury Swipes trong 4 giây, cứu mạng support.",
+      "confidence": "high"
+    },
+    {
+      "item": "ghost",
+      "vs": "juggernaut",
+      "helps": true,
+      "why": "Vô hiệu hóa toàn bộ sát thương chém vật lý trong thời gian Omnislash.",
+      "confidence": "high"
+    },
+    {
+      "item": "nullifier",
+      "vs": "necrolyte",
+      "helps": true,
+      "why": "Liên tục gỡ bỏ trạng thái Ghost Shroud ngăn Necro tàng hình miễn nhiễm vật lý.",
+      "confidence": "high"
+    },
+    {
+      "item": "nullifier",
+      "vs": "windrunner",
+      "helps": true,
+      "why": "Gỡ bỏ trạng thái Windrun khiến Windranger mất sạch né đòn và tốc độ di chuyển.",
+      "confidence": "high"
+    },
+    {
+      "item": "nullifier",
+      "vs": "ursa",
+      "helps": true,
+      "why": "Xóa buff Overpower ngay tức khắc làm Ursa mất tốc đánh cực đại.",
+      "confidence": "high"
+    },
+    {
+      "item": "monkey_king_bar",
+      "vs": "phantom_assassin",
+      "helps": true,
+      "why": "Cung cấp True Strike với 80% xác suất xuyên qua 50% né đòn từ Blur.",
+      "confidence": "high"
+    },
+    {
+      "item": "monkey_king_bar",
+      "vs": "windrunner",
+      "helps": true,
+      "why": "Đòn đánh trúng chắc chắn không bị trượt khi Windranger bật Windrun.",
+      "confidence": "high"
+    },
+    {
+      "item": "manta",
+      "vs": "silencer",
+      "helps": true,
+      "why": "Kích hoạt tạo bóng giải trừ (basic dispel) hiệu ứng câm của Last Word và Global Silence.",
+      "confidence": "high"
+    },
+    {
+      "item": "manta",
+      "vs": "treant",
+      "helps": true,
+      "why": "Tự do thoát khỏi trói Overgrowth bằng cách kích hoạt Manta Style.",
+      "confidence": "high"
+    },
+    {
+      "item": "sphere",
+      "vs": "legion_commander",
+      "helps": true,
+      "why": "Chặn hoàn toàn lượt thi triển Duel đơn mục tiêu của Legion Commander.",
+      "confidence": "high"
+    },
+    {
+      "item": "sphere",
+      "vs": "doom_bringer",
+      "helps": true,
+      "why": "Hấp thụ kỹ năng chiêu cuối Doom nhắm thẳng vào người mang Linken's.",
+      "confidence": "high"
+    },
+    {
+      "item": "heavens_halberd",
+      "vs": "ursa",
+      "helps": true,
+      "why": "Tước vũ khí (Disarm) 3.5 giây không thể bị giải bởi đòn cơ bản, khóa chân Ursa.",
+      "confidence": "high"
+    }
+  ]
+}

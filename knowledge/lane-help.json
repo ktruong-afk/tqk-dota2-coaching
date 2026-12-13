@@ -1,0 +1,26 @@
+{
+  "notes": "Khi bị đè lane: các lựa chọn theo loại lane. call = câu ngắn tiếng Anh để anh dán vào chat cho đồng đội (app chỉ chép vào bộ nhớ tạm, anh tự dán).",
+  "common": [
+    { "id": "sustain", "title": "Mua đồ hồi phục", "text": "Healing Salve, Tango, Clarity; Magic Stick / Wand nếu địch dùng phép nhiều. Gửi courier ngay." },
+    { "id": "xp", "title": "Đứng hút kinh nghiệm", "text": "Lùi về sau trụ nhưng vẫn trong tầm nhận kinh nghiệm của lính chết. Chỉ last hit lính dưới trụ, đừng giành máu với địch." }
+  ],
+  "byLane": {
+    "safe": [
+      { "id": "gank", "title": "Gọi đồng đội gank", "text": "Ping vị trí địch, nhờ mid / support kia xuống. Kéo địch về gần trụ mình rồi mới đánh.", "call": "Need help bot, they are 2 on me - gank pls" },
+      { "id": "pull", "title": "Kéo lính (cùng support)", "text": "Support kéo trại nhỏ lúc x:15 / x:45 để đợt lính về gần trụ mình, địch phải đứng sâu → dễ gank.", "call": "Pull the small camp at :15/:45 pls" },
+      { "id": "jungle", "title": "Vào rừng farm", "text": "Có Quelling Blade + hồi máu thì farm trại gần trụ mình, quay ra lane khi đợt lính đến trụ. Báo team biết lane trống.", "call": "Going jungle for a bit, lane too hard" },
+      { "id": "swap", "title": "Đổi lane", "text": "Đổi với offlaner / mid nếu đội hình địch khắc chế anh hẳn. Nên đổi trước phút 5.", "call": "Can we swap lanes? Bad matchup for me" }
+    ],
+    "off": [
+      { "id": "xp_off", "title": "Ưu tiên kinh nghiệm hơn last hit", "text": "Offlane bị đè là bình thường: đứng ở rìa tầm kinh nghiệm, lên cấp là thắng. Đừng chết." },
+      { "id": "gank", "title": "Gọi đồng đội gank", "text": "Báo cụ thể: 'carry địch không có thoát thân / support địch hay đứng xa'.", "call": "Their carry is free farming top, can someone gank?" },
+      { "id": "jungle", "title": "Đánh trại lớn / kéo trại", "text": "Kéo trại lớn vào đợt lính địch để làm hỏng lane của địch, rồi farm trại khi lane quá nguy hiểm.", "call": "Lane too hard, going to stack/farm jungle" },
+      { "id": "swap", "title": "Đổi lane", "text": "Đổi với mid / safe nếu không thể đứng nổi. Báo sớm.", "call": "Can we swap lanes? I can't stay in lane" }
+    ],
+    "mid": [
+      { "id": "rune", "title": "Lấy rune hồi phục", "text": "Canh power rune (từ 6:00, mỗi 2 phút) và bottle; về bờ sông kiểm tra rune trước đối thủ." },
+      { "id": "gank", "title": "Gọi rừng / support hỗ trợ", "text": "Báo khi địch mid dùng hết skill / đứng sâu.", "call": "Need help mid, rune control pls" },
+      { "id": "tower", "title": "Giữ lính dưới trụ", "text": "Để lính đẩy về trụ mình, đứng an toàn, mua thêm hồi phục.", "call": "" }
+    ]
+  }
+}

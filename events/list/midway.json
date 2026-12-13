@@ -1,0 +1,39 @@
+{
+  "id": "midway",
+  "title": "Midway of Madness",
+  "subtitle": "Patch 7.42b · sự kiện giữa mùa",
+  "patch": "7.42b",
+  "match": { "mapName": [], "customGameName": ["midway"] },
+  "sections": [
+    {
+      "title": "Giới thiệu",
+      "text": "Sự kiện giữa mùa có tướng riêng, đồ riêng và luật riêng. Mọi thứ đọc từ tệp JSON này, thêm sự kiện mới chỉ cần thêm một tệp.",
+      "bullets": [
+        "31 tướng mở dần qua 2 chương.",
+        "184 souvenir và 855 augment.",
+        "8 nhánh Strange Exchange, 117 món đồ."
+      ]
+    },
+    {
+      "title": "Cách chơi",
+      "bullets": [
+        "Chọn tướng đã mở khóa cho sự kiện.",
+        "Nhặt souvenir và augment trong trận để nâng cấp kỹ năng.",
+        "Đổi augment theo nhánh Strange Exchange khi đủ điều kiện."
+      ]
+    },
+    {
+      "title": "Tướng chương 1",
+      "heroes": [
+        "axe", "crystal_maiden", "dazzle", "gyrocopter", "hoodwink", "invoker",
+        "keeper_of_the_light", "kunkka", "legion_commander", "lina", "marci", "mars",
+        "mirana", "muerta", "oracle", "shredder", "snapfire", "sniper",
+        "spirit_breaker", "techies", "troll_warlord", "ursa", "venomancer", "void_spirit", "windrunner"
+      ]
+    },
+    {
+      "title": "Tướng chương 2",
+      "heroes": ["arc_warden", "dark_seer", "kez", "largo"]
+    }
+  ]
+}

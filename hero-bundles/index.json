@@ -1,0 +1,1642 @@
+{
+ "schema": "hero-bundles/1",
+ "builtAt": "2026-12-12T23:25:57.684Z",
+ "patch": "7.42",
+ "count": 127,
+ "files": {
+  "1": {
+   "key": "antimage",
+   "displayName": "Anti-Mage",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 296097,
+   "sha256": "8d3dc7acfddfafb0c35691df5811457b329eb3b94d5f26ebeabf0c40d4d47a21"
+  },
+  "2": {
+   "key": "axe",
+   "displayName": "Axe",
+   "primaryAttr": "str",
+   "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Carry"
+   ],
+   "bytes": 310771,
+   "sha256": "1cd5b95861aef29c2da0a0ecc10650cc6dfa6a6500c7a4a86567785983205f9d"
+  },
+  "3": {
+   "key": "bane",
+   "displayName": "Bane",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Durable"
+   ],
+   "bytes": 257924,
+   "sha256": "a0ad9fa8aac189dcf4488ae22cce7935c8377baeb8c24695eaee031c43150539"
+  },
+  "4": {
+   "key": "bloodseeker",
+   "displayName": "Bloodseeker",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "bytes": 277708,
+   "sha256": "67c12ab999b3f6294b2563eb0a3b2c4512e86b78123fb243105b96c864a7560f"
+  },
+  "5": {
+   "key": "crystal_maiden",
+   "displayName": "Crystal Maiden",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 259223,
+   "sha256": "3881f145435b23b7db2164561a4306590df4dd9b3c4713c07dfb7ea6a551f717"
+  },
+  "6": {
+   "key": "drow_ranger",
+   "displayName": "Drow Ranger",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Pusher"
+   ],
+   "bytes": 288880,
+   "sha256": "43290f69b90bec628ec6207d1cd29dbd5b644eb605e41cd7c6c4d9c51c15bff4"
+  },
+  "7": {
+   "key": "earthshaker",
+   "displayName": "Earthshaker",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 323302,
+   "sha256": "8c562db99f0fa59ea7b094ca2801f07ec2171c84f98d9ff68959f4483bd2c83c"
+  },
+  "8": {
+   "key": "juggernaut",
+   "displayName": "Juggernaut",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Escape"
+   ],
+   "bytes": 292252,
+   "sha256": "e045d4db286ad3dd568e942ae9c6558f9420e64a8cb44750c5b09a54796deab2"
+  },
+  "9": {
+   "key": "mirana",
+   "displayName": "Mirana",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Support",
+    "Escape",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 321255,
+   "sha256": "e21f7e629d600bccf2eef7eed4dfe176a83a4786190be1ca77dad5725ab0ffe7"
+  },
+  "10": {
+   "key": "morphling",
+   "displayName": "Morphling",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Durable",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 277800,
+   "sha256": "aeddd8967c13a551ee230844ddf44e20315c055bcbbebd18e8479c3d03e8d7a0"
+  },
+  "11": {
+   "key": "nevermore",
+   "displayName": "Shadow Fiend",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Nuker"
+   ],
+   "bytes": 313926,
+   "sha256": "06c53ff4adccbb5ce0cdd1c17c3694f96b2763dcb162c90b848bc8ad23b7f7bd"
+  },
+  "12": {
+   "key": "phantom_lancer",
+   "displayName": "Phantom Lancer",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Pusher",
+    "Nuker"
+   ],
+   "bytes": 269531,
+   "sha256": "b5839b3ddd0ac15a79a88bab8ad3672f453ceccdbe3c469b56304425da6b41fd"
+  },
+  "13": {
+   "key": "puck",
+   "displayName": "Puck",
+   "primaryAttr": "int",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 225597,
+   "sha256": "2230f43cb50818abd12225d3170af4ebefcd069d0a912fa34dd2e103b4ee3d08"
+  },
+  "14": {
+   "key": "pudge",
+   "displayName": "Pudge",
+   "primaryAttr": "str",
+   "roles": [
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 357579,
+   "sha256": "258279ca20ce8560fcfbc76d5cf8c97d6d5108117fbf81dff22ee768bfd54109"
+  },
+  "15": {
+   "key": "razor",
+   "displayName": "Razor",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Nuker",
+    "Pusher"
+   ],
+   "bytes": 305322,
+   "sha256": "0857e79ff4aedf4048b2d51dc764398ba451336b0bcd0d1444cc16adde4e7ad3"
+  },
+  "16": {
+   "key": "sand_king",
+   "displayName": "Sand King",
+   "primaryAttr": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Support",
+    "Nuker",
+    "Escape"
+   ],
+   "bytes": 270033,
+   "sha256": "fa13f507807b62ccf2dff1fcc414fba87bb11a71d0a49b3dd4d5903146f3ce89"
+  },
+  "17": {
+   "key": "storm_spirit",
+   "displayName": "Storm Spirit",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Initiator",
+    "Disabler"
+   ],
+   "bytes": 254927,
+   "sha256": "d073da59077958b65563382a89c01eb5d5134cc5416700ac0f449f207dc7432b"
+  },
+  "18": {
+   "key": "sven",
+   "displayName": "Sven",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 277352,
+   "sha256": "5485839176abe927823a3e3abf00f34b1cdf53c938e044125cd8621d30150498"
+  },
+  "19": {
+   "key": "tiny",
+   "displayName": "Tiny",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Pusher",
+    "Initiator",
+    "Durable",
+    "Disabler"
+   ],
+   "bytes": 304172,
+   "sha256": "6e19aad2063838565cf8be98f0c183ecf17c3917f9f5254cbe103cc8a3684626"
+  },
+  "20": {
+   "key": "vengefulspirit",
+   "displayName": "Vengeful Spirit",
+   "primaryAttr": "agi",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "bytes": 317125,
+   "sha256": "551d8e22d00dbf7c11b88edea337072ce9ede3f676efeb699e693e2ede4a9def"
+  },
+  "21": {
+   "key": "windrunner",
+   "displayName": "Windranger",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Support",
+    "Disabler",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 357209,
+   "sha256": "f5a2e9a65be836c546e6683ea9a2a7036f9dfb262a46f6fc43efc62668d71610"
+  },
+  "22": {
+   "key": "zuus",
+   "displayName": "Zeus",
+   "primaryAttr": "int",
+   "roles": [
+    "Nuker",
+    "Carry"
+   ],
+   "bytes": 315712,
+   "sha256": "9a0ab2c87d5b66e84a096e65c29c5149d57dbcd9163dc633aa63577335bafa61"
+  },
+  "23": {
+   "key": "kunkka",
+   "displayName": "Kunkka",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Support",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 280286,
+   "sha256": "297795adddaf67dbb305d76d297c052ef21d529b84096e1d2fc40368b89adafc"
+  },
+  "25": {
+   "key": "lina",
+   "displayName": "Lina",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 314167,
+   "sha256": "18ea98f4ce715458f82ae08f9a19422bf8d0a14fa9436e86b018cf0452893b7c"
+  },
+  "26": {
+   "key": "lion",
+   "displayName": "Lion",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "bytes": 321655,
+   "sha256": "b6afbb7c0425f7f3c997801cada2cf58d377dae9b937a20cd0a04e04fe5014bf"
+  },
+  "27": {
+   "key": "shadow_shaman",
+   "displayName": "Shadow Shaman",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Pusher",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "bytes": 290486,
+   "sha256": "fc72b68ba8de2aff16dacd873d743c1d55d2437c4189d5b78f3be3a0001e0cd4"
+  },
+  "28": {
+   "key": "slardar",
+   "displayName": "Slardar",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 263048,
+   "sha256": "7540472af9c3bd4aa052d571aaadff2994b9b3cb9ad65b8fd5c5c28eebcb0443"
+  },
+  "29": {
+   "key": "tidehunter",
+   "displayName": "Tidehunter",
+   "primaryAttr": "str",
+   "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Nuker",
+    "Carry"
+   ],
+   "bytes": 285272,
+   "sha256": "6b358ae09e1f9bc204126a416e52b863cccfb6eb1f25c8f2e72695c12390a07b"
+  },
+  "30": {
+   "key": "witch_doctor",
+   "displayName": "Witch Doctor",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 276161,
+   "sha256": "26ca6c63857dec420168b24ca85ede0cecca916e4118324ccb4920a6109b2fb3"
+  },
+  "31": {
+   "key": "lich",
+   "displayName": "Lich",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker"
+   ],
+   "bytes": 276005,
+   "sha256": "405095c84ba865257f26e8e03f5336288e7c67baaa60363c7e209a4239b5bb7b"
+  },
+  "32": {
+   "key": "riki",
+   "displayName": "Riki",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 299624,
+   "sha256": "87903a538212f6e2c7f7d16b070539f08a536780ed47a14fb984293ed770d0f3"
+  },
+  "33": {
+   "key": "enigma",
+   "displayName": "Enigma",
+   "primaryAttr": "all",
+   "roles": [
+    "Disabler",
+    "Initiator",
+    "Pusher"
+   ],
+   "bytes": 287310,
+   "sha256": "1795d33c5cb9508b4466e94442dca1d9b0b21fd00ede16a7411ba81217f7420e"
+  },
+  "34": {
+   "key": "tinker",
+   "displayName": "Tinker",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Pusher"
+   ],
+   "bytes": 256418,
+   "sha256": "f76e2ffe4d8b064acbb9075b30d58cb071ca8a69d2a94af3315d9ec25c68670a"
+  },
+  "35": {
+   "key": "sniper",
+   "displayName": "Sniper",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Nuker"
+   ],
+   "bytes": 361981,
+   "sha256": "62015888f2886b03b36a731fe4dcd9a0a8650d7c8105acdcf30078df93cf40b2"
+  },
+  "36": {
+   "key": "necrolyte",
+   "displayName": "Necrophos",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Durable",
+    "Disabler"
+   ],
+   "bytes": 303746,
+   "sha256": "415df03a73434405cc1cefed6ea6112960d9750e01ccc93759c4167de5454afc"
+  },
+  "37": {
+   "key": "warlock",
+   "displayName": "Warlock",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Disabler"
+   ],
+   "bytes": 265083,
+   "sha256": "da345d90a2740a647287018d8f35c5444419fe4cd27d4fe85dbcf58a2f927064"
+  },
+  "38": {
+   "key": "beastmaster",
+   "displayName": "Beastmaster",
+   "primaryAttr": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 244401,
+   "sha256": "603b6158ed480ae7747d3b1b542b3f59c88516587a3047ed1cd243683115ee19"
+  },
+  "39": {
+   "key": "queenofpain",
+   "displayName": "Queen of Pain",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Escape"
+   ],
+   "bytes": 298130,
+   "sha256": "f2cc11aa7414622123c6fce911af89d4822adc6fea2fc72c4de0cf9f98da21f5"
+  },
+  "40": {
+   "key": "venomancer",
+   "displayName": "Venomancer",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Initiator",
+    "Pusher",
+    "Disabler"
+   ],
+   "bytes": 287347,
+   "sha256": "9790c932bb135b6db39c2ec678b3e312ae4a9837ed0007f382e1f550395ebd6b"
+  },
+  "41": {
+   "key": "faceless_void",
+   "displayName": "Faceless Void",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Escape",
+    "Durable"
+   ],
+   "bytes": 284750,
+   "sha256": "0e26f056085eedecfae656d5accd3c6788a3d2e57432395c334f46ad2adedbd3"
+  },
+  "42": {
+   "key": "skeleton_king",
+   "displayName": "Wraith King",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Support",
+    "Durable",
+    "Disabler",
+    "Initiator"
+   ],
+   "bytes": 299727,
+   "sha256": "4e6cc3420b62c39904ffde45db0f01ac1834438f2b3dfba6545c35c1d3dfd81d"
+  },
+  "43": {
+   "key": "death_prophet",
+   "displayName": "Death Prophet",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 288377,
+   "sha256": "f042d6baeef264a0e8c1eab896344a663b794e35f43353aa45dc6007c7b39220"
+  },
+  "44": {
+   "key": "phantom_assassin",
+   "displayName": "Phantom Assassin",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "bytes": 290523,
+   "sha256": "813e0d7bd3f414cacab68290c83a88726d2cc3ae02a62c7cf59c90a56ed14c28"
+  },
+  "45": {
+   "key": "pugna",
+   "displayName": "Pugna",
+   "primaryAttr": "int",
+   "roles": [
+    "Nuker",
+    "Pusher"
+   ],
+   "bytes": 275769,
+   "sha256": "502c42b9ae10adff57770f7f20f8e2c46aebec09c26f5bc039e18c1e19589ca8"
+  },
+  "46": {
+   "key": "templar_assassin",
+   "displayName": "Templar Assassin",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "bytes": 264996,
+   "sha256": "3d8a8b812a5ce78800d5b3ca8556954c325fe885d4230e3121438c197f175bc6"
+  },
+  "47": {
+   "key": "viper",
+   "displayName": "Viper",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator",
+    "Disabler"
+   ],
+   "bytes": 308443,
+   "sha256": "b370b5774654fb75baf2a80746e13519d29d092b68ebf64c2b609cb62029f3d7"
+  },
+  "48": {
+   "key": "luna",
+   "displayName": "Luna",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Pusher"
+   ],
+   "bytes": 295256,
+   "sha256": "51f6b8f1652df5095d6deefaf8b3cb2212aa31fb0c23e7468529c5decf090205"
+  },
+  "49": {
+   "key": "dragon_knight",
+   "displayName": "Dragon Knight",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Durable",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "bytes": 303799,
+   "sha256": "46a61c3571aca5fa3b89eeec929b47bab8be3b1cf5381103d5210890197f87a5"
+  },
+  "50": {
+   "key": "dazzle",
+   "displayName": "Dazzle",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 262608,
+   "sha256": "01606669ec253ab756118afe1d2b0658084a6be48d3c2e54616b415f690a6cbb"
+  },
+  "51": {
+   "key": "rattletrap",
+   "displayName": "Clockwerk",
+   "primaryAttr": "str",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 268305,
+   "sha256": "a1b5f8e89f6af9f4f0c1cfd1f162824e98448bd09131e8dbbac04be46e3fecb9"
+  },
+  "52": {
+   "key": "leshrac",
+   "displayName": "Leshrac",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Support",
+    "Nuker",
+    "Pusher",
+    "Disabler"
+   ],
+   "bytes": 273375,
+   "sha256": "75c6533f2d444134c107548f12bda16e3613a1f56b117db5c2dbd060f456d070"
+  },
+  "53": {
+   "key": "furion",
+   "displayName": "Nature's Prophet",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 357793,
+   "sha256": "03a2355fa1b4205fa2fa204398e910f1f23ba6650b29ea0bb7bac483146fb16c"
+  },
+  "54": {
+   "key": "life_stealer",
+   "displayName": "Lifestealer",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 277289,
+   "sha256": "0ab359cf3bce72428e787b710949bec3035beab4d201a0fb5e5774d5ea4bf0b1"
+  },
+  "55": {
+   "key": "dark_seer",
+   "displayName": "Dark Seer",
+   "primaryAttr": "int",
+   "roles": [
+    "Initiator",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 261080,
+   "sha256": "86ea2aaa82bf3f7d64d51f0503ad1278d49e073f9dbb49ea43447a1f9982c261"
+  },
+  "56": {
+   "key": "clinkz",
+   "displayName": "Clinkz",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Pusher"
+   ],
+   "bytes": 275889,
+   "sha256": "7bb81e4f73d71698c8ad9d5f34a1d391ff0e010947374957936acba9b3aaf533"
+  },
+  "57": {
+   "key": "omniknight",
+   "displayName": "Omniknight",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 259212,
+   "sha256": "2aa6cd2c420d0dda60ac39449b8f194ea01a19f7b28b9a724386332c0003eb9c"
+  },
+  "58": {
+   "key": "enchantress",
+   "displayName": "Enchantress",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Pusher",
+    "Durable",
+    "Disabler"
+   ],
+   "bytes": 270422,
+   "sha256": "6c7ff989f322a0531a61565a187b49bd7459d0b51a731f9bbee5fe7e451366cb"
+  },
+  "59": {
+   "key": "huskar",
+   "displayName": "Huskar",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator"
+   ],
+   "bytes": 266114,
+   "sha256": "9e570ed174c35a6141f6002e0821818e4b7a751e5167cd3ffbf779a17b0aaf6e"
+  },
+  "60": {
+   "key": "night_stalker",
+   "displayName": "Night Stalker",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 259352,
+   "sha256": "6cf63065e3f45c1f87b83c5688bcbf6ead5d7528b355def26d7dcdedc438728f"
+  },
+  "61": {
+   "key": "broodmother",
+   "displayName": "Broodmother",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 250377,
+   "sha256": "8bb8d56acf2e0eaf92b39ea004ff54f192dc864ab4327ebc8146201f3b38737b"
+  },
+  "62": {
+   "key": "bounty_hunter",
+   "displayName": "Bounty Hunter",
+   "primaryAttr": "agi",
+   "roles": [
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 299646,
+   "sha256": "8b60e295f12fde917b5c9d1d5267fd49897e96e4495f71a6b2d7664d29b687bb"
+  },
+  "63": {
+   "key": "weaver",
+   "displayName": "Weaver",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "bytes": 296657,
+   "sha256": "fc2ae143b3794127cee863cac200daa4b3702a3935b0cac288189ef361eef444"
+  },
+  "64": {
+   "key": "jakiro",
+   "displayName": "Jakiro",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Pusher",
+    "Disabler"
+   ],
+   "bytes": 303958,
+   "sha256": "f65dec4e1117f105a2ff15dabfc1d1a41c8ef6692c226909b24ed734ad5c901e"
+  },
+  "65": {
+   "key": "batrider",
+   "displayName": "Batrider",
+   "primaryAttr": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 225767,
+   "sha256": "1e511a71e7372828656ca35783619ad7d60cd2936341480fe1d2b5a27594f1c1"
+  },
+  "66": {
+   "key": "chen",
+   "displayName": "Chen",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Pusher"
+   ],
+   "bytes": 185909,
+   "sha256": "121737127bd2388c8365996175a9abaea7f0fa38ef77b45a7b1cf6a67a76df38"
+  },
+  "67": {
+   "key": "spectre",
+   "displayName": "Spectre",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Escape"
+   ],
+   "bytes": 264415,
+   "sha256": "4147ff90813d30ea6808c31efe25d1cd3a3f0606bd891dba79f8c6292082551b"
+  },
+  "68": {
+   "key": "ancient_apparition",
+   "displayName": "Ancient Apparition",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 294884,
+   "sha256": "f9ce584a89b1599bb4f6ee4b1d98946ea3db321c9383300cc6d9e8eb4e7b9c56"
+  },
+  "69": {
+   "key": "doom_bringer",
+   "displayName": "Doom",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 287949,
+   "sha256": "81d1cbfdc38c2700de9d1c4fbbe98a1c067a8d2668f23636e534730f3046d266"
+  },
+  "70": {
+   "key": "ursa",
+   "displayName": "Ursa",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Disabler"
+   ],
+   "bytes": 256547,
+   "sha256": "eedeb24bed0d15aac888438f02cbc0b14459a63b50467b5c629825fd5aaa7c7d"
+  },
+  "71": {
+   "key": "spirit_breaker",
+   "displayName": "Spirit Breaker",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Durable",
+    "Escape"
+   ],
+   "bytes": 312748,
+   "sha256": "17251eb84a95a9d692d30b9784be531e5709b1905ddadd9f98120190400338f9"
+  },
+  "72": {
+   "key": "gyrocopter",
+   "displayName": "Gyrocopter",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 302497,
+   "sha256": "edb0f7e84f304360f532fd7de78f1672f69e587272e667f18ed191f5b5cb03cc"
+  },
+  "73": {
+   "key": "alchemist",
+   "displayName": "Alchemist",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Support",
+    "Durable",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "bytes": 290690,
+   "sha256": "6cef56e84aac6d1e87a63b0c6c10f4bb79ea7246ca1e1e0258f83c68ac416178"
+  },
+  "74": {
+   "key": "invoker",
+   "displayName": "Invoker",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler",
+    "Escape",
+    "Pusher"
+   ],
+   "bytes": 377255,
+   "sha256": "0cbfc2cbddf2039bdf61c180158fca0a5e68e90431cfb45d0c5aac4668d071b3"
+  },
+  "75": {
+   "key": "silencer",
+   "displayName": "Silencer",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Support",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "bytes": 314871,
+   "sha256": "450574a9c96b565e4549a05de43a7622f021e2ed50b2ba678eaebfe3c9c685f9"
+  },
+  "76": {
+   "key": "obsidian_destroyer",
+   "displayName": "Outworld Devourer",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 273254,
+   "sha256": "e6214186ea4278ee3341b1568f46850d80dee327fe3afdc9f11bc5d455cff9ca"
+  },
+  "77": {
+   "key": "lycan",
+   "displayName": "Lycan",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Durable",
+    "Escape"
+   ],
+   "bytes": 223474,
+   "sha256": "8f34fd21ec2f0aaeb4b7e8eb36b19ae2ecf0664fd2c59583cd95116cbcfb80f6"
+  },
+  "78": {
+   "key": "brewmaster",
+   "displayName": "Brewmaster",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 264901,
+   "sha256": "c0db35c5f4d17812d6f2e353f5a55b1375a916dadb0f3b8ebd0e1a4b776eab67"
+  },
+  "79": {
+   "key": "shadow_demon",
+   "displayName": "Shadow Demon",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "bytes": 247618,
+   "sha256": "11b83a9c5cf3d6631e9d820620b5719532ffab4b849d3a2f77adae96787b7492"
+  },
+  "80": {
+   "key": "lone_druid",
+   "displayName": "Lone Druid",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Durable"
+   ],
+   "bytes": 257437,
+   "sha256": "c1fcaab3edb9c233573cc713453c460d634ec61e9a50c32d15e118c1ec7005a4"
+  },
+  "81": {
+   "key": "chaos_knight",
+   "displayName": "Chaos Knight",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Durable",
+    "Pusher",
+    "Initiator"
+   ],
+   "bytes": 280668,
+   "sha256": "e8de200ac40d3d20a43e075880454bb2003e1922f593ed603b70770fab0b80d2"
+  },
+  "82": {
+   "key": "meepo",
+   "displayName": "Meepo",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Disabler",
+    "Initiator",
+    "Pusher"
+   ],
+   "bytes": 250253,
+   "sha256": "a4095ad7ba3cccd62ac550c25030f56aaf513c1fdc582edd52d0251d3f15573d"
+  },
+  "83": {
+   "key": "treant",
+   "displayName": "Treant Protector",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 227961,
+   "sha256": "5257ecf104f2ce925f8e535c197b5653e6a759cf980618b2ab9c2d3c52e1c2af"
+  },
+  "84": {
+   "key": "ogre_magi",
+   "displayName": "Ogre Magi",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Durable",
+    "Initiator"
+   ],
+   "bytes": 329303,
+   "sha256": "2bfc85d0624ccff6f3eb3c1736ff9a1347f2de96dfb199f60ee731c00f549bf7"
+  },
+  "85": {
+   "key": "undying",
+   "displayName": "Undying",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Durable",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 307393,
+   "sha256": "ed61e97dae060c830a8d0ad95dac18bfb7e29bbbf47f05aa008378c4e77437ca"
+  },
+  "86": {
+   "key": "rubick",
+   "displayName": "Rubick",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 316098,
+   "sha256": "52b8b8d0c0057bd649354ae52076ca23ebe333898a042c796b1049ce9728dfcc"
+  },
+  "87": {
+   "key": "disruptor",
+   "displayName": "Disruptor",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "bytes": 261835,
+   "sha256": "b527336f9a2eb1aff5bd4ba78ac8260cce06880b05d2035d3b899d3b35365040"
+  },
+  "88": {
+   "key": "nyx_assassin",
+   "displayName": "Nyx Assassin",
+   "primaryAttr": "all",
+   "roles": [
+    "Disabler",
+    "Nuker",
+    "Initiator",
+    "Escape"
+   ],
+   "bytes": 310300,
+   "sha256": "71215d3fc2f378a791bb9bb8e1a7d1f19846c642a59476d530cc40954b2944f1"
+  },
+  "89": {
+   "key": "naga_siren",
+   "displayName": "Naga Siren",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Support",
+    "Pusher",
+    "Disabler",
+    "Initiator",
+    "Escape"
+   ],
+   "bytes": 246227,
+   "sha256": "44a7fc55d199c0a78b59bbc00e6076345795902877028317b3525e604def6b31"
+  },
+  "90": {
+   "key": "keeper_of_the_light",
+   "displayName": "Keeper of the Light",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 270766,
+   "sha256": "62b4ec3e6ee4ce025668a9be13a017df35d126c46fa8b85e630a65981c941636"
+  },
+  "91": {
+   "key": "wisp",
+   "displayName": "Io",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 271383,
+   "sha256": "d8fb62950dd2c1d771bcce3a22c9202eb6298e2d327d066833734d90b6202fc0"
+  },
+  "92": {
+   "key": "visage",
+   "displayName": "Visage",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Durable",
+    "Disabler",
+    "Pusher"
+   ],
+   "bytes": 254249,
+   "sha256": "a7091df64e9e11f79f4da012852008b90668c91a730d2d90002c86972a238be8"
+  },
+  "93": {
+   "key": "slark",
+   "displayName": "Slark",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 329355,
+   "sha256": "1d2a46cde7db81bcc7aa57720da19aa920a3b12f68e32be3c8277d63149da522"
+  },
+  "94": {
+   "key": "medusa",
+   "displayName": "Medusa",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Durable"
+   ],
+   "bytes": 271131,
+   "sha256": "1cbec15acb3329ae0a384cbcaa40f2650fd8f8ccba9ab34f325dae8dbace6758"
+  },
+  "95": {
+   "key": "troll_warlord",
+   "displayName": "Troll Warlord",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Disabler",
+    "Durable"
+   ],
+   "bytes": 247970,
+   "sha256": "819fd6bd68cbd29b917cb09145c0cc2a133490e98d0ff9c79656c41f5b79f31e"
+  },
+  "96": {
+   "key": "centaur",
+   "displayName": "Centaur Warrunner",
+   "primaryAttr": "str",
+   "roles": [
+    "Durable",
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "bytes": 255648,
+   "sha256": "ca83b87f5e764c72d025e5e1cbebab76133ed4d6d6779d17f517588d1bc908be"
+  },
+  "97": {
+   "key": "magnataur",
+   "displayName": "Magnus",
+   "primaryAttr": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "bytes": 295723,
+   "sha256": "81ac5219395cc34ab96c80d02f2c92bb2b5e049b92c54e74ebe59f852080e6b8"
+  },
+  "98": {
+   "key": "shredder",
+   "displayName": "Timbersaw",
+   "primaryAttr": "str",
+   "roles": [
+    "Nuker",
+    "Durable",
+    "Escape"
+   ],
+   "bytes": 261248,
+   "sha256": "252ab174628371703dbcb2dd440762f25b99d318480b79a6d3912dcbe105d49d"
+  },
+  "99": {
+   "key": "bristleback",
+   "displayName": "Bristleback",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator",
+    "Nuker"
+   ],
+   "bytes": 271630,
+   "sha256": "6518739cd393285cb4ca0b2fb9c2efcb48e02ac2f4c40954d3aa621e19a0e2b5"
+  },
+  "100": {
+   "key": "tusk",
+   "displayName": "Tusk",
+   "primaryAttr": "str",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 290250,
+   "sha256": "111b1b7909f90dfa1d2c7b0d27d3f1c420c7650b281ef76c37e5fa4fa52a3c81"
+  },
+  "101": {
+   "key": "skywrath_mage",
+   "displayName": "Skywrath Mage",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 291954,
+   "sha256": "9a2978d233f74f8f696e39c6d959171c236ce37252436ed719a04b80166913c9"
+  },
+  "102": {
+   "key": "abaddon",
+   "displayName": "Abaddon",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Carry",
+    "Durable"
+   ],
+   "bytes": 284836,
+   "sha256": "ac8841193a4b0154d678303b31e4b80ddc32379ceecc3bb46fec16739e7cb31b"
+  },
+  "103": {
+   "key": "elder_titan",
+   "displayName": "Elder Titan",
+   "primaryAttr": "str",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Durable"
+   ],
+   "bytes": 239228,
+   "sha256": "7b9398bbcaeee2ee83cadea1650618bee8894e884662749e602a0e71f422dec7"
+  },
+  "104": {
+   "key": "legion_commander",
+   "displayName": "Legion Commander",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "bytes": 288647,
+   "sha256": "cacf19c8783c7e1c1a91e135448d67ccbe5ff2c393be7626eb9f154b09b08d8e"
+  },
+  "105": {
+   "key": "techies",
+   "displayName": "Techies",
+   "primaryAttr": "all",
+   "roles": [
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 219708,
+   "sha256": "6baa07cf1b8e2e76ae38ade32ecc6f0c0c961d9baf80e5a050bd01c514949e54"
+  },
+  "106": {
+   "key": "ember_spirit",
+   "displayName": "Ember Spirit",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Disabler",
+    "Initiator"
+   ],
+   "bytes": 281556,
+   "sha256": "f088bfca9c6d563c36c49c2617966ea8ae536f1bd50dfeeb4114aa1f3e38a997"
+  },
+  "107": {
+   "key": "earth_spirit",
+   "displayName": "Earth Spirit",
+   "primaryAttr": "str",
+   "roles": [
+    "Nuker",
+    "Escape",
+    "Disabler",
+    "Initiator",
+    "Durable"
+   ],
+   "bytes": 289689,
+   "sha256": "bcd8fbff147f7040fa74b3cdad9d00034fe48ffe62205d2784348ee27358c124"
+  },
+  "108": {
+   "key": "abyssal_underlord",
+   "displayName": "Underlord",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Durable",
+    "Escape"
+   ],
+   "bytes": 266912,
+   "sha256": "3bb12a73ccc893f1c9f496c4b5734c6d646882758ea9d8002536975b5bf0c010"
+  },
+  "109": {
+   "key": "terrorblade",
+   "displayName": "Terrorblade",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Nuker"
+   ],
+   "bytes": 271995,
+   "sha256": "b6f5201c27f5fd4981de4584d86a45c6ec2106a7bc72ff42debe5bf9a643e4bb"
+  },
+  "110": {
+   "key": "phoenix",
+   "displayName": "Phoenix",
+   "primaryAttr": "str",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Initiator",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 286278,
+   "sha256": "3529d553404ff47a1d36353cdb2c8e998a527489b4e083cb8288685b3fc9592a"
+  },
+  "111": {
+   "key": "oracle",
+   "displayName": "Oracle",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 258599,
+   "sha256": "43b701556d169a9a2594609507b7ca2339d3aee21a09b130ef259647f10dbb89"
+  },
+  "112": {
+   "key": "winter_wyvern",
+   "displayName": "Winter Wyvern",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "bytes": 289560,
+   "sha256": "59ba302b158104bc6fa862db9070959a5c37707c972f8a1718bf939c1c03a8b4"
+  },
+  "113": {
+   "key": "arc_warden",
+   "displayName": "Arc Warden",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker"
+   ],
+   "bytes": 265150,
+   "sha256": "94c527a3e5c01fbd1aaf1164629d24a969aa21157f44b01a8a23feca22baa1fe"
+  },
+  "114": {
+   "key": "monkey_king",
+   "displayName": "Monkey King",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler",
+    "Initiator"
+   ],
+   "bytes": 311553,
+   "sha256": "0b6b321b0c9795f8ff398ba5a0ce8f77a89e9e6e89ffc63260d2bf7fed2e38dc"
+  },
+  "119": {
+   "key": "dark_willow",
+   "displayName": "Dark Willow",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 285673,
+   "sha256": "7f120c62e4dd2ddf30da43dd0df71c3009b93d0b24c7a8f4b98eebd2b264e90a"
+  },
+  "120": {
+   "key": "pangolier",
+   "displayName": "Pangolier",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler",
+    "Durable",
+    "Escape",
+    "Initiator"
+   ],
+   "bytes": 262665,
+   "sha256": "f25ae20806d86337413316ceae8f50f7caa28a5356281dc036a102fcbdcfb725"
+  },
+  "121": {
+   "key": "grimstroke",
+   "displayName": "Grimstroke",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 278957,
+   "sha256": "ac43d8cca087386cc3729f8c3add87b387aa0e996ee1941fea8795bdce395998"
+  },
+  "123": {
+   "key": "hoodwink",
+   "displayName": "Hoodwink",
+   "primaryAttr": "agi",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 297183,
+   "sha256": "ff2d0a7220a10e83fc8c1c57d0b629723c0537860a76adbfe8135ea1fbf80d75"
+  },
+  "126": {
+   "key": "void_spirit",
+   "displayName": "Void Spirit",
+   "primaryAttr": "all",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 269169,
+   "sha256": "27f32c273311ef24bd39b39a6a1c87158a67504c9b54402bd36446a6b46927f7"
+  },
+  "128": {
+   "key": "snapfire",
+   "displayName": "Snapfire",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 314557,
+   "sha256": "e9dbbb2db3058826748b7e2138bbd767dad294d724ef41097181e3f8c3806f0c"
+  },
+  "129": {
+   "key": "mars",
+   "displayName": "Mars",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Durable"
+   ],
+   "bytes": 252084,
+   "sha256": "695349ee7db130d620fd0d7d853b28217e0226d95d574b99a377df2d30b1d35c"
+  },
+  "131": {
+   "key": "ringmaster",
+   "displayName": "Ring Master",
+   "primaryAttr": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 243462,
+   "sha256": "ac6f8c555ef7c3992d18533541c1b9f606d035589da4682d26c53ffe65c78f25"
+  },
+  "135": {
+   "key": "dawnbreaker",
+   "displayName": "Dawnbreaker",
+   "primaryAttr": "str",
+   "roles": [
+    "Carry",
+    "Durable"
+   ],
+   "bytes": 280967,
+   "sha256": "e897e4a1b0dc4beaf620d5e13272c9147e55bee1e20e8a00441779306b40d6ff"
+  },
+  "136": {
+   "key": "marci",
+   "displayName": "Marci",
+   "primaryAttr": "all",
+   "roles": [
+    "Support",
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Escape"
+   ],
+   "bytes": 303241,
+   "sha256": "dd6131a73b7e245e2bb4125dbc2f68b9d9ab2bb866b6430f1579623f6e9a3631"
+  },
+  "137": {
+   "key": "primal_beast",
+   "displayName": "Primal Beast",
+   "primaryAttr": "str",
+   "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler"
+   ],
+   "bytes": 260866,
+   "sha256": "92cbbefb15d0d963b253d39340f972dc1ae36066e0886e01058361a8812f8618"
+  },
+  "138": {
+   "key": "muerta",
+   "displayName": "Muerta",
+   "primaryAttr": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "bytes": 277848,
+   "sha256": "6b6fa23f42ae78c1abbca6d62d3538fa65cacfa7d35152dae27bfc65bba795e7"
+  },
+  "145": {
+   "key": "kez",
+   "displayName": "Kez",
+   "primaryAttr": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler"
+   ],
+   "bytes": 278632,
+   "sha256": "27e1382adcee8bb993138d60679e7e46478bedbc63af0b22b864528c05d10b12"
+  },
+  "155": {
+   "key": "largo",
+   "displayName": "Largo",
+   "primaryAttr": "str",
+   "roles": [
+    "Durable",
+    "Disabler",
+    "Support"
+   ],
+   "bytes": 246744,
+   "sha256": "f4c07ac1364ccb6e052b5545a683b8bf1f228080183cdd46ad45871c58b2c5e3"
+  }
+ }
+}
