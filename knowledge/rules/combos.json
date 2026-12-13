@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "_note": "Nhận diện combo tự động từ mô tả skill (combos.rs): groups [id, giai đoạn], từ khoá khống chế mạnh/nhẹ và thoát (chữ thường, khớp một phần).",
+  "groups": [
+    [
+      "pickoff",
+      "early"
+    ],
+    [
+      "lane",
+      "early"
+    ],
+    [
+      "finish",
+      "any"
+    ],
+    [
+      "teamfight",
+      "late"
+    ],
+    [
+      "escape",
+      "any"
+    ]
+  ],
+  "disableStrong": [
+    "stun",
+    "root",
+    "hex",
+    "sleep",
+    "taunt",
+    "fear",
+    "cyclone",
+    "petrif",
+    "frozen",
+    "freez",
+    "harmless",
+    "transforms an enemy",
+    "transforms the enemy",
+    "stunn"
+  ],
+  "disableSoft": [
+    "slow",
+    "silenc",
+    "disarm",
+    "blind"
+  ],
+  "escape": [
+    "invisib",
+    "teleport",
+    "blink",
+    "jump",
+    "leap",
+    "dash",
+    "haste",
+    "phase",
+    "untargetable",
+    "banish",
+    "evasion",
+    "bonus movement speed"
+  ]
+}

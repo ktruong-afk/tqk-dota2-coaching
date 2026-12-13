@@ -1,39 +1,1393 @@
 {
-  "id": "midway",
-  "title": "Midway of Madness",
-  "subtitle": "Patch 7.42b · sự kiện giữa mùa",
-  "patch": "7.42b",
-  "match": { "mapName": [], "customGameName": ["midway"] },
-  "sections": [
-    {
-      "title": "Giới thiệu",
-      "text": "Sự kiện giữa mùa có tướng riêng, đồ riêng và luật riêng. Mọi thứ đọc từ tệp JSON này, thêm sự kiện mới chỉ cần thêm một tệp.",
-      "bullets": [
-        "31 tướng mở dần qua 2 chương.",
-        "184 souvenir và 855 augment.",
-        "8 nhánh Strange Exchange, 117 món đồ."
-      ]
-    },
-    {
-      "title": "Cách chơi",
-      "bullets": [
-        "Chọn tướng đã mở khóa cho sự kiện.",
-        "Nhặt souvenir và augment trong trận để nâng cấp kỹ năng.",
-        "Đổi augment theo nhánh Strange Exchange khi đủ điều kiện."
-      ]
-    },
-    {
-      "title": "Tướng chương 1",
-      "heroes": [
-        "axe", "crystal_maiden", "dazzle", "gyrocopter", "hoodwink", "invoker",
-        "keeper_of_the_light", "kunkka", "legion_commander", "lina", "marci", "mars",
-        "mirana", "muerta", "oracle", "shredder", "snapfire", "sniper",
-        "spirit_breaker", "techies", "troll_warlord", "ursa", "venomancer", "void_spirit", "windrunner"
-      ]
-    },
-    {
-      "title": "Tướng chương 2",
-      "heroes": ["arc_warden", "dark_seer", "kez", "largo"]
-    }
+ "id": "midway",
+ "schema": 2,
+ "title": "Midway of Madness",
+ "subtitle": "Dark Carnival Act 2 · co-op 4 người · Cosmic Chaos",
+ "patch": "7.42b",
+ "updatedAt": "2026-12-13",
+ "period": {
+  "start": "2026-12-03",
+  "end": null,
+  "note": "Valve chưa công bố ngày kết thúc"
+ },
+ "match": {
+  "mapName": [],
+  "customGameName": [
+   "midway"
+  ],
+  "verify": true,
+  "note": "Chưa xác nhận giá trị GSI — xem logs/gsi-modes.log sau 1 trận event"
+ },
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Tổng quan 30 giây",
+   "text": "Chế độ co-op 4 người kiểu roguelike: đi qua 3 act, mỗi act nhiều phòng, cuối cùng đánh Cogliacci 2 dạng.",
+   "bullets": [
+    "Đi hết phòng, lấy sao để có vàng và Cogs",
+    "Mua đồ + augment ở shop giữa các phòng",
+    "Hạ Cogliacci 2 lần mới là thắng thật"
+   ],
+   "sources": [
+    "valve",
+    "smurfguide"
+   ]
+  },
+  {
+   "id": "inrun",
+   "title": "Trong trận nhớ",
+   "bullets": [
+    "Hết giờ phòng: đi ra cửa ngay, đừng tham kill",
+    "Tránh vòng tím, phá hộp nhốt đồng đội",
+    "Để dành vàng mua mạng trước trận Cogliacci"
+   ],
+   "sources": [
+    "smurfbeat"
+   ],
+   "verify": true
+  },
+  {
+   "id": "boss",
+   "title": "Boss & cách xử lý",
+   "bullets": [
+    "Act 1 (Pugna / Tidehunter / Lifestealer): đứng tản ra, Tidehunter có Ravage",
+    "Act 2 (Lich / Sven / Morphling): né laser và vòng tím, thả diều Sven bằng đòn xa",
+    "Act 3 phòng giữ trận (stadium): cần dọn quái + 1 người đỡ đòn",
+    "Cuối mỗi phòng có Roshan bắt người đứng lại: rời phòng sớm vài giây",
+    "Cogliacci dạng 1: ở trong vùng sáng, phá hộp nhốt người; đừng xài hết chiêu lớn",
+    "Cogliacci dạng 2 (Encore): giữ 1 chiêu lớn + BKB + vàng mua mạng; BKB không chặn hết"
+   ],
+   "sources": [
+    "smurfbeat",
+    "smurfguide",
+    "dec7"
+   ],
+   "verify": true
+  },
+  {
+   "id": "quickstart",
+   "title": "Bắt đầu nhanh (5 bước)",
+   "bullets": [
+    "Chọn 1 trong 8 tướng miễn phí; Bex & Bogg (tướng mới) cũng miễn phí",
+    "Dùng Cogs đầu tiên mua nút Extra Life (6 điểm Resources)",
+    "Đội hình gợi ý: 2 carry đánh xa + 1 hồi máu + 1 dọn quái/đỡ đòn",
+    "Chơi Clown trước; thắng mới mở độ khó kế tiếp",
+    "Đọc kỹ augment âm (Eldritch) trước khi gắn — xuất hiện từ Jester"
+   ],
+   "heroes": [
+    "crystal_maiden",
+    "dark_seer",
+    "gyrocopter",
+    "hoodwink",
+    "kunkka",
+    "legion_commander",
+    "lina",
+    "shredder"
+   ],
+   "sources": [
+    "smurfguide",
+    "egg_upg",
+    "esru"
+   ]
+  },
+  {
+   "id": "mechanics",
+   "title": "Cơ chế: augment, souvenir, antique",
+   "text": "Augment gắn vào đồ để tăng kỹ năng/chỉ số; souvenir là món đặc biệt theo tướng; antique là đồ chỉ có trong event, ghép từ đồ shop.",
+   "bullets": [
+    "Augment: thường 30%, hiếm 8%, huyền thoại 1% (Fortune tăng tỉ lệ) — mua riêng 250/500/800/1.200 vàng",
+    "Augment Duplicator / Upgrader / Extractor: công cụ nhân, nâng, gỡ augment",
+    "Souvenir: chọn trong 30 giây, không giới hạn số lượng; nhiều món chỉ dành cho 1 tướng",
+    "Antique: xem công thức trước khi reroll tìm đồ",
+    "Shop: 3 món + 1 món giảm giá; reroll tăng giá dần — đừng reroll cạn vàng"
+   ],
+   "sources": [
+    "smurfguide",
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "id": "exchange",
+   "title": "Strange Exchange (cây nâng cấp bằng Cogs)",
+   "text": "8 nhánh: Shop, Resources, Power, Discounts, Fortune, Survival, Attack, Spells. Đặt lại điểm bất cứ lúc nào.",
+   "bullets": [
+    "10 điểm đầu: Resources 6 (có Extra Life) → Fortune 3 → Power 1",
+    "Đánh thường: Attack 10+, rồi Survival 6+",
+    "Phép: Spells 6+, rồi Resources 6+ (Spell Lifesteal cần 20 điểm)",
+    "Đỡ đòn / hỗ trợ: Survival 6+, rồi Resources 6+"
+   ],
+   "sources": [
+    "egg_upg",
+    "files"
+   ]
+  },
+  {
+   "id": "tiers",
+   "title": "Tướng mạnh (ý kiến cộng đồng)",
+   "text": "Xếp hạng từ tier list đầu sự kiện, không phải số liệu thắng chính thức. Các nguồn có chỗ trái ngược (vd Crystal Maiden).",
+   "bullets": [
+    "Hoodwink (Carry tầm xa): Thả cây bằng Acorn Shot rồi chạy vòng quanh để Bushwhack trói",
+    "Gyrocopter (Carry diện rộng): Bật Flak Cannon liên tục khi bị vây",
+    "Muerta (Carry tầm xa): Mở khoá Muerta đầu tiên nếu có Cogs",
+    "Kunkka (Cleave): Đánh vào giữa đám đông để Tidebringer lan rộng",
+    "Legion Commander (Đỡ đòn / hồi máu team): Lao vào giữa bầy để Overwhelming Odds gây nhiều sát thương",
+    "Lina (Dồn phép / đánh boss): Giữ Fiery Soul đầy stack trước khi vào boss",
+    "Largo (Hỗ trợ / buff team): Lên đồ hồi mana: Rhapsody hút mana rất nhanh"
+   ],
+   "heroes": [
+    "hoodwink",
+    "gyrocopter",
+    "muerta",
+    "kunkka",
+    "legion_commander",
+    "lina",
+    "largo",
+    "dark_seer",
+    "crystal_maiden",
+    "sniper",
+    "venomancer",
+    "marci"
+   ],
+   "sources": [
+    "egg_heroes",
+    "smurftier",
+    "lis"
+   ],
+   "verify": true
+  },
+  {
+   "id": "difficulty",
+   "title": "Độ khó",
+   "bullets": [
+    "Clown → Joker → Jester → Harlequin → Puppet King → Insanity (vô tận)",
+    "Joker: hết phòng không hồi chiêu, Shrine không hồi đầy",
+    "Từ Jester: có augment âm (Eldritch)",
+    "Puppet King: mở phần thưởng tối đa; Insanity lấy độ khó thấp nhất trong party",
+    "Kẻ địch +6% sát thương, +9% máu mỗi bậc khó"
+   ],
+   "sources": [
+    "files",
+    "smurfguide",
+    "esru"
+   ]
+  },
+  {
+   "id": "rewards",
+   "title": "Phần thưởng & cày Cogs",
+   "bullets": [
+    "Cogs: +1 mỗi sao, +16 khi thắng (+16 dạng 2), +100 lần đầu qua mỗi độ khó",
+    "Chơi đủ 4 người: +15% Cogs; độ khó cao hơn: +10% Cogs mỗi bậc (từ 7/12)",
+    "Thắng Puppet King: set Cosmic King cho Ringmaster; thắng Puppet King với đủ 31 tướng: Baby Roshan",
+    "40 / 80 điểm nâng cấp: chat wheel và Dark Carnival Ward",
+    "Thắng Jester+ không mua mạng: 5 Dark Carnival Sack"
+   ],
+   "sources": [
+    "files",
+    "dec7",
+    "egg_rewards",
+    "esru"
+   ],
+   "verify": true
+  },
+  {
+   "id": "mistakes",
+   "title": "Lỗi thường gặp của người mới",
+   "bullets": [
+    "Cả team 4 người đánh thường, không ai hồi máu",
+    "Vào trận chưa mua Extra Life",
+    "Đứng trong vòng tím; tham kill khi Roshan cuối phòng tới",
+    "Xài hết chiêu và vàng ở dạng 1 của Cogliacci",
+    "Reroll shop cạn vàng; gắn augment âm mà không đọc"
+   ],
+   "sources": [
+    "smurfbeat"
+   ]
+  },
+  {
+   "id": "roster",
+   "title": "Tướng chơi được (31)",
+   "text": "8 tướng miễn phí + Bex & Bogg (miễn phí, thêm 9/12). Còn lại mở bằng 100 Cogs; nhóm Chương 2 (gồm cả Dawnbreaker) mở từ 10/12.",
+   "bullets": [
+    "Bex & Bogg là tướng mới (9/12), app chưa có ảnh/dữ liệu",
+    "Dawnbreaker: chưa có trong dữ liệu event bản 7.42a của app"
+   ],
+   "heroes": [
+    "crystal_maiden",
+    "dark_seer",
+    "gyrocopter",
+    "hoodwink",
+    "kunkka",
+    "legion_commander",
+    "lina",
+    "shredder",
+    "axe",
+    "kez",
+    "largo",
+    "marci",
+    "mirana",
+    "muerta",
+    "snapfire",
+    "sniper",
+    "techies",
+    "troll_warlord",
+    "venomancer",
+    "void_spirit",
+    "arc_warden",
+    "dazzle",
+    "invoker",
+    "keeper_of_the_light",
+    "mars",
+    "oracle",
+    "spirit_breaker",
+    "ursa",
+    "windrunner",
+    "dawnbreaker"
+   ],
+   "sources": [
+    "files",
+    "esru",
+    "bex"
+   ],
+   "verify": true
+  }
+ ],
+ "heroGuides": [
+  {
+   "hero": "hoodwink",
+   "name": "Hoodwink",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Carry tầm xa",
+   "roleTag": "Ranged Control · Burst",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Attack",
+    "Power"
+   ],
+   "tips": [
+    "Thả cây bằng Acorn Shot rồi chạy vòng quanh để Bushwhack trói",
+    "Ưu tiên augment Scurry: tăng tốc + kéo dài thời gian"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_bandits_net"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_hoodwink_scurry_duration",
+    "item_dark_carnival_affix_hoodwink_scurry_level"
+   ],
+   "augmentNote": "Augment Scurry hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier",
+    "lis"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "gyrocopter",
+   "name": "Gyrocopter",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Carry diện rộng",
+   "roleTag": "Area Damage · Turrets",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Attack",
+    "Spells",
+    "Power"
+   ],
+   "tips": [
+    "Bật Flak Cannon liên tục khi bị vây",
+    "Lên đồ sát thương; Call Down cho boss"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_rocket_rig"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_gyrocopter_flak_cannon_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_gyrocopter_flak_cannon_additional_targets"
+   ],
+   "augmentNote": "Augment Flak Cannon hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "muerta",
+   "name": "Muerta",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Carry tầm xa",
+   "roleTag": "Ranged Carry · Area Control",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Attack",
+    "Spells",
+    "Power"
+   ],
+   "tips": [
+    "Mở khoá Muerta đầu tiên nếu có Cogs",
+    "Giữ ultimate cho phòng đông quái và boss"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_deadeye_flintlocks"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_muerta_gunslinger_bonus_damage",
+    "item_dark_carnival_affix_muerta_gunslinger_double_shot_chance"
+   ],
+   "augmentNote": "Augment Gunslinger hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "kunkka",
+   "name": "Kunkka",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Cleave",
+   "roleTag": "Cleave · Area Control",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Attack",
+    "Power"
+   ],
+   "tips": [
+    "Đánh vào giữa đám đông để Tidebringer lan rộng",
+    "Tìm augment Ghostship để dội Torrent liên tục"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_captains_wheel"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_kunkka_ghostship_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_kunkka_ghostship_AbilityDamage"
+   ],
+   "augmentNote": "Augment Ghostship hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "legion_commander",
+   "name": "Legion Commander",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Đỡ đòn / hồi máu team",
+   "roleTag": "Frontline · Team Sustain",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Survival",
+    "Power",
+    "Attack"
+   ],
+   "tips": [
+    "Lao vào giữa bầy để Overwhelming Odds gây nhiều sát thương",
+    "Mua Vladmir + Armlet làm nguồn hồi máu"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_pyrebrand"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_legion_commander_press_the_attack_duration",
+    "item_dark_carnival_affix_legion_commander_press_the_attack_hp_regen"
+   ],
+   "augmentNote": "Augment Press The Attack hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "lis",
+    "smurfbeat"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "lina",
+   "name": "Lina",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Dồn phép / đánh boss",
+   "roleTag": "Burst Nuker · Spell Tempo",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Power",
+    "Resources"
+   ],
+   "tips": [
+    "Giữ Fiery Soul đầy stack trước khi vào boss",
+    "Souvenir Dragon Wings: cưỡi Dragon Slave để thoát"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_splintered_bolt",
+    "item_dark_carnival_relic_dancing_dragon"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_lina_laguna_blade_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_lina_laguna_blade_damage"
+   ],
+   "augmentNote": "Augment Laguna Blade hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "largo",
+   "name": "Largo",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Hỗ trợ / buff team",
+   "roleTag": "Rhythm Support · Scaling",
+   "tier": "S",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "Lên đồ hồi mana: Rhapsody hút mana rất nhanh",
+    "Nhặt hòm xanh để hồi mana giữa phòng"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_stomping_metronome"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_largo_amphibian_rhapsody_level"
+   ],
+   "augmentNote": "Augment Amphibian Rhapsody hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "lis"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "dark_seer",
+   "name": "Dark Seer",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Dọn quái / tiện ích",
+   "roleTag": "Wave Control · Utility",
+   "tier": "A",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Survival",
+    "Resources"
+   ],
+   "tips": [
+    "Vacuum gom quái rồi Wall of Replica chặn đường",
+    "Giữ Surge để thoát ở trận Cogliacci"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_ishkafels_kaleidoscope"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_dark_seer_vacuum_dc_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_dark_seer_vacuum_dc_damage"
+   ],
+   "augmentNote": "Augment Vacuum hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "crystal_maiden",
+   "name": "Crystal Maiden",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Hỗ trợ mana / khống chế",
+   "roleTag": "Mana Support · Area Control",
+   "tier": "A",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "Tìm souvenir khiên mana để tự sống",
+    "Đứng sau team khi bật Freezing Field"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_arctic_coat"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_crystal_maiden_freezing_field_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_crystal_maiden_freezing_field_damage"
+   ],
+   "augmentNote": "Augment Freezing Field hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "sniper",
+   "name": "Sniper",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Carry tầm xa",
+   "roleTag": "Long Range · Sustained Fire",
+   "tier": "A",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Attack",
+    "Power",
+    "Survival"
+   ],
+   "tips": [
+    "Mua Shard: Concussive Grenade đẩy quái ra xa",
+    "Dồn sát thương vào Sniper nếu có souvenir ultimate"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_drum_magazine"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_sniper_assassinate_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_sniper_assassinate_damage"
+   ],
+   "augmentNote": "Augment Assassinate hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "egg_heroes",
+    "lis",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "venomancer",
+   "name": "Venomancer",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Độc / khống chế",
+   "roleTag": "Damage Over Time · Wards",
+   "tier": "A",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "Rải Plague Ward chặn cửa phòng",
+    "Souvenir Serpent Locket giúp cả team kết liễu"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_nesting_urn",
+    "item_dark_carnival_relic_serpent_locket"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_venomancer_plague_ward_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_venomancer_plague_ward_level"
+   ],
+   "augmentNote": "Augment Plague Ward hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "lis",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "marci",
+   "name": "Marci",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Cận chiến dồn sát thương",
+   "roleTag": "Melee Burst · Ally Guard",
+   "tier": "A",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Attack",
+    "Survival",
+    "Power"
+   ],
+   "tips": [
+    "Bật Unleash khi quái đã bị gom",
+    "Royal Escort Sash biến Bodyguard thành aura cho team"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_royal_escort_sash"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_marci_unleash_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_marci_unleash_duration_charges_per_flurry"
+   ],
+   "augmentNote": "Augment Unleash hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "lis"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "shredder",
+   "name": "Timbersaw",
+   "unlock": "starter",
+   "unlockText": "Miễn phí từ đầu",
+   "role": "Đỡ đòn cơ động",
+   "roleTag": "Mobile Frontline · Pure Damage",
+   "tier": "B",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Survival",
+    "Spells",
+    "Resources"
+   ],
+   "tips": [
+    "Dùng Timber Chain xuyên qua bầy để Whirling Death trúng nhiều",
+    "Warped Saw: thêm Chakram thứ hai"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_whirlwind_rig",
+    "item_dark_carnival_relic_warped_saw"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_shredder_chakram_damage",
+    "item_dark_carnival_affix_shredder_chakram_level"
+   ],
+   "augmentNote": "Augment Chakram hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "lis",
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "troll_warlord",
+   "name": "Troll Warlord",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Carry đánh thường",
+   "roleTag": "Stance Switch · Sustained Fire",
+   "tier": "B",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Attack",
+    "Survival",
+    "Power"
+   ],
+   "tips": [
+    "Giữ một mục tiêu để Fervor cộng dồn",
+    "Đổi tầm/cận đúng lúc, đừng đổi liên tục"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_rage_band"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_troll_warlord_fervor_attack_speed",
+    "item_dark_carnival_affix_troll_warlord_fervor_level"
+   ],
+   "augmentNote": "Augment Fervor hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "void_spirit",
+   "name": "Void Spirit",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Dồn sát thương cơ động",
+   "roleTag": "Mobile Burst · Barrier",
+   "tier": "B",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Survival",
+    "Power"
+   ],
+   "tips": [
+    "Astral Step xuyên qua đám quái rồi Resonant Pulse lấy khiên",
+    "Không đứng yên giữa vòng tím"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_dimensional_blade"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_void_spirit_astral_step_AbilityChargeRestoreTime_AbilityManaCost",
+    "item_dark_carnival_affix_void_spirit_astral_step_level"
+   ],
+   "augmentNote": "Augment Astral Step hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "axe",
+   "name": "Axe",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Đỡ đòn / khiêu khích",
+   "roleTag": "Frontline · Taunt",
+   "tier": "B",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Survival",
+    "Resources",
+    "Power"
+   ],
+   "tips": [
+    "Berserker's Call khi quái dồn lại để Counter Helix quay",
+    "Souvenir Raging Rotor: bấm Counter Helix không hồi chiêu"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_red_mist_war_drum",
+    "item_dark_carnival_relic_raging_rotor"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_axe_counter_helix_dc_damage",
+    "item_dark_carnival_affix_axe_counter_helix_dc_damage_reduction"
+   ],
+   "augmentNote": "Augment Counter Helix hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": false
+  },
+  {
+   "hero": "kez",
+   "name": "Kez",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Cận chiến dồn sát thương",
+   "roleTag": "Stance Switch · Melee Burst",
+   "tier": "?",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Attack",
+    "Power",
+    "Survival"
+   ],
+   "tips": [
+    "Đổi vũ khí theo tình huống: Katana đánh đơn, Sai đỡ đòn",
+    "Một số nguồn xếp Kez yếu — cân nhắc trước khi mở khoá"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_kraws_old_faithful"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_kez_grappling_claw_cast_range_speed"
+   ],
+   "augmentNote": "Augment Grappling Claw hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier",
+    "lis"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "techies",
+   "name": "Techies",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Bẫy / dồn diện rộng",
+   "roleTag": "Traps · Area Burst",
+   "tier": "?",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "Đặt Proximity Mines ở cửa quái ra",
+    "Một số nguồn xếp Techies yếu — không nên mở khoá sớm"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_cluster_charge"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_techies_land_mines_AbilityCharges_AbilityManaCost",
+    "item_dark_carnival_affix_techies_land_mines_damage"
+   ],
+   "augmentNote": "Augment Proximity Mines hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier",
+    "lis"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "mirana",
+   "name": "Mirana",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Khống chế tầm xa",
+   "roleTag": "Ranged Control · Team Buff",
+   "tier": "?",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Attack",
+    "Power"
+   ],
+   "tips": [
+    "Sacred Arrow vào boss để mở giao tranh",
+    "Starstorm dọn quái nhỏ"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_sunburst_quiver"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_mirana_starfall_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_mirana_starfall_damage"
+   ],
+   "augmentNote": "Augment Starstorm hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "snapfire",
+   "name": "Snapfire",
+   "unlock": "cog_100",
+   "unlockText": "Mở khoá 100 Cogs",
+   "role": "Pháo binh",
+   "roleTag": "Artillery · Rapid Fire",
+   "tier": "?",
+   "tierNote": "Ý kiến cộng đồng (tier list đầu sự kiện, không phải số liệu thắng)",
+   "paths": [
+    "Spells",
+    "Attack",
+    "Power"
+   ],
+   "tips": [
+    "Mortimer Kisses từ xa khi quái dồn cục",
+    "Đứng sau đỡ đòn, đừng lên đầu"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_autocannon"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_snapfire_mortimer_kisses_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_snapfire_mortimer_kisses_burn_ground_duration_impact_radius"
+   ],
+   "augmentNote": "Augment Mortimer Kisses hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "smurftier"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "arc_warden",
+   "name": "Arc Warden",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Nhân đôi / kiểm soát",
+   "roleTag": "Double · Area Control",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Spells",
+    "Power",
+    "Survival"
+   ],
+   "tips": [
+    "Đặt Magnetic Field cho carry đứng trong",
+    "Tempest Double nhân đôi đồ có active"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_attunement_core"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_arc_warden_tempest_double_dc_AbilityCooldown_AbilityCastRange",
+    "item_dark_carnival_affix_arc_warden_tempest_double_dc_duration"
+   ],
+   "augmentNote": "Augment Tempest Double hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "dazzle",
+   "name": "Dazzle",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Hồi máu / chống chết",
+   "roleTag": "Healer · Death Prevention",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "Giữ Shallow Grave cho người đang bị boss dồn",
+    "Shadow Wave khi team đứng gần nhau"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_dezun_charm"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_dazzle_shallow_grave_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_dazzle_shallow_grave_duration"
+   ],
+   "augmentNote": "Augment Shallow Grave hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "invoker",
+   "name": "Invoker",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Combo phép diện rộng",
+   "roleTag": "Spell Combo · Area Damage",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Power"
+   ],
+   "tips": [
+    "Chuẩn bị sẵn 2 phép trước mỗi phòng",
+    "Chaos Meteor + Deafening Blast cho bầy quái"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_meteoric_lodestone"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_invoker_chaos_meteor_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_invoker_chaos_meteor_burn_dps_travel_distance"
+   ],
+   "augmentNote": "Augment Chaos Meteor hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "keeper_of_the_light",
+   "name": "Keeper of the Light",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Hỗ trợ mana / dồn diện rộng",
+   "roleTag": "Mana Support · Area Damage",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "Chakra Magic cho người hết mana trước khi vào boss",
+    "Illuminate dọn hàng quái thẳng"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_prayer_beads"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_keeper_of_the_light_illuminate_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_keeper_of_the_light_illuminate_range"
+   ],
+   "augmentNote": "Augment Illuminate hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "mars",
+   "name": "Mars",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Đỡ đòn / kiểm soát",
+   "roleTag": "Frontline · Area Control",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Survival",
+    "Spells",
+    "Power"
+   ],
+   "tips": [
+    "Arena of Blood nhốt quái để team dồn",
+    "Bulwark quay về phía quái bắn xa"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_colosseum"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_mars_arena_of_blood_dc_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_mars_arena_of_blood_dc_arena_kill_buff"
+   ],
+   "augmentNote": "Augment Arena Of Blood hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "oracle",
+   "name": "Oracle",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Hồi máu / chặn sát thương",
+   "roleTag": "Healer · Damage Prevention",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Spells",
+    "Resources",
+    "Survival"
+   ],
+   "tips": [
+    "False Promise cho người sắp chết ở boss",
+    "Purifying Flames hồi máu nhanh giữa phòng"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_pyromancers_flint"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_oracle_false_promise_dc_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_oracle_false_promise_dc_duration"
+   ],
+   "augmentNote": "Augment False Promise hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "spirit_breaker",
+   "name": "Spirit Breaker",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Mở giao tranh / choáng",
+   "roleTag": "Mobile Initiator · Bash",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Survival",
+    "Attack",
+    "Resources"
+   ],
+   "tips": [
+    "Charge of Darkness xuyên đường đi để choáng nhiều quái",
+    "Đánh thường liên tục để Greater Bash ra"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_frenzied_whistle"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_spirit_breaker_greater_bash_chance_pct",
+    "item_dark_carnival_affix_spirit_breaker_greater_bash_damage"
+   ],
+   "augmentNote": "Augment Greater Bash hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "ursa",
+   "name": "Ursa",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Carry cận chiến",
+   "roleTag": "Melee Carry · Stacking Damage",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Attack",
+    "Survival",
+    "Power"
+   ],
+   "tips": [
+    "Đánh một mục tiêu để Fury Swipes cộng dồn — hợp đánh boss",
+    "Bật Enrage khi bị boss dồn"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_sharp_shredders"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_ursa_fury_swipes_dc_bonus_reset_time",
+    "item_dark_carnival_affix_ursa_fury_swipes_dc_damage_per_stack"
+   ],
+   "augmentNote": "Augment Fury Swipes hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  },
+  {
+   "hero": "windrunner",
+   "name": "Windranger",
+   "unlock": "chapter2_cog_100",
+   "unlockText": "Chương 2 · 100 Cogs",
+   "role": "Carry tầm xa cơ động",
+   "roleTag": "Ranged Carry · Mobility",
+   "tier": "?",
+   "tierNote": "Chưa có đánh giá cộng đồng — mẹo suy từ kỹ năng trong file game",
+   "paths": [
+    "Attack",
+    "Spells",
+    "Survival"
+   ],
+   "tips": [
+    "Focus Fire vào boss, Windrun để né đòn",
+    "Shackleshot quái vào cây/quái khác"
+   ],
+   "souvenirs": [
+    "item_dark_carnival_relic_scattering_prism"
+   ],
+   "augments": [
+    "item_dark_carnival_affix_windrunner_focusfire_dc_AbilityCooldown_AbilityManaCost",
+    "item_dark_carnival_affix_windrunner_focusfire_dc_AbilityDuration"
+   ],
+   "augmentNote": "Augment Focus Fire hiếm nhất (chọn tự động từ dữ liệu, cần kiểm khi chơi)",
+   "sources": [
+    "files"
+   ],
+   "verify": true
+  }
+ ],
+ "tips": {
+  "schema": 1,
+  "note": "Luật tip dạng tips-rules, chỉ áp khi đang trong trận event (app chưa đọc trường này)",
+  "rules": [
+   {
+    "id": "mw.exit",
+    "category": "danger",
+    "text": "Hết giờ phòng: ra cửa ngay",
+    "say": "Hết giờ, ra cửa ngay",
+    "detail": "Roshan cuối phòng bắt và ném người còn đứng lại.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.purple",
+    "category": "danger",
+    "text": "Né vòng tím",
+    "detail": "Vòng tím của boss gây sát thương lớn.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.box",
+    "category": "teamfight",
+    "text": "Phá hộp nhốt đồng đội",
+    "detail": "Cogliacci nhốt người vào hộp — đổi mục tiêu sang hộp ngay.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.life",
+    "category": "item",
+    "text": "Để dành vàng mua mạng trước boss cuối",
+    "detail": "Mạng thêm 500 vàng + 100 mỗi bậc khó (tối đa 800).",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.form2",
+    "category": "timing",
+    "text": "Giữ 1 chiêu lớn cho dạng 2 của Cogliacci",
+    "detail": "Màn hình 'Victory?' nghĩa là trận thật mới bắt đầu.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.reroll",
+    "category": "item",
+    "text": "Đừng reroll shop cạn vàng",
+    "detail": "Mỗi lần reroll đắt hơn lần trước.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.eldritch",
+    "category": "general",
+    "text": "Đọc augment âm trước khi gắn",
+    "detail": "Augment Eldritch có mặt hại, xuất hiện từ Jester.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.spread",
+    "category": "teamfight",
+    "text": "Đứng tản ra khi đánh boss",
+    "detail": "Ravage, chain và laser trúng nhiều người khi đứng dồn.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   },
+   {
+    "id": "mw.carry",
+    "category": "general",
+    "text": "Dồn đồ cho người có souvenir mạnh nhất",
+    "detail": "Một carry thật mạnh tốt hơn bốn người trung bình.",
+    "phase": [
+     "any"
+    ],
+    "levels": [
+     "beginner",
+     "intermediate",
+     "advanced"
+    ]
+   }
   ]
+ },
+ "sources": {
+  "valve": {
+   "name": "Valve — The Dark Carnival Returns: Cosmic Chaos (qua patched.gg)",
+   "url": "https://patched.gg/games/dota-2/the-dark-carnival-returns-cosmic-chaos-is-here"
+  },
+  "bex": {
+   "name": "patched.gg — New Hero: Bex & Bogg (9/12/2026)",
+   "url": "https://patched.gg/games/dota-2/new-hero-bex-bogg"
+  },
+  "esru": {
+   "name": "esports.ru — thêm tướng & độ khó (10/12/2026)",
+   "url": "https://esports.ru/dota-2/news/v-balagane-bezumiya-v-dota-2-poyavilis-nov/"
+  },
+  "dec7": {
+   "name": "GameLeap — cập nhật 7/12/2026",
+   "url": "https://www.gameleap.com/articles/dota-2-update-midway-of-madness-rewards-and-bug-fixes"
+  },
+  "smurfguide": {
+   "name": "TeamSmurf — Cosmic Chaos guide",
+   "url": "https://teamsmurf.com/dota-2-cosmic-chaos-guide/"
+  },
+  "smurfbeat": {
+   "name": "TeamSmurf — How to beat Midway of Madness",
+   "url": "https://teamsmurf.com/how-to-beat-midway-of-madness/"
+  },
+  "smurftier": {
+   "name": "TeamSmurf — Best heroes",
+   "url": "https://teamsmurf.com/midway-of-madness-best-heroes/"
+  },
+  "egg_rewards": {
+   "name": "esports.gg — Rewards",
+   "url": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-all-rewards-and-their-requirements/"
+  },
+  "egg_heroes": {
+   "name": "esports.gg — Best heroes",
+   "url": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-best-heroes/"
+  },
+  "egg_upg": {
+   "name": "esports.gg — Best upgrades",
+   "url": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-best-upgrades/"
+  },
+  "lis": {
+   "name": "LIS-SKINS — Best heroes",
+   "url": "https://lis-skins.com/blog/dota-2-best-heroes-midway-of-madness-event/"
+  },
+  "files": {
+   "name": "File game 7.42a (client 7004) qua midwaymadness.org — data/events/midway/",
+   "url": ""
+  }
+ },
+ "i18n": {
+  "en": {
+   "title": "Midway of Madness",
+   "subtitle": "Dark Carnival Act 2 · 4-player co-op · Cosmic Chaos",
+   "sections": [
+    {
+     "id": "overview",
+     "title": "30-second overview",
+     "text": "4-player co-op roguelike: clear 3 acts of rooms, then beat Cogliacci twice.",
+     "bullets": [
+      "Clear rooms and earn stars for gold and Cogs",
+      "Buy items + augments in the shop between rooms",
+      "Only the second Cogliacci form counts as a real win"
+     ]
+    },
+    {
+     "id": "inrun",
+     "title": "During a run",
+     "bullets": [
+      "Timer over: walk to the exit now",
+      "Stay out of purple circles, break teammates' boxes",
+      "Keep gold for a life before Cogliacci"
+     ]
+    },
+    {
+     "id": "quickstart",
+     "title": "Quick start",
+     "bullets": [
+      "Pick a free hero (Bex & Bogg is free too)",
+      "Spend first Cogs on Extra Life (6 points in Resources)",
+      "Team: 2 ranged carries + 1 healer + 1 waveclear/tank",
+      "Start on Clown; each win unlocks the next difficulty",
+      "Read Eldritch (negative) augments before socketing"
+     ]
+    }
+   ]
+  }
+ }
 }

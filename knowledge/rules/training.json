@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "_note": "Nhịp bài luyện (curriculum.rs) và chấm bài (training.rs): ms, chuỗi, số trận tối thiểu, itemAlias [món nâng cấp, món gốc]. IRP (irp.rs): comboStages = thứ tự giai đoạn combo; comboSecsPerStep/comboMinSecs = giới hạn 1 lượt combo nếu combo không có timeLimit; irpDrillPage/irpComboPage = số nút mỗi trang trên cột hub.",
+  "introMs": 11000.0,
+  "hintMs": 15000.0,
+  "cmdStreak": 10,
+  "cmdBaseMs": 8000.0,
+  "cmdMinMs": 4500.0,
+  "cmdGapOkMs": 1100.0,
+  "cmdGapFailMs": 2200.0,
+  "comboReps": 2,
+  "comboMsPerStep": 4500.0,
+  "minMatches": 300.0,
+  "itemAlias": [
+    [
+      "item_overwhelming_blink",
+      "item_blink"
+    ],
+    [
+      "item_swift_blink",
+      "item_blink"
+    ],
+    [
+      "item_arcane_blink",
+      "item_blink"
+    ],
+    [
+      "item_travel_boots_2",
+      "item_travel_boots"
+    ]
+  ],
+  "comboStages": [
+    "early",
+    "core",
+    "mid",
+    "late",
+    "luxury"
+  ],
+  "comboSecsPerStep": 2.5,
+  "comboMinSecs": 4.0,
+  "irpDrillPage": 6.0,
+  "irpComboPage": 4.0
+}

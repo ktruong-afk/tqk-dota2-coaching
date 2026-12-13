@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2026.12.13-1",
+  "version": "2026.12.13-2",
   "patch": "7.42",
-  "createdAt": "2026-12-13T09:11:56.434Z",
+  "createdAt": "2026-12-13T13:12:21.638Z",
   "packs": {
     "hero-bundles": {
       "files": {
@@ -287,16 +287,16 @@
           "size": 308443
         },
         "48.json": {
-          "sha256": "51f6b8f1652df5095d6deefaf8b3cb2212aa31fb0c23e7468529c5decf090205",
-          "size": 295256
+          "sha256": "eb31e2fdb69e505e0e7e8ce52f3c58655632c5ef9acc6b842837489ca022af36",
+          "size": 296324
         },
         "49.json": {
           "sha256": "46a61c3571aca5fa3b89eeec929b47bab8be3b1cf5381103d5210890197f87a5",
           "size": 303799
         },
         "5.json": {
-          "sha256": "3881f145435b23b7db2164561a4306590df4dd9b3c4713c07dfb7ea6a551f717",
-          "size": 259223
+          "sha256": "53c9d250f4f8c48acfb3b23b44f62e7c3a2d320b9db2ce9cac6eabb53217a2d8",
+          "size": 261422
         },
         "50.json": {
           "sha256": "01606669ec253ab756118afe1d2b0658084a6be48d3c2e54616b415f690a6cbb",
@@ -403,8 +403,8 @@
           "size": 290690
         },
         "74.json": {
-          "sha256": "0cbfc2cbddf2039bdf61c180158fca0a5e68e90431cfb45d0c5aac4668d071b3",
-          "size": 377255
+          "sha256": "c824cd17ac89fb73c500e797e99ba5d9e91813706dc883d2adbcf22ae69c20e3",
+          "size": 378566
         },
         "75.json": {
           "sha256": "450574a9c96b565e4549a05de43a7622f021e2ed50b2ba678eaebfe3c9c685f9",
@@ -515,7 +515,7 @@
           "size": 271630
         },
         "index.json": {
-          "sha256": "81ea70e0ac2bb4a623854feaae4f6077a89e67950c867f7ab79dde942965085f",
+          "sha256": "7d4f4143b9810e1f54e769700ad9173b8b4126a3628be5e56ff3711d9d769ded",
           "size": 34345
         }
       }
@@ -594,6 +594,54 @@
           "sha256": "454e8f13ed585ef1c22a26610d7e295a23a8672a44eef7a164d063b6d36b760c",
           "size": 44164
         },
+        "rules/ai-prompts.json": {
+          "sha256": "4f25235610b661f3f52211b9282602110f60f6ae94fa2993dc6eba07d944751a",
+          "size": 987
+        },
+        "rules/coach.json": {
+          "sha256": "d68e71151778177ccb9faba0030f71b17d38e86d4c19b9af8a422c31abddeb29",
+          "size": 2425
+        },
+        "rules/combos.json": {
+          "sha256": "870f8618b9868e0f84e41e5cb63e6208f5b4af0ca7a9c7cca9bb0426d68e72ba",
+          "size": 959
+        },
+        "rules/danger.json": {
+          "sha256": "49310a201f0b84f37293670886ad9d2713ac07438cdf03c6fc11a0782a8abaf7",
+          "size": 968
+        },
+        "rules/detect.json": {
+          "sha256": "d40d64421c6cb732241fc8c516a55a53baec3fdd79e942bc67c8b867a1734cb7",
+          "size": 437
+        },
+        "rules/hub-icons.json": {
+          "sha256": "ee22d629688d70761aeb81fc81fb4a11f62bd6fb39320cfe94c80efec19f953d",
+          "size": 1582
+        },
+        "rules/hud.json": {
+          "sha256": "5d747c8c3bdb9f37b9c721c50006e470bad7bd89b2085161b75bfaa8cb3f137b",
+          "size": 922
+        },
+        "rules/manual-timers.json": {
+          "sha256": "1f24f899aa427e969db5460e4ad72f1e9a869e2f346ea418c64dac629bd0c187",
+          "size": 473
+        },
+        "rules/modes.json": {
+          "sha256": "9e53a64fba68a7e1e1131b4d438606cfee16847c8ad9c01573c7eae8b6e5aca4",
+          "size": 532
+        },
+        "rules/neutral.json": {
+          "sha256": "05fd9fa1f384e7faf536d22d0666b9d86d558f092b3f7a1c6b4a2d09afe180d3",
+          "size": 164
+        },
+        "rules/tips-engine.json": {
+          "sha256": "c48368391093a3b47ac196f79a9959aa5691e5a53c5d492028635d9472cde72e",
+          "size": 840
+        },
+        "rules/training.json": {
+          "sha256": "58e6856bead1e31764779ce3cf3862a6701cf1815be8b278bf93dcf2a00feed4",
+          "size": 1079
+        },
         "timings.json": {
           "sha256": "bf91c7ef46c33c804c259dd108a731cdf6255b9324f7f07a558c32c180a52473",
           "size": 2236
@@ -619,8 +667,8 @@
           "size": 14422
         },
         "tips/rules/situation.json": {
-          "sha256": "602d557e1c80501c7b571bd939a75da195985620dc3e3143831ed443488a25c5",
-          "size": 6809
+          "sha256": "06cc7fe69773e90b3d198b71ea5e7e406fb1f4f6460b3af8a20b498f40587c20",
+          "size": 7403
         },
         "voice/lexicon-vi.json": {
           "sha256": "c4040feda7dbceb7eef5ca9d7035be50604589214885c48d64bd7b361b450cf4",
@@ -883,8 +931,8 @@
     "events": {
       "files": {
         "list/midway.json": {
-          "sha256": "6d53ff485e5d7d5c799c10f832fca99d7d4d89e1e85595d701b0b417bdc5d6b9",
-          "size": 1438
+          "sha256": "df0e71647df00ef4b67f676570eec46927c8365938c6deaaf27c5a0cf67e4e45",
+          "size": 41404
         },
         "midway/antiques.json": {
           "sha256": "126a7fa1ff861433c09d13e3b116bb36cdbc0daa604bb3c36eb708caf32e4bdd",
@@ -965,6 +1013,18 @@
         "hero_stats.json": {
           "sha256": "03f4f9f569261b1dd0de9d377ff601abef253b7b24776c0baddfce46a2c474e0",
           "size": 274116
+        }
+      }
+    },
+    "locales": {
+      "files": {
+        "en.json": {
+          "sha256": "bb0158e64172c35afe7834cb4036dcd3e17b858117643b9711e555026472de5b",
+          "size": 188
+        },
+        "vi.json": {
+          "sha256": "bb0158e64172c35afe7834cb4036dcd3e17b858117643b9711e555026472de5b",
+          "size": 188
         }
       }
     }

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "_note": "Mặc định HUD (hud.rs, panels.rs, hub.rs): routes = loại thông báo → bảng; panels = vị trí mặc định (tỉ lệ màn hình); hotkeys = phím tắt mặc định (người dùng vẫn đổi trong Cài đặt).",
+  "edge": 0.006,
+  "sideTop": 0.12,
+  "hotkeys": {
+    "mod": "Ctrl",
+    "train": "Ctrl+Shift+N"
+  },
+  "routes": {
+    "danger": "top",
+    "lanepick": "top",
+    "detect": "top",
+    "neutral": "left",
+    "tips": "left",
+    "lane": "bottom",
+    "help": "bottom",
+    "combo": "bottom",
+    "drill": "bottom",
+    "ai": "bottom",
+    "hub": "bottom",
+    "event": "left"
+  },
+  "panels": {
+    "top": {
+      "w": 0.46,
+      "h": 0.22,
+      "x": 0.27,
+      "y": 0.08
+    },
+    "bottom": {
+      "w": 0.46,
+      "h": 0.3,
+      "x": 0.27,
+      "y": 0.5
+    },
+    "left": {
+      "w": 0.2,
+      "h": 0.5,
+      "x": 0.006,
+      "y": 0.12
+    }
+  }
+}

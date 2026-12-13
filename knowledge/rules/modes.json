@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "_note": "Giá trị GSI map.name / map.customgamename. Chơi 1 trận rồi xem logs/gsi-modes.log để điền đúng. demoNamePrefixes: map.name bắt đầu bằng; demoCustomContains: customgamename chứa (đường dẫn dùng '/'). Thật 13/12: hero_demo_frostivus + …/dota_addons/hero_demo.",
+  "demoMaps": [
+    "hero_demo_main",
+    "hero_demo"
+  ],
+  "normalMaps": [
+    "start",
+    "dota",
+    ""
+  ],
+  "demoNamePrefixes": [
+    "hero_demo"
+  ],
+  "demoCustomContains": [
+    "hero_demo"
+  ]
+}

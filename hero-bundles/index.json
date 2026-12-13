@@ -64,8 +64,8 @@
     "Disabler",
     "Nuker"
    ],
-   "bytes": 259223,
-   "sha256": "3881f145435b23b7db2164561a4306590df4dd9b3c4713c07dfb7ea6a551f717"
+   "bytes": 261422,
+   "sha256": "53c9d250f4f8c48acfb3b23b44f62e7c3a2d320b9db2ce9cac6eabb53217a2d8"
   },
   "6": {
    "key": "drow_ranger",
@@ -604,8 +604,8 @@
     "Nuker",
     "Pusher"
    ],
-   "bytes": 295256,
-   "sha256": "51f6b8f1652df5095d6deefaf8b3cb2212aa31fb0c23e7468529c5decf090205"
+   "bytes": 296324,
+   "sha256": "eb31e2fdb69e505e0e7e8ce52f3c58655632c5ef9acc6b842837489ca022af36"
   },
   "49": {
    "key": "dragon_knight",
@@ -935,8 +935,8 @@
     "Escape",
     "Pusher"
    ],
-   "bytes": 377255,
-   "sha256": "0cbfc2cbddf2039bdf61c180158fca0a5e68e90431cfb45d0c5aac4668d071b3"
+   "bytes": 378566,
+   "sha256": "c824cd17ac89fb73c500e797e99ba5d9e91813706dc883d2adbcf22ae69c20e3"
   },
   "75": {
    "key": "silencer",

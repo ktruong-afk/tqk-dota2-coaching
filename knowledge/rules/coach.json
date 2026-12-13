@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "_note": "Hằng số bộ tính coach (coachcalc.rs, advice.rs, guides.rs, coach_advise.rs): ngưỡng phổ biến, Bayes, mô hình giao tranh, mốc giai đoạn, nhãn tiếng Việt.",
+  "calcPosMinShare": 0.05,
+  "calcItemMinShare": 0.25,
+  "hpPerStr": 22.0,
+  "armorPerAgi": 0.16666666666666666,
+  "fightSeconds": 20.0,
+  "fightLevel": 12.0,
+  "maxCasts": 3.0,
+  "passiveTriggers": 6.0,
+  "bayesGames": 50.0,
+  "minMatchupGames": 20.0,
+  "guidePosMinShare": 0.05,
+  "guideItemMinShare": 0.25,
+  "phases": [
+    [
+      "đầu",
+      8.0
+    ],
+    [
+      "giữa",
+      16.0
+    ],
+    [
+      "sau",
+      26.0
+    ],
+    [
+      "cuối",
+      36.0
+    ]
+  ],
+  "layerTypes": [
+    "def:absorb_targeted",
+    "def:reflect_targeted",
+    "def:cleanse_basic",
+    "def:spell_immune",
+    "def:escape_blink",
+    "def:cleanse_strong"
+  ],
+  "labels": {
+    "vuln": {
+      "silence": "câm",
+      "hex_mute": "hex/mute",
+      "stun": "choáng",
+      "root": "trói",
+      "slow_kite": "bị kite/làm chậm",
+      "break": "Break",
+      "disarm": "disarm",
+      "mana_burn": "đốt mana",
+      "heal_reduce": "giảm hồi máu",
+      "detect": "lộ tàng hình",
+      "burst_phys": "burst vật lý",
+      "burst_magic": "burst phép",
+      "dispel": "gỡ buff",
+      "channel_interrupt": "ngắt channel",
+      "evasion": "xuyên né",
+      "early_weak": "yếu đầu trận",
+      "no_escape": "không thoát được"
+    },
+    "cap": {
+      "silence": "câm",
+      "hex": "hex",
+      "stun": "choáng",
+      "root": "trói",
+      "slow": "làm chậm",
+      "break": "Break",
+      "disarm": "disarm",
+      "mana_burn": "đốt mana",
+      "heal_reduce": "giảm hồi máu",
+      "true_sight": "lộ tàng hình",
+      "true_strike": "đòn xuyên né",
+      "dispel_buffs": "gỡ buff",
+      "burst_magic": "sát thương phép",
+      "burst_phys": "sát thương vật lý",
+      "burst_pure": "sát thương thuần",
+      "pull_push": "kéo/đẩy",
+      "taunt": "taunt",
+      "invuln_lift": "nhấc lên không",
+      "undo_position": "đưa về vị trí cũ"
+    },
+    "delivery": {
+      "targeted": "nhắm mục tiêu",
+      "aoe": "AoE",
+      "line": "theo đường",
+      "global": "toàn bản đồ",
+      "attack": "đòn đánh",
+      "area": "vùng",
+      "attack_after_invis": "đòn đánh sau tàng hình"
+    }
+  }
+}

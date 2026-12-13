@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "_note": "Cột icon hub trong trận (renderer/hub-icons.js): giai đoạn hợp lúc của từng icon, icon ưu tiên lên đầu theo giai đoạn, ngưỡng giai đoạn (giây), preset mặc định { _default: [...], <heroKey>: [...] } khi người dùng chưa tự chỉnh. Id icon cố định trong code.",
+  "phaseSecs": {
+    "mid": 600,
+    "late": 1800
+  },
+  "icons": {
+    "lane": {
+      "phases": [
+        "early"
+      ]
+    },
+    "losing": {
+      "phases": [
+        "early"
+      ]
+    },
+    "combo": {
+      "phases": [
+        "early",
+        "mid",
+        "late"
+      ]
+    },
+    "prompt": {
+      "phases": [
+        "early",
+        "mid",
+        "late"
+      ]
+    },
+    "rune": {
+      "phases": [
+        "early",
+        "mid"
+      ],
+      "ring": true
+    },
+    "neutral": {
+      "phases": [
+        "mid",
+        "late"
+      ]
+    },
+    "item": {
+      "phases": [
+        "early",
+        "mid",
+        "late"
+      ]
+    },
+    "warn": {
+      "phases": [
+        "mid",
+        "late"
+      ]
+    },
+    "fight": {
+      "phases": [
+        "late"
+      ]
+    },
+    "farm": {
+      "phases": [
+        "mid"
+      ]
+    },
+    "train": {
+      "phases": [
+        "early",
+        "mid",
+        "late"
+      ]
+    },
+    "timers": {
+      "phases": [
+        "mid",
+        "late"
+      ],
+      "ring": true
+    }
+  },
+  "priority": {
+    "early": [
+      "lane",
+      "losing"
+    ],
+    "mid": [
+      "farm",
+      "neutral"
+    ],
+    "late": [
+      "fight",
+      "warn"
+    ]
+  },
+  "presets": {}
+}

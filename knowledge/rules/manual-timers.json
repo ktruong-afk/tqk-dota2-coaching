@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "_note": "Hẹn giờ bấm tay ở hub (renderer/mini.js): giây hồi sớm nhất/muộn nhất; memoryOkSecs = lệch tối đa để chấm đúng ở chế độ tự nhớ.",
+  "timers": {
+    "roshan": {
+      "min": 480,
+      "max": 660
+    },
+    "aegis": {
+      "min": 300,
+      "max": 300
+    },
+    "buyback": {
+      "min": 480,
+      "max": 480
+    },
+    "glyph": {
+      "min": 300,
+      "max": 300
+    }
+  },
+  "memoryOkSecs": 15
+}

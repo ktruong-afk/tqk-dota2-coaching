@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "_note": "Ngưỡng nhận hero ở màn chọn tướng (detect.rs). Chỉnh bằng ảnh thật trong samples/detect/ — sửa ở đây không cần build lại.",
+  "pickBand": 0.16,
+  "pickScale": 540.0,
+  "pickLockMin": 0.62,
+  "pickMinScore": 0.8,
+  "pickMinGap": 0.04,
+  "pickGraySat": 0.12,
+  "pickMinContrast": 10.0,
+  "pickStable": 2,
+  "pickEveryMs": 1800,
+  "pickRelockMs": 6000,
+  "matchIdleSecs": 90
+}
