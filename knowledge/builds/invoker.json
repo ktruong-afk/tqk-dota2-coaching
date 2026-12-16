@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "hero": "invoker",
+ "positions": {
+  "2": {
+   "core": [
+    "null_talisman",
+    "soul_booster",
+    "blink",
+    "octarine_core"
+   ],
+   "situational": [
+    "meteor_hammer",
+    "black_king_bar",
+    "ultimate_scepter",
+    "sheepstick"
+   ],
+   "start": [
+    "branches",
+    "mantle",
+    "circlet",
+    "faerie_fire",
+    "tango",
+    "ward_observer"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Null Talisman đầu trận, lượt mua 35876",
+     "short": "Mua Null Talisman đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Soul Booster giữa trận, tỉ lệ thắng 62.5%",
+     "short": "Lên Soul Booster giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Octarine Core cuối trận, tỉ lệ thắng 63.4%",
+     "short": "Mua Octarine Core cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Soul Booster có tỉ lệ thắng 62.5% giai đoạn giữa với 14886 lượt mua.",
+   "sample": 65479,
+   "winrate": 51.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "urn_of_shadows",
+    "spirit_vessel"
+   ],
+   "situational": [
+    "magic_wand",
+    "bloodslinger",
+    "null_talisman"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "mantle",
+    "blood_grenade",
+    "circlet",
+    "ward_sentry"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Urn of Shadows đầu trận, tỉ lệ thắng 52.7%",
+     "short": "Mua Urn of Shadows đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Spirit Vessel giữa trận, tỉ lệ thắng 54.1%",
+     "short": "Lên Spirit Vessel giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Urn of Shadows là món đầu trận có tỉ lệ thắng cao nhất, 52.7% với 3867 lượt mua.",
+   "sample": 8678,
+   "winrate": 52.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

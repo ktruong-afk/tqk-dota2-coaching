@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "hero": "warlock",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "glimmer_cape"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "clarity"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm, tỉ lệ thắng 51,6%",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Glimmer Cape giữa trận, tỉ lệ thắng 58,8%",
+     "short": "Lên Glimmer Cape giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius là món đầu trận được mua 2933 lượt, tỉ lệ thắng 51,6%.",
+   "sample": 4783,
+   "winrate": 51.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "glimmer_cape",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm, tỉ lệ thắng 51,5%",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Glimmer Cape giữa trận, tỉ lệ thắng 52,5%",
+     "short": "Lên Glimmer Cape giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Aghanim's Scepter, tỉ lệ thắng 62%",
+     "short": "Thêm Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Aghanim's Scepter có tỉ lệ thắng 62% ở giai đoạn cuối, dù chỉ 2582 lượt mua.",
+   "sample": 13452,
+   "winrate": 51.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

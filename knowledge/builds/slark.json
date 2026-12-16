@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "hero": "slark",
+ "positions": {
+  "1": {
+   "core": [
+    "diffusal_blade",
+    "ultimate_scepter",
+    "skadi"
+   ],
+   "situational": [
+    "invis_sword",
+    "echo_sabre",
+    "dragon_lance",
+    "basher"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "faerie_fire",
+    "circlet"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Lên Aghanim's Scepter giữa trận, tỉ lệ thắng 54%",
+     "short": "Lên Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Eye of Skadi cuối trận, tỉ lệ thắng 69.6%",
+     "short": "Mua Eye of Skadi cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Aghanim's Scepter được mua 22655 lượt giữa trận, nhiều nhất giai đoạn này.",
+   "sample": 64061,
+   "winrate": 48.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

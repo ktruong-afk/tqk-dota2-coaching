@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "_note": "Đi lane theo CẶP địch cùng lane (laneEnemies chọn trên hub; chưa chọn thì đoán theo cả đội hình), farm / đẩy theo thuộc tính hero, và sau giao tranh thắng. Viết từ phân tích trận Luna Turbo 13/12/2026.",
+ "defaults": { "panel": "auto", "ttl": 9000 },
+ "rules": [
+  { "id": "lane.pick", "category": "lane", "trigger": { "all": [ { "lane_unset": true }, { "clock": { "from": 20, "to": 90 } } ] }, "priority": 45, "once": true, "hub": "lane",
+    "text": "Chọn 2 địch cùng lane (icon Lane trên hub)", "detail": "Chọn xong app nhắc mẹo đúng cặp địch bạn đang đối mặt." },
+  { "id": "lane.pair.burst", "category": "roster", "phase": ["lane"], "trigger": { "all": [ { "alive": true }, { "lane_enemy_has": { "trait": "magic_burst", "min": 2 } }, { "clock": { "from": 30 } } ] }, "priority": 62, "cooldown": 300, "mutex": ["roster.magic.lane"], "mutexSecs": 240, "hub": "lane",
+    "text": "Lane 2 hero dồn phép ({enemy}): đứng sau lính", "say": "Đứng sau lính", "detail": "Không cấu bằng phép khi mana chưa đủ cho 1 lần dùng. Mất nửa máu là về hồi, đừng cố giữ lane." },
+  { "id": "lane.lvl6.disable", "category": "roster", "phase": ["lane"], "trigger": { "all": [ { "level_up": 6 }, { "lane_enemy_has": { "trait": "role_disabler" } } ] }, "priority": 55, "once": true, "hub": "lane",
+    "text": "Cấp 6: {enemy} có khống chế mạnh, giữ khoảng cách", "detail": "Địch cùng lane cũng sắp lên 6. Đứng xa, giữ TP để thoát khi bị bắt." },
+  { "id": "farm.route.carry", "category": "farm", "phase": ["mid"], "trigger": { "all": [ { "alive": true }, { "my_trait": ["role_carry"] }, { "item_has": ["mask_of_madness", "bfury", "maelstrom", "mjollnir", "radiance", "gleipnir"] }, { "no_fight_within": 40 } ] }, "priority": 35, "cooldown": 420, "hub": "farm",
+    "text": "Farm: lane → trại lớn → trại ancient", "detail": "Đã có đồ farm nhanh: dọn đợt lính rồi đi trại lớn, trại ancient. Đừng đứng một chỗ chờ lính." },
+  { "id": "farm.push.hero", "category": "farm", "phase": ["mid", "late"], "trigger": { "all": [ { "alive": true }, { "my_trait": ["role_pusher"] }, { "no_fight_within": 60 }, { "clock": { "every": 300, "offset": 60, "window": 20 } } ] }, "priority": 30, "cooldown": 900, "hub": "farm",
+    "text": "Đẩy lane khi rảnh: hero bạn phá trụ nhanh", "detail": "Không có giao tranh thì đẩy lane xa địch, giữ TP để về khi team cần." },
+  { "id": "fight.won.push", "category": "teamfight", "phase": ["mid", "late"], "trigger": { "all": [ { "alive": true }, { "team_won": { "kills": 3, "secs": 20, "maxLost": 1 } } ] }, "priority": 75, "cooldown": 120, "hub": "fight",
+    "text": "Vừa thắng giao tranh: đẩy trụ hoặc đánh Roshan ngay", "say": "Đẩy trụ ngay", "detail": "Địch đang chết, không ai giữ trụ. Đứng lại farm là mất cơ hội." }
+ ]
+}

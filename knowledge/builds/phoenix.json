@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "hero": "phoenix",
+ "positions": {
+  "4": {
+   "core": [
+    "urn_of_shadows",
+    "spirit_vessel"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "circlet"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Urn of Shadows đầu trận, tỉ lệ thắng 54%",
+     "short": "Mua Urn of Shadows đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Spirit Vessel giữa trận, tỉ lệ thắng 57.4%",
+     "short": "Lên Spirit Vessel giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Spirit Vessel đạt tỉ lệ thắng 57.4% giữa trận dù chỉ 263 lượt mua.",
+   "sample": 3875,
+   "winrate": 54,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "hero": "arc_warden",
+ "positions": {
+  "2": {
+   "core": [
+    "maelstrom",
+    "mjollnir",
+    "bloodthorn"
+   ],
+   "situational": [
+    "hand_of_midas",
+    "oblivion_staff",
+    "manta",
+    "yasha"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "faerie_fire",
+    "tango",
+    "ward_observer",
+    "magic_stick"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Maelstrom đầu trận, được 11779 lượt chọn",
+     "short": "Mua Maelstrom đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Mjollnir giữa trận, tỉ lệ thắng 58.8%",
+     "short": "Lên Mjollnir giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Bloodthorn cuối trận, tỉ lệ thắng 66.4%",
+     "short": "Mua Bloodthorn cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Maelstrom được 11779 lượt mua đầu trận, Bloodthorn đạt 66.4% cuối trận.",
+   "sample": 32031,
+   "winrate": 55,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

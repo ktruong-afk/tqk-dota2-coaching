@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "hero": "nevermore",
+ "positions": {
+  "1": {
+   "core": [
+    "falcon_blade",
+    "mask_of_madness",
+    "dragon_lance"
+   ],
+   "situational": [
+    "yasha",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "faerie_fire",
+    "tango",
+    "circlet",
+    "magic_wand",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Falcon Blade đầu trận, tỉ lệ thắng 48% khi chọn",
+     "short": "Mua Falcon Blade từ đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Yasha khi trận kéo dài, thắng 48.9% khi chọn",
+     "short": "Mua Yasha khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Power Treads được mua nhiều nhất nhưng tỉ lệ thắng chỉ 44.8%, và mọi đồ cốt lõi đều dưới 50%.",
+   "sample": 8161,
+   "winrate": 48,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "yasha_and_kaya",
+    "blink",
+    "black_king_bar",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "basher",
+    "dragon_lance",
+    "cyclone"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "enchanted_mango",
+    "ward_observer",
+    "circlet"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Yasha and Kaya đầu trận, thắng 50.1% khi chọn",
+     "short": "Mua Yasha and Kaya từ đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Aghanim's Scepter khi trận dài, thắng 58.7%",
+     "short": "Mua Aghanim's Scepter khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Travel Boots được mua 12518 lượt với tỉ lệ thắng 57.5%, còn Aghanim's Scepter đạt 58.7% ở cuối trận.",
+   "sample": 43104,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

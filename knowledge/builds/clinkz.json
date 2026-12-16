@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "hero": "clinkz",
+ "positions": {
+  "1": {
+   "core": [
+    "falcon_blade",
+    "desolator",
+    "greater_crit"
+   ],
+   "situational": [
+    "lesser_crit",
+    "dragon_lance",
+    "orchid",
+    "black_king_bar"
+   ],
+   "start": [
+    "branches",
+    "faerie_fire",
+    "tango",
+    "magic_wand",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Falcon Blade đầu trận, tỉ lệ thắng 56.1%",
+     "short": "Mua Falcon Blade đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Desolator giữa trận, tỉ lệ thắng 57.6%",
+     "short": "Lên Desolator giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Daedalus cuối trận, tỉ lệ thắng 69.9%",
+     "short": "Cân nhắc Daedalus cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Desolator được mua 6736 lượt giai đoạn giữa với tỉ lệ thắng 57.6%.",
+   "sample": 15465,
+   "winrate": 56.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "falcon_blade",
+    "desolator"
+   ],
+   "situational": [
+    "magic_wand",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "blades_of_attack",
+    "slippers"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Falcon Blade đầu trận, tỉ lệ thắng 57%",
+     "short": "Mua Falcon Blade đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Desolator giữa trận, tỉ lệ thắng 58.2%",
+     "short": "Lên Desolator giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Desolator có 2736 lượt mua giai đoạn giữa với tỉ lệ thắng 58.2%.",
+   "sample": 6998,
+   "winrate": 57,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

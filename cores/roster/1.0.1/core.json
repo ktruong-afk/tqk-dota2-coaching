@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "id": "roster",
+ "version": "1.0.1",
+ "minHost": 1,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:52.344Z",
+ "files": {
+  "main.js": {
+   "sha256": "cc057234a8f13bf6126e87668c9f335e313d036d283ff72c5fd7accbeefce3dd",
+   "size": 12928
+  }
+ },
+ "title": "Đội hình theo trận: chia phe, độ tin cậy, xác nhận của người chơi"
+}

@@ -1,0 +1,15 @@
+{
+  "f.target": "Hero to counter: {hero}.",
+  "f.counters": "Heroes that beat {hero} most (ranked): {list}.",
+  "f.counter_one": "{name} (+{pct}% win, {games} games)",
+  "f.no_counters": "Not enough games yet to know which heroes beat {hero}.",
+  "f.weak": "{hero} is weak to: {list}.",
+  "f.weak_one": "{label} ({why})",
+  "f.items": "Counter items: {list}.",
+  "f.item_one": "{name} ({cap})",
+  "t.pick": "Pick {list}: these heroes beat {hero} the most.",
+  "t.weak": "{hero} is weak to {list}.",
+  "t.items": "Buy {list}.",
+  "t.none": "Not enough data to suggest how to counter {hero} yet.",
+  "or": " or "
+}

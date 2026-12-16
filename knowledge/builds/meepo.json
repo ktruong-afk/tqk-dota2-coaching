@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "hero": "meepo",
+ "positions": {
+  "2": {
+   "core": [
+    "yasha",
+    "sange",
+    "skadi"
+   ],
+   "situational": [
+    "wraith_band",
+    "sange_and_yasha"
+   ],
+   "start": [
+    "circlet",
+    "branches",
+    "quelling_blade",
+    "tango",
+    "slippers",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Yasha đầu trận, tỉ lệ thắng 62.4%",
+     "short": "Mua Yasha đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Eye of Skadi giữa trận, tỉ lệ thắng 66%",
+     "short": "Lên Eye of Skadi giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Sange có tỉ lệ thắng 64% đầu trận, cao nhất nhóm, nhưng chỉ 633 lượt mua.",
+   "sample": 7491,
+   "winrate": 62.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "luna",
+ "positions": {
+  "1": {
+   "core": [
+    "mask_of_madness",
+    "yasha",
+    "manta",
+    "butterfly"
+   ],
+   "situational": [
+    "blink",
+    "black_king_bar",
+    "satanic",
+    "swift_blink"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "faerie_fire",
+    "slippers",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Mask of Madness sớm, tỉ lệ thắng 50,6%",
+     "short": "Mua Mask of Madness sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 51,9%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Butterfly khi đủ vàng, tỉ lệ thắng 62,1%",
+     "short": "Mua Butterfly khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Butterfly có tỉ lệ thắng 62,1% ở giai đoạn cuối với 12292 lượt mua.",
+   "sample": 61013,
+   "winrate": 50.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

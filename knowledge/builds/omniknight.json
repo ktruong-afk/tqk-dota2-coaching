@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "omniknight",
+ "positions": {
+  "3": {
+   "core": [
+    "magic_wand",
+    "dragon_lance",
+    "blink",
+    "black_king_bar"
+   ],
+   "situational": [
+    "harpoon",
+    "sange",
+    "radiance",
+    "echo_sabre"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 56.4%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 62.7%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 59.7%",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Dragon Lance được mua 17381 lượt giai đoạn giữa với tỉ lệ thắng 59.4%.",
+   "sample": 39159,
+   "winrate": 56.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

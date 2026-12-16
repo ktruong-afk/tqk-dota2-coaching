@@ -4,6 +4,7 @@
  "build": "6980",
  "traitLabels": {
   "invis": "Tàng hình (cần Dust / Sentry / Gem)",
+  "invis_minor": "Tàng hình ngắn để thoát (không cần mang Dust riêng)",
   "illusion": "Tạo ảo ảnh (đồ đánh lan, skill diện rộng)",
   "heal": "Hồi máu mạnh (Spirit Vessel, Shiva's, Skadi giảm hồi máu)",
   "bkb_pierce": "Khống chế xuyên BKB",
@@ -16,7 +17,10 @@
   "big_aoe_ult": "Ultimate diện rộng mở giao tranh (đứng tản ra)",
   "ganker": "Đi gank sớm (ward + TP)",
   "mana_burn": "Đốt / hút mana",
-  "split_push": "Đẩy lẻ / đẩy trụ nhanh"
+  "split_push": "Đẩy lẻ / đẩy trụ nhanh",
+  "global_gank": "Xuất hiện bất ngờ từ xa (dịch chuyển / lao toàn bản đồ): giữ TP, farm gần trụ/đồng đội",
+  "teleport_ally": "Đưa đồng đội tới chỗ bạn (Io Relocate): địch có thể đông hơn bất ngờ",
+  "break_passive": "Phá nội tại (break): nội tại của bạn có thể mất tác dụng"
  },
  "heroes": {
   "abaddon": {
@@ -178,7 +182,7 @@
   "broodmother": {
    "name": "Broodmother",
    "traits": [
-    "invis",
+    "invis_minor",
     "role_carry",
     "role_escape",
     "role_nuker",
@@ -269,6 +273,7 @@
    "traits": [
     "bkb_pierce",
     "global",
+    "global_gank",
     "role_carry",
     "role_durable"
    ],
@@ -315,6 +320,7 @@
    "name": "Doom",
    "traits": [
     "bkb_pierce",
+    "break_passive",
     "role_carry",
     "role_disabler",
     "role_durable",
@@ -425,6 +431,7 @@
    "name": "Nature's Prophet",
    "traits": [
     "global",
+    "global_gank",
     "role_carry",
     "role_escape",
     "role_nuker",
@@ -482,7 +489,7 @@
    "name": "Invoker",
    "traits": [
     "global",
-    "invis",
+    "invis_minor",
     "magic_burst",
     "role_carry",
     "role_disabler",
@@ -540,7 +547,6 @@
     "silence"
    ],
    "review": [
-    "invis",
     "silence"
    ]
   },
@@ -995,6 +1001,7 @@
    "name": "Clockwerk",
    "traits": [
     "global",
+    "global_gank",
     "role_disabler",
     "role_durable",
     "role_initiator",
@@ -1039,7 +1046,6 @@
    ],
    "review": [
     "illusion",
-    "invis",
     "silence",
     "summons"
    ]
@@ -1056,7 +1062,7 @@
    "name": "Sand King",
    "traits": [
     "big_aoe_ult",
-    "invis",
+    "invis_minor",
     "role_disabler",
     "role_escape",
     "role_initiator",
@@ -1172,6 +1178,7 @@
    "name": "Spectre",
    "traits": [
     "global",
+    "global_gank",
     "illusion",
     "role_carry",
     "role_durable",
@@ -1193,6 +1200,7 @@
    "name": "Storm Spirit",
    "traits": [
     "ganker",
+    "global_gank",
     "magic_burst",
     "role_carry",
     "role_disabler",
@@ -1222,7 +1230,7 @@
   "templar_assassin": {
    "name": "Templar Assassin",
    "traits": [
-    "invis",
+    "invis_minor",
     "physical_burst",
     "role_carry",
     "role_escape"
@@ -1280,7 +1288,7 @@
    "traits": [
     "global",
     "heal",
-    "invis",
+    "invis_minor",
     "role_disabler",
     "role_durable",
     "role_escape",
@@ -1359,6 +1367,7 @@
   "viper": {
    "name": "Viper",
    "traits": [
+    "break_passive",
     "role_carry",
     "role_disabler",
     "role_durable",
@@ -1436,11 +1445,13 @@
    "name": "Io",
    "traits": [
     "global",
+    "global_gank",
     "heal",
     "role_escape",
     "role_nuker",
     "role_support",
-    "summons"
+    "summons",
+    "teleport_ally"
    ],
    "review": [
     "summons"

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "hero": "shredder",
+ "positions": {
+  "3": {
+   "core": [
+    "kaya",
+    "sange",
+    "blink"
+   ],
+   "situational": [
+    "soul_ring",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "circlet"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Kaya đầu trận, được 9272 lượt chọn",
+     "short": "Mua Kaya đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Sange giữa trận, tỉ lệ thắng 49.2%",
+     "short": "Lên Sange giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Kaya được mua 9272 lượt đầu trận, nhiều nhất trong nhóm giai đoạn đầu.",
+   "sample": 17089,
+   "winrate": 45.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

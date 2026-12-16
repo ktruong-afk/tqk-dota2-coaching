@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "hero": "lycan",
+ "positions": {
+  "3": {
+   "core": [
+    "echo_sabre",
+    "dragon_lance",
+    "harpoon"
+   ],
+   "situational": [
+    "wraith_band",
+    "magic_wand",
+    "black_king_bar",
+    "helm_of_the_dominator"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick",
+    "sobi_mask"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Echo Sabre đầu trận, tỉ lệ thắng 55.4%",
+     "short": "Mua Echo Sabre đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Dragon Lance giữa trận, tỉ lệ thắng 59.2%",
+     "short": "Lên Dragon Lance giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Dragon Lance có tỉ lệ thắng 59.2% giai đoạn giữa, cao hơn Harpoon với 58.8%.",
+   "sample": 20560,
+   "winrate": 55.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

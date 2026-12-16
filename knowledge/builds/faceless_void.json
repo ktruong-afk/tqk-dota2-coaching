@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "faceless_void",
+ "positions": {
+  "1": {
+   "core": [
+    "pers",
+    "yasha",
+    "manta",
+    "black_king_bar"
+   ],
+   "situational": [
+    "bfury",
+    "ultimate_scepter",
+    "butterfly",
+    "skadi"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "circlet",
+    "magic_stick",
+    "slippers"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Perseverance sớm, tỉ lệ thắng 53,8%",
+     "short": "Mua Perseverance sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 57,5%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Eye of Skadi, tỉ lệ thắng 78,7%",
+     "short": "Cân nhắc Eye of Skadi",
+     "when": "late"
+    }
+   ],
+   "why": "Manta Style được mua 16759 lượt giữa trận với tỉ lệ thắng 57,5%.",
+   "sample": 53497,
+   "winrate": 53.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

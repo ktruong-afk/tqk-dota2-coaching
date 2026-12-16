@@ -5,8 +5,13 @@
   "sideTop": 0.12,
   "hotkeys": {
     "mod": "Ctrl",
-    "train": "Ctrl+Shift+N"
+    "train": "Ctrl+Shift+N",
+    "rec": "Ctrl+Shift+R",
+    "hud": "Ctrl+Shift+H"
   },
+  "outgameSecs": 20,
+  "tipSafetySecs": 6,
+  "tipMaxSecs": 6,
   "routes": {
     "danger": "top",
     "lanepick": "top",
@@ -36,7 +41,7 @@
     },
     "left": {
       "w": 0.2,
-      "h": 0.5,
+      "h": 0.6,
       "x": 0.006,
       "y": 0.12
     }

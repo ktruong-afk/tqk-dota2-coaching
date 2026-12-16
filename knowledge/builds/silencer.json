@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "hero": "silencer",
+ "positions": {
+  "2": {
+   "core": [
+    "oblivion_staff",
+    "witch_blade",
+    "hurricane_pike"
+   ],
+   "situational": [
+    "null_talisman",
+    "magic_wand",
+    "dragon_lance"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "mantle",
+    "faerie_fire",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Oblivion Staff đầu trận, tỉ lệ thắng 59.9%",
+     "short": "Mua Oblivion Staff đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Hurricane Pike giữa trận, tỉ lệ thắng 62.4%",
+     "short": "Lên Hurricane Pike giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Oblivion Staff có tỉ lệ thắng 59.9% giai đoạn đầu với 2230 lượt mua.",
+   "sample": 7669,
+   "winrate": 59.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "magic_wand",
+    "force_staff"
+   ],
+   "situational": [
+    "null_talisman",
+    "ring_of_basilius",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "mantle",
+    "ward_sentry",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 54.3%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Force Staff giữa trận, tỉ lệ thắng 55.4%",
+     "short": "Lên Force Staff giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Force Staff được mua 5837 lượt giữa trận với tỉ lệ thắng 55.4%.",
+   "sample": 12772,
+   "winrate": 54.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "magic_wand",
+    "force_staff"
+   ],
+   "situational": [
+    "ring_of_basilius",
+    "null_talisman",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "mantle",
+    "ward_sentry",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 54.1%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Force Staff giữa trận, tỉ lệ thắng 55.8%",
+     "short": "Lên Force Staff giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Force Staff có 6098 lượt mua giai đoạn giữa, tỉ lệ thắng 55.8%.",
+   "sample": 14893,
+   "winrate": 54.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

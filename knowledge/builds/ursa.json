@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "ursa",
+ "positions": {
+  "1": {
+   "core": [
+    "bfury",
+    "blink",
+    "basher",
+    "abyssal_blade"
+   ],
+   "situational": [
+    "dragon_lance",
+    "black_king_bar",
+    "ultimate_scepter",
+    "monkey_king_bar"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "faerie_fire",
+    "circlet"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Battle Fury đầu trận, tỉ lệ thắng 50.4%",
+     "short": "Mua Battle Fury đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Skull Basher giữa trận, tỉ lệ thắng 55.7%",
+     "short": "Lên Skull Basher giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Abyssal Blade cuối trận, tỉ lệ thắng 67.9%",
+     "short": "Mua Abyssal Blade cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Skull Basher có 15642 lượt mua giai đoạn giữa với tỉ lệ thắng 55.7%.",
+   "sample": 38828,
+   "winrate": 50.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

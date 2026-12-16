@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "hero": "skeleton_king",
+ "positions": {
+  "1": {
+   "core": [
+    "magic_wand",
+    "radiance",
+    "blink",
+    "black_king_bar"
+   ],
+   "situational": [
+    "desolator",
+    "armlet",
+    "assault",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "gauntlets",
+    "circlet"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm, tỉ lệ thắng 55,3%",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Radiance giữa trận, tỉ lệ thắng 57,3%",
+     "short": "Lên Radiance giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Assault Cuirass, tỉ lệ thắng 75,3%, dù ít lượt mua",
+     "short": "Cân nhắc Assault Cuirass",
+     "when": "late"
+    }
+   ],
+   "why": "Radiance được mua 10541 lượt giữa trận với tỉ lệ thắng 57,3%.",
+   "sample": 21642,
+   "winrate": 55.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "radiance",
+    "black_king_bar"
+   ],
+   "situational": [
+    "bracer",
+    "desolator",
+    "assault",
+    "dragon_lance"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "gauntlets",
+    "magic_stick",
+    "circlet"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm, tỉ lệ thắng 55,6%",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 58,5%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Black King Bar khi đủ vàng, tỉ lệ thắng 58,9%",
+     "short": "Thêm Black King Bar khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 19954 lượt giữa trận, tỉ lệ thắng 58,5%.",
+   "sample": 37656,
+   "winrate": 55.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

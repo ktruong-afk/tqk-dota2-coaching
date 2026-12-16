@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "hero": "naga_siren",
+ "positions": {
+  "1": {
+   "core": [
+    "yasha",
+    "manta"
+   ],
+   "situational": [
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "quelling_blade",
+    "slippers",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Yasha đầu trận, tỉ lệ thắng 49.7%",
+     "short": "Mua Yasha đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 52.3%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Manta Style là món giữa trận duy nhất có số liệu, với 914 lượt mua và tỉ lệ thắng 52.3%.",
+   "sample": 4016,
+   "winrate": 49.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

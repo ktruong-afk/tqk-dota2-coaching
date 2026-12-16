@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "hero": "bristleback",
+ "positions": {
+  "3": {
+   "core": [
+    "bracer",
+    "sange",
+    "heart"
+   ],
+   "situational": [
+    "blade_mail",
+    "yasha",
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "magic_stick",
+    "circlet",
+    "quelling_blade"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Bracer đầu trận, được 9149 lượt chọn",
+     "short": "Mua Bracer đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Heart of Tarrasque cuối trận, tỉ lệ thắng 64.2%",
+     "short": "Mua Heart cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Bracer được mua 9149 lượt đầu trận, Heart of Tarrasque đạt 64.2% cuối trận.",
+   "sample": 20422,
+   "winrate": 48.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

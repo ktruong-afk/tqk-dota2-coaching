@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "hero": "rubick",
+ "positions": {
+  "2": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "phylactery",
+    "null_talisman",
+    "kaya",
+    "pers"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "mantle",
+    "circlet",
+    "ward_observer"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 47.1%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, lượt mua 6089",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Aghanim's Scepter giữa trận, thắng 52.5%",
+     "short": "Cân nhắc Aghanim's Scepter giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Travel Boots có 3941 lượt mua với tỉ lệ thắng 58.3%, nhiều nhất trong nhóm giày.",
+   "sample": 27878,
+   "winrate": 47.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "blink",
+    "aether_lens",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "glimmer_cape",
+    "cyclone",
+    "urn_of_shadows"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, lượt mua 28555",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 54.6%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter cuối trận, tỉ lệ thắng 62.9%",
+     "short": "Mua Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 24817 lượt giữa trận với tỉ lệ thắng 54.6%.",
+   "sample": 40434,
+   "winrate": 50.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "aether_lens",
+    "glimmer_cape"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, lượt mua 13035",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 53.3%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter cuối trận, tỉ lệ thắng 62.5%",
+     "short": "Mua Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Ring of Basilius có 13035 lượt mua đầu trận, nhiều nhất trong nhóm giai đoạn này.",
+   "sample": 23127,
+   "winrate": 48.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

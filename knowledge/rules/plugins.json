@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "_note": "Tính năng thêm bằng core (plugins.rs — docs/CORE-API.md → \"Thêm tính năng mới bằng core\"). gsiEveryMs: core đăng ký \"gsi\" nhận tối đa 1 gói / N ms (các sự kiện khác gửi ngay). budgetMs: hạn giờ mỗi lần gọi 1 core (quá hạn bị ngắt, tính là lỗi; 3 lỗi liên tiếp → về bản trước / gỡ). maxTipsPerMin: mỗi core tối đa N tip / phút (thừa bị chặn, ghi tip_blocked). maxNoteItems: số dòng ghi chú tối đa của 1 core. gsiMinMs: nhịp tối thiểu cho \"gsi\" / \"gsi:changed\" (core khai gsiEveryMs riêng trong core.json cũng không nhanh hơn). maxEmitDepth: sự kiện core phát ra được nối tiếp tối đa N tầng (chặn vòng lặp). maxEmitsPerMin: mỗi core phát tối đa N sự kiện / phút. maxConsoleLines: số dòng console.log tối đa gửi 1 core mỗi lần.",
+  "gsiEveryMs": 1000,
+  "budgetMs": 60,
+  "maxTipsPerMin": 6,
+  "maxNoteItems": 6,
+  "gsiMinMs": 200,
+  "maxEmitDepth": 3,
+  "maxEmitsPerMin": 120,
+  "maxConsoleLines": 20
+}

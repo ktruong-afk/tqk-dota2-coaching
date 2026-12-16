@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "hero": "windrunner",
+ "positions": {
+  "1": {
+   "core": [
+    "null_talisman",
+    "maelstrom",
+    "black_king_bar"
+   ],
+   "situational": [
+    "dragon_lance",
+    "mjollnir",
+    "specialists_array"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "faerie_fire",
+    "magic_stick",
+    "magic_wand"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Mjollnir giữa trận, tỉ lệ thắng 59.9% khi chọn",
+     "short": "Mua Mjollnir giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Maelstrom đầu trận, thắng 53% khi chọn",
+     "short": "Mua Maelstrom từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Null Talisman được mua 4338 lượt đầu trận, còn Mjollnir thắng 59.9% ở giữa trận.",
+   "sample": 15876,
+   "winrate": 53.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "magic_wand",
+    "maelstrom",
+    "black_king_bar",
+    "blink"
+   ],
+   "situational": [
+    "null_talisman",
+    "diffusal_blade",
+    "lesser_crit",
+    "greater_crit"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "faerie_fire",
+    "ward_observer",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 58.3% khi chọn",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Crystalys khi trận kéo dài, thắng 60.5%",
+     "short": "Mua Crystalys khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Black King Bar được mua 6760 lượt giữa trận với tỉ lệ thắng 54.6%, còn Blink Dagger đạt 58.3%.",
+   "sample": 31581,
+   "winrate": 54,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "null_talisman",
+    "bracer",
+    "maelstrom"
+   ],
+   "situational": [
+    "wraith_band",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "faerie_fire",
+    "magic_stick",
+    "mantle"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Maelstrom khi trận kéo dài, thắng 53.7%",
+     "short": "Mua Maelstrom khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Mua Bracer đầu trận, tỉ lệ thắng 54.2% khi chọn",
+     "short": "Mua Bracer từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Null Talisman được mua 1967 lượt đầu trận, còn Maelstrom thắng 53.7% ở cuối trận.",
+   "sample": 11377,
+   "winrate": 52.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "urn_of_shadows",
+    "blink",
+    "consecrated_wraps"
+   ],
+   "situational": [
+    "maelstrom",
+    "diffusal_blade",
+    "black_king_bar"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "circlet",
+    "ward_sentry",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 58.8% khi chọn",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Essence Distiller đầu trận, thắng 54.4% khi chọn",
+     "short": "Mua Essence Distiller từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Urn of Shadows được mua 8858 lượt đầu trận, còn Blink Dagger thắng 58.8% ở giữa trận.",
+   "sample": 31471,
+   "winrate": 52.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

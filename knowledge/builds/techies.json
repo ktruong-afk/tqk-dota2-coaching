@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "hero": "techies",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "aether_lens"
+   ],
+   "situational": [
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "ward_sentry",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, được 3019 lượt chọn",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Aether Lens giữa trận, tỉ lệ thắng 55.4%",
+     "short": "Lên Aether Lens giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Aether Lens đạt tỉ lệ thắng 55.4% giữa trận với 3512 lượt mua.",
+   "sample": 11533,
+   "winrate": 52.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "aether_lens"
+   ],
+   "situational": [
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "ward_sentry",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, được 2051 lượt chọn",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Aether Lens giữa trận, tỉ lệ thắng 55.1%",
+     "short": "Lên Aether Lens giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Aether Lens đạt tỉ lệ thắng 55.1% giữa trận với 1936 lượt mua.",
+   "sample": 9002,
+   "winrate": 50.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

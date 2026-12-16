@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "hero": "witch_doctor",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "glimmer_cape",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "urn_of_shadows",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm, tỉ lệ thắng 53,5%",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Glimmer Cape hoặc Blink Dagger, tỉ lệ thắng 58,7%",
+     "short": "Lên Glimmer Cape hoặc Blink",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Aghanim's Scepter, tỉ lệ thắng 63,2%",
+     "short": "Thêm Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Aghanim's Scepter có tỉ lệ thắng 63,2% ở giai đoạn cuối, dù chỉ 3603 lượt mua.",
+   "sample": 12365,
+   "winrate": 53.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "glimmer_cape",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "urn_of_shadows",
+    "aghanims_shard",
+    "bloodslinger"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm, tỉ lệ thắng 52,5%",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 57,7%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Aghanim's Scepter, tỉ lệ thắng 62,5%",
+     "short": "Thêm Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Arcane Boots được mua 29940 lượt với tỉ lệ thắng 52,6%, nhiều nhất trong nhóm giày.",
+   "sample": 31176,
+   "winrate": 52.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

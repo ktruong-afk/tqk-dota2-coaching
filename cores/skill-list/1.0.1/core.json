@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "id": "skill-list",
+ "version": "1.0.1",
+ "minHost": 1,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:52.404Z",
+ "files": {
+  "main.js": {
+   "sha256": "3c6ac2fcb0d21af40faf6fb34550dc026abae17df99211da0aa712b15e4cde26",
+   "size": 12270
+  }
+ },
+ "title": "Danh sách skill bảng trái: chọn theo hero, hồi chiêu kể cả skill rời thanh, Aghanim/Shard"
+}

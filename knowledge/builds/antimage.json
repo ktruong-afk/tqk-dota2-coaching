@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "antimage",
+ "positions": {
+  "1": {
+   "core": [
+    "bfury",
+    "yasha",
+    "manta",
+    "abyssal_blade"
+   ],
+   "situational": [
+    "skadi",
+    "butterfly",
+    "dragon_lance",
+    "basher"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "circlet",
+    "magic_stick",
+    "slippers"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Cân nhắc Abyssal Blade khi trận kéo dài, thắng 65.8%",
+     "short": "Cân nhắc Abyssal Blade khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Chọn Butterfly khi cần né tránh, tỉ lệ thắng 60.7%",
+     "short": "Chọn Butterfly khi cần né tránh",
+     "when": "late"
+    }
+   ],
+   "why": "Battle Fury và Manta được mua nhiều nhất, còn Abyssal Blade có tỉ lệ thắng 65.8%.",
+   "sample": 68200,
+   "winrate": 47.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

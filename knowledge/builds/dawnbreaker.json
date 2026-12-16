@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "dawnbreaker",
+ "positions": {
+  "3": {
+   "core": [
+    "soul_ring",
+    "echo_sabre",
+    "dragon_lance",
+    "black_king_bar"
+   ],
+   "situational": [
+    "desolator",
+    "harpoon",
+    "assault",
+    "magic_wand"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "circlet"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Soul Ring đầu trận, được 19343 lượt chọn",
+     "short": "Mua Soul Ring đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Dragon Lance giữa trận, tỉ lệ thắng 57.8%",
+     "short": "Lên Dragon Lance giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, được 8123 lượt",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Dragon Lance và Harpoon đều đạt tỉ lệ thắng 57.8% giữa trận.",
+   "sample": 37858,
+   "winrate": 51.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "id": "event-guide",
+ "version": "1.0.1",
+ "minHost": 1,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:51.929Z",
+ "files": {
+  "main.js": {
+   "sha256": "3c1c615a606475461429ccb7ef9941706ed298daa00449f81bf655c4888c3106",
+   "size": 10935
+  }
+ },
+ "title": "Hướng dẫn trong trận event (cộng skill, món kế, ghi chú)"
+}

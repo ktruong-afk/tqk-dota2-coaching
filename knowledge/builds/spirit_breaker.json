@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "hero": "spirit_breaker",
+ "positions": {
+  "3": {
+   "core": [
+    "bracer",
+    "invis_sword"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "gauntlets",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Bracer đầu trận, tỉ lệ thắng 43.7%",
+     "short": "Mua Bracer đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Shadow Blade giữa trận, tỉ lệ thắng 45.4%",
+     "short": "Lên Shadow Blade giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Giai đoạn giữa chỉ có Shadow Blade, với 1889 lượt mua và tỉ lệ thắng 45.4%.",
+   "sample": 7026,
+   "winrate": 43.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "urn_of_shadows",
+    "invis_sword",
+    "yasha"
+   ],
+   "situational": [
+    "spirit_vessel",
+    "ancient_janggo",
+    "kaya",
+    "yasha_and_kaya"
+   ],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "boots",
+    "branches",
+    "ward_sentry",
+    "wind_lace"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Urn of Shadows đầu trận, tỉ lệ thắng 50.9%",
+     "short": "Mua Urn of Shadows đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Shadow Blade giữa trận, lượt mua 10021",
+     "short": "Lên Shadow Blade giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Yasha cuối trận, tỉ lệ thắng 60.6%",
+     "short": "Mua Yasha cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Shadow Blade được mua 10021 lượt giữa trận, nhiều hơn mọi món khác ở giai đoạn này.",
+   "sample": 21049,
+   "winrate": 50.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

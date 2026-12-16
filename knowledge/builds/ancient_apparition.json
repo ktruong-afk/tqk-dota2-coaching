@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "hero": "ancient_apparition",
+ "positions": {
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "glimmer_cape",
+    "force_staff"
+   ],
+   "situational": [
+    "magic_wand",
+    "rod_of_atos",
+    "bloodslinger",
+    "aghanims_shard"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "mantle"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, tỉ lệ thắng 53.2%",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Glimmer Cape giữa trận, tỉ lệ thắng 55.6%",
+     "short": "Lên Glimmer Cape giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Force Staff cuối trận, tỉ lệ thắng 55.8%",
+     "short": "Cân nhắc Force Staff cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Glimmer Cape có 4580 lượt mua giai đoạn giữa, tỉ lệ thắng 55.6%.",
+   "sample": 20770,
+   "winrate": 53.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

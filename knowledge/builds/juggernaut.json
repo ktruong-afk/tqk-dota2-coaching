@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "juggernaut",
+ "positions": {
+  "1": {
+   "core": [
+    "bfury",
+    "yasha",
+    "manta",
+    "blink"
+   ],
+   "situational": [
+    "butterfly",
+    "swift_blink",
+    "abyssal_blade",
+    "basher"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "circlet",
+    "faerie_fire"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Swift Blink cuối trận, tỉ lệ thắng 73.3%",
+     "short": "Mua Swift Blink cuối trận",
+     "when": "late"
+    },
+    {
+     "text": "Mua Butterfly khi trận kéo dài, thắng 62.4%",
+     "short": "Mua Butterfly khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Battle Fury và Yasha được mua nhiều nhất, còn Swift Blink đạt tỉ lệ thắng 73.3% ở cuối trận.",
+   "sample": 65107,
+   "winrate": 52.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

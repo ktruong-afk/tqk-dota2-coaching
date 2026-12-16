@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "hero": "slardar",
+ "positions": {
+  "3": {
+   "core": [
+    "blink",
+    "bracer",
+    "echo_sabre",
+    "black_king_bar"
+   ],
+   "situational": [
+    "magic_wand",
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Ưu tiên Bracer đầu trận để tăng sức đánh",
+     "short": "Ưu tiên Bracer đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Echo Sabre ở giữa trận, tỉ lệ thắng 55,3%",
+     "short": "Lên Echo Sabre giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar khi cần, tỉ lệ thắng 55,6%",
+     "short": "Mua Black King Bar",
+     "when": "late"
+    }
+   ],
+   "why": "Black King Bar được chọn 7184 lượt ở giai đoạn cuối, tỉ lệ thắng 55,6%.",
+   "sample": 20333,
+   "winrate": 49.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

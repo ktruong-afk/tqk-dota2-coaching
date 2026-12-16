@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "hero": "riki",
+ "positions": {
+  "1": {
+   "core": [
+    "diffusal_blade",
+    "yasha",
+    "manta",
+    "disperser"
+   ],
+   "situational": [
+    "orb_of_corrosion",
+    "basher",
+    "magic_wand",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "slippers",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Lên Yasha rồi Manta Style, tỉ lệ thắng 55,2%",
+     "short": "Lên Yasha rồi Manta Style",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Disperser khi đủ vàng, tỉ lệ thắng 66,6%",
+     "short": "Thêm Disperser khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Disperser có tỉ lệ thắng 66,6% dù chỉ 3831 lượt mua ở giai đoạn cuối.",
+   "sample": 29366,
+   "winrate": 53.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "diffusal_blade",
+    "yasha",
+    "manta",
+    "disperser"
+   ],
+   "situational": [
+    "orb_of_corrosion",
+    "magic_wand",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "slippers",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Orb of Corrosion sớm, tỉ lệ thắng 58,5%",
+     "short": "Mua Orb of Corrosion sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 62,4%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Disperser khi đủ vàng, tỉ lệ thắng 73,8%",
+     "short": "Thêm Disperser khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Manta Style có tỉ lệ thắng 62,4% ở giữa trận, cao nhất trong nhóm món giữa trận.",
+   "sample": 19703,
+   "winrate": 57.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

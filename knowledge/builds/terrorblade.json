@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "hero": "terrorblade",
+ "positions": {
+  "1": {
+   "core": [
+    "yasha",
+    "manta",
+    "skadi"
+   ],
+   "situational": [
+    "dragon_lance",
+    "falcon_blade",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "quelling_blade",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Yasha đầu trận, được 6999 lượt chọn",
+     "short": "Mua Yasha đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, được 6447 lượt chọn",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Eye of Skadi cuối trận, tỉ lệ thắng 56.9%",
+     "short": "Mua Eye of Skadi cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Yasha có 6999 lượt mua đầu trận, Eye of Skadi đạt 56.9% cuối trận.",
+   "sample": 14250,
+   "winrate": 48.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

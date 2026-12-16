@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "hero": "nyx_assassin",
+ "positions": {
+  "4": {
+   "core": [
+    "magic_wand",
+    "dagon"
+   ],
+   "situational": [
+    "ring_of_basilius",
+    "urn_of_shadows"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "ward_sentry",
+    "boots",
+    "magic_stick"
+   ],
+   "boots": "boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 56.2%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Dagon có tỉ lệ thắng 58.2% giai đoạn giữa với 2122 lượt mua.",
+   "sample": 15264,
+   "winrate": 56.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

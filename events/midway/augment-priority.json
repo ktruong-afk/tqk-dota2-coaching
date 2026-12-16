@@ -1,0 +1,2151 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-14T06:50:59.365Z",
+ "_source": "tools/events/midway-guide.js từ data/events/midway (hero-dossier)",
+ "_note": "TỰ SINH — đừng sửa tay (sửa skill-order.json hoặc tool rồi chạy lại). Augment chọn theo skill ưu tiên trong skill-order.json: đầu = thêm cấp / hồi chiêu skill chính, giữa = sát thương skill chính + skill thứ 2, cuối = chiêu cuối + Augment Amplifier. Đồ: hero-dossier (site) hoặc antique cùng nhóm hero, rẻ trước. verify: cần kiểm khi chơi.",
+ "heroes": {
+  "arc_warden": {
+   "name": "Arc Warden",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_arc_warden_spark_wraith_dc_level",
+     "name": "Spark Wraith — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_spark_wraith.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_arc_warden_spark_wraith_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Spark Wraith — Cooldown reduction & Mana cost reduction",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_spark_wraith.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_arc_warden_spark_wraith_dc_damage_radius",
+     "name": "Spark Wraith — Damage radius & Radius",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_spark_wraith.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_arc_warden_spark_wraith_dc_spark_damage_base",
+     "name": "Spark Wraith — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_spark_wraith.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_arc_warden_flux_dc_level",
+     "name": "Flux — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_flux.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_arc_warden_flux_dc_damage_per_second",
+     "name": "Flux — Damage/heal per second",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_flux.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_arc_warden_tempest_double_dc_AbilityCooldown_AbilityCastRange",
+     "name": "Tempest Double — Cooldown & Cast range",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/arc_warden_tempest_double.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_ballista",
+     "name": "Ballista",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+    },
+    {
+     "id": "dc_timeless_relic",
+     "name": "Timeless Relic",
+     "cost": 4650,
+     "icon": "/icons/4a992bbd5f9124a0.png"
+    }
+   ]
+  },
+  "axe": {
+   "name": "Axe",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_axe_counter_helix_dc_level",
+     "name": "Counter Helix — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/axe_counter_helix.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_axe_counter_helix_dc_damage",
+     "name": "Counter Helix — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/axe_counter_helix.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_axe_counter_helix_dc_damage_reduction",
+     "name": "Counter Helix — Attack damage reduction",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/axe_counter_helix.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_axe_berserkers_call_level",
+     "name": "Berserker's Call — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/axe_berserkers_call.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_axe_culling_blade_dc_damage",
+     "name": "Culling Blade — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/axe_culling_blade.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_axe_culling_blade_dc_level",
+     "name": "Culling Blade — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/axe_culling_blade.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_elven_tunic",
+     "name": "Elven Tunic",
+     "cost": 5500,
+     "icon": "/icons/38973221f6c055b6.png"
+    }
+   ]
+  },
+  "bex": {
+   "name": "Bex & Bogg",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_bex_cosmic_horrors_AbilityCooldown_AbilityManaCost",
+     "name": "Cosmic Horrors — Cooldown reduction & Mana cost reduction",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_bex_cosmic_horrors_horror_stats",
+     "name": "Cosmic Horrors — Horror health & Horror attack damage",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_bex_cosmic_horrors_impact",
+     "name": "Cosmic Horrors — Impact damage & Impact radius",
+     "icon": ""
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_bex_eldritch_grasp_damage",
+     "name": "Eldritch Grasp — Damage per second & Pull impact damage",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_bex_howling_mass_AbilityCooldown_AbilityManaCost",
+     "name": "The Howling Mass — Cooldown reduction & Mana cost reduction",
+     "icon": ""
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_bex_howling_mass_damage",
+     "name": "The Howling Mass — Damage per second & Damage radius",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_bex_howling_mass_duration_barrier",
+     "name": "The Howling Mass — Duration (s) & All-damage barrier",
+     "icon": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    }
+   ]
+  },
+  "crystal_maiden": {
+   "name": "Crystal Maiden",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_crystal_nova_level",
+     "name": "Crystal Nova — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_crystal_nova.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_crystal_nova_AbilityCooldown_AbilityManaCost",
+     "name": "Crystal Nova — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_crystal_nova.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_crystal_nova_damage",
+     "name": "Crystal Nova — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_crystal_nova.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_brilliance_aura_level",
+     "name": "Arcane Aura — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_brilliance_aura.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_freezing_field_AbilityCooldown_AbilityManaCost",
+     "name": "Freezing Field — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_freezing_field.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_freezing_field_damage",
+     "name": "Freezing Field — Explosion damage & Explosions",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_freezing_field.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_crystal_maiden_freezing_field_level",
+     "name": "Freezing Field — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/crystal_maiden_freezing_field.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_telescope",
+     "name": "Telescope",
+     "cost": 5675,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/spy_gadget.png"
+    }
+   ]
+  },
+  "dark_seer": {
+   "name": "Dark Seer",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_dark_seer_ion_shell_level",
+     "name": "Ion Shell — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_ion_shell.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dark_seer_ion_shell_AbilityCooldown_AbilityManaCost",
+     "name": "Ion Shell — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_ion_shell.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dark_seer_ion_shell_damage_per_second",
+     "name": "Ion Shell — Damage per second",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_ion_shell.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_dark_seer_vacuum_dc_level",
+     "name": "Vacuum — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_vacuum.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dark_seer_vacuum_dc_damage",
+     "name": "Vacuum — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_vacuum.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dark_seer_wall_of_replica_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Wall of Replica — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_wall_of_replica.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_dark_seer_wall_of_replica_dc_duration",
+     "name": "Wall of Replica — Replica damage outgoing & Replica damage & Wall duration",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_wall_of_replica.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dark_seer_wall_of_replica_dc_level",
+     "name": "Wall of Replica — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_wall_of_replica.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dark_seer_wall_of_replica_dc_wall_damage_slow_duration",
+     "name": "Wall of Replica — Damage & Slow duration",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dark_seer_wall_of_replica.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    }
+   ]
+  },
+  "dawnbreaker": {
+   "name": "Dawnbreaker",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_dawnbreaker_fire_wreath_AbilityCooldown_AbilityManaCost",
+     "name": "Starbreaker — Cooldown reduction & Mana cost reduction",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_dawnbreaker_fire_wreath_damage",
+     "name": "Starbreaker — Swipe damage & Smash damage",
+     "icon": ""
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_dawnbreaker_luminosity_bonus_damage",
+     "name": "Luminosity — Bonus damage",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_dawnbreaker_solar_guardian_AbilityCooldown_AbilityManaCost",
+     "name": "Solar Guardian — Cooldown reduction & Mana cost reduction",
+     "icon": ""
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_dawnbreaker_solar_guardian_pulse",
+     "name": "Solar Guardian — Pulse heal & Pulse damage",
+     "icon": ""
+    },
+    {
+     "id": "item_dark_carnival_affix_dawnbreaker_solar_guardian_radius_landing",
+     "name": "Solar Guardian — Radius & Landing stun (s)",
+     "icon": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_elven_tunic",
+     "name": "Elven Tunic",
+     "cost": 5500,
+     "icon": "/icons/38973221f6c055b6.png"
+    }
+   ]
+  },
+  "dazzle": {
+   "name": "Dazzle",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_dazzle_shadow_wave_level",
+     "name": "Shadow Wave — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dazzle_shadow_wave.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dazzle_shadow_wave_AbilityCooldown_AbilityManaCost",
+     "name": "Shadow Wave — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dazzle_shadow_wave.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dazzle_shadow_wave_damage",
+     "name": "Shadow Wave — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dazzle_shadow_wave.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_dazzle_shallow_grave_level",
+     "name": "Shallow Grave — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dazzle_shallow_grave.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_dazzle_nothl_projection_AbilityCooldown_AbilityManaCost",
+     "name": "Nothl Projection — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dazzle_nothl_projection.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_dazzle_nothl_projection_level",
+     "name": "Nothl Projection — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/dazzle_nothl_projection.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_timeless_relic",
+     "name": "Timeless Relic",
+     "cost": 4650,
+     "icon": "/icons/4a992bbd5f9124a0.png"
+    }
+   ]
+  },
+  "gyrocopter": {
+   "name": "Gyrocopter",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_gyrocopter_flak_cannon_level",
+     "name": "Flak Cannon — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_flak_cannon.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_gyrocopter_flak_cannon_AbilityCooldown_AbilityManaCost",
+     "name": "Flak Cannon — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_flak_cannon.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_gyrocopter_rocket_barrage_level",
+     "name": "Rocket Barrage — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_rocket_barrage.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_gyrocopter_call_down_AbilityCooldown_AbilityManaCost",
+     "name": "Call Down — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_call_down.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_gyrocopter_call_down_level",
+     "name": "Call Down — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_call_down.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_gyrocopter_call_down_total_strikes",
+     "name": "Call Down — Strikes & Missile damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_call_down.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_ballista",
+     "name": "Ballista",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    },
+    {
+     "id": "dc_timeless_relic",
+     "name": "Timeless Relic",
+     "cost": 4650,
+     "icon": "/icons/4a992bbd5f9124a0.png"
+    }
+   ]
+  },
+  "hoodwink": {
+   "name": "Hoodwink",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_hoodwink_acorn_shot_level",
+     "name": "Acorn Shot — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_acorn_shot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_hoodwink_acorn_shot_AbilityCooldown_AbilityManaCost",
+     "name": "Acorn Shot — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_acorn_shot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_hoodwink_acorn_shot_base_damage_pct",
+     "name": "Acorn Shot — Bonus damage & Base damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_acorn_shot.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_hoodwink_bushwhack_level",
+     "name": "Bushwhack — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_bushwhack.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_hoodwink_bushwack_total_damage",
+     "name": "Bushwhack — Total damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_bushwhack.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_hoodwink_sharpshooter_AbilityCooldown_AbilityManaCost",
+     "name": "Sharpshooter — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_sharpshooter.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_support_ability_hoodwink_acorn_shot",
+     "name": "Acorn Shot — Augment Amplifier",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_acorn_shot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_hoodwink_sharpshooter_level",
+     "name": "Sharpshooter — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_sharpshooter.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_hoodwink_sharpshooter_max_damage",
+     "name": "Sharpshooter — Max damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_sharpshooter.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "watchers_gaze",
+     "name": "Watcher's Gaze",
+     "cost": 5975,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/watchers_gaze.png"
+    }
+   ]
+  },
+  "invoker": {
+   "name": "Invoker",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_invoker_exort_level",
+     "name": "Exort — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/invoker_exort.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_invoker_quas_level",
+     "name": "Quas — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/invoker_quas.png"
+    }
+   ],
+   "mid": [],
+   "late": [],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_telescope",
+     "name": "Telescope",
+     "cost": 5675,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/spy_gadget.png"
+    },
+    {
+     "id": "dc_ballista",
+     "name": "Ballista",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+    }
+   ]
+  },
+  "keeper_of_the_light": {
+   "name": "Keeper of the Light",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_keeper_of_the_light_illuminate_AbilityCooldown_AbilityManaCost",
+     "name": "Illuminate — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/keeper_of_the_light_illuminate.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_keeper_of_the_light_illuminate_total_damage",
+     "name": "Illuminate — Max damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/keeper_of_the_light_illuminate.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_keeper_of_the_light_chakra_magic_level",
+     "name": "Chakra Magic — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/keeper_of_the_light_chakra_magic.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_keeper_of_the_light_spirit_form_AbilityCooldown_AbilityManaCost",
+     "name": "Spirit Form — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/keeper_of_the_light_spirit_form.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_keeper_of_the_light_spirit_form_level",
+     "name": "Spirit Form — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/keeper_of_the_light_spirit_form.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_timeless_relic",
+     "name": "Timeless Relic",
+     "cost": 4650,
+     "icon": "/icons/4a992bbd5f9124a0.png"
+    }
+   ]
+  },
+  "kez": {
+   "name": "Kez",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_kez_echo_slash_katana_echo_damage",
+     "name": "Echo Slash — Attack damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_echo_slash.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_kez_kazurai_katana_katana_bleed_attack_damage_pct",
+     "name": "Kazurai Katana — Damage per second",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_kazurai_katana.png"
+    }
+   ],
+   "late": [],
+   "items": [
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "watchers_gaze",
+     "name": "Watcher's Gaze",
+     "cost": 5975,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/watchers_gaze.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    }
+   ]
+  },
+  "kunkka": {
+   "name": "Kunkka",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_kunkka_tidebringer_level",
+     "name": "Tidebringer — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_tidebringer.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_kunkka_tidebringer_AbilityCooldown",
+     "name": "Tidebringer — Cooldown",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_tidebringer.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_kunkka_tidebringer_damage_bonus_cleave_damage",
+     "name": "Tidebringer — Damage bonus & Cleave damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_tidebringer.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_kunkka_torrent_level",
+     "name": "Torrent — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_torrent.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_kunkka_torrent_torrent_damage",
+     "name": "Torrent — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_torrent.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_kunkka_ghostship_AbilityCooldown_AbilityManaCost",
+     "name": "Ghostship — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_ghostship.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_kunkka_ghostship_AbilityDamage",
+     "name": "Ghostship — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_ghostship.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_kunkka_ghostship_cannon_ball_damage_pct",
+     "name": "Ghostship — Cannonball damage & Num cannon volleys",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_ghostship.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_kunkka_ghostship_level",
+     "name": "Ghostship — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kunkka_ghostship.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    }
+   ]
+  },
+  "largo": {
+   "name": "Largo",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_largo_frogstomp_level",
+     "name": "Frogstomp — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/largo_frogstomp.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_largo_frogstomp_AbilityCooldown_AbilityManaCost",
+     "name": "Frogstomp — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/largo_frogstomp.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_largo_frogstomp_total_ticks",
+     "name": "Frogstomp — Damage per stomp & Number of stomps",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/largo_frogstomp.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_largo_catchy_lick_level",
+     "name": "Catchy Lick — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/largo_catchy_lick.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_largo_catchy_lick_damage",
+     "name": "Catchy Lick — Bonus health regen & Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/largo_catchy_lick.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_largo_amphibian_rhapsody_level",
+     "name": "Amphibian Rhapsody — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/largo_amphibian_rhapsody.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    }
+   ]
+  },
+  "legion_commander": {
+   "name": "Legion Commander",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_legion_commander_overwhelming_odds_dc_level",
+     "name": "Overwhelming Odds — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/legion_commander_overwhelming_odds.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_legion_commander_overwhelming_odds_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Overwhelming Odds — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/legion_commander_overwhelming_odds.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_legion_commander_overwhelming_odds_dc_damage_per_unit",
+     "name": "Overwhelming Odds — Damage per creep & Damage per hero",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/legion_commander_overwhelming_odds.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_legion_commander_moment_of_courage_level",
+     "name": "Moment of Courage — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/legion_commander_moment_of_courage.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_legion_commander_moment_of_courage_secondary_attack_damage",
+     "name": "Moment of Courage — Attack damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/legion_commander_moment_of_courage.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_legion_commander_gladiators_unite_AbilityCooldown_AbilityManaCost",
+     "name": "Gladiators, Unite! — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react//icons/f66e756fde606533.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_legion_commander_gladiators_unite_bonus_damage",
+     "name": "Gladiators, Unite! — Bonus damage per unit kill & Bonus damage per captain kill & Max permanent damage per cast",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react//icons/f66e756fde606533.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_legion_commander_gladiators_unite_level",
+     "name": "Gladiators, Unite! — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react//icons/f66e756fde606533.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "watchers_gaze",
+     "name": "Watcher's Gaze",
+     "cost": 5975,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/watchers_gaze.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    }
+   ]
+  },
+  "lina": {
+   "name": "Lina",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_lina_dragon_slave_level",
+     "name": "Dragon Slave — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_dragon_slave.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_lina_dragon_slave_AbilityCooldown_AbilityManaCost",
+     "name": "Dragon Slave — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_dragon_slave.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_lina_dragon_slave_damage",
+     "name": "Dragon Slave — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_dragon_slave.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_lina_fiery_soul_level",
+     "name": "Fiery Soul — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_fiery_soul.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_lina_laguna_blade_AbilityCooldown_AbilityManaCost",
+     "name": "Laguna Blade — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_laguna_blade.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_lina_laguna_blade_damage",
+     "name": "Laguna Blade — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_laguna_blade.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_lina_laguna_blade_level",
+     "name": "Laguna Blade — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lina_laguna_blade.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    }
+   ]
+  },
+  "marci": {
+   "name": "Marci",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_marci_bodyguard_level",
+     "name": "Bodyguard — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_bodyguard.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_marci_bodyguard_bonus_damage",
+     "name": "Bodyguard — Bonus base attack damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_bodyguard.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_marci_grapple_level",
+     "name": "Dispose — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_grapple.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_marci_grapple_impact_damage",
+     "name": "Dispose — Impact damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_grapple.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_marci_unleash_AbilityCooldown_AbilityManaCost",
+     "name": "Unleash — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_unleash.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_marci_unleash_level",
+     "name": "Unleash — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_unleash.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_marci_unleash_pulse_radius_pulse_damage",
+     "name": "Unleash — Pulse radius & Pulse damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/marci_unleash.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "dc_elven_tunic",
+     "name": "Elven Tunic",
+     "cost": 5500,
+     "icon": "/icons/38973221f6c055b6.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    }
+   ]
+  },
+  "mars": {
+   "name": "Mars",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_mars_gods_rebuke_dc_level",
+     "name": "God's Rebuke — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_gods_rebuke.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mars_gods_rebuke_dc_AbilityCooldown_AbilityManaCost",
+     "name": "God's Rebuke — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_gods_rebuke.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mars_gods_rebuke_dc_crit_mult",
+     "name": "God's Rebuke — Critical damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_gods_rebuke.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_mars_gods_rebuke_dc_radius",
+     "name": "God's Rebuke — Bonus damage vs bosses/captains",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_gods_rebuke.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mars_spear_dc_level",
+     "name": "Spear of Mars — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_spear.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mars_spear_dc_damage",
+     "name": "Spear of Mars — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_spear.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_mars_arena_of_blood_dc_arena_kill_buff",
+     "name": "Arena Of Blood — Kill buff damage & Kill heal and mana",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_arena_of_blood.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mars_arena_of_blood_dc_level",
+     "name": "Arena Of Blood — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_arena_of_blood.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mars_arena_of_blood_dc_spear_damage",
+     "name": "Arena Of Blood — Spear damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mars_arena_of_blood.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_elven_tunic",
+     "name": "Elven Tunic",
+     "cost": 5500,
+     "icon": "/icons/38973221f6c055b6.png"
+    }
+   ]
+  },
+  "mirana": {
+   "name": "Mirana",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_mirana_starfall_level",
+     "name": "Starstorm — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_starfall.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mirana_starfall_AbilityCooldown_AbilityManaCost",
+     "name": "Starstorm — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_starfall.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mirana_starfall_damage",
+     "name": "Starstorm — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_starfall.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_mirana_arrow_level",
+     "name": "Sacred Arrow — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_arrow.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mirana_arrow_arrow_bonus_damage",
+     "name": "Sacred Arrow — Maximum bonus damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_arrow.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mirana_solar_flare_AbilityCooldown_AbilityManaCost",
+     "name": "Solar Flare — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_solar_flare.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_mirana_solar_flare_level",
+     "name": "Solar Flare — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_solar_flare.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_mirana_solar_flare_max_attack_speed_increase_max_damage_increase",
+     "name": "Solar Flare — Max attack speed & Max damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_solar_flare.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_ballista",
+     "name": "Ballista",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+    }
+   ]
+  },
+  "muerta": {
+   "name": "Muerta",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_muerta_gunslinger_level",
+     "name": "Gunslinger — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_gunslinger.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_muerta_gunslinger_bonus_damage",
+     "name": "Gunslinger — Bonus damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_gunslinger.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_muerta_dead_shot_level",
+     "name": "Dead Shot — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_dead_shot.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_muerta_dead_shot_damage",
+     "name": "Dead Shot — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_dead_shot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_muerta_pierce_the_veil_AbilityCooldown_AbilityManaCost",
+     "name": "Pierce the Veil — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_pierce_the_veil.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_muerta_pierce_the_veil_base_damage_percent",
+     "name": "Pierce the Veil — Base damage bonus",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_pierce_the_veil.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_muerta_pierce_the_veil_level",
+     "name": "Pierce the Veil — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/muerta_pierce_the_veil.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_telescope",
+     "name": "Telescope",
+     "cost": 5675,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/spy_gadget.png"
+    }
+   ]
+  },
+  "oracle": {
+   "name": "Oracle",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_oracle_purifying_flames_dc_level",
+     "name": "Purifying Flames — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_purifying_flames.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_oracle_purifying_flames_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Purifying Flames — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_purifying_flames.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_oracle_purifying_flames_dc_damage",
+     "name": "Purifying Flames — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_purifying_flames.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_oracle_fortunes_end_dc_level",
+     "name": "Fortune's End — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_fortunes_end.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_oracle_fortunes_end_dc_damage",
+     "name": "Fortune's End — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_fortunes_end.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_oracle_false_promise_dc_AbilityCooldown_AbilityManaCost",
+     "name": "False Promise — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_false_promise.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_oracle_false_promise_dc_level",
+     "name": "False Promise — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/oracle_false_promise.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_timeless_relic",
+     "name": "Timeless Relic",
+     "cost": 4650,
+     "icon": "/icons/4a992bbd5f9124a0.png"
+    }
+   ]
+  },
+  "shredder": {
+   "name": "Timbersaw",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_shredder_whirling_death_level",
+     "name": "Whirling Death — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/shredder_whirling_death.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_shredder_whirling_death_AbilityCooldown_AbilityManaCost",
+     "name": "Whirling Death — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/shredder_whirling_death.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_shredder_whirling_death_damage_tree_damage_scale",
+     "name": "Whirling Death — Damage & Tree bonus damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/shredder_whirling_death.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_shredder_reactive_armor_level",
+     "name": "Reactive Armor — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/shredder_reactive_armor.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_shredder_chakram_damage",
+     "name": "Chakram — Pass damage & Damage per second",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/shredder_chakram.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_shredder_chakram_level",
+     "name": "Chakram — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/shredder_chakram.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    }
+   ]
+  },
+  "snapfire": {
+   "name": "Snapfire",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_snapfire_lil_shredder_level",
+     "name": "Lil' Shredder — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_lil_shredder.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_snapfire_lil_shredder_AbilityCooldown_AbilityManaCost",
+     "name": "Lil' Shredder — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_lil_shredder.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_snapfire_lil_shredder_damage",
+     "name": "Lil' Shredder — Base damage per shot & Attack damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_lil_shredder.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_snapfire_scatterblast_level",
+     "name": "Scatterblast — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_scatterblast.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_snapfire_scatterblast_damage",
+     "name": "Scatterblast — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_scatterblast.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_snapfire_mortimer_kisses_AbilityCooldown_AbilityManaCost",
+     "name": "Mortimer Kisses — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_mortimer_kisses.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_snapfire_mortimer_kisses_damage_per_impact_burn_damage",
+     "name": "Mortimer Kisses — Damage per glob & Burn dps",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_mortimer_kisses.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_snapfire_mortimer_kisses_level",
+     "name": "Mortimer Kisses — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/snapfire_mortimer_kisses.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "watchers_gaze",
+     "name": "Watcher's Gaze",
+     "cost": 5975,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/watchers_gaze.png"
+    }
+   ]
+  },
+  "sniper": {
+   "name": "Sniper",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_sniper_headshot_level",
+     "name": "Headshot — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_headshot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_sniper_headshot_damage_knockback_distance",
+     "name": "Headshot — Damage & Max knockback distance",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_headshot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_sniper_take_aim_level",
+     "name": "Take Aim — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_take_aim.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_sniper_assassinate_AbilityCooldown_AbilityManaCost",
+     "name": "Assassinate — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_assassinate.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_sniper_assassinate_damage",
+     "name": "Assassinate — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_assassinate.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_sniper_assassinate_level",
+     "name": "Assassinate — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_assassinate.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "watchers_gaze",
+     "name": "Watcher's Gaze",
+     "cost": 5975,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/watchers_gaze.png"
+    },
+    {
+     "id": "dc_ballista",
+     "name": "Ballista",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+    }
+   ]
+  },
+  "spirit_breaker": {
+   "name": "Spirit Breaker",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_greater_bash_level",
+     "name": "Greater Bash — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spirit_breaker_greater_bash.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_greater_bash_damage",
+     "name": "Greater Bash — Movement speed as damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spirit_breaker_greater_bash.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_greater_bash_debuff_immune_bonus_damage_pct",
+     "name": "Greater Bash — Bonus damage vs debuff-immune",
+     "icon": ""
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_charge_of_darkness_level",
+     "name": "Charge of Darkness — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spirit_breaker_charge_of_darkness.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_nether_strike_AbilityCooldown_AbilityManaCost",
+     "name": "Nether Strike — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spirit_breaker_nether_strike.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_nether_strike_damage",
+     "name": "Nether Strike — Bonus damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spirit_breaker_nether_strike.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_spirit_breaker_nether_strike_level",
+     "name": "Nether Strike — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spirit_breaker_nether_strike.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "dc_elven_tunic",
+     "name": "Elven Tunic",
+     "cost": 5500,
+     "icon": "/icons/38973221f6c055b6.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    },
+    {
+     "id": "dc_giants_ring",
+     "name": "Giant's Ring",
+     "cost": 5700,
+     "icon": "/icons/d4b4b9b18198fd11.png"
+    }
+   ]
+  },
+  "techies": {
+   "name": "Techies",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_techies_sticky_bomb_level",
+     "name": "Sticky Bomb — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_sticky_bomb.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_techies_sticky_bomb_AbilityCooldown_AbilityManaCost",
+     "name": "Sticky Bomb — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_sticky_bomb.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_techies_sticky_bomb_damage",
+     "name": "Sticky Bomb — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_sticky_bomb.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_techies_sticky_bomb_radius",
+     "name": "Sticky Bomb — Stick radius & Explosion radius",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_sticky_bomb.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_techies_suicide_level",
+     "name": "Blast Off! — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_suicide.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_techies_suicide_damage",
+     "name": "Blast Off! — Full damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_suicide.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_techies_land_mines_damage",
+     "name": "Proximity Mines — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_land_mines.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_techies_land_mines_level",
+     "name": "Proximity Mines — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_land_mines.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_techies_land_mines_radius",
+     "name": "Proximity Mines — Explosion radius",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/techies_land_mines.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_havoc_hammer",
+     "name": "Havoc Hammer",
+     "cost": 5300,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+    }
+   ]
+  },
+  "troll_warlord": {
+   "name": "Troll Warlord",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_troll_warlord_fervor_level",
+     "name": "Fervor — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_fervor.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_troll_warlord_battle_trance_AbilityCooldown_AbilityManaCost",
+     "name": "Battle Trance — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_battle_trance.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_troll_warlord_battle_trance_level",
+     "name": "Battle Trance — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_battle_trance.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    },
+    {
+     "id": "dc_spell_prism",
+     "name": "Spell Prism",
+     "cost": 5400,
+     "icon": "/icons/c7098ef56a644260.png"
+    }
+   ]
+  },
+  "ursa": {
+   "name": "Ursa",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_ursa_fury_swipes_dc_bonus_reset_time",
+     "name": "Fury Swipes — Reset time & Reset time (bosses)",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_fury_swipes.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_ursa_fury_swipes_dc_damage_per_stack",
+     "name": "Fury Swipes — Damage per attack",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_fury_swipes.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_ursa_enrage_AbilityCooldown",
+     "name": "Enrage — Cooldown",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_enrage.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_ursa_enrage_damage_reduction",
+     "name": "Enrage — Damage reduction",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_enrage.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_penta_edged_sword",
+     "name": "Penta-Edged Sword",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+    },
+    {
+     "id": "dc_paladin_sword",
+     "name": "Paladin Sword",
+     "cost": 4950,
+     "icon": "/icons/bcfbffd80835482f.png"
+    },
+    {
+     "id": "dc_spell_prism",
+     "name": "Spell Prism",
+     "cost": 5400,
+     "icon": "/icons/c7098ef56a644260.png"
+    }
+   ]
+  },
+  "venomancer": {
+   "name": "Venomancer",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_venomancer_plague_ward_level",
+     "name": "Plague Ward — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_plague_ward.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_venomancer_plague_ward_AbilityCooldown_AbilityManaCost",
+     "name": "Plague Ward — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_plague_ward.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_venomancer_plague_ward_ward_base_damage",
+     "name": "Plague Ward — Ward damage & Ward max health",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_plague_ward.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_venomancer_snakekiss_level",
+     "name": "Snakekiss — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_snakebite.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_venomancer_noxious_plague_AbilityCooldown_AbilityManaCost",
+     "name": "Noxious Plague — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_noxious_plague.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_venomancer_noxious_plague_impact_damage",
+     "name": "Noxious Plague — Initial damage & Damage per second",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_noxious_plague.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_venomancer_noxious_plague_level",
+     "name": "Noxious Plague — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/venomancer_noxious_plague.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_telescope",
+     "name": "Telescope",
+     "cost": 5675,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/spy_gadget.png"
+    }
+   ]
+  },
+  "void_spirit": {
+   "name": "Void Spirit",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_void_spirit_resonant_pulse_dc_level",
+     "name": "Resonant Pulse — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_resonant_pulse.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_void_spirit_resonant_pulse_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Resonant Pulse — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_resonant_pulse.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_void_spirit_resonant_pulse_dc_barrier",
+     "name": "Resonant Pulse — Base damage barrier & Barrier per captain hit & Barrier per unit hit",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_resonant_pulse.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_void_spirit_resonant_pulse_dc_damage",
+     "name": "Resonant Pulse — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_resonant_pulse.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_void_spirit_aether_remnant_dc_level",
+     "name": "Aether Remnant — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_aether_remnant.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_void_spirit_aether_remnant_dc_impact_damage",
+     "name": "Aether Remnant — Damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_aether_remnant.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_void_spirit_astral_step_level",
+     "name": "Astral Step — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_astral_step.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_void_spirit_astral_step_pop_damage_movement_slow",
+     "name": "Astral Step — Void mark damage & Movement slow",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_astral_step.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_void_spirit_astral_step_AbilityChargeRestoreTime_AbilityManaCost",
+     "name": "Astral Step — Charge restore time & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/void_spirit_astral_step.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "wand_of_the_brine",
+     "name": "Wand of the Brine",
+     "cost": 5500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wand_of_the_brine.png"
+    },
+    {
+     "id": "slippers_of_the_abyss",
+     "name": "Slippers of the Abyss",
+     "cost": 5800,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/slippers_of_the_abyss.png"
+    },
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "necronomicon_4",
+     "name": "Book of the Dead",
+     "cost": 6450,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+    }
+   ]
+  },
+  "windrunner": {
+   "name": "Windranger",
+   "verify": true,
+   "early": [
+    {
+     "id": "item_dark_carnival_affix_windrunner_powershot_dc_level",
+     "name": "Powershot — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_powershot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_windrunner_powershot_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Powershot — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_powershot.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_windrunner_powershot_dc_slow_slow_duration",
+     "name": "Powershot — Powershot damage",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_powershot.png"
+    }
+   ],
+   "mid": [
+    {
+     "id": "item_dark_carnival_affix_windrunner_windrun_dc_level",
+     "name": "Windrun — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_windrun.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_windrunner_focusfire_dc_AbilityCooldown_AbilityManaCost",
+     "name": "Focus Fire — Cooldown & Mana cost",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_focusfire.png"
+    }
+   ],
+   "late": [
+    {
+     "id": "item_dark_carnival_affix_windrunner_focusfire_dc_focusfire_damage_reduction",
+     "name": "Focus Fire — Damage reduction",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_focusfire.png"
+    },
+    {
+     "id": "item_dark_carnival_affix_windrunner_focusfire_dc_level",
+     "name": "Focus Fire — Extra ability levels",
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/windrunner_focusfire.png"
+    }
+   ],
+   "items": [
+    {
+     "id": "treads_of_ermacor",
+     "name": "Treads of Ermacor",
+     "cost": 5400,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/treads_of_ermacor.png"
+    },
+    {
+     "id": "dc_ballista",
+     "name": "Ballista",
+     "cost": 6500,
+     "icon": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+    },
+    {
+     "id": "dc_trickster_cloak",
+     "name": "Trickster Cloak",
+     "cost": 5925,
+     "icon": "/icons/fdca7970911148d5.png"
+    },
+    {
+     "id": "dc_spell_prism",
+     "name": "Spell Prism",
+     "cost": 5400,
+     "icon": "/icons/c7098ef56a644260.png"
+    }
+   ]
+  }
+ }
+}

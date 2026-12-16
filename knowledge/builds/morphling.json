@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "morphling",
+ "positions": {
+  "1": {
+   "core": [
+    "vladmir",
+    "yasha",
+    "manta",
+    "butterfly"
+   ],
+   "situational": [
+    "skadi",
+    "dragon_lance",
+    "black_king_bar",
+    "specialists_array"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "magic_wand",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Manta Style giữa trận, tỉ lệ thắng 53.2% khi chọn",
+     "short": "Mua Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Eye of Skadi khi trận kéo dài, thắng 68.7%",
+     "short": "Mua Eye of Skadi khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Vladmir's Offering được mua 11456 lượt đầu trận, còn Eye of Skadi đạt tỉ lệ thắng 68.7% ở cuối trận.",
+   "sample": 33272,
+   "winrate": 53.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

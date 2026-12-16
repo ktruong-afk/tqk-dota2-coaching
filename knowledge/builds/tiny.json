@@ -1,0 +1,157 @@
+{
+ "schema": 1,
+ "hero": "tiny",
+ "positions": {
+  "1": {
+   "core": [
+    "echo_sabre",
+    "wraith_band",
+    "blink"
+   ],
+   "situational": [
+    "magic_wand",
+    "invis_sword"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "slippers",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 52%",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Phase Boots, tỉ lệ thắng 59.6% với 1042 lượt",
+     "short": "Cân nhắc Phase Boots thay Power Treads",
+     "when": "lane"
+    }
+   ],
+   "why": "Echo Sabre được mua 5891 lượt đầu trận, còn Blink Dagger đạt 52% ở giữa trận.",
+   "sample": 11943,
+   "winrate": 49.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "blink",
+    "magic_wand",
+    "echo_sabre"
+   ],
+   "situational": [
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "quelling_blade",
+    "ward_observer",
+    "gauntlets"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Echo Sabre giữa trận, tỉ lệ thắng 53.1%",
+     "short": "Mua Echo Sabre giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Blink Dagger đầu trận, thắng 50.2% khi chọn",
+     "short": "Mua Blink Dagger từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Phase Boots được mua 3520 lượt, còn Echo Sabre đạt tỉ lệ thắng 53.1% ở giữa trận.",
+   "sample": 21388,
+   "winrate": 50.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "magic_wand",
+    "echo_sabre",
+    "blink"
+   ],
+   "situational": [
+    "soul_ring",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "gauntlets",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, được chọn 1919 lượt",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Echo Sabre đầu trận, thắng 47.7% khi chọn",
+     "short": "Mua Echo Sabre từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Power Treads được mua nhiều nhất nhưng tỉ lệ thắng chỉ 43.9%.",
+   "sample": 6748,
+   "winrate": 46.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "blink"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "ward_sentry",
+    "boots",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 47.5%",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Boots of Travel, thắng 74.4% với ít lượt",
+     "short": "Cân nhắc Boots of Travel",
+     "when": "late"
+    }
+   ],
+   "why": "Arcane Boots (2047 lượt) và Boots of Speed (1645 lượt) được mua nhiều nhất, còn dữ liệu giữa và cuối trận rất ít.",
+   "sample": 2229,
+   "winrate": 47.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

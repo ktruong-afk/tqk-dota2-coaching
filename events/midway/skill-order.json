@@ -1,0 +1,1197 @@
+{
+ "schema": 1,
+ "_note": "Thứ tự cộng điểm kỹ năng trong event Midway of Madness (app nhắc 'Cộng điểm: …' khi lên cấp). Tự viết theo thay đổi skill của event (heroes-detail.json modeNotes) + kinh nghiệm Dota — CẦN KIỂM KHI CHƠI (verify). early = 3 cấp đầu mỗi skill 1 điểm; priority = thứ tự nâng tối đa; ult = chiêu cuối (cộng ngay khi đủ cấp ultLevels). free = không áp luật 'skill cấp n cần hero cấp 2n-1' (Invoker). Id skill so khớp bỏ hậu tố _dc. Hero mới chưa có ở đây: tools/events/midway-guide.js tự thêm (auto: true) theo thứ tự Q/W/E.",
+ "defaults": {
+  "ultLevels": [
+   6,
+   12,
+   18
+  ],
+  "maxBasic": 4,
+  "maxUlt": 3
+ },
+ "heroes": {
+  "arc_warden": {
+   "name": "Arc Warden",
+   "verify": true,
+   "why": "Spark Wraith dọn phòng; Flux đánh đơn mục tiêu cho boss; Tempest Double nhân đôi đồ",
+   "skills": [
+    {
+     "id": "arc_warden_flux_dc",
+     "name": "Flux",
+     "slot": "Q"
+    },
+    {
+     "id": "arc_warden_magnetic_field_dc",
+     "name": "Magnetic Field",
+     "slot": "W"
+    },
+    {
+     "id": "arc_warden_spark_wraith_dc",
+     "name": "Spark Wraith",
+     "slot": "E"
+    },
+    {
+     "id": "arc_warden_tempest_double_dc",
+     "name": "Tempest Double",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "arc_warden_flux_dc",
+    "arc_warden_magnetic_field_dc",
+    "arc_warden_spark_wraith_dc"
+   ],
+   "priority": [
+    "arc_warden_spark_wraith_dc",
+    "arc_warden_flux_dc",
+    "arc_warden_magnetic_field_dc"
+   ],
+   "ult": "arc_warden_tempest_double_dc"
+  },
+  "axe": {
+   "name": "Axe",
+   "verify": true,
+   "why": "Call kéo quái vào người, Counter Helix là sát thương chính",
+   "skills": [
+    {
+     "id": "axe_berserkers_call_dc",
+     "name": "Berserker's Call",
+     "slot": "Q"
+    },
+    {
+     "id": "axe_counter_helix_dc",
+     "name": "Counter Helix",
+     "slot": "E"
+    },
+    {
+     "id": "axe_battle_hunger_dc",
+     "name": "Battle Hunger",
+     "slot": "W"
+    },
+    {
+     "id": "axe_culling_blade_dc",
+     "name": "Culling Blade",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "axe_berserkers_call_dc",
+    "axe_counter_helix_dc",
+    "axe_battle_hunger_dc"
+   ],
+   "priority": [
+    "axe_counter_helix_dc",
+    "axe_berserkers_call_dc",
+    "axe_battle_hunger_dc"
+   ],
+   "ult": "axe_culling_blade_dc"
+  },
+  "crystal_maiden": {
+   "name": "Crystal Maiden",
+   "verify": true,
+   "why": "Nova dọn quái, Aura giữ mana cho cả đội",
+   "skills": [
+    {
+     "id": "crystal_maiden_crystal_nova",
+     "name": "Crystal Nova",
+     "slot": "Q"
+    },
+    {
+     "id": "crystal_maiden_frostbite_dc",
+     "name": "Frostbite",
+     "slot": "W"
+    },
+    {
+     "id": "crystal_maiden_brilliance_aura_dc",
+     "name": "Arcane Aura",
+     "slot": "E"
+    },
+    {
+     "id": "crystal_maiden_freezing_field_dc",
+     "name": "Freezing Field",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_frostbite_dc",
+    "crystal_maiden_brilliance_aura_dc"
+   ],
+   "priority": [
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_brilliance_aura_dc",
+    "crystal_maiden_frostbite_dc"
+   ],
+   "ult": "crystal_maiden_freezing_field_dc"
+  },
+  "dark_seer": {
+   "name": "Dark Seer",
+   "verify": true,
+   "why": "Ion Shell trên người đỡ đòn gây sát thương đều; Vacuum gom quái",
+   "skills": [
+    {
+     "id": "dark_seer_vacuum_dc",
+     "name": "Vacuum",
+     "slot": "Q"
+    },
+    {
+     "id": "dark_seer_ion_shell",
+     "name": "Ion Shell",
+     "slot": "W"
+    },
+    {
+     "id": "dark_seer_surge_dc",
+     "name": "Surge",
+     "slot": "E"
+    },
+    {
+     "id": "dark_seer_wall_of_replica_dc",
+     "name": "Wall of Replica",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "dark_seer_vacuum_dc",
+    "dark_seer_ion_shell",
+    "dark_seer_surge_dc"
+   ],
+   "priority": [
+    "dark_seer_ion_shell",
+    "dark_seer_vacuum_dc",
+    "dark_seer_surge_dc"
+   ],
+   "ult": "dark_seer_wall_of_replica_dc"
+  },
+  "dazzle": {
+   "name": "Dazzle",
+   "verify": true,
+   "why": "Shadow Wave hồi máu + khiên, Shallow Grave cứu người sắp chết",
+   "skills": [
+    {
+     "id": "dazzle_shadow_wave_dc",
+     "name": "Shadow Wave",
+     "slot": "E"
+    },
+    {
+     "id": "dazzle_shallow_grave",
+     "name": "Shallow Grave",
+     "slot": "W"
+    },
+    {
+     "id": "dazzle_poison_touch",
+     "name": "Poison Touch",
+     "slot": "Q"
+    },
+    {
+     "id": "dazzle_nothl_projection_dc",
+     "name": "Nothl Projection",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "dazzle_shadow_wave_dc",
+    "dazzle_shallow_grave",
+    "dazzle_poison_touch"
+   ],
+   "priority": [
+    "dazzle_shadow_wave_dc",
+    "dazzle_shallow_grave",
+    "dazzle_poison_touch"
+   ],
+   "ult": "dazzle_nothl_projection_dc"
+  },
+  "gyrocopter": {
+   "name": "Gyrocopter",
+   "verify": true,
+   "why": "Flak Cannon đánh lan nhiều quái cùng lúc",
+   "skills": [
+    {
+     "id": "gyrocopter_rocket_barrage_dc",
+     "name": "Rocket Barrage",
+     "slot": "Q"
+    },
+    {
+     "id": "gyrocopter_flak_cannon",
+     "name": "Flak Cannon",
+     "slot": "E"
+    },
+    {
+     "id": "gyrocopter_homing_missile_dc",
+     "name": "Homing Missile",
+     "slot": "W"
+    },
+    {
+     "id": "gyrocopter_call_down",
+     "name": "Call Down",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_flak_cannon",
+    "gyrocopter_homing_missile_dc"
+   ],
+   "priority": [
+    "gyrocopter_flak_cannon",
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_homing_missile_dc"
+   ],
+   "ult": "gyrocopter_call_down"
+  },
+  "hoodwink": {
+   "name": "Hoodwink",
+   "verify": true,
+   "why": "Acorn Shot bản event nảy 5–8 lần, hồi nhanh: sát thương chính",
+   "skills": [
+    {
+     "id": "hoodwink_acorn_shot",
+     "name": "Acorn Shot",
+     "slot": "Q"
+    },
+    {
+     "id": "hoodwink_bushwhack",
+     "name": "Bushwhack",
+     "slot": "W"
+    },
+    {
+     "id": "hoodwink_scurry",
+     "name": "Scurry",
+     "slot": "E"
+    },
+    {
+     "id": "hoodwink_sharpshooter",
+     "name": "Sharpshooter",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "hoodwink_acorn_shot",
+    "hoodwink_bushwhack",
+    "hoodwink_scurry"
+   ],
+   "priority": [
+    "hoodwink_acorn_shot",
+    "hoodwink_bushwhack",
+    "hoodwink_scurry"
+   ],
+   "ult": "hoodwink_sharpshooter"
+  },
+  "invoker": {
+   "name": "Invoker",
+   "verify": true,
+   "why": "Exort mạnh dần cho Meteor / Sun Strike / Forge Spirit (event tăng sức)",
+   "skills": [
+    {
+     "id": "invoker_exort",
+     "name": "Exort",
+     "slot": "E"
+    },
+    {
+     "id": "invoker_quas",
+     "name": "Quas",
+     "slot": "Q"
+    },
+    {
+     "id": "invoker_wex",
+     "name": "Wex",
+     "slot": "W"
+    }
+   ],
+   "early": [
+    "invoker_exort",
+    "invoker_quas",
+    "invoker_wex"
+   ],
+   "priority": [
+    "invoker_exort",
+    "invoker_quas",
+    "invoker_wex"
+   ],
+   "ult": "",
+   "free": true,
+   "maxBasic": 7
+  },
+  "keeper_of_the_light": {
+   "name": "Keeper of the Light",
+   "verify": true,
+   "why": "Illuminate dọn quái từ xa, Chakra Magic hồi mana cho đội",
+   "skills": [
+    {
+     "id": "keeper_of_the_light_illuminate",
+     "name": "Illuminate",
+     "slot": "Q"
+    },
+    {
+     "id": "keeper_of_the_light_chakra_magic",
+     "name": "Chakra Magic",
+     "slot": "E"
+    },
+    {
+     "id": "keeper_of_the_light_blinding_light",
+     "name": "Blinding Light",
+     "slot": "W"
+    },
+    {
+     "id": "keeper_of_the_light_spirit_form",
+     "name": "Spirit Form",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_blinding_light"
+   ],
+   "priority": [
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_blinding_light"
+   ],
+   "ult": "keeper_of_the_light_spirit_form"
+  },
+  "kez": {
+   "name": "Kez",
+   "verify": true,
+   "why": "Echo Slash đánh lan; bộ Sai dùng chung cấp với bộ Katana",
+   "skills": [
+    {
+     "id": "kez_echo_slash",
+     "name": "Echo Slash",
+     "slot": "Q"
+    },
+    {
+     "id": "kez_grappling_claw",
+     "name": "Grappling Claw",
+     "slot": "W"
+    },
+    {
+     "id": "kez_kazurai_katana",
+     "name": "Kazurai Katana",
+     "slot": "E"
+    },
+    {
+     "id": "kez_raptor_dance",
+     "name": "Raptor Dance",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "kez_echo_slash",
+    "kez_grappling_claw",
+    "kez_kazurai_katana"
+   ],
+   "priority": [
+    "kez_echo_slash",
+    "kez_kazurai_katana",
+    "kez_grappling_claw"
+   ],
+   "ult": "kez_raptor_dance"
+  },
+  "kunkka": {
+   "name": "Kunkka",
+   "verify": true,
+   "why": "Tidebringer chém lan cả đám quái",
+   "skills": [
+    {
+     "id": "kunkka_tidebringer",
+     "name": "Tidebringer",
+     "slot": "W"
+    },
+    {
+     "id": "kunkka_torrent",
+     "name": "Torrent",
+     "slot": "Q"
+    },
+    {
+     "id": "kunkka_x_marks_the_spot_dc",
+     "name": "X Marks the Spot",
+     "slot": "E"
+    },
+    {
+     "id": "kunkka_ghostship",
+     "name": "Ghostship",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "kunkka_tidebringer",
+    "kunkka_torrent",
+    "kunkka_x_marks_the_spot_dc"
+   ],
+   "priority": [
+    "kunkka_tidebringer",
+    "kunkka_torrent",
+    "kunkka_x_marks_the_spot_dc"
+   ],
+   "ult": "kunkka_ghostship"
+  },
+  "largo": {
+   "name": "Largo",
+   "verify": true,
+   "why": "Frogstomp khống chế nhóm và gây sát thương theo nhịp",
+   "skills": [
+    {
+     "id": "largo_dc_catchy_lick",
+     "name": "Catchy Lick",
+     "slot": "Q"
+    },
+    {
+     "id": "largo_frogstomp",
+     "name": "Frogstomp",
+     "slot": "W"
+    },
+    {
+     "id": "largo_croak_of_genius",
+     "name": "Croak of Genius",
+     "slot": "E"
+    },
+    {
+     "id": "largo_amphibian_rhapsody",
+     "name": "Amphibian Rhapsody",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "largo_dc_catchy_lick",
+    "largo_frogstomp",
+    "largo_croak_of_genius"
+   ],
+   "priority": [
+    "largo_frogstomp",
+    "largo_dc_catchy_lick",
+    "largo_croak_of_genius"
+   ],
+   "ult": "largo_amphibian_rhapsody"
+  },
+  "legion_commander": {
+   "name": "Legion Commander",
+   "verify": true,
+   "why": "Overwhelming Odds mạnh khi bị vây; Moment of Courage hồi máu",
+   "skills": [
+    {
+     "id": "legion_commander_overwhelming_odds_dc",
+     "name": "Overwhelming Odds",
+     "slot": "Q"
+    },
+    {
+     "id": "legion_commander_press_the_attack",
+     "name": "Press The Attack",
+     "slot": "W"
+    },
+    {
+     "id": "legion_commander_moment_of_courage_dc",
+     "name": "Moment of Courage",
+     "slot": "E"
+    },
+    {
+     "id": "legion_commander_gladiators_unite",
+     "name": "Gladiators, Unite!",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_press_the_attack",
+    "legion_commander_moment_of_courage_dc"
+   ],
+   "priority": [
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_moment_of_courage_dc",
+    "legion_commander_press_the_attack"
+   ],
+   "ult": "legion_commander_gladiators_unite"
+  },
+  "lina": {
+   "name": "Lina",
+   "verify": true,
+   "why": "Dragon Slave dọn quái; Fiery Soul tăng tốc đánh/chạy",
+   "skills": [
+    {
+     "id": "lina_dragon_slave_dc",
+     "name": "Dragon Slave",
+     "slot": "Q"
+    },
+    {
+     "id": "lina_light_strike_array",
+     "name": "Light Strike Array",
+     "slot": "W"
+    },
+    {
+     "id": "lina_fiery_soul",
+     "name": "Fiery Soul",
+     "slot": "E"
+    },
+    {
+     "id": "lina_laguna_blade",
+     "name": "Laguna Blade",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "lina_dragon_slave_dc",
+    "lina_light_strike_array",
+    "lina_fiery_soul"
+   ],
+   "priority": [
+    "lina_dragon_slave_dc",
+    "lina_fiery_soul",
+    "lina_light_strike_array"
+   ],
+   "ult": "lina_laguna_blade"
+  },
+  "marci": {
+   "name": "Marci",
+   "verify": true,
+   "why": "Bodyguard hút máu + bảo vệ đồng đội; Unleash là sát thương chính",
+   "skills": [
+    {
+     "id": "marci_grapple_dc",
+     "name": "Dispose",
+     "slot": "Q"
+    },
+    {
+     "id": "marci_companion_run",
+     "name": "Rebound",
+     "slot": "W"
+    },
+    {
+     "id": "marci_bodyguard_dc",
+     "name": "Bodyguard",
+     "slot": "E"
+    },
+    {
+     "id": "marci_unleash",
+     "name": "Unleash",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "marci_grapple_dc",
+    "marci_companion_run",
+    "marci_bodyguard_dc"
+   ],
+   "priority": [
+    "marci_bodyguard_dc",
+    "marci_grapple_dc",
+    "marci_companion_run"
+   ],
+   "ult": "marci_unleash"
+  },
+  "mars": {
+   "name": "Mars",
+   "verify": true,
+   "why": "God's Rebuke đánh lan; Bulwark giúp đứng đầu đỡ đòn",
+   "skills": [
+    {
+     "id": "mars_spear_dc",
+     "name": "Spear of Mars",
+     "slot": "Q"
+    },
+    {
+     "id": "mars_gods_rebuke_dc",
+     "name": "God's Rebuke",
+     "slot": "W"
+    },
+    {
+     "id": "mars_bulwark_dc",
+     "name": "Bulwark",
+     "slot": "E"
+    },
+    {
+     "id": "mars_arena_of_blood_dc",
+     "name": "Arena Of Blood",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "mars_spear_dc",
+    "mars_gods_rebuke_dc",
+    "mars_bulwark_dc"
+   ],
+   "priority": [
+    "mars_gods_rebuke_dc",
+    "mars_spear_dc",
+    "mars_bulwark_dc"
+   ],
+   "ult": "mars_arena_of_blood_dc"
+  },
+  "mirana": {
+   "name": "Mirana",
+   "verify": true,
+   "why": "Starfall dọn quái quanh mình; Arrow choáng từ xa",
+   "skills": [
+    {
+     "id": "mirana_starfall_dc",
+     "name": "Starstorm",
+     "slot": "Q"
+    },
+    {
+     "id": "mirana_arrow",
+     "name": "Sacred Arrow",
+     "slot": "W"
+    },
+    {
+     "id": "mirana_leap",
+     "name": "Leap",
+     "slot": "E"
+    },
+    {
+     "id": "mirana_solar_flare",
+     "name": "Solar Flare",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "mirana_starfall_dc",
+    "mirana_arrow",
+    "mirana_leap"
+   ],
+   "priority": [
+    "mirana_starfall_dc",
+    "mirana_arrow",
+    "mirana_leap"
+   ],
+   "ult": "mirana_solar_flare"
+  },
+  "muerta": {
+   "name": "Muerta",
+   "verify": true,
+   "why": "Gunslinger thêm phát bắn (chơi đánh tay); Dead Shot nảy và làm quái sợ",
+   "skills": [
+    {
+     "id": "muerta_gunslinger",
+     "name": "Gunslinger",
+     "slot": "E"
+    },
+    {
+     "id": "muerta_the_calling",
+     "name": "The Calling",
+     "slot": "W"
+    },
+    {
+     "id": "muerta_dead_shot",
+     "name": "Dead Shot",
+     "slot": "Q"
+    },
+    {
+     "id": "muerta_pierce_the_veil",
+     "name": "Pierce the Veil",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "muerta_gunslinger",
+    "muerta_the_calling",
+    "muerta_dead_shot"
+   ],
+   "priority": [
+    "muerta_gunslinger",
+    "muerta_dead_shot",
+    "muerta_the_calling"
+   ],
+   "ult": "muerta_pierce_the_veil"
+  },
+  "oracle": {
+   "name": "Oracle",
+   "verify": true,
+   "why": "Purifying Flames hồi máu mạnh; False Promise cứu người khi boss dồn",
+   "skills": [
+    {
+     "id": "oracle_fortunes_end_dc",
+     "name": "Fortune's End",
+     "slot": "Q"
+    },
+    {
+     "id": "oracle_purifying_flames_dc",
+     "name": "Purifying Flames",
+     "slot": "E"
+    },
+    {
+     "id": "oracle_fates_edict_dc",
+     "name": "Fate's Edict",
+     "slot": "W"
+    },
+    {
+     "id": "oracle_false_promise_dc",
+     "name": "False Promise",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "oracle_fortunes_end_dc",
+    "oracle_purifying_flames_dc",
+    "oracle_fates_edict_dc"
+   ],
+   "priority": [
+    "oracle_purifying_flames_dc",
+    "oracle_fortunes_end_dc",
+    "oracle_fates_edict_dc"
+   ],
+   "ult": "oracle_false_promise_dc"
+  },
+  "shredder": {
+   "name": "Timbersaw",
+   "verify": true,
+   "why": "Whirling Death sát thương chính; Reactive Armor giúp đứng lâu",
+   "skills": [
+    {
+     "id": "shredder_whirling_death_dc",
+     "name": "Whirling Death",
+     "slot": "Q"
+    },
+    {
+     "id": "shredder_timber_chain_dc",
+     "name": "Timber Chain",
+     "slot": "W"
+    },
+    {
+     "id": "shredder_reactive_armor_dc",
+     "name": "Reactive Armor",
+     "slot": "E"
+    },
+    {
+     "id": "shredder_chakram",
+     "name": "Chakram",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "shredder_whirling_death_dc",
+    "shredder_timber_chain_dc",
+    "shredder_reactive_armor_dc"
+   ],
+   "priority": [
+    "shredder_whirling_death_dc",
+    "shredder_reactive_armor_dc",
+    "shredder_timber_chain_dc"
+   ],
+   "ult": "shredder_chakram"
+  },
+  "snapfire": {
+   "name": "Snapfire",
+   "verify": true,
+   "why": "Lil' Shredder đánh tay nhiều phát; Scatterblast dọn quái gần",
+   "skills": [
+    {
+     "id": "snapfire_scatterblast",
+     "name": "Scatterblast",
+     "slot": "Q"
+    },
+    {
+     "id": "snapfire_firesnap_cookie",
+     "name": "Firesnap Cookie",
+     "slot": "W"
+    },
+    {
+     "id": "snapfire_lil_shredder",
+     "name": "Lil' Shredder",
+     "slot": "E"
+    },
+    {
+     "id": "snapfire_mortimer_kisses",
+     "name": "Mortimer Kisses",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "snapfire_scatterblast",
+    "snapfire_firesnap_cookie",
+    "snapfire_lil_shredder"
+   ],
+   "priority": [
+    "snapfire_lil_shredder",
+    "snapfire_scatterblast",
+    "snapfire_firesnap_cookie"
+   ],
+   "ult": "snapfire_mortimer_kisses"
+  },
+  "sniper": {
+   "name": "Sniper",
+   "verify": true,
+   "why": "Sát thương vật lý đều tay — hợp boss kháng phép cao (7.42b)",
+   "skills": [
+    {
+     "id": "sniper_shrapnel",
+     "name": "Shrapnel",
+     "slot": "Q"
+    },
+    {
+     "id": "sniper_headshot_dc",
+     "name": "Headshot",
+     "slot": "W"
+    },
+    {
+     "id": "sniper_take_aim_dc",
+     "name": "Take Aim",
+     "slot": "E"
+    },
+    {
+     "id": "sniper_assassinate_dc",
+     "name": "Assassinate",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "sniper_shrapnel",
+    "sniper_headshot_dc",
+    "sniper_take_aim_dc"
+   ],
+   "priority": [
+    "sniper_headshot_dc",
+    "sniper_take_aim_dc",
+    "sniper_shrapnel"
+   ],
+   "ult": "sniper_assassinate_dc"
+  },
+  "spirit_breaker": {
+   "name": "Spirit Breaker",
+   "verify": true,
+   "why": "Greater Bash gây sát thương + choáng theo đòn đánh",
+   "skills": [
+    {
+     "id": "spirit_breaker_charge_of_darkness_dc",
+     "name": "Charge of Darkness",
+     "slot": "Q"
+    },
+    {
+     "id": "spirit_breaker_greater_bash_dc",
+     "name": "Greater Bash",
+     "slot": "E"
+    },
+    {
+     "id": "spirit_breaker_bulldoze",
+     "name": "Bulldoze",
+     "slot": "W"
+    },
+    {
+     "id": "spirit_breaker_nether_strike_dc",
+     "name": "Nether Strike",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_bulldoze"
+   ],
+   "priority": [
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_bulldoze"
+   ],
+   "ult": "spirit_breaker_nether_strike_dc"
+  },
+  "techies": {
+   "name": "Techies",
+   "verify": true,
+   "why": "Sticky Bomb là sát thương chính; Proximity Mines giữ lối vào",
+   "skills": [
+    {
+     "id": "techies_sticky_bomb",
+     "name": "Sticky Bomb",
+     "slot": "Q"
+    },
+    {
+     "id": "techies_reactive_tazer_dc",
+     "name": "Reactive Tazer",
+     "slot": "W"
+    },
+    {
+     "id": "techies_suicide",
+     "name": "Blast Off!",
+     "slot": "E"
+    },
+    {
+     "id": "techies_land_mines",
+     "name": "Proximity Mines",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "techies_sticky_bomb",
+    "techies_reactive_tazer_dc",
+    "techies_suicide"
+   ],
+   "priority": [
+    "techies_sticky_bomb",
+    "techies_suicide",
+    "techies_reactive_tazer_dc"
+   ],
+   "ult": "techies_land_mines"
+  },
+  "troll_warlord": {
+   "name": "Troll Warlord",
+   "verify": true,
+   "why": "Fervor dồn tốc đánh lên 1 mục tiêu — mạnh với boss",
+   "skills": [
+    {
+     "id": "troll_warlord_whirling_axes_ranged",
+     "name": "Whirling Axes (Ranged)",
+     "slot": "W"
+    },
+    {
+     "id": "troll_warlord_whirling_axes_melee",
+     "name": "Whirling Axes (Melee)",
+     "slot": "E"
+    },
+    {
+     "id": "troll_warlord_fervor",
+     "name": "Fervor",
+     "slot": "D"
+    },
+    {
+     "id": "troll_warlord_berserkers_rage",
+     "name": "Berserker's Rage",
+     "slot": "F"
+    },
+    {
+     "id": "troll_warlord_battle_trance",
+     "name": "Battle Trance",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_whirling_axes_melee",
+    "troll_warlord_fervor"
+   ],
+   "priority": [
+    "troll_warlord_fervor",
+    "troll_warlord_whirling_axes_melee",
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_berserkers_rage"
+   ],
+   "ult": "troll_warlord_battle_trance"
+  },
+  "ursa": {
+   "name": "Ursa",
+   "verify": true,
+   "why": "Fury Swipes cộng dồn lên 1 mục tiêu — sát thương vật lý cho boss",
+   "skills": [
+    {
+     "id": "ursa_overpower",
+     "name": "Overpower",
+     "slot": "W"
+    },
+    {
+     "id": "ursa_fury_swipes_dc",
+     "name": "Fury Swipes",
+     "slot": "E"
+    },
+    {
+     "id": "ursa_earthshock",
+     "name": "Earthshock",
+     "slot": "Q"
+    },
+    {
+     "id": "ursa_enrage",
+     "name": "Enrage",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "ursa_overpower",
+    "ursa_fury_swipes_dc",
+    "ursa_earthshock"
+   ],
+   "priority": [
+    "ursa_fury_swipes_dc",
+    "ursa_overpower",
+    "ursa_earthshock"
+   ],
+   "ult": "ursa_enrage"
+  },
+  "venomancer": {
+   "name": "Venomancer",
+   "verify": true,
+   "why": "Plague Ward gây sát thương liên tục, gánh quái",
+   "skills": [
+    {
+     "id": "venomancer_plague_ward",
+     "name": "Plague Ward",
+     "slot": "E"
+    },
+    {
+     "id": "venomancer_venomous_gale",
+     "name": "Venomous Gale",
+     "slot": "Q"
+    },
+    {
+     "id": "venomancer_snakekiss",
+     "name": "Snakekiss",
+     "slot": "W"
+    },
+    {
+     "id": "venomancer_noxious_plague",
+     "name": "Noxious Plague",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "venomancer_plague_ward",
+    "venomancer_venomous_gale",
+    "venomancer_snakekiss"
+   ],
+   "priority": [
+    "venomancer_plague_ward",
+    "venomancer_snakekiss",
+    "venomancer_venomous_gale"
+   ],
+   "ult": "venomancer_noxious_plague"
+  },
+  "void_spirit": {
+   "name": "Void Spirit",
+   "verify": true,
+   "why": "Resonant Pulse đánh lan + khiên",
+   "skills": [
+    {
+     "id": "void_spirit_resonant_pulse_dc",
+     "name": "Resonant Pulse",
+     "slot": "E"
+    },
+    {
+     "id": "void_spirit_aether_remnant_dc",
+     "name": "Aether Remnant",
+     "slot": "Q"
+    },
+    {
+     "id": "void_spirit_dissimilate",
+     "name": "Dissimilate",
+     "slot": "W"
+    },
+    {
+     "id": "void_spirit_astral_step",
+     "name": "Astral Step",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_dissimilate"
+   ],
+   "priority": [
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_dissimilate"
+   ],
+   "ult": "void_spirit_astral_step"
+  },
+  "windrunner": {
+   "name": "Windranger",
+   "verify": true,
+   "why": "Powershot dọn hàng quái; Windrun né đòn boss",
+   "skills": [
+    {
+     "id": "windrunner_powershot_dc",
+     "name": "Powershot",
+     "slot": "W"
+    },
+    {
+     "id": "windrunner_shackleshot_dc",
+     "name": "Shackleshot",
+     "slot": "Q"
+    },
+    {
+     "id": "windrunner_windrun_dc",
+     "name": "Windrun",
+     "slot": "E"
+    },
+    {
+     "id": "windrunner_focusfire_dc",
+     "name": "Focus Fire",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "windrunner_powershot_dc",
+    "windrunner_shackleshot_dc",
+    "windrunner_windrun_dc"
+   ],
+   "priority": [
+    "windrunner_powershot_dc",
+    "windrunner_windrun_dc",
+    "windrunner_shackleshot_dc"
+   ],
+   "ult": "windrunner_focusfire_dc"
+  },
+  "dawnbreaker": {
+   "name": "Dawnbreaker",
+   "verify": true,
+   "why": "Starbreaker đánh lan + choáng; Luminosity hồi máu theo đòn đánh (chưa có dữ liệu event — tên skill theo Dota thường)",
+   "skills": [
+    {
+     "id": "dawnbreaker_fire_wreath",
+     "name": "Starbreaker",
+     "slot": "Q"
+    },
+    {
+     "id": "dawnbreaker_celestial_hammer",
+     "name": "Celestial Hammer",
+     "slot": "W"
+    },
+    {
+     "id": "dawnbreaker_luminosity",
+     "name": "Luminosity",
+     "slot": "E"
+    },
+    {
+     "id": "dawnbreaker_solar_guardian",
+     "name": "Solar Guardian",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_celestial_hammer",
+    "dawnbreaker_luminosity"
+   ],
+   "priority": [
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_luminosity",
+    "dawnbreaker_celestial_hammer"
+   ],
+   "ult": "dawnbreaker_solar_guardian"
+  },
+  "bex": {
+   "name": "Bex & Bogg",
+   "verify": true,
+   "auto": true,
+   "why": "Thứ tự Q/W/E mặc định, chưa kiểm khi chơi",
+   "skills": [
+    {
+     "id": "bex_cosmic_horrors",
+     "name": "Cosmic Horrors",
+     "slot": "Q"
+    },
+    {
+     "id": "bex_eldritch_grasp",
+     "name": "Eldritch Grasp",
+     "slot": "W"
+    },
+    {
+     "id": "bex_shriek",
+     "name": "Shriek of Shuggoth",
+     "slot": "E"
+    },
+    {
+     "id": "bex_howling_mass",
+     "name": "The Howling Mass",
+     "slot": "R"
+    }
+   ],
+   "early": [
+    "bex_cosmic_horrors",
+    "bex_eldritch_grasp",
+    "bex_shriek"
+   ],
+   "priority": [
+    "bex_cosmic_horrors",
+    "bex_eldritch_grasp",
+    "bex_shriek"
+   ],
+   "ult": "bex_howling_mass"
+  }
+ }
+}

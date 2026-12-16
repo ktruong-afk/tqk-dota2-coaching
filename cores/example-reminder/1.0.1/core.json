@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "id": "example-reminder",
+ "version": "1.0.1",
+ "minHost": 2,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T10:48:52.166Z",
+ "files": {
+  "main.js": {
+   "sha256": "a4e60cb3eeeec1d9918c9b02c1e2189a2cb2478cd8e1d36932ba3bf3dfe6d1af",
+   "size": 2454
+  },
+  "locale-vi.json": {
+   "sha256": "95526d159fff8d01ec024ba118d401c84b99409a235e5ddf55db62ca7663a0c7",
+   "size": 526
+  },
+  "locale-en.json": {
+   "sha256": "2abca3cfa61cf64ba9d8de654db949c0d73e3f6b309cba17433b4baf2a38f1e4",
+   "size": 458
+  }
+ },
+ "title": "rem.title",
+ "subscribe": [
+  "levelUp",
+  "matchEnd",
+  "uiAction:remind",
+  "example-events:buyback"
+ ],
+ "buttons": [
+  {
+   "id": "remind",
+   "icon": "bell-ring",
+   "label": "rem.btn",
+   "tip": "rem.btn_tip"
+  }
+ ],
+ "settings": [
+  {
+   "key": "every",
+   "type": "number",
+   "label": "rem.every",
+   "min": 1,
+   "max": 10,
+   "step": 1,
+   "default": 2
+  },
+  {
+   "key": "voice",
+   "type": "bool",
+   "label": "rem.voice",
+   "default": false
+  }
+ ]
+}

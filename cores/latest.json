@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-12-16T10:48:52.773Z",
+ "cores": {
+  "ai-counter": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "alerts": {
+   "version": "1.0.2",
+   "minHost": 1
+  },
+  "build": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "event-guide": {
+   "version": "1.0.1",
+   "minHost": 1
+  },
+  "event-picks": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "guide-capture": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "neutral": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "roster": {
+   "version": "1.0.1",
+   "minHost": 1
+  },
+  "skill-list": {
+   "version": "1.0.1",
+   "minHost": 1
+  },
+  "tips": {
+   "version": "1.0.2",
+   "minHost": 1
+  },
+  "training": {
+   "version": "1.0.0",
+   "minHost": 1
+  }
+ },
+ "all": {
+  "ai-counter": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "alerts": {
+   "version": "1.0.2",
+   "minHost": 1
+  },
+  "build": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "event-guide": {
+   "version": "1.0.1",
+   "minHost": 1
+  },
+  "event-picks": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "example-events": {
+   "version": "1.0.0",
+   "minHost": 2
+  },
+  "example-reminder": {
+   "version": "1.0.1",
+   "minHost": 2
+  },
+  "guide-capture": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "neutral": {
+   "version": "1.0.0",
+   "minHost": 1
+  },
+  "roster": {
+   "version": "1.0.1",
+   "minHost": 1
+  },
+  "skill-list": {
+   "version": "1.0.1",
+   "minHost": 1
+  },
+  "tips": {
+   "version": "1.0.2",
+   "minHost": 1
+  },
+  "training": {
+   "version": "1.0.0",
+   "minHost": 1
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "id": "event-picks",
+ "version": "1.0.0",
+ "minHost": 1,
+ "load": [
+  "picks.js",
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T10:48:52.045Z",
+ "files": {
+  "picks.js": {
+   "sha256": "bfa7f9a14e388e8ace1869f0b4e884c30b329845aa35733f5cef8329ec14a450",
+   "size": 15876
+  },
+  "main.js": {
+   "sha256": "6c22c47ea326175eb970fe336d9cfdb88347819577fee2c9635a3d483816decb",
+   "size": 1841
+  }
+ },
+ "title": "Xếp hạng chọn 1 trong 3 của event"
+}

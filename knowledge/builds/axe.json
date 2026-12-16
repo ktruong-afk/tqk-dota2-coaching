@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "axe",
+ "positions": {
+  "3": {
+   "core": [
+    "blink",
+    "blade_mail",
+    "black_king_bar",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "heart",
+    "sange",
+    "kaya",
+    "aghanims_shard"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Black King Bar giữa trận, thắng 52.5% khi chọn",
+     "short": "Mua Black King Bar giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Heart of Tarrasque khi trận kéo dài, thắng 72.7%",
+     "short": "Mua Heart of Tarrasque khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Black King Bar được mua 21711 lượt với tỉ lệ thắng 53.7%, còn Heart đạt 72.7% dù ít lượt mua.",
+   "sample": 58090,
+   "winrate": 49,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

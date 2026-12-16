@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "hero": "largo",
+ "positions": {
+  "3": {
+   "core": [
+    "magic_wand",
+    "bracer",
+    "kaya"
+   ],
+   "situational": [
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "magic_stick",
+    "circlet",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, được 1104 lượt chọn",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Kaya cuối trận, tỉ lệ thắng 50.1%",
+     "short": "Mua Kaya cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Magic Wand có 1104 lượt mua đầu trận, nhiều nhất trong nhóm giai đoạn đầu.",
+   "sample": 7013,
+   "winrate": 47.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

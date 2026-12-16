@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "hero": "puck",
+ "positions": {
+  "2": {
+   "core": [
+    "witch_blade",
+    "blink",
+    "devastator"
+   ],
+   "situational": [
+    "oblivion_staff",
+    "cyclone",
+    "null_talisman"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "circlet",
+    "mantle"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Parasma giữa trận, tỉ lệ thắng 64.5% khi chọn",
+     "short": "Mua Parasma giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Witch Blade đầu trận, tỉ lệ thắng 53.5%",
+     "short": "Mua Witch Blade từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Blink Dagger được mua 9074 lượt giữa trận, còn Parasma đạt tỉ lệ thắng 64.5% ở cùng giai đoạn.",
+   "sample": 36390,
+   "winrate": 53.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

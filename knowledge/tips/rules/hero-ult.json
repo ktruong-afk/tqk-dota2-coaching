@@ -1,0 +1,12 @@
+{
+ "schema": 1,
+ "_note": "Mẹo dùng ULTI trong giao tranh theo hero (bắt đầu Luna / Crystal Maiden / Invoker). Hiện xen kẽ như tip lấp khoảng, chỉ cho đúng hero, từ giữa trận. Combo đầy đủ ở chế độ luyện (data/training/<hero>.json).",
+ "defaults": { "category": "hero", "phase": ["mid", "late"], "hub": "combo", "ttl": 10000, "once": true },
+ "rules": [
+  { "id": "ult.luna.1", "heroes": ["luna"], "text": "Eclipse: lao vào giao tranh rồi mới bật, đứng gần địch", "detail": "Tia rơi quanh Luna. Có BKB thì bật BKB trước để không bị ngắt khi đang đánh tay." },
+  { "id": "ult.luna.2", "heroes": ["luna"], "text": "Thắng giao tranh với Eclipse: đẩy trụ ngay", "detail": "Luna phá trụ nhanh nhờ Glaives. Đừng quay về farm khi địch đang hồi sinh." },
+  { "id": "ult.cm.1", "heroes": ["crystal_maiden"], "text": "Glimmer rồi BKB trước, sau đó mới Freezing Field", "detail": "An toàn nhất là bật Glimmer trước. Tuỳ tình huống có thể bật Glimmer trong lúc đang kênh. Đứng trong sương mù, Blink vào giữa địch." },
+  { "id": "ult.cm.2", "heroes": ["crystal_maiden"], "text": "Chưa có BKB: chỉ Freezing Field khi địch đã bị khống chế", "detail": "Kênh bị ngắt là mất cả ulti. Chờ đồng đội khóa địch rồi mới vào." },
+  { "id": "ult.invoker.1", "heroes": ["invoker"], "text": "Tornado → EMP → Meteor / Blast khi địch đang bị nhấc", "detail": "Chuẩn bị sẵn 2 phép trước giao tranh, invoke lại ngay sau khi dùng." }
+ ]
+}

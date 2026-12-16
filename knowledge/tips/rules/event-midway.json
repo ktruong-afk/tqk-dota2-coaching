@@ -1,0 +1,745 @@
+{
+ "schema": 1,
+ "_note": "Luật tip CHỈ chạy trong trận event Midway of Madness (modes: midway — hub.rs EventCtx.tipMode). Trận thường không dùng file này; trong event các luật trận thường (không ghi modes) tự tắt. Biến: {skill} {slot} = skill nên cộng (skill-order.json), {item} {cost} {missing} = đồ kế tiếp (augment-priority.json → items). urgent: tin cần ngay, được thay tip đang hiện. Ghi chú cho người làm dữ liệu (KHÔNG hiện cho người chơi): thứ tự cộng skill ở data/events/midway/skill-order.json; đồ gợi ý từ augment-priority.json → items. detail = 1 dòng giải thích cho người chơi (tiếng Việt), để trống nếu không cần. 15/12: bỏ mw.f.exit (app không biết đang ở phòng nào); chết thì mỗi lần 1 lời khuyên khác (mw.death.*).",
+ "defaults": {
+  "modes": [
+   "midway"
+  ]
+ },
+ "rules": [
+  {
+   "id": "mw.skill",
+   "category": "timing",
+   "priority": 95,
+   "trigger": {
+    "skill_point": true
+   },
+   "perLevel": true,
+   "cooldown": 0,
+   "ttl": 7000,
+   "text": "Cộng điểm: {skill} ({slot})",
+   "say": "Cộng {skill}",
+   "detail": "Cộng ngay kẻo quên — mở bảng skill rồi bấm dấu +",
+   "urgent": true
+  },
+  {
+   "id": "mw.death.first",
+   "category": "danger",
+   "priority": 70,
+   "trigger": {
+    "death": true,
+    "not": {
+     "deaths_in": {
+      "n": 2,
+      "secs": 7200
+     }
+    }
+   },
+   "cooldown": 0,
+   "once": true,
+   "text": "Chết lần đầu: đứng sau người đỡ đòn",
+   "say": "Đứng sau người đỡ đòn",
+   "detail": "Cả trận chỉ có 2 lượt hồi sinh miễn phí; mua thêm mạng tốn 500–800 vàng. Để tank vào trước rồi mới đánh.",
+   "mutex": [
+    "mw.death.streak",
+    "mw.death.again",
+    "mw.death.d3",
+    "mw.death.d4",
+    "mw.death.d5",
+    "mw.death.d6"
+   ],
+   "mutexSecs": 20
+  },
+  {
+   "id": "mw.death.streak",
+   "category": "danger",
+   "priority": 75,
+   "trigger": {
+    "death": true,
+    "deaths_in": {
+     "n": 2,
+     "secs": 240
+    }
+   },
+   "cooldown": 30,
+   "mutex": [
+    "mw.death.first",
+    "mw.death.again",
+    "mw.death.d3",
+    "mw.death.d4",
+    "mw.death.d5",
+    "mw.death.d6"
+   ],
+   "mutexSecs": 20,
+   "text": "Chết liên tục: lùi sau tank, chờ hồi chiêu",
+   "say": "Lùi sau tank",
+   "detail": "Mỗi mạng mua lại tốn 500–800 vàng, để dành cho đồ và augment",
+   "once": true
+  },
+  {
+   "id": "mw.death.again",
+   "category": "danger",
+   "priority": 60,
+   "trigger": {
+    "death": true,
+    "deaths_in": {
+     "n": 2,
+     "secs": 7200
+    },
+    "not": {
+     "deaths_in": {
+      "n": 2,
+      "secs": 240
+     }
+    }
+   },
+   "cooldown": 30,
+   "mutex": [
+    "mw.death.first",
+    "mw.death.streak",
+    "mw.death.d3",
+    "mw.death.d4",
+    "mw.death.d5",
+    "mw.death.d6"
+   ],
+   "mutexSecs": 20,
+   "text": "Lại chết: xem quái / boss nào giết mình",
+   "detail": "Tránh đứng trước mặt quái đánh mạnh, né vòng tím",
+   "once": true
+  },
+  {
+   "id": "mw.death.d3",
+   "category": "danger",
+   "priority": 72,
+   "trigger": {
+    "death": true,
+    "deaths_total": 3
+   },
+   "once": true,
+   "cooldown": 0,
+   "text": "Mua hồi máu trước phòng khó",
+   "detail": "Hồi máu đầy rồi mới mở cửa phòng mới",
+   "mutex": [
+    "mw.death.first",
+    "mw.death.streak",
+    "mw.death.again",
+    "mw.death.d4",
+    "mw.death.d5",
+    "mw.death.d6"
+   ],
+   "mutexSecs": 20
+  },
+  {
+   "id": "mw.death.d4",
+   "category": "danger",
+   "priority": 73,
+   "trigger": {
+    "death": true,
+    "deaths_total": 4
+   },
+   "once": true,
+   "cooldown": 0,
+   "text": "Né ngang Wheel of Wonder, đừng bật BKB đứng chịu",
+   "detail": "Sát thương thuần xuyên BKB",
+   "mutex": [
+    "mw.death.first",
+    "mw.death.streak",
+    "mw.death.again",
+    "mw.death.d3",
+    "mw.death.d5",
+    "mw.death.d6"
+   ],
+   "mutexSecs": 20
+  },
+  {
+   "id": "mw.death.d5",
+   "category": "danger",
+   "priority": 74,
+   "trigger": {
+    "death": true,
+    "deaths_total": 5
+   },
+   "once": true,
+   "cooldown": 0,
+   "text": "Chết nhiều: lần sau thử hero đỡ đòn như Legion Commander hoặc Bex",
+   "detail": "Hero trâu dễ sống qua phòng khó hơn",
+   "say": "Lần sau thử hero đỡ đòn",
+   "mutex": [
+    "mw.death.first",
+    "mw.death.streak",
+    "mw.death.again",
+    "mw.death.d3",
+    "mw.death.d4",
+    "mw.death.d6"
+   ],
+   "mutexSecs": 20
+  },
+  {
+   "id": "mw.death.d6",
+   "category": "danger",
+   "priority": 75,
+   "trigger": {
+    "death": true,
+    "deaths_total": 6
+   },
+   "once": true,
+   "cooldown": 0,
+   "text": "Ưu tiên augment máu và giáp",
+   "detail": "Sống lâu hơn thì mới gây sát thương được",
+   "mutex": [
+    "mw.death.first",
+    "mw.death.streak",
+    "mw.death.again",
+    "mw.death.d3",
+    "mw.death.d4",
+    "mw.death.d5"
+   ],
+   "mutexSecs": 20
+  },
+  {
+   "id": "mw.item.ready",
+   "category": "item",
+   "priority": 60,
+   "trigger": {
+    "can_buy_next": true
+   },
+   "cooldown": 360, "mutex": ["mw.item.close"], "mutexSecs": 360,
+   "text": "Đủ vàng: mua {item} ({cost})",
+   "say": "Đủ vàng mua {item}",
+   "detail": null
+  },
+  {
+   "id": "mw.item.close",
+   "category": "item",
+   "priority": 40,
+   "trigger": {
+    "next_missing_le": 400,
+    "alive": true
+   },
+   "cooldown": 360,
+   "mutex": [
+    "mw.item.ready"
+   ],
+   "mutexSecs": 360,
+   "text": "Còn thiếu {missing} vàng cho {item}",
+   "detail": null
+  },
+  {
+   "id": "mw.boss.prep",
+   "category": "timing",
+   "priority": 50,
+   "trigger": {
+    "clock": {
+     "from": 600
+    }
+   },
+   "once": true,
+   "text": "Để dành vàng mua mạng + hồi máu trước Cogliacci",
+   "detail": "Cogliacci đánh rất đau ở cuối trận; mua mạng tốn 500–800 vàng"
+  },
+  {
+   "id": "mw.f.purple",
+   "category": "teamfight",
+   "text": "Né vòng tím",
+   "detail": "Vòng tím của boss gây sát thương lớn."
+  },
+  {
+   "id": "mw.f.box",
+   "category": "teamfight",
+   "text": "Phá hộp nhốt đồng đội",
+   "detail": "Cogliacci nhốt người vào hộp — đổi mục tiêu sang hộp ngay."
+  },
+  {
+   "id": "mw.f.life",
+   "category": "item",
+   "text": "Để dành vàng mua mạng trước boss cuối",
+   "detail": "Mua thêm mạng tốn 500 vàng, mỗi bậc khó cộng 100 (tối đa 800)"
+  },
+  {
+   "id": "mw.f.form2",
+   "category": "timing",
+   "text": "Giữ 1 chiêu lớn khi Cogliacci đổi dạng",
+   "detail": "Đánh xong dạng đầu, Cogliacci còn một dạng nữa"
+  },
+  {
+   "id": "mw.f.reroll",
+   "category": "item",
+   "text": "Đừng reroll shop cạn vàng",
+   "detail": "Mỗi lần reroll đắt hơn lần trước."
+  },
+  {
+   "id": "mw.f.eldritch",
+   "category": "general",
+   "text": "Đọc augment âm trước khi gắn",
+   "detail": "Augment Eldritch có mặt hại, xuất hiện từ Jester."
+  },
+  {
+   "id": "mw.f.spread",
+   "category": "teamfight",
+   "text": "Đứng tản ra khi đánh boss",
+   "detail": "Ravage, chain và laser trúng nhiều người khi đứng dồn."
+  },
+  {
+   "id": "mw.f.carry",
+   "category": "general",
+   "text": "Dồn đồ cho người có souvenir mạnh nhất",
+   "detail": "Một carry thật mạnh tốt hơn bốn người trung bình."
+  },
+  {
+   "id": "mw.hero.hoodwink.0",
+   "category": "hero",
+   "heroes": [
+    "hoodwink"
+   ],
+   "text": "Thả cây bằng Acorn Shot rồi chạy vòng quanh để Bushwhack trói"
+  },
+  {
+   "id": "mw.hero.hoodwink.1",
+   "category": "hero",
+   "heroes": [
+    "hoodwink"
+   ],
+   "text": "Ưu tiên augment Scurry: tăng tốc + kéo dài thời gian"
+  },
+  {
+   "id": "mw.hero.gyrocopter.0",
+   "category": "hero",
+   "heroes": [
+    "gyrocopter"
+   ],
+   "text": "Bật Flak Cannon liên tục khi bị vây"
+  },
+  {
+   "id": "mw.hero.gyrocopter.1",
+   "category": "hero",
+   "heroes": [
+    "gyrocopter"
+   ],
+   "text": "Lên đồ sát thương; Call Down cho boss"
+  },
+  {
+   "id": "mw.hero.muerta.1",
+   "category": "hero",
+   "heroes": [
+    "muerta"
+   ],
+   "text": "Giữ ultimate cho phòng đông quái và boss"
+  },
+  {
+   "id": "mw.hero.kunkka.0",
+   "category": "hero",
+   "heroes": [
+    "kunkka"
+   ],
+   "text": "Đánh vào giữa đám đông để Tidebringer lan rộng"
+  },
+  {
+   "id": "mw.hero.kunkka.1",
+   "category": "hero",
+   "heroes": [
+    "kunkka"
+   ],
+   "text": "Tìm augment Ghostship để dội Torrent liên tục"
+  },
+  {
+   "id": "mw.hero.legion_commander.0",
+   "category": "hero",
+   "heroes": [
+    "legion_commander"
+   ],
+   "text": "Lao vào giữa bầy để Overwhelming Odds gây nhiều sát thương"
+  },
+  {
+   "id": "mw.hero.legion_commander.1",
+   "category": "hero",
+   "heroes": [
+    "legion_commander"
+   ],
+   "text": "Mua Vladmir + Armlet làm nguồn hồi máu"
+  },
+  {
+   "id": "mw.hero.lina.0",
+   "category": "hero",
+   "heroes": [
+    "lina"
+   ],
+   "text": "Giữ Fiery Soul đầy stack trước khi vào boss"
+  },
+  {
+   "id": "mw.hero.lina.1",
+   "category": "hero",
+   "heroes": [
+    "lina"
+   ],
+   "text": "Souvenir Dragon Wings: cưỡi Dragon Slave để thoát"
+  },
+  {
+   "id": "mw.hero.largo.0",
+   "category": "hero",
+   "heroes": [
+    "largo"
+   ],
+   "text": "Lên đồ hồi mana: Rhapsody hút mana rất nhanh"
+  },
+  {
+   "id": "mw.hero.largo.1",
+   "category": "hero",
+   "heroes": [
+    "largo"
+   ],
+   "text": "Nhặt hòm xanh để hồi mana giữa phòng"
+  },
+  {
+   "id": "mw.hero.dark_seer.0",
+   "category": "hero",
+   "heroes": [
+    "dark_seer"
+   ],
+   "text": "Vacuum gom quái rồi Wall of Replica chặn đường"
+  },
+  {
+   "id": "mw.hero.dark_seer.1",
+   "category": "hero",
+   "heroes": [
+    "dark_seer"
+   ],
+   "text": "Giữ Surge để thoát ở trận Cogliacci"
+  },
+  {
+   "id": "mw.hero.crystal_maiden.0",
+   "category": "hero",
+   "heroes": [
+    "crystal_maiden"
+   ],
+   "text": "Tìm souvenir khiên mana để tự sống"
+  },
+  {
+   "id": "mw.hero.crystal_maiden.1",
+   "category": "hero",
+   "heroes": [
+    "crystal_maiden"
+   ],
+   "text": "Đứng sau team khi bật Freezing Field"
+  },
+  {
+   "id": "mw.hero.sniper.0",
+   "category": "hero",
+   "heroes": [
+    "sniper"
+   ],
+   "text": "Mua Shard: Concussive Grenade đẩy quái ra xa"
+  },
+  {
+   "id": "mw.hero.sniper.1",
+   "category": "hero",
+   "heroes": [
+    "sniper"
+   ],
+   "text": "Dồn sát thương vào Sniper nếu có souvenir ultimate"
+  },
+  {
+   "id": "mw.hero.venomancer.0",
+   "category": "hero",
+   "heroes": [
+    "venomancer"
+   ],
+   "text": "Rải Plague Ward chặn cửa phòng"
+  },
+  {
+   "id": "mw.hero.venomancer.1",
+   "category": "hero",
+   "heroes": [
+    "venomancer"
+   ],
+   "text": "Souvenir Serpent Locket giúp cả team kết liễu"
+  },
+  {
+   "id": "mw.hero.marci.0",
+   "category": "hero",
+   "heroes": [
+    "marci"
+   ],
+   "text": "Bật Unleash khi quái đã bị gom"
+  },
+  {
+   "id": "mw.hero.marci.1",
+   "category": "hero",
+   "heroes": [
+    "marci"
+   ],
+   "text": "Royal Escort Sash biến Bodyguard thành aura cho team"
+  },
+  {
+   "id": "mw.hero.shredder.0",
+   "category": "hero",
+   "heroes": [
+    "shredder"
+   ],
+   "text": "Dùng Timber Chain xuyên qua bầy để Whirling Death trúng nhiều"
+  },
+  {
+   "id": "mw.hero.shredder.1",
+   "category": "hero",
+   "heroes": [
+    "shredder"
+   ],
+   "text": "Warped Saw: thêm Chakram thứ hai"
+  },
+  {
+   "id": "mw.hero.troll_warlord.0",
+   "category": "hero",
+   "heroes": [
+    "troll_warlord"
+   ],
+   "text": "Giữ một mục tiêu để Fervor cộng dồn"
+  },
+  {
+   "id": "mw.hero.troll_warlord.1",
+   "category": "hero",
+   "heroes": [
+    "troll_warlord"
+   ],
+   "text": "Đổi tầm/cận đúng lúc, đừng đổi liên tục"
+  },
+  {
+   "id": "mw.hero.void_spirit.0",
+   "category": "hero",
+   "heroes": [
+    "void_spirit"
+   ],
+   "text": "Astral Step xuyên qua đám quái rồi Resonant Pulse lấy khiên"
+  },
+  {
+   "id": "mw.hero.void_spirit.1",
+   "category": "hero",
+   "heroes": [
+    "void_spirit"
+   ],
+   "text": "Không đứng yên giữa vòng tím"
+  },
+  {
+   "id": "mw.hero.axe.0",
+   "category": "hero",
+   "heroes": [
+    "axe"
+   ],
+   "text": "Berserker's Call khi quái dồn lại để Counter Helix quay"
+  },
+  {
+   "id": "mw.hero.axe.1",
+   "category": "hero",
+   "heroes": [
+    "axe"
+   ],
+   "text": "Souvenir Raging Rotor: bấm Counter Helix không hồi chiêu"
+  },
+  {
+   "id": "mw.hero.kez.0",
+   "category": "hero",
+   "heroes": [
+    "kez"
+   ],
+   "text": "Đổi vũ khí theo tình huống: Katana đánh đơn, Sai đỡ đòn"
+  },
+  {
+   "id": "mw.hero.kez.1",
+   "category": "hero",
+   "heroes": [
+    "kez"
+   ],
+   "text": "Một số nguồn xếp Kez yếu — cân nhắc trước khi mở khoá"
+  },
+  {
+   "id": "mw.hero.techies.0",
+   "category": "hero",
+   "heroes": [
+    "techies"
+   ],
+   "text": "Đặt Proximity Mines ở cửa quái ra"
+  },
+  {
+   "id": "mw.hero.techies.1",
+   "category": "hero",
+   "heroes": [
+    "techies"
+   ],
+   "text": "Một số nguồn xếp Techies yếu — không nên mở khoá sớm"
+  },
+  {
+   "id": "mw.hero.mirana.0",
+   "category": "hero",
+   "heroes": [
+    "mirana"
+   ],
+   "text": "Sacred Arrow vào boss để mở giao tranh"
+  },
+  {
+   "id": "mw.hero.mirana.1",
+   "category": "hero",
+   "heroes": [
+    "mirana"
+   ],
+   "text": "Starstorm dọn quái nhỏ"
+  },
+  {
+   "id": "mw.hero.snapfire.0",
+   "category": "hero",
+   "heroes": [
+    "snapfire"
+   ],
+   "text": "Mortimer Kisses từ xa khi quái dồn cục"
+  },
+  {
+   "id": "mw.hero.snapfire.1",
+   "category": "hero",
+   "heroes": [
+    "snapfire"
+   ],
+   "text": "Đứng sau đỡ đòn, đừng lên đầu"
+  },
+  {
+   "id": "mw.hero.arc_warden.0",
+   "category": "hero",
+   "heroes": [
+    "arc_warden"
+   ],
+   "text": "Đặt Magnetic Field cho carry đứng trong"
+  },
+  {
+   "id": "mw.hero.arc_warden.1",
+   "category": "hero",
+   "heroes": [
+    "arc_warden"
+   ],
+   "text": "Tempest Double nhân đôi đồ có active"
+  },
+  {
+   "id": "mw.hero.dazzle.0",
+   "category": "hero",
+   "heroes": [
+    "dazzle"
+   ],
+   "text": "Giữ Shallow Grave cho người đang bị boss dồn"
+  },
+  {
+   "id": "mw.hero.dazzle.1",
+   "category": "hero",
+   "heroes": [
+    "dazzle"
+   ],
+   "text": "Shadow Wave khi team đứng gần nhau"
+  },
+  {
+   "id": "mw.hero.invoker.0",
+   "category": "hero",
+   "heroes": [
+    "invoker"
+   ],
+   "text": "Chuẩn bị sẵn 2 phép trước mỗi phòng"
+  },
+  {
+   "id": "mw.hero.invoker.1",
+   "category": "hero",
+   "heroes": [
+    "invoker"
+   ],
+   "text": "Chaos Meteor + Deafening Blast cho bầy quái"
+  },
+  {
+   "id": "mw.hero.keeper_of_the_light.0",
+   "category": "hero",
+   "heroes": [
+    "keeper_of_the_light"
+   ],
+   "text": "Chakra Magic cho người hết mana trước khi vào boss"
+  },
+  {
+   "id": "mw.hero.keeper_of_the_light.1",
+   "category": "hero",
+   "heroes": [
+    "keeper_of_the_light"
+   ],
+   "text": "Illuminate dọn hàng quái thẳng"
+  },
+  {
+   "id": "mw.hero.mars.0",
+   "category": "hero",
+   "heroes": [
+    "mars"
+   ],
+   "text": "Arena of Blood nhốt quái để team dồn"
+  },
+  {
+   "id": "mw.hero.mars.1",
+   "category": "hero",
+   "heroes": [
+    "mars"
+   ],
+   "text": "Bulwark quay về phía quái bắn xa"
+  },
+  {
+   "id": "mw.hero.oracle.0",
+   "category": "hero",
+   "heroes": [
+    "oracle"
+   ],
+   "text": "False Promise cho người sắp chết ở boss"
+  },
+  {
+   "id": "mw.hero.oracle.1",
+   "category": "hero",
+   "heroes": [
+    "oracle"
+   ],
+   "text": "Purifying Flames hồi máu nhanh giữa phòng"
+  },
+  {
+   "id": "mw.hero.spirit_breaker.0",
+   "category": "hero",
+   "heroes": [
+    "spirit_breaker"
+   ],
+   "text": "Charge of Darkness xuyên đường đi để choáng nhiều quái"
+  },
+  {
+   "id": "mw.hero.spirit_breaker.1",
+   "category": "hero",
+   "heroes": [
+    "spirit_breaker"
+   ],
+   "text": "Đánh thường liên tục để Greater Bash ra"
+  },
+  {
+   "id": "mw.hero.ursa.0",
+   "category": "hero",
+   "heroes": [
+    "ursa"
+   ],
+   "text": "Đánh một mục tiêu để Fury Swipes cộng dồn — hợp đánh boss"
+  },
+  {
+   "id": "mw.hero.ursa.1",
+   "category": "hero",
+   "heroes": [
+    "ursa"
+   ],
+   "text": "Bật Enrage khi bị boss dồn"
+  },
+  {
+   "id": "mw.hero.windrunner.0",
+   "category": "hero",
+   "heroes": [
+    "windrunner"
+   ],
+   "text": "Focus Fire vào boss, Windrun để né đòn"
+  },
+  {
+   "id": "mw.hero.windrunner.1",
+   "category": "hero",
+   "heroes": [
+    "windrunner"
+   ],
+   "text": "Shackleshot quái vào cây/quái khác"
+  }
+ ]
+}

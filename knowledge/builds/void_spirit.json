@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "hero": "void_spirit",
+ "positions": {
+  "1": {
+   "core": [
+    "wraith_band",
+    "yasha",
+    "manta"
+   ],
+   "situational": [
+    "magic_wand",
+    "mage_slayer",
+    "desolator"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "quelling_blade",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Wraith Band đầu trận, tỉ lệ thắng 52.8%",
+     "short": "Mua Wraith Band đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 57.9%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Manta Style đạt tỉ lệ thắng 57.9% giữa trận dù chỉ 1100 lượt mua.",
+   "sample": 12153,
+   "winrate": 52.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "magic_wand",
+    "yasha",
+    "manta"
+   ],
+   "situational": [
+    "ultimate_scepter",
+    "spirit_vessel",
+    "mage_slayer",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "quelling_blade",
+    "circlet",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, được 15427 lượt chọn",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 59.5%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Manta Style đạt tỉ lệ thắng 59.5% giữa trận với 6278 lượt mua.",
+   "sample": 71419,
+   "winrate": 51,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

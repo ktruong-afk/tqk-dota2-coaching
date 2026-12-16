@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "_note": "Cảnh báo \"bị dí\" (alerts.rs): tụt hpDrop máu trong hpWindowMs thì báo, giữ holdMs; escapeItems = đồ thoát hiểm [key, tên hiển thị].",
+  "_note": "Cảnh báo \"bị dí\" (alerts.rs): tụt hpDrop máu trong hpWindowMs thì báo, giữ holdMs; escapeItems = đồ thoát hiểm [key, tên hiển thị]. 'Rút lui!': hiện khi máu < retreatHpPct (và không có kill/assist trong retreatKaSecs giây) HOẶC tụt ≥ fastDrop máu tối đa trong hpWindowMs (bị dồn nhanh — bỏ điều kiện máu/kill). Địch tàng hình + tụt nhanh → dòng phụ invisHint. runByMode: dòng phụ thay cho \"Chạy về trụ, dùng TP\" theo chế độ trận (tipMode của event, vd midway: không có trụ / TP). byMode: chỉnh 'Rút lui!' theo chế độ trận (event): ignoreDisable = bị choáng / câm / hex không tính (đang bị khống chế thì không chạy được); requireLowAndFast = phải vừa máu < retreatHpPct vừa tụt nhanh; cooldownSecs; tối đa maxInWindow lần trong windowSecs giây.",
   "holdMs": 5000.0,
   "escapeItems": [
     [
@@ -57,5 +57,22 @@
     ]
   ],
   "hpDrop": 0.25,
-  "hpWindowMs": 3000.0
+  "hpWindowMs": 3000.0,
+  "fastDrop": 0.35,
+  "retreatHpPct": 40.0,
+  "retreatKaSecs": 10.0,
+  "invisHint": "{enemy}? Rút về / rắc Dust",
+  "runByMode": {
+    "midway": "Lùi ra sau người đỡ đòn, tránh vùng sát thương."
+  },
+  "byMode": {
+    "midway": {
+      "ignoreDisable": true,
+      "retreatHpPct": 35,
+      "requireLowAndFast": true,
+      "cooldownSecs": 60,
+      "maxInWindow": 3,
+      "windowSecs": 300
+    }
+  }
 }

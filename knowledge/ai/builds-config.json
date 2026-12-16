@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "_note": "Cấu hình công cụ tools/ai/gen-build-tips.js (Haiku viết tip lên đồ từ số liệu STRATZ). Chỉ công cụ đọc, app không đọc. brackets: bậc rank gộp số liệu. minSample: số trận tối thiểu (ước theo món khởi đầu phổ biến nhất) để viết tip cho 1 vị trí. topN: số món mỗi giai đoạn đưa vào đề. minItemCount: món ít hơn N lượt mua bị bỏ khỏi đề. model / maxTokens / perMinute: gọi API. supportPos: vai trò Support trong app ứng với vị trí 4 hay 5 (chọn vị trí nhiều trận hơn nếu 'auto').",
+  "brackets": [
+    "LEGEND_ANCIENT",
+    "DIVINE_IMMORTAL"
+  ],
+  "mode": "ranked",
+  "minSample": 300,
+  "topN": 6,
+  "minItemCount": 30,
+  "model": "claude-haiku-5-5",
+  "maxTokens": 900,
+  "perMinute": 20,
+  "supportPos": "auto",
+  "roleOfPos": {
+    "1": "Carry",
+    "2": "Mid",
+    "3": "Offlane",
+    "4": "Support",
+    "5": "Support"
+  },
+  "stratz": {
+    "_note": "tools/crawl/stratz-items.js: delayMs giãn nhịp gọi (STRATZ ~250 lần/phút, 1500/giờ); maxAgeHours file còn mới thì bỏ qua; minPositionShare vị trí ≥ tỉ lệ trận mới lấy; phaseMinutes mốc phút early/mid (time được đổi về phút sau khi tự nhận đơn vị); fallbackQuantiles chia theo phân vị thời điểm mua khi đơn vị là chỉ số nhóm hoặc vẫn không có mid/late; coreMinCost giá tối thiểu món mid/late; excludeQual bỏ khỏi mid/late (và early nếu là consumable); componentMaxCost món ghép (dùng trong công thức, tự nó không ghép) rẻ hơn mức này không tính là món chính.",
+    "delayMs": 300,
+    "maxAgeHours": 24,
+    "minPositionShare": 0.02,
+    "maxItemsPerPhase": 12,
+    "phaseMinutes": {
+      "early": 15,
+      "mid": 28
+    },
+    "fallbackQuantiles": [
+      0.34,
+      0.67
+    ],
+    "coreMinCost": {
+      "mid": 1000,
+      "late": 1800
+    },
+    "excludeQual": [
+      "consumable"
+    ],
+    "componentMaxCost": 2000
+  }
+}

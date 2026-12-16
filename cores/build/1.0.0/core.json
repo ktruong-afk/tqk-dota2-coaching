@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "id": "build",
+ "version": "1.0.0",
+ "minHost": 1,
+ "load": [
+  "build.js",
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T10:48:51.871Z",
+ "files": {
+  "build.js": {
+   "sha256": "838314cc64e77d1afae5bb18c468a2f2223b337928b511196066609da8bbcc84",
+   "size": 6908
+  },
+  "main.js": {
+   "sha256": "1dcfca8a2ef94d71489d1095c681e4e01af947e2c3b59be388ec9c254979f24c",
+   "size": 5237
+  }
+ },
+ "title": "Món kế tiếp (guide / build phổ biến) + thành phần còn thiếu"
+}

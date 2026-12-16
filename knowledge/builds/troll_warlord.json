@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "troll_warlord",
+ "positions": {
+  "1": {
+   "core": [
+    "bfury",
+    "yasha",
+    "sange_and_yasha",
+    "basher"
+   ],
+   "situational": [
+    "magic_wand",
+    "wraith_band",
+    "black_king_bar",
+    "sange"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "circlet",
+    "slippers",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Battle Fury đầu trận, tỉ lệ thắng 54.5%",
+     "short": "Mua Battle Fury đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Sange and Yasha giữa trận, tỉ lệ thắng 62.9%",
+     "short": "Lên Sange and Yasha giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Skull Basher cuối trận, tỉ lệ thắng 65.4%",
+     "short": "Mua Skull Basher cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Sange and Yasha có tỉ lệ thắng 62.9% giai đoạn giữa với 3435 lượt mua.",
+   "sample": 20907,
+   "winrate": 54.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

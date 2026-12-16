@@ -1,0 +1,11 @@
+{
+  "rem.title": "Ví dụ: nhắc cộng điểm kỹ năng",
+  "rem.btn": "Nhắc ngay",
+  "rem.btn_tip": "Bấm để hiện lại lời nhắc",
+  "rem.every": "Nhắc mỗi N cấp",
+  "rem.voice": "Đọc bằng giọng",
+  "rem.tip": "Lên cấp {level}: nhớ cộng điểm kỹ năng",
+  "rem.manual": "Nhắc: kiểm tra điểm kỹ năng chưa cộng",
+  "rem.count": "Đã nhắc {n} lần trận này",
+  "rem.buyback": "Vừa mua lại mạng ({cost} vàng): chơi cẩn thận, hồi mua lại {cooldown}s"
+}

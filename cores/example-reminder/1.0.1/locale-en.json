@@ -1,0 +1,11 @@
+{
+  "rem.title": "Example: skill point reminder",
+  "rem.btn": "Remind now",
+  "rem.btn_tip": "Click to show the reminder again",
+  "rem.every": "Remind every N levels",
+  "rem.voice": "Read aloud",
+  "rem.tip": "Level {level}: remember to spend your skill point",
+  "rem.manual": "Reminder: check unspent skill points",
+  "rem.count": "Reminded {n} times this match",
+  "rem.buyback": "Buyback used ({cost} gold): play safe, buyback cooldown {cooldown}s"
+}

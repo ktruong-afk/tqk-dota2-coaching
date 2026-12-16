@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "hero": "necrolyte",
+ "positions": {
+  "2": {
+   "core": [
+    "null_talisman",
+    "magic_wand",
+    "radiance",
+    "heart"
+   ],
+   "situational": [
+    "consecrated_wraps",
+    "aghanims_shard",
+    "cyclone",
+    "wind_lace"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "faerie_fire",
+    "magic_stick",
+    "mantle"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Cân nhắc Null Talisman sớm, tỉ lệ thắng 46,6%",
+     "short": "Cân nhắc Null Talisman sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Consecrated Wraps giữa trận, tỉ lệ thắng 52,2%",
+     "short": "Lên Consecrated Wraps giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Heart of Tarrasque khi có vàng, tỉ lệ thắng 65,3%",
+     "short": "Mua Heart of Tarrasque khi có vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Heart of Tarrasque có tỉ lệ thắng 65,3% ở giai đoạn cuối, dù chỉ 2985 lượt mua.",
+   "sample": 24129,
+   "winrate": 46.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "null_talisman",
+    "radiance",
+    "consecrated_wraps"
+   ],
+   "situational": [
+    "magic_wand",
+    "bracer"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "magic_stick",
+    "faerie_fire",
+    "mantle"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Cân nhắc Null Talisman sớm, tỉ lệ thắng 46,8%",
+     "short": "Cân nhắc Null Talisman sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Consecrated Wraps giữa trận, tỉ lệ thắng 53,8%",
+     "short": "Lên Consecrated Wraps giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Consecrated Wraps có tỉ lệ thắng 53,8% ở giữa trận, cao hơn Radiance (50,4%).",
+   "sample": 16728,
+   "winrate": 46.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

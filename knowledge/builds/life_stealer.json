@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "life_stealer",
+ "positions": {
+  "1": {
+   "core": [
+    "radiance",
+    "sange_and_yasha",
+    "armlet",
+    "basher"
+   ],
+   "situational": [
+    "dragon_lance",
+    "abyssal_blade",
+    "ultimate_scepter",
+    "berserkers_sabatons"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "quelling_blade",
+    "tango",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm, tỉ lệ thắng 53,1%",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Sange and Yasha giữa trận, tỉ lệ thắng 61%",
+     "short": "Lên Sange and Yasha giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Sabatons of Mordiggian, tỉ lệ thắng 77,3%",
+     "short": "Cân nhắc Sabatons of Mordiggian",
+     "when": "late"
+    }
+   ],
+   "why": "Sange and Yasha có tỉ lệ thắng 61% ở giữa trận với 12318 lượt mua, cao nhất trong nhóm giữa trận.",
+   "sample": 68480,
+   "winrate": 54.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

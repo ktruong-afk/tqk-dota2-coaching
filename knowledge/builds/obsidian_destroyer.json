@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "obsidian_destroyer",
+ "positions": {
+  "2": {
+   "core": [
+    "null_talisman",
+    "blink",
+    "hurricane_pike",
+    "black_king_bar"
+   ],
+   "situational": [
+    "oblivion_staff",
+    "witch_blade",
+    "dragon_lance",
+    "force_staff"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "mantle",
+    "faerie_fire",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Null Talisman đầu trận, lượt mua 15988",
+     "short": "Mua Null Talisman đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Hurricane Pike giữa trận, tỉ lệ thắng 58.8%",
+     "short": "Lên Hurricane Pike giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 54%",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Hurricane Pike có tỉ lệ thắng 58.8% giai đoạn giữa với 6097 lượt mua.",
+   "sample": 28720,
+   "winrate": 50.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

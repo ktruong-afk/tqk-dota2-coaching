@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "note": "Tip CHỈ hiện trong tooltip icon hub (panel none) theo giai đoạn. Không bật thông báo.",
+ "_note": "Tip CHỈ hiện trong tooltip icon hub (panel none) theo giai đoạn. Không bật thông báo.",
  "defaults": { "panel": "none", "category": "general" },
  "rules": [
   { "id": "hub.rune.watch", "phase": ["lane", "mid"], "hub": "rune", "text": "Ra sông trước mốc rune vài giây", "detail": "Vòng quanh icon đếm ngược tới mốc rune kế tiếp." },

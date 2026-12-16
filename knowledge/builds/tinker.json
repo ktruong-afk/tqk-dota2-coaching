@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "hero": "tinker",
+ "positions": {
+  "2": {
+   "core": [
+    "blink",
+    "kaya",
+    "ultimate_scepter",
+    "aether_lens"
+   ],
+   "situational": [
+    "kaya_and_sange",
+    "bottle"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "ward_dispenser",
+    "circlet"
+   ],
+   "boots": "boots",
+   "tips": [
+    {
+     "text": "Mua Kaya sớm, tỉ lệ thắng 50,3%",
+     "short": "Mua Kaya sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Aether Lens giữa trận, tỉ lệ thắng 52,2%",
+     "short": "Lên Aether Lens giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger được mua 10043 lượt đầu trận, tỉ lệ thắng 50,8%.",
+   "sample": 35375,
+   "winrate": 50.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

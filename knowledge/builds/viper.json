@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "hero": "viper",
+ "positions": {
+  "2": {
+   "core": [
+    "wraith_band",
+    "dragon_lance"
+   ],
+   "situational": [],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "faerie_fire",
+    "slippers",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Wraith Band sớm, tỉ lệ thắng 48,8%",
+     "short": "Mua Wraith Band sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Thêm Dragon Lance khi đủ vàng, tỉ lệ thắng 50,5%",
+     "short": "Thêm Dragon Lance khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Wraith Band được mua 4023 lượt đầu trận, tỉ lệ thắng 48,8%, số liệu khá yếu.",
+   "sample": 14167,
+   "winrate": 48.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "wraith_band",
+    "dragon_lance"
+   ],
+   "situational": [],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "slippers",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Wraith Band sớm, tỉ lệ thắng 50,3%",
+     "short": "Mua Wraith Band sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Thêm Dragon Lance khi đủ vàng, tỉ lệ thắng 52,8%",
+     "short": "Thêm Dragon Lance khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Wraith Band được mua 3744 lượt đầu trận, tỉ lệ thắng 50,3%, là món đầu trận duy nhất có số liệu.",
+   "sample": 10125,
+   "winrate": 50.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

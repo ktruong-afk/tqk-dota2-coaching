@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-12-16T10:48:52.774Z",
+ "cores": {
+  "ai-counter": {
+   "version": "1.0.0",
+   "minHost": 1,
+   "enabled": true
+  },
+  "alerts": {
+   "version": "1.0.2",
+   "minHost": 1,
+   "enabled": true
+  },
+  "build": {
+   "version": "1.0.0",
+   "minHost": 1,
+   "enabled": true
+  },
+  "event-guide": {
+   "version": "1.0.1",
+   "minHost": 1,
+   "enabled": true
+  },
+  "event-picks": {
+   "version": "1.0.0",
+   "minHost": 1,
+   "enabled": true
+  },
+  "example-events": {
+   "version": "1.0.0",
+   "minHost": 2,
+   "enabled": false
+  },
+  "example-reminder": {
+   "version": "1.0.1",
+   "minHost": 2,
+   "enabled": false
+  },
+  "guide-capture": {
+   "version": "1.0.0",
+   "minHost": 1,
+   "enabled": true
+  },
+  "neutral": {
+   "version": "1.0.0",
+   "minHost": 1,
+   "enabled": true
+  },
+  "roster": {
+   "version": "1.0.1",
+   "minHost": 1,
+   "enabled": true
+  },
+  "skill-list": {
+   "version": "1.0.1",
+   "minHost": 1,
+   "enabled": true
+  },
+  "tips": {
+   "version": "1.0.2",
+   "minHost": 1,
+   "enabled": true
+  },
+  "training": {
+   "version": "1.0.0",
+   "minHost": 1,
+   "enabled": true
+  }
+ }
+}

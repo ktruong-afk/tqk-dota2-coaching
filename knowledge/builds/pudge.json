@@ -1,0 +1,167 @@
+{
+ "schema": 1,
+ "hero": "pudge",
+ "positions": {
+  "2": {
+   "core": [
+    "blink",
+    "bracer",
+    "ultimate_scepter",
+    "black_king_bar"
+   ],
+   "situational": [
+    "magic_wand",
+    "bottle",
+    "infused_raindrop"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "gauntlets",
+    "circlet",
+    "quelling_blade",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, thắng 55.6% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 55.7%",
+     "short": "Mua Black King Bar khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 9554 lượt đầu trận, còn Aghanim's Scepter thắng 55.6% ở giữa trận.",
+   "sample": 23364,
+   "winrate": 50.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "bracer",
+    "blink",
+    "ultimate_scepter",
+    "black_king_bar"
+   ],
+   "situational": [
+    "magic_wand",
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "circlet",
+    "magic_stick",
+    "quelling_blade"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, thắng 57.1% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Bracer đầu trận, tỉ lệ thắng 50.3%",
+     "short": "Mua Bracer từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Bracer được mua 22507 lượt đầu trận, còn Aghanim's Scepter thắng 57.1% ở giữa trận.",
+   "sample": 31874,
+   "winrate": 50.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "aether_lens",
+    "glimmer_cape",
+    "blade_mail"
+   ],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "ward_sentry",
+    "enchanted_mango",
+    "wind_lace"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter khi trận dài, thắng 62.8%",
+     "short": "Mua Aghanim's Scepter khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Mua Urn of Shadows đầu trận, tỉ lệ thắng 51.8%",
+     "short": "Mua Urn of Shadows từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Blink Dagger được mua 24793 lượt giữa trận, còn Aghanim's Scepter thắng 62.8% ở cuối trận.",
+   "sample": 26594,
+   "winrate": 49.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "magic_wand",
+    "blink"
+   ],
+   "situational": [
+    "bracer",
+    "urn_of_shadows",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "ward_dispenser",
+    "ward_sentry",
+    "enchanted_mango"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 51.1%",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Boots of Bearing, thắng 68.1% với 940 lượt",
+     "short": "Cân nhắc Boots of Bearing",
+     "when": "mid"
+    }
+   ],
+   "why": "Tranquil Boots được mua 21101 lượt, còn Blink Dagger là đồ giữa trận duy nhất có số liệu.",
+   "sample": 21101,
+   "winrate": 49.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

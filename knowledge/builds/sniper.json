@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "hero": "sniper",
+ "positions": {
+  "1": {
+   "core": [
+    "wraith_band",
+    "maelstrom",
+    "dragon_lance",
+    "hurricane_pike"
+   ],
+   "situational": [
+    "mask_of_madness",
+    "force_staff",
+    "mjollnir",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "slippers",
+    "tango",
+    "circlet",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Wraith Band sớm, tỉ lệ thắng 49,6%",
+     "short": "Mua Wraith Band sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Dragon Lance giữa trận, tỉ lệ thắng 51,8%",
+     "short": "Lên Dragon Lance giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Dragon Lance được mua 4448 lượt giữa trận với tỉ lệ thắng 51,8%.",
+   "sample": 9411,
+   "winrate": 49.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "wraith_band",
+    "maelstrom",
+    "dragon_lance",
+    "greater_crit"
+   ],
+   "situational": [
+    "mjollnir",
+    "force_staff",
+    "black_king_bar",
+    "silver_edge"
+   ],
+   "start": [
+    "slippers",
+    "branches",
+    "circlet",
+    "tango",
+    "faerie_fire",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Wraith Band đầu trận để đánh lane",
+     "short": "Mua Wraith Band đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Dragon Lance rồi Maelstrom, tỉ lệ thắng 53,6%",
+     "short": "Lên Dragon Lance rồi Maelstrom",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Daedalus khi đủ vàng, tỉ lệ thắng 63,7%",
+     "short": "Mua Daedalus khi đủ vàng",
+     "when": "late"
+    }
+   ],
+   "why": "Greater Crit (Daedalus) có tỉ lệ thắng 63,7% ở giai đoạn cuối, cao nhất trong nhóm món cuối trận.",
+   "sample": 46794,
+   "winrate": 51.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "wraith_band",
+    "magic_wand",
+    "ultimate_scepter"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "branches",
+    "slippers",
+    "blood_grenade",
+    "circlet",
+    "ward_sentry"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Cân nhắc Wraith Band sớm, tỉ lệ thắng chỉ 45,3%",
+     "short": "Cân nhắc Wraith Band sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Aghanim's Scepter giữa trận, tỉ lệ thắng 52%",
+     "short": "Lên Aghanim's Scepter giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Power Treads được mua 3650 lượt nhiều nhất nhưng chỉ thắng 45,9%.",
+   "sample": 5108,
+   "winrate": 45.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

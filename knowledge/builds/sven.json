@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "sven",
+ "positions": {
+  "1": {
+   "core": [
+    "mask_of_madness",
+    "blink",
+    "lesser_crit",
+    "greater_crit"
+   ],
+   "situational": [
+    "black_king_bar",
+    "dragon_lance",
+    "harpoon",
+    "satanic"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Swift Blink khi trận kéo dài, thắng 74.6%",
+     "short": "Mua Swift Blink khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Mua Crystalys giữa trận, tỉ lệ thắng 58% khi chọn",
+     "short": "Mua Crystalys giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Mask of Madness được mua 37968 lượt đầu trận, còn Swift Blink thắng 74.6% ở cuối trận.",
+   "sample": 56374,
+   "winrate": 53.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

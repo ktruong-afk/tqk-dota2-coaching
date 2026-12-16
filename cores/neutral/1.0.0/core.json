@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "id": "neutral",
+ "version": "1.0.0",
+ "minHost": 1,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T10:48:52.286Z",
+ "files": {
+  "main.js": {
+   "sha256": "c1c2b9a915ced6e7b197748c10baa90d8db50e08ad2e3617dde05a308a9014d3",
+   "size": 16641
+  }
+ },
+ "title": "Kế hoạch ngọc item rừng theo hero + món nên tránh mua"
+}

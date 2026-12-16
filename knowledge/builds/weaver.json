@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "weaver",
+ "positions": {
+  "1": {
+   "core": [
+    "magic_wand",
+    "desolator",
+    "lesser_crit",
+    "greater_crit"
+   ],
+   "situational": [
+    "wraith_band",
+    "dragon_lance",
+    "black_king_bar",
+    "falcon_blade"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "circlet",
+    "magic_stick",
+    "slippers"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 52.9%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Crystalys giữa trận, tỉ lệ thắng 63%",
+     "short": "Lên Crystalys giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Daedalus cuối trận, tỉ lệ thắng 69.1%",
+     "short": "Mua Daedalus cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Crystalys có tỉ lệ thắng 63% giai đoạn giữa dù chỉ 3136 lượt mua.",
+   "sample": 18455,
+   "winrate": 52.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

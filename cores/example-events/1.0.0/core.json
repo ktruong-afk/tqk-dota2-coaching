@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "example-events",
+ "version": "1.0.0",
+ "minHost": 2,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T10:48:52.104Z",
+ "files": {
+  "main.js": {
+   "sha256": "7f3ca98acad6c6e779421d1c26980e2386653e0fe26cdad711da9fa9efa65c5a",
+   "size": 1968
+  }
+ },
+ "title": "Ví dụ: tự sinh sự kiện mới từ GSI (mua lại mạng)",
+ "subscribe": [
+  "gsi:changed",
+  "matchEnd"
+ ],
+ "watch": [
+  "hero.buyback_cooldown",
+  "player.gold",
+  "map.matchid"
+ ]
+}

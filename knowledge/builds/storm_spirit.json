@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "storm_spirit",
+ "positions": {
+  "2": {
+   "core": [
+    "oblivion_staff",
+    "kaya_and_sange",
+    "black_king_bar",
+    "devastator"
+   ],
+   "situational": [
+    "witch_blade",
+    "ultimate_scepter",
+    "orchid",
+    "sange"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "mantle",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Kaya and Sange giữa trận, tỉ lệ thắng 59.5%",
+     "short": "Mua Kaya and Sange giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Parasma khi trận kéo dài, thắng 71.5%",
+     "short": "Mua Parasma khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Kaya and Sange thắng 59.5% với 9668 lượt mua giữa trận, còn Parasma đạt 71.5% ở cuối trận.",
+   "sample": 68988,
+   "winrate": 52.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

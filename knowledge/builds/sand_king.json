@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "hero": "sand_king",
+ "positions": {
+  "2": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "ultimate_scepter",
+    "black_king_bar"
+   ],
+   "situational": [
+    "cyclone",
+    "shivas_guard",
+    "soul_booster",
+    "octarine_core"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "faerie_fire",
+    "ward_sentry",
+    "ward_observer"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, thắng 54.6% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Soul Booster khi trận kéo dài, thắng 70.3%",
+     "short": "Mua Soul Booster khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Aghanim's Scepter được mua 23992 lượt giữa trận, còn Soul Booster thắng 70.3% ở cuối trận.",
+   "sample": 80931,
+   "winrate": 54.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "ultimate_scepter",
+    "cyclone"
+   ],
+   "situational": [
+    "black_king_bar",
+    "shivas_guard",
+    "soul_booster"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "quelling_blade",
+    "gauntlets",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, tỉ lệ thắng 52.3%",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Shiva's Guard khi trận kéo dài, thắng 64.6%",
+     "short": "Mua Shiva's Guard khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Phase Boots được mua 16858 lượt đầu trận, còn Shiva's Guard đạt tỉ lệ thắng 64.6% ở cuối trận.",
+   "sample": 35943,
+   "winrate": 51.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

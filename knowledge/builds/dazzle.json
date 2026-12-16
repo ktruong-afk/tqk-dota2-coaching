@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "hero": "dazzle",
+ "positions": {
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "holy_locket",
+    "glimmer_cape",
+    "mekansm"
+   ],
+   "situational": [
+    "magic_wand",
+    "bloodslinger"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm, tỉ lệ thắng 55,5%",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Holy Locket giữa trận, tỉ lệ thắng 59,8%",
+     "short": "Lên Holy Locket giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Lên Mekansm giữa trận, tỉ lệ thắng 63,8%",
+     "short": "Lên Mekansm giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Holy Locket được mua 8982 lượt giữa trận, tỉ lệ thắng 59,8%, nhiều nhất trong nhóm giữa trận.",
+   "sample": 29760,
+   "winrate": 55.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

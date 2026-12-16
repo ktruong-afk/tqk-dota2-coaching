@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "hero": "furion",
+ "positions": {
+  "1": {
+   "core": [
+    "maelstrom",
+    "mjollnir",
+    "dragon_lance"
+   ],
+   "situational": [
+    "magic_wand",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "faerie_fire",
+    "magic_stick",
+    "magic_wand"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Cân nhắc Maelstrom sớm, tỉ lệ thắng chỉ 43,1%",
+     "short": "Cân nhắc Maelstrom sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Mjollnir giữa trận, tỉ lệ thắng 45,3%",
+     "short": "Lên Mjollnir giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Maelstrom được mua 2132 lượt đầu trận nhưng tỉ lệ thắng chỉ 43,1%, số liệu thấp.",
+   "sample": 6792,
+   "winrate": 43.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

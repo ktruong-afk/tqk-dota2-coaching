@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "_note": "Ngưỡng nhận hero ở màn chọn tướng (detect.rs). Chỉnh bằng ảnh thật trong samples/detect/ — sửa ở đây không cần build lại.",
+  "_note": "Ngưỡng nhận hero ở màn chọn tướng (detect.rs). Chỉnh bằng ảnh thật trong samples/detect/ — sửa ở đây không cần build lại. rosterSureScore/rosterSureGap: hero nhận được có điểm / độ cách thấp hơn thì coi là NGHI NGỜ (không dùng cho tip theo đội hình, chờ xác nhận trên HUB) — xem điểm thật trong logs/detect.log. samplesKeep: số ảnh chụp màn chọn tướng giữ ở detect-samples/ (xoá khi hết trận nếu không có nghi ngờ). rosterSureAltScore/rosterSureAltGap: luật phụ — điểm thấp hơn rosterSureScore nhưng cách hero giống nhì ≥ AltGap thì vẫn chắc (Invoker 0.805/0.285 ngày 14/12). pickFinalStates/pickFinalSecs/pickShowcaseSecs/pickRetryMs: KHÔNG chụp liên tục lúc chọn tướng — chụp 1 lần khi còn ≤ pickFinalSecs giây trước khi vào bản đồ (Strategy clock_time -14..0 ≈ 15s + Showcase ≈ pickShowcaseSecs; màn hình lúc này hiện đủ 10 hero), chưa đủ 10 thì chụp lại 1 lần sau pickRetryMs ms. Ảnh F12 người chơi tự bấm lúc chọn tướng vẫn nhận ngay. pickDraftModes/pickDraftEveryMs: Ranked chọn theo lượt (độ dài lượt không biết trước) → trong lúc chọn chụp thưa mỗi pickDraftEveryMs ms (0 = tắt), phải thấy pickStable lần liên tiếp, đủ 10 hero thì thôi; chụp cuối vẫn là nguồn chính.",
   "pickBand": 0.16,
   "pickScale": 540.0,
   "pickLockMin": 0.62,
@@ -9,7 +9,21 @@
   "pickGraySat": 0.12,
   "pickMinContrast": 10.0,
   "pickStable": 2,
-  "pickEveryMs": 1800,
-  "pickRelockMs": 6000,
-  "matchIdleSecs": 90
+  "matchIdleSecs": 90,
+  "rosterSureScore": 0.84,
+  "rosterSureGap": 0.06,
+  "samplesKeep": 5,
+  "rosterSureAltScore": 0.78,
+  "rosterSureAltGap": 0.2,
+  "pickFinalStates": [
+    "DOTA_GAMERULES_STATE_STRATEGY_TIME",
+    "DOTA_GAMERULES_STATE_TEAM_SHOWCASE"
+  ],
+  "pickFinalSecs": 25,
+  "pickShowcaseSecs": 15,
+  "pickRetryMs": 4000,
+  "pickDraftModes": [
+    "rank"
+  ],
+  "pickDraftEveryMs": 6000
 }

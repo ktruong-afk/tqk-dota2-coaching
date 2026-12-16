@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "_note": "Nhịp bài luyện (curriculum.rs) và chấm bài (training.rs): ms, chuỗi, số trận tối thiểu, itemAlias [món nâng cấp, món gốc]. IRP (irp.rs): comboStages = thứ tự giai đoạn combo; comboSecsPerStep/comboMinSecs = giới hạn 1 lượt combo nếu combo không có timeLimit; irpDrillPage/irpComboPage = số nút mỗi trang trên cột hub.",
+  "_note": "Nhịp bài luyện (curriculum.rs) và chấm bài (training.rs): ms, chuỗi, số trận tối thiểu, itemAlias [món nâng cấp, món gốc]. IRP (irp.rs): comboStages = thứ tự giai đoạn combo; comboSecsPerStep/comboMinSecs = giới hạn 1 lượt combo nếu combo không có timeLimit; irpDrillPage/irpComboPage = số nút mỗi trang trên cột hub. Ghi combo (combo_rec.rs): recordIdleSecs = đứng yên bao lâu thì tự dừng ghi; recordStartWaitSecs = bấm Ghi mà không làm gì thì tự huỷ sau N giây; recordIgnore = đồ dùng không tính vào combo (TP, thuốc, mắt…); recordStageGold = [vàng, giai đoạn] gợi ý theo tổng giá đồ trong túi; recordPassiveMinCost = món bị động từ giá này trở lên mới gợi ý thêm vào needs; recordTimeFactor = timeLimit gợi ý = thời gian ghi × hệ số. gsiThrottle / gsiBuffer = nhịp Dota gửi GSI (giây; nhỏ để chấm thứ tự combo kịp; đổi xong phải khởi động lại Dota). captureMinGapMs = ghi trận thường tối đa 1 gói mỗi N ms (Hero Demo ghi hết). liveCombos = số nút combo làm được hiện trên cột hub trong trận thật.",
   "introMs": 11000.0,
   "hintMs": 15000.0,
   "cmdStreak": 10,
@@ -39,5 +39,53 @@
   "comboSecsPerStep": 2.5,
   "comboMinSecs": 4.0,
   "irpDrillPage": 6.0,
-  "irpComboPage": 4.0
+  "irpComboPage": 4.0,
+  "recordIdleSecs": 4.0,
+  "recordStartWaitSecs": 30.0,
+  "recordIgnore": [
+    "item_tpscroll",
+    "item_travel_boots",
+    "item_travel_boots_2",
+    "item_flask",
+    "item_tango",
+    "item_tango_single",
+    "item_clarity",
+    "item_faerie_fire",
+    "item_enchanted_mango",
+    "item_ward_observer",
+    "item_ward_sentry",
+    "item_ward_dispenser",
+    "item_smoke_of_deceit",
+    "item_dust",
+    "item_bottle",
+    "item_blood_grenade"
+  ],
+  "recordStageGold": [
+    [
+      0,
+      "early"
+    ],
+    [
+      2000,
+      "core"
+    ],
+    [
+      6000,
+      "mid"
+    ],
+    [
+      12000,
+      "late"
+    ],
+    [
+      20000,
+      "luxury"
+    ]
+  ],
+  "recordPassiveMinCost": 1000.0,
+  "recordTimeFactor": 1.5,
+  "gsiThrottle": 0.1,
+  "gsiBuffer": 0.1,
+  "captureMinGapMs": 450,
+  "liveCombos": 3
 }

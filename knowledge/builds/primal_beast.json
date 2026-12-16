@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "hero": "primal_beast",
+ "positions": {
+  "2": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "black_king_bar"
+   ],
+   "situational": [
+    "soul_ring",
+    "ultimate_scepter",
+    "wind_lace"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "gauntlets",
+    "ward_observer",
+    "quelling_blade"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger đầu trận, tỉ lệ thắng 55.8%",
+     "short": "Mua Blink Dagger đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Black King Bar giữa trận, tỉ lệ thắng 55.3%",
+     "short": "Lên Black King Bar giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter cuối trận, tỉ lệ thắng 65.7%",
+     "short": "Mua Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Magic Wand được 5383 lượt mua đầu trận, nhiều nhất trong nhóm giai đoạn đầu.",
+   "sample": 32840,
+   "winrate": 54.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "soul_ring",
+    "blink",
+    "black_king_bar"
+   ],
+   "situational": [
+    "magic_wand",
+    "ultimate_scepter",
+    "bracer"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Soul Ring đầu trận, được 15208 lượt chọn",
+     "short": "Mua Soul Ring đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Ultimate Scepter giữa trận, tỉ lệ thắng 58.6%",
+     "short": "Lên Ultimate Scepter giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Black King Bar được 9401 lượt mua giữa trận, nhiều nhất trong nhóm giai đoạn giữa.",
+   "sample": 29262,
+   "winrate": 48.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

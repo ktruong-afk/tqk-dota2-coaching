@@ -1,10 +1,21 @@
 {
   "schema": 1,
-  "_note": "Nhịp bộ máy tip (Rust tips_rules.rs + alerts.rs). categoryGap: cùng 1 loại (trừ danger/timing) vừa hiện trong N giây thì nhường loại khác. fillerQueue: tip lấp khoảng bị chặn vì bảng bận thì chờ tối đa N giây. retreatMutexSecs: 'Rút lui!' không hiện nếu 'Lùi về hồi máu' vừa hiện trong N giây (và ngược lại qua mutex của luật). turboFallback/turboSkip: Turbo chưa có dữ liệu kiểm chứng thì dùng mốc thường trừ các mốc trong turboSkip. trainingToastsInMatch: hiện 'Hoàn thành bài tập' cả trong trận thật.",
+  "_note": "Nhịp bộ máy tip (core JS cores/tips + alerts.rs). categoryGap: cùng 1 loại (trừ danger/timing) vừa hiện trong N giây thì nhường loại khác. fillerQueue: tip lấp khoảng bị chặn vì bảng bận thì chờ tối đa N giây. retreatMutexSecs: 'Rút lui!' không hiện nếu 'Lùi về hồi máu' vừa hiện trong N giây (và ngược lại qua mutex của luật). turboFallback/turboSkip: Turbo chưa có dữ liệu kiểm chứng thì dùng mốc thường trừ các mốc trong turboSkip. trainingToastsInMatch: hiện 'Hoàn thành bài tập' cả trong trận thật. dangerGap: khoảng nghỉ tối thiểu (giây) giữa 2 tip nguy hiểm ('Rút lui!' vẫn chen được khi máu rất thấp). fillerQuietAroundDeath: không chen tip lấp khoảng trong N giây sau 1 lần chết / tip nguy hiểm (và cả lúc đang chết). fillerQuietStreak/fillerQuietStreakSecs: đang có chuỗi chết (≥ n lần trong N giây) thì không tip lấp khoảng. minShowSecs: tip đang hiện chưa đủ N giây thì chỉ tip nguy hiểm mới được thay.",
   "categoryGap": 60,
   "fillerQueue": 120,
+  "dangerGap": 12,
   "retreatMutexSecs": 25,
   "turboFallback": true,
-  "turboSkip": ["neutral", "tormentor", "lotus", "daynight", "wisdom"],
-  "trainingToastsInMatch": false
+  "turboSkip": [
+    "neutral",
+    "tormentor",
+    "lotus",
+    "daynight",
+    "wisdom"
+  ],
+  "trainingToastsInMatch": false,
+  "fillerQuietAroundDeath": 60,
+  "fillerQuietStreak": 2,
+  "fillerQuietStreakSecs": 300,
+  "minShowSecs": 8
 }

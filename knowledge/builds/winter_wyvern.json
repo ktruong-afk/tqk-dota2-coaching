@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "hero": "winter_wyvern",
+ "positions": {
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "blink"
+   ],
+   "situational": [],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "mantle"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, được 4613 lượt chọn",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 52.9%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius được 4613 lượt mua đầu trận với tỉ lệ thắng 50.2%.",
+   "sample": 10624,
+   "winrate": 50.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "id": "tips",
+ "version": "1.0.2",
+ "minHost": 1,
+ "load": [
+  "engine.js",
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:52.523Z",
+ "files": {
+  "engine.js": {
+   "sha256": "ccfa087dcbd7b5c4c97eeeaa49592214c6bfccc878c386b1132f7ec0ee3d48e4",
+   "size": 43995
+  },
+  "main.js": {
+   "sha256": "effb92a7043192c691d78c8fe334a05f3aa5a8315c49e8f4b2b2c041f641fa1e",
+   "size": 4470
+  }
+ },
+ "title": "Bộ máy tip"
+}

@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "hero": "pugna",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "aether_lens"
+   ],
+   "situational": [],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm, tỉ lệ thắng 51,9%",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Aether Lens giữa trận, tỉ lệ thắng 56,1%",
+     "short": "Lên Aether Lens giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius là món đầu trận được mua 2624 lượt, tỉ lệ thắng 51,9%.",
+   "sample": 4986,
+   "winrate": 51.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

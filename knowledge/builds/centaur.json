@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "hero": "centaur",
+ "positions": {
+  "3": {
+   "core": [
+    "bracer",
+    "blink",
+    "heart"
+   ],
+   "situational": [
+    "magic_wand",
+    "vanguard"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "tango",
+    "quelling_blade",
+    "ring_of_protection",
+    "circlet"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Bracer giai đoạn đầu, được 9173 lượt chọn",
+     "short": "Mua Bracer giai đoạn đầu",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 47.2%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Bracer có 9173 lượt mua đầu trận, Blink Dagger có 5808 lượt giữa trận.",
+   "sample": 14023,
+   "winrate": 45.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

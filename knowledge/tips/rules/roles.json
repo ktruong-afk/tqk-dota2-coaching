@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "note": "Luật theo VAI TRÒ (Cài đặt → Vai trò muốn chơi). Mốc x:15/x:45/x:53 dùng clock.every.",
+ "_note": "Luật theo VAI TRÒ (Cài đặt → Vai trò muốn chơi). Mốc x:15/x:45/x:53 dùng clock.every.",
  "defaults": { "panel": "auto", "ttl": 7000 },
  "rules": [
   { "id": "role.sup.pull", "category": "lane", "roles": ["Support"], "levels": ["intermediate", "advanced"], "phase": ["lane"], "trigger": { "clock": { "from": 120, "to": 600, "every": 30, "offset": 10, "window": 6 } }, "priority": 30, "cooldown": 240, "hub": "farm",

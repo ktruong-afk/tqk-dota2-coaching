@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "queenofpain",
+ "positions": {
+  "2": {
+   "core": [
+    "kaya",
+    "kaya_and_sange",
+    "ultimate_scepter",
+    "black_king_bar"
+   ],
+   "situational": [
+    "shivas_guard",
+    "soul_booster",
+    "orchid",
+    "sphere"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "circlet",
+    "mantle"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Kaya đầu trận, tỉ lệ thắng 49,8%",
+     "short": "Mua Kaya đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Kaya and Sange giữa trận, tỉ lệ thắng 53,6%",
+     "short": "Lên Kaya and Sange giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Shiva's Guard khi cần, tỉ lệ thắng 68,2%",
+     "short": "Thêm Shiva's Guard khi cần",
+     "when": "late"
+    }
+   ],
+   "why": "Kaya and Sange có tỉ lệ thắng 53,6% ở giữa trận với 18692 lượt mua.",
+   "sample": 94752,
+   "winrate": 49.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

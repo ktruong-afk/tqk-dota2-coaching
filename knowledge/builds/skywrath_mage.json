@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "hero": "skywrath_mage",
+ "positions": {
+  "4": {
+   "core": [
+    "null_talisman",
+    "ring_of_basilius",
+    "rod_of_atos"
+   ],
+   "situational": [
+    "magic_wand",
+    "bloodslinger"
+   ],
+   "start": [
+    "mantle",
+    "tango",
+    "blood_grenade",
+    "branches",
+    "ward_sentry",
+    "circlet"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Null Talisman đầu trận, được 12997 lượt chọn",
+     "short": "Mua Null Talisman đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Rod of Atos giữa trận, tỉ lệ thắng 54.4%",
+     "short": "Lên Rod of Atos giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Rod of Atos đạt tỉ lệ thắng 54.4% giữa trận với 7252 lượt mua.",
+   "sample": 18542,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "null_talisman",
+    "ring_of_basilius",
+    "rod_of_atos"
+   ],
+   "situational": [
+    "magic_wand",
+    "bloodslinger"
+   ],
+   "start": [
+    "mantle",
+    "tango",
+    "blood_grenade",
+    "branches",
+    "ward_sentry",
+    "circlet"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Null Talisman đầu trận, được 7307 lượt chọn",
+     "short": "Mua Null Talisman đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Rod of Atos giữa trận, tỉ lệ thắng 53.4%",
+     "short": "Lên Rod of Atos giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Null Talisman được chọn 7307 lượt đầu trận, Rod of Atos thắng 53.4% giữa trận.",
+   "sample": 12318,
+   "winrate": 50.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

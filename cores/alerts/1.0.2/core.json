@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "id": "alerts",
+ "version": "1.0.2",
+ "minHost": 1,
+ "load": [
+  "alerts.js",
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:51.753Z",
+ "files": {
+  "alerts.js": {
+   "sha256": "ad9e38b6a19415472f3a9d3292cd3a58c43d010d8d19ae8d26a46fa8c94a9d1a",
+   "size": 16474
+  },
+  "main.js": {
+   "sha256": "af192c6ca047462637fe8efb69fdbd7929ea2b6d8dec85c8a0ed4a5aa97d02bf",
+   "size": 9065
+  }
+ },
+ "title": "Mốc giờ, cảnh báo bị dí / Rút lui!, item rừng vừa nhận"
+}

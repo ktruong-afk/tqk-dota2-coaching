@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "hero": "magnataur",
+ "positions": {
+  "2": {
+   "core": [
+    "blink",
+    "echo_sabre",
+    "black_king_bar"
+   ],
+   "situational": [
+    "harpoon",
+    "dragon_lance",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "quelling_blade",
+    "faerie_fire",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Lên Echo Sabre giữa trận, được 4928 lượt chọn",
+     "short": "Lên Echo Sabre giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 56.2%",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 12190 lượt đầu trận, Black King Bar đạt 56.2% cuối trận.",
+   "sample": 36049,
+   "winrate": 52.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "blink",
+    "echo_sabre",
+    "black_king_bar"
+   ],
+   "situational": [
+    "ultimate_scepter",
+    "harpoon",
+    "dragon_lance"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "gauntlets"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger đầu trận, được 30278 lượt chọn",
+     "short": "Mua Blink Dagger đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 54.2%",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger có 30278 lượt mua đầu trận, Black King Bar có 12275 lượt cuối trận.",
+   "sample": 58751,
+   "winrate": 49.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "blink"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "boots",
+    "ward_sentry",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, được 2024 lượt chọn",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 50.8%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius có 2024 lượt mua với tỉ lệ thắng 50.6% đầu trận.",
+   "sample": 5216,
+   "winrate": 50.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "blink"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "boots",
+    "ward_sentry",
+    "magic_stick"
+   ],
+   "boots": "boots",
+   "tips": [
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 53.1%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Magic Stick đầu trận, tỉ lệ thắng 52.3%",
+     "short": "Mua Magic Stick đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Blink Dagger có 2977 lượt mua giữa trận với tỉ lệ thắng 53.1%.",
+   "sample": 3266,
+   "winrate": 53.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

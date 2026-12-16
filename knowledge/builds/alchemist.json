@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "hero": "alchemist",
+ "positions": {
+  "1": {
+   "core": [
+    "radiance",
+    "blink"
+   ],
+   "situational": [
+    "soul_ring",
+    "magic_wand"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Radiance đầu trận, lượt mua 2265",
+     "short": "Mua Radiance đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 55.9%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger là món duy nhất có số liệu giai đoạn giữa, với tỉ lệ thắng 55.9%.",
+   "sample": 6084,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

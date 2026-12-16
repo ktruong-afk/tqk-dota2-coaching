@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "hero": "hoodwink",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "rod_of_atos"
+   ],
+   "situational": [
+    "urn_of_shadows"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "ward_sentry",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, được 6881 lượt chọn",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Rod of Atos giữa trận, tỉ lệ thắng 46.8%",
+     "short": "Lên Rod of Atos giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius có 6881 lượt mua đầu trận, nhiều nhất trong nhóm giai đoạn đầu.",
+   "sample": 16071,
+   "winrate": 47.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

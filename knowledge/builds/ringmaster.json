@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "hero": "ringmaster",
+ "positions": {
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "glimmer_cape"
+   ],
+   "situational": [
+    "blink",
+    "cyclone",
+    "bloodslinger"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, được 13576 lượt chọn",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Glimmer Cape giữa trận, được 2598 lượt chọn",
+     "short": "Lên Glimmer Cape giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius có 13576 lượt mua đầu trận, nhiều nhất trong nhóm giai đoạn đầu.",
+   "sample": 22666,
+   "winrate": 49,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

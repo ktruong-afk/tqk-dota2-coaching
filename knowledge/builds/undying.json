@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "hero": "undying",
+ "positions": {
+  "3": {
+   "core": [
+    "soul_ring",
+    "echo_sabre"
+   ],
+   "situational": [
+    "bracer"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "magic_stick",
+    "quelling_blade",
+    "enchanted_mango"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Soul Ring đầu trận, lượt mua 4324",
+     "short": "Mua Soul Ring đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Echo Sabre cuối trận, tỉ lệ thắng 54.3%",
+     "short": "Mua Echo Sabre cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Soul Ring là món đầu trận nhiều nhất với 4324 lượt mua, tỉ lệ thắng 47.8%.",
+   "sample": 9057,
+   "winrate": 47.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

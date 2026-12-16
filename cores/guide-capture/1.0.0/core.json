@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "id": "guide-capture",
+ "version": "1.0.0",
+ "minHost": 1,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:52.226Z",
+ "files": {
+  "main.js": {
+   "sha256": "af20e843cf1fc0fdaf172c4a5a46f9fc24c62896874e4316a53d0f56b6600b3d",
+   "size": 23792
+  }
+ },
+ "title": "Bắt đồ theo giai đoạn trong trận + bản nháp guide lúc hết trận"
+}

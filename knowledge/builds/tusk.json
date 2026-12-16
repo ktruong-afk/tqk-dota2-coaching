@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "hero": "tusk",
+ "positions": {
+  "4": {
+   "core": [
+    "magic_wand",
+    "blink"
+   ],
+   "situational": [],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand giai đoạn đầu, được 1665 lượt chọn",
+     "short": "Mua Magic Wand giai đoạn đầu",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 51.1%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger có tỉ lệ thắng 51.1% với 2661 lượt mua giữa trận.",
+   "sample": 5964,
+   "winrate": 49.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "magic_wand",
+    "blink"
+   ],
+   "situational": [],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, được 958 lượt chọn",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 52.9%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger đạt tỉ lệ thắng 52.9% với 1959 lượt mua giữa trận.",
+   "sample": 6026,
+   "winrate": 50.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

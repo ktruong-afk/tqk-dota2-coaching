@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "hero": "monkey_king",
+ "positions": {
+  "1": {
+   "core": [
+    "magic_wand",
+    "radiance",
+    "black_king_bar",
+    "skadi"
+   ],
+   "situational": [
+    "witch_blade",
+    "devastator",
+    "ultimate_scepter"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "slippers",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, được 34972 lượt chọn",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Radiance giữa trận, được 45679 lượt chọn",
+     "short": "Lên Radiance giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Eye of Skadi cuối trận, tỉ lệ thắng 75.2%",
+     "short": "Mua Eye of Skadi cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Eye of Skadi đạt tỉ lệ thắng 75.2% cuối trận với 21466 lượt mua.",
+   "sample": 89117,
+   "winrate": 52.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "magic_wand",
+    "radiance",
+    "black_king_bar"
+   ],
+   "situational": [
+    "diffusal_blade",
+    "echo_sabre",
+    "ultimate_scepter",
+    "orb_of_corrosion"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "slippers",
+    "quelling_blade",
+    "circlet",
+    "faerie_fire"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Lên Radiance giữa trận, tỉ lệ thắng 56.1%",
+     "short": "Lên Radiance giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Radiance đạt tỉ lệ thắng 56.1% giữa trận với 1856 lượt mua.",
+   "sample": 17112,
+   "winrate": 54.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "hero": "jakiro",
+ "positions": {
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "force_staff",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "glimmer_cape",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, lượt mua nhiều nhất",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Force Staff giữa trận, tỉ lệ thắng 51.5%",
+     "short": "Lên Force Staff giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Aghanim's Scepter cuối trận, thắng 59.2%",
+     "short": "Cân nhắc Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Ring of Basilius được mua nhiều nhất đầu trận, 7059 lượt, với tỉ lệ thắng 48.8%.",
+   "sample": 11379,
+   "winrate": 48.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

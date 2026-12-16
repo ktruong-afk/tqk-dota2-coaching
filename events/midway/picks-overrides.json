@@ -1,0 +1,6 @@
+{
+ "schema": 1,
+ "_note": "Sửa tay điểm chọn 1 trong 3 (ghép lên picks.json, KHÔNG bị tool ghi đè). heroes.<hero>.<id> hoặc shared.<id>: { \"s\": [đầu, giữa, cuối] (0–100), \"why\": \"lý do\" }.",
+ "heroes": {},
+ "shared": {}
+}

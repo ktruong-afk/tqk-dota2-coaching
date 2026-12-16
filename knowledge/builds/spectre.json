@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "spectre",
+ "positions": {
+  "1": {
+   "core": [
+    "magic_wand",
+    "manta",
+    "skadi",
+    "abyssal_blade"
+   ],
+   "situational": [
+    "yasha",
+    "radiance",
+    "dragon_lance",
+    "basher"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "circlet",
+    "magic_stick",
+    "slippers"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, lượt mua 16910",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 57%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Abyssal Blade cuối trận, tỉ lệ thắng 76.3%",
+     "short": "Mua Abyssal Blade cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Manta Style được mua 21251 lượt giai đoạn giữa với tỉ lệ thắng 57%.",
+   "sample": 37693,
+   "winrate": 53.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

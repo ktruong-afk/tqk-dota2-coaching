@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "_note": "Luật cho core ai-counter (cores/ai-counter): dữ kiện khắc chế lấy từ dữ liệu đã crawl (crawl/matchups, crawl/heroes_summary, coach/knowledge_v2, coach/data_v2), model chỉ diễn đạt lại. minGames: số trận tối thiểu của 1 cặp đối đầu; maxCounters / maxWeak / maxItems: số dòng đưa vào dữ kiện; itemCost: khoảng giá đồ được gợi ý; whyChars: cắt câu giải thích điểm yếu; maxLines / maxWords: cắt câu trả lời; minVnMarks: câu trả lời tiếng Việt phải có ít nhất N chữ có dấu (chặn model trả lời tiếng Anh / tiếng Trung). system / question: câu lệnh gửi model (vi / en). noThink: công tắc tắt suy nghĩ của Qwen3. prefer: đồ ưu tiên cho từng điểm yếu (khoá item trong coach/data_v2/items_v2.json), có món nào chưa chọn thì lấy món đầu; không có thì tự chọn món rẻ nhất có đúng khả năng khắc.",
+  "minGames": 300,
+  "maxCounters": 3,
+  "maxWeak": 3,
+  "maxItems": 3,
+  "itemCost": [
+    1000,
+    6500
+  ],
+  "prefer": {
+    "silence": [
+      "orchid",
+      "bloodthorn"
+    ],
+    "hex_mute": [
+      "sheepstick",
+      "orchid"
+    ],
+    "stun": [
+      "basher",
+      "abyssal_blade"
+    ],
+    "root": [
+      "rod_of_atos"
+    ],
+    "slow_kite": [
+      "diffusal_blade",
+      "rod_of_atos",
+      "skadi"
+    ],
+    "break": [
+      "silver_edge"
+    ],
+    "disarm": [
+      "heavens_halberd"
+    ],
+    "mana_burn": [
+      "diffusal_blade"
+    ],
+    "heal_reduce": [
+      "spirit_vessel",
+      "skadi",
+      "shivas_guard"
+    ],
+    "detect": [
+      "dust",
+      "gem"
+    ],
+    "evasion": [
+      "monkey_king_bar",
+      "bloodthorn",
+      "witch_blade"
+    ],
+    "dispel": [
+      "nullifier"
+    ],
+    "no_escape": [
+      "rod_of_atos",
+      "basher",
+      "sheepstick"
+    ],
+    "channel_interrupt": [
+      "basher",
+      "orchid"
+    ]
+  },
+  "whyChars": 110,
+  "maxLines": 4,
+  "maxWords": 40,
+  "minVnMarks": 4,
+  "noThink": "/no_think",
+  "maxTokens": 200,
+  "temperature": 0.2,
+  "system": {
+    "vi": "Bạn là huấn luyện viên Dota 2. Chỉ dùng DỮ KIỆN được cho, không thêm hero hay đồ nào khác. Trả lời bằng tiếng Việt, 2 đến 3 câu ngắn: nên chọn hero nào, mua đồ gì và vì sao (dựa vào điểm yếu). Không chào hỏi, không dùng tiếng Anh ngoài tên riêng.",
+    "en": "You are a Dota 2 coach. Use ONLY the given FACTS, never add other heroes or items. Answer in English, 2 to 3 short sentences: which heroes to pick, which items to buy and why (based on the weaknesses). No greetings."
+  },
+  "question": {
+    "vi": "Cách khắc chế {hero}?",
+    "en": "How to counter {hero}?"
+  }
+}

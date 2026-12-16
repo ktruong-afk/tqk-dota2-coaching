@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "hero": "venomancer",
+ "positions": {
+  "4": {
+   "core": [
+    "urn_of_shadows",
+    "ring_of_basilius",
+    "spirit_vessel"
+   ],
+   "situational": [
+    "magic_wand",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "ward_sentry",
+    "magic_stick",
+    "sobi_mask"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Urn of Shadows sớm, tỉ lệ thắng 50,6%",
+     "short": "Mua Urn of Shadows sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Spirit Vessel giữa trận, tỉ lệ thắng 52,9%",
+     "short": "Lên Spirit Vessel giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Spirit Vessel được mua 3099 lượt giữa trận, tỉ lệ thắng 52,9%, cao hơn Urn of Shadows (50,6%).",
+   "sample": 9671,
+   "winrate": 50.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "urn_of_shadows",
+    "ring_of_basilius",
+    "spirit_vessel"
+   ],
+   "situational": [
+    "magic_wand",
+    "bloodslinger"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "ward_sentry",
+    "magic_stick",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Urn of Shadows sớm, tỉ lệ thắng 50,5%",
+     "short": "Mua Urn of Shadows sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Spirit Vessel giữa trận, tỉ lệ thắng 52,2%",
+     "short": "Lên Spirit Vessel giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Urn of Shadows được mua 4822 lượt đầu trận, tỉ lệ thắng 50,5%.",
+   "sample": 9474,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

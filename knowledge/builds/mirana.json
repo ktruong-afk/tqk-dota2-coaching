@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "hero": "mirana",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "urn_of_shadows",
+    "rod_of_atos"
+   ],
+   "situational": [
+    "cyclone",
+    "ultimate_scepter"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "ward_sentry",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Rod of Atos giữa trận, tỉ lệ thắng 57% khi chọn",
+     "short": "Mua Rod of Atos giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter khi trận dài, thắng 61.9%",
+     "short": "Mua Aghanim's Scepter khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Ring of Basilius được mua 5974 lượt đầu trận, còn Rod of Atos thắng 57% ở giữa trận.",
+   "sample": 14957,
+   "winrate": 52.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "hero": "lion",
+ "positions": {
+  "2": {
+   "core": [
+    "blink",
+    "magic_wand",
+    "echo_sabre"
+   ],
+   "situational": [
+    "null_talisman"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "circlet",
+    "ward_observer",
+    "mantle"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger đầu trận, tỉ lệ thắng 51.6% khi chọn",
+     "short": "Mua Blink Dagger từ đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Mua Echo Sabre giữa trận, thắng 54.9% khi chọn",
+     "short": "Mua Echo Sabre giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger được mua 5756 lượt đầu trận, còn Echo Sabre đạt tỉ lệ thắng 54.9% ở giữa trận.",
+   "sample": 13937,
+   "winrate": 51.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "glimmer_cape"
+   ],
+   "situational": [
+    "ultimate_scepter"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "wind_lace"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm để hồi phục nhanh hơn",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger rồi Glimmer Cape để cơ động hơn",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Aghanim's Scepter khi đủ vàng, tỉ lệ thắng 62,9%",
+     "short": "Thêm Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 18418 lượt giữa trận, tỉ lệ thắng 52%.",
+   "sample": 20805,
+   "winrate": 51.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "glimmer_cape"
+   ],
+   "situational": [
+    "ultimate_scepter",
+    "force_staff",
+    "aether_lens"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm để hồi phục nhanh hơn",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger trước, sau đó Glimmer Cape",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Aghanim's Scepter, tỉ lệ thắng 66,3%",
+     "short": "Cân nhắc Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Aghanim's Scepter có tỉ lệ thắng 66,3% dù chỉ 3390 lượt mua.",
+   "sample": 36622,
+   "winrate": 50.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

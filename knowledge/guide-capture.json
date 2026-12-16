@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "notes": "Cách app tự bắt đồ trong trận để tạo guide 'chỉ cần bấm Lưu' (src-tauri/src/guide_capture.rs). Sửa file này trên GitHub là mọi người nhận, không cần bản app mới. phases: mốc giây theo đồng hồ trận (until = đến hết giây này; null = tới cuối trận), guidePhase = early|mid|late (phase của guide). consumables: đồ tiêu hao — dùng hết không tính là bán, chỉ gom 1 dòng ở khối đầu (xN). alwaysShow: đồ tiêu hao vẫn liệt kê ở mọi giai đoạn. ignore: không bao giờ đưa vào guide. collapseComponents: món thành phần đã ghép thì gộp vào món lớn. collapseWithinSecs: thành phần mua rồi ghép trong khoảng này thì gộp vào món lớn; cầm lâu hơn (món chính như Blink rồi mới nâng) thì vẫn giữ trong guide. keepComponents: luôn giữ dù ghép ngay. transitSecs: món biến mất rồi xuất hiện lại trong khoảng này (đang trên courier) không tính mua lại. lateJoinSecs: mở app muộn hơn mốc này thì đồ đang có ghi 'đã có'. disconnectSecs: mất GSI giữa trận lâu hơn → chốt trận và hiện thẻ guide.",
+  "notes": "Cách app tự bắt đồ trong trận để tạo guide 'chỉ cần bấm Lưu' (src-tauri/src/guide_capture.rs). Sửa file này trên GitHub là mọi người nhận, không cần bản app mới. phases: mốc giây theo đồng hồ trận (until = đến hết giây này; null = tới cuối trận), guidePhase = early|mid|late (phase của guide). consumables: đồ tiêu hao — dùng hết không tính là bán, chỉ gom 1 dòng ở khối đầu (xN). alwaysShow: đồ tiêu hao vẫn liệt kê ở mọi giai đoạn. ignore: không bao giờ đưa vào guide. collapseComponents: món thành phần đã ghép thì gộp vào món lớn. collapseWithinSecs: thành phần mua rồi ghép trong khoảng này thì gộp vào món lớn; cầm lâu hơn (món chính như Blink rồi mới nâng) thì vẫn giữ trong guide. keepComponents: luôn giữ dù ghép ngay. transitSecs: món biến mất rồi xuất hiện lại trong khoảng này (đang trên courier) không tính mua lại. lateJoinSecs: mở app muộn hơn mốc này thì đồ đang có ghi 'đã có'. disconnectSecs: mất GSI giữa trận lâu hơn → chốt trận và hiện thẻ guide. undoSecs: mua rồi bán / hoàn tác trong khoảng này (mua nhầm) thì bỏ hẳn khỏi guide.",
   "phases": [
     {
       "id": "start",
@@ -84,5 +84,6 @@
   "lateJoinSecs": 90,
   "disconnectSecs": 180,
   "noteMaxLen": 200,
-  "notesMax": 30
+  "notesMax": 30,
+  "undoSecs": 10
 }

@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "hero": "lich",
+ "positions": {
+  "4": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "glimmer_cape"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "enchanted_mango",
+    "ward_sentry"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm, tỉ lệ thắng 54,7%",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 57,6%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger có tỉ lệ thắng 57,6% ở giữa trận dù chỉ 1187 lượt mua.",
+   "sample": 9049,
+   "winrate": 54.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "glimmer_cape",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "wind_lace",
+    "aghanims_shard",
+    "infused_raindrop"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "enchanted_mango",
+    "ward_sentry"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand sớm, tỉ lệ thắng 53,3%",
+     "short": "Mua Magic Wand sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 58,4%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Aghanim's Scepter, tỉ lệ thắng 67,3%",
+     "short": "Thêm Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được chọn 10608 lượt giữa trận với tỉ lệ thắng 58,4%.",
+   "sample": 22433,
+   "winrate": 53.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "night_stalker",
+ "positions": {
+  "3": {
+   "core": [
+    "bracer",
+    "blink",
+    "dragon_lance",
+    "black_king_bar"
+   ],
+   "situational": [
+    "echo_sabre",
+    "harpoon",
+    "basher",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Bracer đầu trận, lượt mua nhiều nhất",
+     "short": "Mua Bracer đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Dragon Lance giữa trận, tỉ lệ thắng 65.8%",
+     "short": "Lên Dragon Lance giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 57.6%",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 18234 lượt giữa trận, còn Black King Bar cuối trận có 12684 lượt.",
+   "sample": 35050,
+   "winrate": 53.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

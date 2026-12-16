@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "_note": "Chuỗi chết + mỗi lần chết. perDeath: hiện lại khi có lần chết mới (cooldown = khoảng cách tối thiểu). deaths_in {n, secs}: chết ≥ n lần trong secs giây. survival_pick/{survival}: đồ sống sót theo đội hình (knowledge/rules/survival-items.json).",
+  "defaults": {
+    "category": "danger",
+    "panel": "auto",
+    "ttl": 10000
+  },
+  "rules": [
+    {
+      "id": "death.streak.invis",
+      "trigger": {
+        "all": [
+          {
+            "deaths_in": {
+              "n": 2,
+              "secs": 300
+            }
+          },
+          {
+            "enemy_has": {
+              "trait": "invis"
+            }
+          }
+        ]
+      },
+      "priority": 88,
+      "cooldown": 600,
+      "mutex": [
+        "death.streak.break",
+        "death.streak.burst",
+        "death.streak.global",
+        "roster.invis.dust",
+        "roster.invis.gem",
+        "roster.invis.sentry"
+      ],
+      "mutexSecs": 45,
+      "text": "Mang Dust + Sentry, farm gần trụ: {enemy} tàng hình bắt bạn liên tục",
+      "say": "Mang Dust, farm gần trụ",
+      "detail": "Chết 2 lần trở lên trong 5 phút. Rắc Dust khi bị đánh mà không thấy ai, cắm Sentry ở lối vào rừng.",
+      "perDeath": true
+    },
+    {
+      "id": "death.streak.global",
+      "trigger": {
+        "all": [
+          {
+            "deaths_in": {
+              "n": 2,
+              "secs": 300
+            }
+          },
+          {
+            "enemy_has": {
+              "traits": [
+                "global_gank",
+                "teleport_ally"
+              ]
+            }
+          }
+        ]
+      },
+      "priority": 86,
+      "cooldown": 150,
+      "mutex": [
+        "death.streak.invis",
+        "death.streak.burst",
+        "death.streak.break"
+      ],
+      "mutexSecs": 45,
+      "text": "Farm gần trụ/đồng đội, giữ TP: {enemy} tới bất ngờ được",
+      "say": "Farm gần trụ, giữ TP",
+      "detail": "Họ có ulti/dịch chuyển toàn bản đồ. Không thấy họ trên bản đồ thì đừng farm lẻ xa trụ.",
+      "perDeath": true
+    },
+    {
+      "id": "death.streak.burst",
+      "trigger": {
+        "all": [
+          {
+            "deaths_in": {
+              "n": 2,
+              "secs": 300
+            }
+          },
+          {
+            "enemy_has": {
+              "traits": [
+                "magic_burst",
+                "bkb_pierce"
+              ],
+              "min": 2
+            }
+          }
+        ]
+      },
+      "priority": 84,
+      "cooldown": 150,
+      "mutex": [
+        "death.streak.invis",
+        "death.streak.global",
+        "death.streak.break",
+        "sit.death.survival",
+        "sit.death.survival2"
+      ],
+      "mutexSecs": 45,
+      "text": "Cân nhắc BKB, đứng sau đồng đội: {enemy} dồn bạn chết liên tục",
+      "say": "Cân nhắc BKB",
+      "detail": "Khống chế + dồn phép giết nhanh từ máu đầy. Đừng đi đầu giao tranh khi chưa có BKB.",
+      "perDeath": true
+    },
+    {
+      "id": "death.streak.break",
+      "trigger": {
+        "all": [
+          {
+            "deaths_in": {
+              "n": 2,
+              "secs": 300
+            }
+          },
+          {
+            "enemy_has": {
+              "trait": "break_passive"
+            }
+          }
+        ]
+      },
+      "priority": 82,
+      "cooldown": 240,
+      "mutex": [
+        "death.streak.invis",
+        "death.streak.global",
+        "death.streak.burst"
+      ],
+      "mutexSecs": 45,
+      "text": "Đừng đánh tay đôi với {enemy}: nội tại bị phá, kéo về trụ",
+      "detail": "Break làm mất nội tại (vd Moon Glaives, Lunar Blessing của Luna). Đánh cùng đồng đội.",
+      "perDeath": true
+    },
+    {
+      "id": "death.streak.general",
+      "trigger": {
+        "deaths_in": {
+          "n": 2,
+          "secs": 300
+        }
+      },
+      "priority": 70,
+      "cooldown": 120,
+      "mutex": [
+        "death.streak.invis",
+        "death.streak.global",
+        "death.streak.burst",
+        "death.streak.break"
+      ],
+      "mutexSecs": 45,
+      "text": "Đang chết nhiều: farm an toàn, đừng vào rừng địch khi không có mắt",
+      "say": "Farm an toàn",
+      "detail": "Chết liên tục là mất vàng và cho địch lớn nhanh. Farm lane gần trụ, đi cùng đồng đội.",
+      "perDeath": true
+    },
+    {
+      "id": "sit.dead.dust",
+      "category": "item",
+      "trigger": {
+        "all": [
+          {
+            "alive": false
+          },
+          {
+            "enemy_has": {
+              "trait": "invis"
+            }
+          },
+          {
+            "item_missing": [
+              "dust",
+              "gem"
+            ]
+          },
+          {
+            "gold_ge": 130
+          }
+        ]
+      },
+      "priority": 76,
+      "cooldown": 600,
+      "mutex": [
+        "roster.invis.dust",
+        "roster.invis.gem",
+        "roster.invis.sentry",
+        "death.streak.invis"
+      ],
+      "mutexSecs": 600,
+      "text": "Mua Dust + Sentry ngay khi đang chết: {enemy} tàng hình",
+      "say": "Mua Dust ngay",
+      "perDeath": true,
+      "panel": "top"
+    },
+    {
+      "id": "sit.death.survival",
+      "category": "item",
+      "trigger": {
+        "all": [
+          {
+            "alive": false
+          },
+          {
+            "deaths_ge": 3
+          },
+          {
+            "deaths_in": {
+              "n": 2,
+              "secs": 420
+            }
+          },
+          {
+            "survival_pick": true
+          },
+          {
+            "next_missing_le": 100000
+          }
+        ]
+      },
+      "priority": 78,
+      "cooldown": 120,
+      "text": "Cân nhắc {survival} trước {item}: đang chết nhiều",
+      "say": "Cân nhắc {survival}",
+      "detail": "Chọn theo đội hình địch. Sống được thì mới farm được món to.",
+      "hub": "item",
+      "perDeath": true,
+      "mutex": [
+        "sit.dead.dust",
+        "sit.death.survival2",
+        "sit.dead.buy",
+        "sit.dead.part",
+        "death.streak.burst"
+      ],
+      "mutexSecs": 40
+    },
+    {
+      "id": "sit.death.survival2",
+      "category": "item",
+      "trigger": {
+        "all": [
+          {
+            "alive": false
+          },
+          {
+            "deaths_ge": 3
+          },
+          {
+            "deaths_in": {
+              "n": 2,
+              "secs": 420
+            }
+          },
+          {
+            "survival_pick": true
+          },
+          {
+            "not": {
+              "next_missing_le": 100000
+            }
+          }
+        ]
+      },
+      "priority": 77,
+      "cooldown": 120,
+      "mutex": [
+        "sit.dead.dust",
+        "sit.death.survival",
+        "sit.dead.buy",
+        "sit.dead.part",
+        "death.streak.burst"
+      ],
+      "mutexSecs": 120,
+      "text": "Cân nhắc {survival}: đang chết nhiều",
+      "say": "Cân nhắc {survival}",
+      "hub": "item",
+      "perDeath": true
+    },
+    {
+      "id": "sit.dead.buy",
+      "category": "item",
+      "trigger": {
+        "all": [
+          {
+            "alive": false
+          },
+          {
+            "can_buy_next": true
+          },
+          {
+            "clock": {
+              "from": 30
+            }
+          }
+        ]
+      },
+      "priority": 74,
+      "cooldown": 30,
+      "mutex": [
+        "sit.dead.dust",
+        "sit.death.survival",
+        "sit.death.survival2"
+      ],
+      "mutexSecs": 40,
+      "text": "Đang chết: mua {item} ngay ({cost} vàng)",
+      "say": "Mua {item} ngay",
+      "hub": "item",
+      "perDeath": true
+    },
+    {
+      "id": "sit.dead.part",
+      "category": "item",
+      "trigger": {
+        "all": [
+          {
+            "alive": false
+          },
+          {
+            "can_buy_part": 300
+          },
+          {
+            "clock": {
+              "from": 30
+            }
+          }
+        ]
+      },
+      "priority": 72,
+      "cooldown": 30,
+      "mutex": [
+        "sit.dead.dust",
+        "sit.death.survival",
+        "sit.death.survival2",
+        "sit.dead.buy"
+      ],
+      "mutexSecs": 40,
+      "text": "Đang chết: mua {part} ngay ({partCost} vàng)",
+      "say": "Mua {part} ngay",
+      "hub": "item",
+      "perDeath": true
+    }
+  ]
+}

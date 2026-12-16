@@ -1,0 +1,166 @@
+{
+ "schema": 1,
+ "hero": "earthshaker",
+ "positions": {
+  "2": {
+   "core": [
+    "blink",
+    "ultimate_scepter",
+    "yasha_and_kaya",
+    "black_king_bar"
+   ],
+   "situational": [
+    "kaya",
+    "soul_booster",
+    "octarine_core",
+    "refresher"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "quelling_blade",
+    "gauntlets"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, thắng 56.9% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Octarine Core khi trận kéo dài, thắng 69.4%",
+     "short": "Mua Octarine Core khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Yasha and Kaya đạt tỉ lệ thắng 58.5% ở giữa trận, còn Octarine Core đạt 69.4% ở cuối trận.",
+   "sample": 97022,
+   "winrate": 52.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "blink",
+    "kaya",
+    "yasha_and_kaya",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "black_king_bar",
+    "yasha",
+    "soul_ring",
+    "ring_of_basilius"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, thắng 55.9% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar khi trận kéo dài, thắng 53.6%",
+     "short": "Mua Black King Bar khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Kaya được mua 6511 lượt giữa trận, còn Yasha and Kaya đạt tỉ lệ thắng 56.1%.",
+   "sample": 28038,
+   "winrate": 52.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "blink",
+    "kaya"
+   ],
+   "situational": [
+    "yasha_and_kaya",
+    "yasha",
+    "magic_wand"
+   ],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "boots",
+    "ward_sentry",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Kaya giữa trận, tỉ lệ thắng 58.1% khi chọn",
+     "short": "Mua Kaya giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Yasha and Kaya khi trận kéo dài, thắng 59.3%",
+     "short": "Mua Yasha and Kaya khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 12413 lượt giữa trận, còn Kaya đạt tỉ lệ thắng 58.1% ở cùng giai đoạn.",
+   "sample": 11594,
+   "winrate": 52.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "blink"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 54.4%",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Arcane Boots từ đầu, tỉ lệ thắng 52.5%",
+     "short": "Mua Arcane Boots ngay từ đầu",
+     "when": "lane"
+    }
+   ],
+   "why": "Arcane Boots được mua 4161 lượt với tỉ lệ thắng 52.5%, còn Blink Dagger thắng 54.4% ở giữa trận.",
+   "sample": 4161,
+   "winrate": 51.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

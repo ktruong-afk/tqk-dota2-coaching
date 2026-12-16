@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "hero": "disruptor",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "blink"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, tỉ lệ thắng 51.3%",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Cân nhắc Blink Dagger cuối trận, tỉ lệ thắng 53%",
+     "short": "Cân nhắc Blink Dagger cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Ring of Basilius là món đầu trận có nhiều lượt mua nhất, 5286 lượt với tỉ lệ thắng 51.3%.",
+   "sample": 7876,
+   "winrate": 51.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "glimmer_cape"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, lượt mua 18140",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 57.3%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter cuối trận, tỉ lệ thắng 63%",
+     "short": "Mua Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger có tỉ lệ thắng 57.3% giai đoạn giữa với 7243 lượt mua.",
+   "sample": 20873,
+   "winrate": 52.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

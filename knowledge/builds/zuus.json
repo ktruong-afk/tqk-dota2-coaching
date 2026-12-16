@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "hero": "zuus",
+ "positions": {
+  "2": {
+   "core": [
+    "ring_of_basilius",
+    "kaya",
+    "ultimate_scepter",
+    "refresher"
+   ],
+   "situational": [
+    "null_talisman",
+    "magic_wand",
+    "aghanims_shard"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "mantle",
+    "ward_observer",
+    "circlet"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Refresher Orb cuối trận, tỉ lệ thắng 60.5% khi chọn",
+     "short": "Mua Refresher Orb khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, được chọn 6892 lượt",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Arcane Boots được mua 9027 lượt, còn Refresher Orb đạt tỉ lệ thắng 60.5% ở cuối trận.",
+   "sample": 20891,
+   "winrate": 46,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "null_talisman",
+    "ultimate_scepter",
+    "refresher"
+   ],
+   "situational": [
+    "kaya"
+   ],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "enchanted_mango",
+    "mantle",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Refresher Orb cuối trận, tỉ lệ thắng 65.9% khi chọn",
+     "short": "Mua Refresher Orb khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, thắng 57.2% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Ring of Basilius được mua 10470 lượt đầu trận, còn Refresher Orb thắng 65.9% ở cuối trận.",
+   "sample": 12597,
+   "winrate": 52.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "null_talisman",
+    "ultimate_scepter"
+   ],
+   "situational": [],
+   "start": [
+    "tango",
+    "blood_grenade",
+    "branches",
+    "enchanted_mango",
+    "mantle",
+    "magic_stick"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Aghanim's Scepter giữa trận, tỉ lệ thắng 57.2% khi chọn",
+     "short": "Mua Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Ring of Basilius đầu trận, được chọn 4431 lượt",
+     "short": "Mua Ring of Basilius từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Arcane Boots được mua 6615 lượt, còn Aghanim's Scepter đạt 57.2% ở giữa trận.",
+   "sample": 6615,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

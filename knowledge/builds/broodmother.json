@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "hero": "broodmother",
+ "positions": {
+  "2": {
+   "core": [
+    "wraith_band",
+    "yasha",
+    "manta"
+   ],
+   "situational": [
+    "soul_ring",
+    "oblivion_staff",
+    "orchid",
+    "black_king_bar"
+   ],
+   "start": [
+    "branches",
+    "circlet",
+    "quelling_blade",
+    "tango",
+    "slippers",
+    "ward_observer"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Wraith Band đầu trận, lượt mua 4646",
+     "short": "Mua Wraith Band đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Manta Style giữa trận, tỉ lệ thắng 58.4%",
+     "short": "Lên Manta Style giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Manta Style có tỉ lệ thắng 58.4% giai đoạn giữa, cao nhất trong nhóm món ở giai đoạn này.",
+   "sample": 11309,
+   "winrate": 52.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

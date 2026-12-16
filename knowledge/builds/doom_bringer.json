@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "doom_bringer",
+ "positions": {
+  "3": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "black_king_bar",
+    "shivas_guard"
+   ],
+   "situational": [
+    "radiance",
+    "ancient_janggo",
+    "headdress",
+    "bracer"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, tỉ lệ thắng 49.3%",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, lượt mua 9913",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Shiva's Guard cuối trận, tỉ lệ thắng 64.3%",
+     "short": "Mua Shiva's Guard cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Blink Dagger được mua 9913 lượt giữa trận nhưng tỉ lệ thắng chỉ 49.4%.",
+   "sample": 20815,
+   "winrate": 49.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

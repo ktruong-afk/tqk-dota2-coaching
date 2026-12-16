@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "hero": "kez",
+ "positions": {
+  "1": {
+   "core": [
+    "falcon_blade",
+    "desolator",
+    "ultimate_scepter",
+    "lesser_crit"
+   ],
+   "situational": [
+    "black_king_bar",
+    "greater_crit",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "quelling_blade",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Falcon Blade đầu trận, được 8430 lượt chọn",
+     "short": "Mua Falcon Blade đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Desolator giữa trận, được 13041 lượt chọn",
+     "short": "Lên Desolator giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Crystalys cuối trận, tỉ lệ thắng 54.4%",
+     "short": "Mua Crystalys cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Desolator có 13041 lượt mua giữa trận, nhiều nhất trong nhóm giai đoạn giữa.",
+   "sample": 27500,
+   "winrate": 44.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "magic_wand",
+    "desolator",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "falcon_blade",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "faerie_fire",
+    "slippers"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, được 1527 lượt chọn",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Desolator giữa trận, được 2664 lượt chọn",
+     "short": "Lên Desolator giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Desolator có 2664 lượt mua giữa trận, nhiều nhất trong nhóm giai đoạn giữa.",
+   "sample": 9535,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

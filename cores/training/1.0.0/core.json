@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "id": "training",
+ "version": "1.0.0",
+ "minHost": 1,
+ "load": [
+  "train.js",
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-16T10:48:52.651Z",
+ "files": {
+  "train.js": {
+   "sha256": "e5b6b1e0cdcecb9e33d19d419fc7387441920939016ea284acc351be920b08d5",
+   "size": 47856
+  },
+  "main.js": {
+   "sha256": "b0d676d172b4516064626523a90dd6ff84d96db49de1d68634a9b5c3e44b4dec",
+   "size": 20795
+  }
+ },
+ "title": "Luyện hero: chấm bài tập, IRP (combo, nhắc realtime, Ghi combo), luyện theo bậc, trắc nghiệm"
+}

@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "hero": "dragon_knight",
+ "positions": {
+  "1": {
+   "core": [
+    "soul_ring",
+    "radiance",
+    "blink"
+   ],
+   "situational": [
+    "magic_wand",
+    "bracer"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "circlet"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Soul Ring sớm, tỉ lệ thắng 50,6%",
+     "short": "Mua Soul Ring sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Radiance giữa trận, tỉ lệ thắng 57,6%",
+     "short": "Lên Radiance giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Radiance có tỉ lệ thắng 57,6% ở giữa trận, dù chỉ 528 lượt mua.",
+   "sample": 4411,
+   "winrate": 50.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "2": {
+   "core": [
+    "blink",
+    "bracer",
+    "soul_ring",
+    "black_king_bar"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "faerie_fire"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Bracer sớm, tỉ lệ thắng 50,5%",
+     "short": "Mua Bracer sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Black King Bar giữa trận, tỉ lệ thắng 55,1%",
+     "short": "Lên Black King Bar giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Black King Bar có tỉ lệ thắng 55,1% ở giữa trận, cao nhất trong nhóm giữa trận.",
+   "sample": 9605,
+   "winrate": 51.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "blink",
+    "soul_ring",
+    "black_king_bar",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "bracer",
+    "magic_wand",
+    "aghanims_shard"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "circlet"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Soul Ring sớm, tỉ lệ thắng 50,6%",
+     "short": "Mua Soul Ring sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 51,2%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Aghanim's Scepter khi đủ vàng, tỉ lệ thắng 70,5%",
+     "short": "Thêm Aghanim's Scepter",
+     "when": "late"
+    }
+   ],
+   "why": "Black King Bar được mua 7755 lượt giữa trận với tỉ lệ thắng 53,8%.",
+   "sample": 20871,
+   "winrate": 51.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

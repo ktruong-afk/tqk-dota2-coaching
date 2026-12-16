@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "hero": "phantom_lancer",
+ "positions": {
+  "1": {
+   "core": [
+    "yasha",
+    "manta",
+    "ultimate_scepter",
+    "skadi"
+   ],
+   "situational": [
+    "heart",
+    "orchid",
+    "bloodthorn",
+    "disperser"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "circlet",
+    "faerie_fire"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Eye of Skadi khi trận kéo dài, thắng 67.9%",
+     "short": "Mua Eye of Skadi khi trận dài",
+     "when": "late"
+    },
+    {
+     "text": "Mua Heart of Tarrasque cuối trận, tỉ lệ thắng 71.1%",
+     "short": "Mua Heart of Tarrasque cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Yasha và Manta Style được mua nhiều ở đầu và giữa trận, còn Eye of Skadi thắng 67.9% cuối trận.",
+   "sample": 48322,
+   "winrate": 51.7,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

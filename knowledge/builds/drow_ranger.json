@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "hero": "drow_ranger",
+ "positions": {
+  "1": {
+   "core": [
+    "dragon_lance",
+    "manta",
+    "butterfly"
+   ],
+   "situational": [
+    "force_staff",
+    "hurricane_pike",
+    "lesser_crit",
+    "greater_crit"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "slippers",
+    "faerie_fire",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Manta Style giữa trận, tỉ lệ thắng 53% khi chọn",
+     "short": "Mua Manta Style giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Butterfly khi trận kéo dài, thắng 63.4%",
+     "short": "Mua Butterfly khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Dragon Lance và Manta được mua nhiều ở giữa trận, còn Butterfly thắng 63.4% ở cuối trận.",
+   "sample": 47336,
+   "winrate": 48.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

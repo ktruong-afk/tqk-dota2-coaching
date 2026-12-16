@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "hero": "marci",
+ "positions": {
+  "2": {
+   "core": [
+    "magic_wand",
+    "bracer",
+    "black_king_bar"
+   ],
+   "situational": [
+    "lesser_crit"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "quelling_blade",
+    "circlet",
+    "blood_grenade"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Magic Wand đầu trận, được 2059 lượt chọn",
+     "short": "Mua Magic Wand đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Black King Bar giữa trận, tỉ lệ thắng 61.8%",
+     "short": "Lên Black King Bar giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Black King Bar đạt tỉ lệ thắng 61.8% giữa trận với 1336 lượt mua.",
+   "sample": 15201,
+   "winrate": 58.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

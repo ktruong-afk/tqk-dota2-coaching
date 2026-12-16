@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "hero": "dark_seer",
+ "positions": {
+  "3": {
+   "core": [
+    "null_talisman",
+    "blink",
+    "helm_of_the_dominator"
+   ],
+   "situational": [
+    "magic_wand",
+    "ring_of_basilius",
+    "soul_ring"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "mantle",
+    "circlet",
+    "quelling_blade",
+    "gauntlets"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Null Talisman sớm, tỉ lệ thắng 50,5%",
+     "short": "Mua Null Talisman sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 51,3%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Lên Helm of the Dominator giữa trận, tỉ lệ thắng 54,2%",
+     "short": "Lên Helm of the Dominator",
+     "when": "mid"
+    }
+   ],
+   "why": "Helm of the Dominator có tỉ lệ thắng 54,2% ở giữa trận, cao hơn Blink Dagger (51,3%).",
+   "sample": 13185,
+   "winrate": 50.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

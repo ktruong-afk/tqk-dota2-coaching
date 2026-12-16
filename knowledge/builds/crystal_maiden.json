@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "hero": "crystal_maiden",
+ "positions": {
+  "4": {
+   "core": [
+    "magic_wand",
+    "blink"
+   ],
+   "situational": [
+    "aghanims_shard"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "enchanted_mango",
+    "ward_sentry"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Blink Dagger giữa trận, tỉ lệ thắng 56.6%",
+     "short": "Mua Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Xem xét Boots of Bearing, tỉ lệ thắng 70.8% nhưng ít lượt",
+     "short": "Xem xét Boots of Bearing",
+     "when": "late"
+    }
+   ],
+   "why": "Tranquil Boots được mua 8622 lượt, còn Blink Dagger đạt tỉ lệ thắng 56.6% ở giữa trận.",
+   "sample": 8622,
+   "winrate": 53.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "magic_wand",
+    "blink",
+    "glimmer_cape"
+   ],
+   "situational": [
+    "black_king_bar",
+    "ultimate_scepter"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "enchanted_mango",
+    "ward_sentry"
+   ],
+   "boots": "tranquil_boots",
+   "tips": [
+    {
+     "text": "Mua Glimmer Cape giữa trận để hỗ trợ đồng đội",
+     "short": "Mua Glimmer Cape giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter khi trận dài, thắng 69.1%",
+     "short": "Mua Aghanim's Scepter khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Tranquil Boots được mua 24540 lượt, còn Aghanim's Scepter đạt tỉ lệ thắng 69.1% ở cuối trận.",
+   "sample": 24540,
+   "winrate": 51.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

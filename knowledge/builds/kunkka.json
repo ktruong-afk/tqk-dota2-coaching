@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "hero": "kunkka",
+ "positions": {
+  "2": {
+   "core": [
+    "bracer",
+    "ultimate_scepter",
+    "radiance"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Radiance giữa trận, tỉ lệ thắng 61.2% khi chọn",
+     "short": "Mua Radiance giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Bracer đầu trận, được chọn 6847 lượt",
+     "short": "Mua Bracer từ đầu trận",
+     "when": "lane"
+    }
+   ],
+   "why": "Bracer được mua 6847 lượt đầu trận, còn Radiance thắng 61.2% ở giữa trận nhưng mẫu ít.",
+   "sample": 11315,
+   "winrate": 53,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "bracer",
+    "ultimate_scepter",
+    "radiance",
+    "black_king_bar"
+   ],
+   "situational": [
+    "magic_wand",
+    "blade_mail"
+   ],
+   "start": [
+    "branches",
+    "gauntlets",
+    "tango",
+    "quelling_blade",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Radiance giữa trận, tỉ lệ thắng 56.2% khi chọn",
+     "short": "Mua Radiance giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, thắng 54.7% khi chọn",
+     "short": "Mua Black King Bar khi trận dài",
+     "when": "late"
+    }
+   ],
+   "why": "Bracer được mua 13922 lượt đầu trận, còn Radiance đạt 56.2% ở giữa trận.",
+   "sample": 18487,
+   "winrate": 51.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

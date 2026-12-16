@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "hero": "muerta",
+ "positions": {
+  "1": {
+   "core": [
+    "maelstrom",
+    "mjollnir",
+    "black_king_bar"
+   ],
+   "situational": [
+    "dragon_lance",
+    "falcon_blade",
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "faerie_fire",
+    "tango",
+    "magic_wand",
+    "circlet",
+    "magic_stick"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Maelstrom đầu trận, được 5215 lượt chọn",
+     "short": "Mua Maelstrom đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Mjollnir giữa trận, tỉ lệ thắng 58.2%",
+     "short": "Lên Mjollnir giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Black King Bar cuối trận, tỉ lệ thắng 57.5%",
+     "short": "Mua Black King Bar cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Mjollnir đạt tỉ lệ thắng 58.2% giữa trận với 2735 lượt mua.",
+   "sample": 9392,
+   "winrate": 53.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

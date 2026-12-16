@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "hero": "ogre_magi",
+ "positions": {
+  "2": {
+   "core": [
+    "hand_of_midas",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "soul_ring",
+    "magic_wand",
+    "bracer"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "gauntlets",
+    "quelling_blade",
+    "ward_observer",
+    "faerie_fire"
+   ],
+   "boots": "boots",
+   "tips": [
+    {
+     "text": "Mua Hand of Midas đầu trận, tỉ lệ thắng 51.6%",
+     "short": "Mua Hand of Midas đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 54.3%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Aghanim's Scepter giữa trận, thắng 57.3%",
+     "short": "Cân nhắc Aghanim's Scepter giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Hand of Midas được mua 2832 lượt đầu trận, nhiều nhất trong nhóm giai đoạn này.",
+   "sample": 4949,
+   "winrate": 51.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "hand_of_midas",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "soul_ring",
+    "bracer",
+    "magic_wand",
+    "ring_of_basilius"
+   ],
+   "start": [
+    "gauntlets",
+    "branches",
+    "tango",
+    "quelling_blade",
+    "magic_stick",
+    "circlet"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Hand of Midas đầu trận, lượt mua 5955",
+     "short": "Mua Hand of Midas đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 52.5%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Hand of Midas có 5955 lượt mua đầu trận, nhiều nhất nhóm, tỉ lệ thắng 50.1%.",
+   "sample": 10753,
+   "winrate": 50.1,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "hand_of_midas",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "soul_ring"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "gauntlets"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, lượt mua 7273",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 56.4%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter cuối trận, tỉ lệ thắng 59.7%",
+     "short": "Mua Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Hand of Midas được mua 8618 lượt giữa trận, nhiều hơn mọi món khác ở giai đoạn này.",
+   "sample": 10975,
+   "winrate": 50.9,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "hand_of_midas",
+    "blink",
+    "ultimate_scepter"
+   ],
+   "situational": [
+    "magic_wand",
+    "soul_ring"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "enchanted_mango"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, lượt mua 8580",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 57.4%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Aghanim's Scepter cuối trận, tỉ lệ thắng 61.8%",
+     "short": "Mua Aghanim's Scepter cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Hand of Midas được mua 9243 lượt giữa trận, nhiều nhất giai đoạn này.",
+   "sample": 12961,
+   "winrate": 51.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

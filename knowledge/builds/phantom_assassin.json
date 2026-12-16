@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "phantom_assassin",
+ "positions": {
+  "1": {
+   "core": [
+    "pers",
+    "bfury",
+    "desolator",
+    "black_king_bar"
+   ],
+   "situational": [
+    "basher",
+    "dragon_lance",
+    "abyssal_blade",
+    "satanic"
+   ],
+   "start": [
+    "branches",
+    "quelling_blade",
+    "tango",
+    "magic_stick",
+    "slippers",
+    "circlet"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Perseverance sớm, tỉ lệ thắng 51,6%",
+     "short": "Mua Perseverance sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Desolator giữa trận, tỉ lệ thắng 56%",
+     "short": "Lên Desolator giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Abyssal Blade khi đủ vàng, tỉ lệ thắng 76,1%",
+     "short": "Cân nhắc Abyssal Blade",
+     "when": "late"
+    }
+   ],
+   "why": "Desolator được mua 35136 lượt giữa trận với tỉ lệ thắng 56%, cao nhất trong nhóm giữa trận.",
+   "sample": 70155,
+   "winrate": 51.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

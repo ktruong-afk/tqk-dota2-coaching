@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "hero": "abaddon",
+ "positions": {
+  "1": {
+   "core": [
+    "magic_wand",
+    "null_talisman",
+    "radiance"
+   ],
+   "situational": [
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "quelling_blade",
+    "magic_stick",
+    "faerie_fire"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Mua Null Talisman đầu trận, tỉ lệ thắng 52%",
+     "short": "Mua Null Talisman đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Radiance giữa trận, tỉ lệ thắng 53.7%",
+     "short": "Lên Radiance giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Radiance đạt tỉ lệ thắng 53.7% giữa trận với 1081 lượt mua.",
+   "sample": 6204,
+   "winrate": 51.3,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "3": {
+   "core": [
+    "null_talisman",
+    "ultimate_scepter",
+    "vladmir",
+    "octarine_core"
+   ],
+   "situational": [
+    "blink",
+    "soul_booster",
+    "ristuls_devotion"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "quelling_blade",
+    "magic_stick",
+    "slippers"
+   ],
+   "boots": "phase_boots",
+   "tips": [
+    {
+     "text": "Lên Aghanim's Scepter giữa trận, tỉ lệ thắng 59.1%",
+     "short": "Lên Aghanim's Scepter giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Octarine Core cuối trận, tỉ lệ thắng 68.7%",
+     "short": "Mua Octarine Core cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Vladmir's Offering đạt 65.5% và Ristul's Devotion đạt 70.1% tỉ lệ thắng.",
+   "sample": 55728,
+   "winrate": 57.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

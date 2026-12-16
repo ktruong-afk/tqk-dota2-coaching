@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "hero": "shadow_shaman",
+ "positions": {
+  "4": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "blink",
+    "aether_lens"
+   ],
+   "situational": [
+    "glimmer_cape"
+   ],
+   "start": [
+    "tango",
+    "branches",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm để đánh lane ổn định",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger rồi Aether Lens, tỉ lệ thắng 64,9%",
+     "short": "Lên Blink Dagger, Aether Lens",
+     "when": "mid"
+    }
+   ],
+   "why": "Aether Lens có tỉ lệ thắng 64,9% ở giữa trận, cao hơn Blink Dagger (58%).",
+   "sample": 10394,
+   "winrate": 55.5,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  },
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "magic_wand",
+    "blink",
+    "aether_lens"
+   ],
+   "situational": [
+    "glimmer_cape"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "ward_dispenser"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius sớm để giữ lane ổn định",
+     "short": "Mua Ring of Basilius sớm",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger rồi Aether Lens, tỉ lệ thắng 60,2%",
+     "short": "Lên Blink Dagger, Aether Lens",
+     "when": "mid"
+    },
+    {
+     "text": "Thêm Glimmer Cape khi cần sống sót hơn",
+     "short": "Thêm Glimmer Cape khi cần",
+     "when": "late"
+    }
+   ],
+   "why": "Arcane Boots được mua 24282 lượt với tỉ lệ thắng 54,1%, nhiều nhất trong nhóm giày.",
+   "sample": 25797,
+   "winrate": 54.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

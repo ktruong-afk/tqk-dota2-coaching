@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "hero": "keeper_of_the_light",
+ "positions": {
+  "2": {
+   "core": [
+    "urn_of_shadows",
+    "spirit_vessel",
+    "dagon_2"
+   ],
+   "situational": [
+    "dagon"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "circlet",
+    "faerie_fire",
+    "boots",
+    "ward_observer"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Urn of Shadows đầu trận, tỉ lệ thắng 53.6%",
+     "short": "Mua Urn of Shadows đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Spirit Vessel giữa trận, tỉ lệ thắng 53%",
+     "short": "Lên Spirit Vessel giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Urn of Shadows là món đầu trận duy nhất có số liệu, với 1758 lượt mua và tỉ lệ thắng 53.6%.",
+   "sample": 5688,
+   "winrate": 53.6,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

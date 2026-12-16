@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "_note": "Đồ sống sót gợi ý khi đang chết nhiều ({survival} trong luật tip, điều kiện survival_pick). Duyệt theo thứ tự: mục đầu tiên có hero địch khớp (traits/heroes) → món đầu tiên chưa có trong túi và không trùng món kế. items: [key trong items.json, tên hiển thị].",
+  "entries": [
+    {
+      "traits": [
+        "physical_burst"
+      ],
+      "items": [
+        [
+          "ghost",
+          "Ghost Scepter"
+        ],
+        [
+          "blade_mail",
+          "Blade Mail"
+        ],
+        [
+          "butterfly",
+          "Butterfly"
+        ]
+      ]
+    },
+    {
+      "traits": [
+        "magic_burst"
+      ],
+      "items": [
+        [
+          "black_king_bar",
+          "Black King Bar"
+        ]
+      ]
+    },
+    {
+      "traits": [
+        "bkb_pierce"
+      ],
+      "items": [
+        [
+          "sphere",
+          "Linken's Sphere"
+        ]
+      ]
+    },
+    {
+      "traits": [
+        "break_passive"
+      ],
+      "items": [
+        [
+          "black_king_bar",
+          "Black King Bar"
+        ]
+      ]
+    },
+    {
+      "traits": [
+        "invis"
+      ],
+      "items": [
+        [
+          "dust",
+          "Dust of Appearance"
+        ],
+        [
+          "ward_sentry",
+          "Sentry Ward"
+        ],
+        [
+          "gem",
+          "Gem of True Sight"
+        ]
+      ]
+    }
+  ]
+}

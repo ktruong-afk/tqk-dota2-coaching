@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "hero": "shadow_demon",
+ "positions": {
+  "5": {
+   "core": [
+    "ring_of_basilius",
+    "blink"
+   ],
+   "situational": [
+    "magic_wand"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "blood_grenade",
+    "magic_stick",
+    "ward_sentry",
+    "faerie_fire"
+   ],
+   "boots": "arcane_boots",
+   "tips": [
+    {
+     "text": "Mua Ring of Basilius đầu trận, tỉ lệ thắng 49.2%",
+     "short": "Mua Ring of Basilius đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Blink Dagger giữa trận, tỉ lệ thắng 55.1%",
+     "short": "Lên Blink Dagger giữa trận",
+     "when": "mid"
+    }
+   ],
+   "why": "Blink Dagger là món giữa trận duy nhất có số liệu, với tỉ lệ thắng 55.1%.",
+   "sample": 9338,
+   "winrate": 49.2,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

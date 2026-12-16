@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "hero": "medusa",
+ "positions": {
+  "1": {
+   "core": [
+    "yasha",
+    "manta",
+    "butterfly",
+    "skadi"
+   ],
+   "situational": [
+    "null_talisman",
+    "magic_wand",
+    "falcon_blade",
+    "wraith_band"
+   ],
+   "start": [
+    "branches",
+    "magic_wand",
+    "enchanted_mango",
+    "circlet",
+    "magic_stick",
+    "quelling_blade"
+   ],
+   "boots": "power_treads",
+   "tips": [
+    {
+     "text": "Mua Yasha đầu trận, tỉ lệ thắng 52%",
+     "short": "Mua Yasha đầu trận",
+     "when": "lane"
+    },
+    {
+     "text": "Lên Butterfly giữa trận, tỉ lệ thắng 59.3%",
+     "short": "Lên Butterfly giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Mua Eye of Skadi cuối trận, tỉ lệ thắng 69.3%",
+     "short": "Mua Eye of Skadi cuối trận",
+     "when": "late"
+    }
+   ],
+   "why": "Butterfly có tỉ lệ thắng 59.3% giai đoạn giữa, cao hơn Manta Style với 53.3%.",
+   "sample": 10077,
+   "winrate": 55.4,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}

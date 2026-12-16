@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "hero": "lina",
+ "positions": {
+  "2": {
+   "core": [
+    "kaya",
+    "yasha_and_kaya",
+    "ultimate_scepter",
+    "black_king_bar"
+   ],
+   "situational": [
+    "null_talisman",
+    "maelstrom",
+    "yasha"
+   ],
+   "start": [
+    "branches",
+    "tango",
+    "faerie_fire",
+    "ward_observer",
+    "circlet",
+    "mantle"
+   ],
+   "boots": "travel_boots",
+   "tips": [
+    {
+     "text": "Mua Yasha and Kaya giữa trận, tỉ lệ thắng 51.3% khi chọn",
+     "short": "Mua Yasha and Kaya giữa trận",
+     "when": "mid"
+    },
+    {
+     "text": "Cân nhắc Boots of Travel 2, tỉ lệ thắng 60.6% khi chọn",
+     "short": "Cân nhắc Boots of Travel 2",
+     "when": "late"
+    }
+   ],
+   "why": "Travel Boots được mua 15490 lượt nhưng thắng 46.5%, còn Yasha and Kaya đạt 51.3% giữa trận.",
+   "sample": 37828,
+   "winrate": 46.8,
+   "bracket": "LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "patch": "7.42",
+   "source": "ai:haiku+stratz 7.42 LEGEND_ANCIENT+DIVINE_IMMORTAL",
+   "verify": true
+  }
+ },
+ "updatedAt": "2026-12-14"
+}
