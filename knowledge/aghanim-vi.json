@@ -1,0 +1,1395 @@
+{
+ "_note": "Bản Việt mô tả nâng cấp Aghanim's Scepter (gậy xanh) / Aghanim's Shard của từng kỹ năng hero. Khoá: '<ability>:<scepter|shard|scepter_new|shard_new>' (_new = kỹ năng mới do Scepter / Shard cho). 'en' = câu gốc của game lúc dịch (lint so với bản game hiện tại để phát hiện câu đã đổi). Giữ nguyên %biến% (số điền từ file game của bản hiện tại), tên kỹ năng / hero / item để tiếng Anh. Sinh lại dữ liệu: node tools/crawl/aghanim.js 'plain' = câu dự phòng không cần số (dùng khi file game không có giá trị cho %biến%).",
+ "schema": 1,
+ "build": 6980,
+ "entries": {
+  "abaddon_aphotic_shield:shard": {
+   "en": "%absorb_to_damage%%% of absorbed damage is dealt to nearby enemies.",
+   "vi": "%absorb_to_damage%%% sát thương đã hấp thụ được gây lại cho kẻ địch xung quanh."
+  },
+  "abaddon_death_coil:scepter": {
+   "en": "Mist Coil affects all units in a %effect_radius% radius around the target.<br><br>When Mist Coil hits enemies, Abaddon deals %damage_percentage_on_perform_attack%%% of his attack damage and applies on-hit effects with %potency%%% Item Potency.",
+   "vi": "Mist Coil tác dụng lên mọi đơn vị trong bán kính %effect_radius% quanh mục tiêu.<br><br>Khi Mist Coil trúng kẻ địch, Abaddon gây %damage_percentage_on_perform_attack%%% sát thương đánh của mình kèm hiệu ứng đòn đánh với %potency%%% hiệu lực vật phẩm."
+  },
+  "abyssal_underlord_dark_portal:scepter": {
+   "en": "Summons a Pit of Malice around the furthermost of the portals. Reduces cooldown.",
+   "vi": "Tạo một Pit of Malice quanh cổng xa nhất. Giảm hồi chiêu."
+  },
+  "abyssal_underlord_firestorm:shard": {
+   "en": "Firestorm can be allied targeted. When used that way, the Firestorm follows the hero around.  The wave count is increased, and tick rate / duration time occur more quickly.",
+   "vi": "Firestorm dùng được lên đồng minh, khi đó Firestorm đi theo hero đó. Tăng số đợt, nhịp đánh và thời gian diễn ra nhanh hơn."
+  },
+  "alchemist_berserk_potion:shard_new": {
+   "en": "Alchemist throws a potion at an ally, applying a basic dispel and giving them attack speed, movement speed and HP regen.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Alchemist ném bình thuốc vào đồng minh: giải hiệu ứng cơ bản và cộng tốc đánh, tốc chạy, hồi máu.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "alchemist_goblins_greed:scepter": {
+   "en": "Alchemist melts down Aghanim's Scepter to grant an allied hero all Aghanim's Scepter upgrades. Alchemist will gain bonus %scepter_bonus_damage% damage and %bonus_gold_per_scepter% additional base and max Greevil's Greed Extra Gold for each melted Scepter.",
+   "vi": "Alchemist nấu chảy Aghanim's Scepter để trao toàn bộ nâng cấp Aghanim's Scepter cho một hero đồng minh. Mỗi Scepter nấu chảy giúp Alchemist có thêm %scepter_bonus_damage% sát thương và thêm %bonus_gold_per_scepter% vàng thưởng cơ bản và tối đa của Greevil's Greed."
+  },
+  "ancient_apparition_bone_chill:scepter": {
+   "en": "Increases Base Strength Reduction by %tooltip_scepter_bonus%.",
+   "vi": "Tăng mức giảm Sức mạnh gốc thêm %tooltip_scepter_bonus%."
+  },
+  "ancient_apparition_chilling_touch:scepter": {
+   "en": "Removes cooldown.",
+   "vi": "Bỏ hồi chiêu."
+  },
+  "ancient_apparition_ice_blast:shard": {
+   "en": "Freezes enemies hit with the current level of Cold Feet for %cold_feet_stun_duration_pct%%% of the duration.",
+   "vi": "Kẻ địch trúng bị đóng băng theo cấp hiện tại của Cold Feet trong %cold_feet_stun_duration_pct%%% thời gian của nó."
+  },
+  "antimage_blink:scepter": {
+   "en": "After casting Blink, your next Mana Break within %empowered_mana_break_duration%s burns an additional %empowered_max_burn_pct_tooltip%%% max mana and prevents the target from regenerating or gaining mana for a short duration. This debuff is undispellable.",
+   "vi": "Sau khi dùng Blink, đòn Mana Break kế tiếp trong %empowered_mana_break_duration% giây đốt thêm %empowered_max_burn_pct_tooltip%%% mana tối đa và khiến mục tiêu không hồi hay nhận mana trong thời gian ngắn. Hiệu ứng này không giải được."
+  },
+  "antimage_counterspell:shard": {
+   "en": "Creates a blinked fragment of Anti-Mage next to the enemy caster upon reflecting their unit-targeted spell while active.",
+   "vi": "Khi đang bật và phản lại phép chỉ định mục tiêu của kẻ địch, tạo một mảnh hình Anti-Mage dịch chuyển tới cạnh kẻ dùng phép."
+  },
+  "antimage_mana_break:scepter": {
+   "en": "Increases Max Mana Burned per Hit.",
+   "vi": "Tăng lượng mana tối đa đốt mỗi đòn đánh."
+  },
+  "arc_warden_flux:scepter": {
+   "en": "Flux silences when the target is alone, deals more damage, and lasts longer.",
+   "vi": "Flux gây câm lặng khi mục tiêu đứng một mình, gây nhiều sát thương hơn và kéo dài hơn."
+  },
+  "arc_warden_tempest_double:shard": {
+   "en": "The Tempest Double is infused with the bonuses of Arcane, Invisibility, and Haste Runes for %rune_duration%s when created.<br><br>Does not trigger Runic Infusion.",
+   "vi": "Khi được tạo, Tempest Double nhận hiệu ứng của rune Arcane, Invisibility và Haste trong %rune_duration% giây.<br><br>Không kích hoạt Runic Infusion."
+  },
+  "axe_battle_hunger:shard": {
+   "en": "Multiple instances of Battle Hunger can stack on a single target.",
+   "vi": "Nhiều Battle Hunger cộng dồn được trên cùng một mục tiêu."
+  },
+  "axe_berserkers_call:shard": {
+   "en": "Berserker's Call applies Battle Hunger to affected units.",
+   "vi": "Berserker's Call gây thêm Battle Hunger lên mục tiêu bị dính."
+  },
+  "axe_counter_helix:scepter": {
+   "en": "Counter Helix now applies a stacking debuff to enemies hit by it that causes them to deal less total attack damage to Axe. Counter Helix no longer has a cooldown and its counter advances when Axe attacks.",
+   "vi": "Counter Helix gây hiệu ứng cộng dồn lên kẻ địch trúng, khiến chúng gây ít sát thương đánh thường hơn lên Axe. Counter Helix không còn hồi chiêu và bộ đếm tăng khi Axe đánh."
+  },
+  "bane_brain_sap:shard": {
+   "en": "Reduces cooldown by %bonus_AbilityCooldown%. Causes Brain Sap to become a %shard_radius% AoE spell. Secondary targets only heal for %shard_secondary_target_heal_pct%%%.",
+   "vi": "Giảm %bonus_AbilityCooldown% giây hồi chiêu. Brain Sap thành phép vùng bán kính %shard_radius%. Các mục tiêu phụ chỉ hồi %shard_secondary_target_heal_pct%%%."
+  },
+  "bane_fiends_grip:scepter": {
+   "en": "Reduces Fiend's Grip cooldown by %bonus_AbilityCooldown%s. Fiend's Grip now creates two uncontrollable illusions that are also channeling Fiend's Grip on the target. Illusions take %scepter_incoming_illusion_damage%%% incoming damage and immediately die if they are interrupted. Damage does not stack.",
+   "vi": "Giảm %bonus_AbilityCooldown% giây hồi chiêu Fiend's Grip. Fiend's Grip tạo thêm hai ảo ảnh không điều khiển được cùng vận Fiend's Grip lên mục tiêu. Ảo ảnh nhận %scepter_incoming_illusion_damage%%% sát thương và chết ngay nếu bị ngắt. Sát thương không cộng dồn."
+  },
+  "batrider_flaming_lasso:scepter": {
+   "en": "Flaming Lasso grabs both its target, as well as the target's nearest allied hero within %grab_radius_scepter% units. The secondary target is tethered to the first.",
+   "vi": "Flaming Lasso tóm cả mục tiêu lẫn hero đồng minh gần mục tiêu nhất trong khoảng %grab_radius_scepter%. Mục tiêu thứ hai bị buộc vào mục tiêu đầu."
+  },
+  "batrider_sticky_napalm:shard": {
+   "en": "Sticky Napalm no longer has a stack limit.<br><br>Sticky Napalm deals damage to structures.",
+   "vi": "Sticky Napalm không còn giới hạn số tầng.<br><br>Sticky Napalm gây sát thương lên công trình."
+  },
+  "beastmaster_drums_of_slom:scepter_new": {
+   "en": "Attacks from Beastmaster or a nearby unit he controls will cause him bang his drum, dealing damage to nearby units and healing Beastmaster and units under his control for a portion of the damage dealt. Every attack decreases the interval between drum hits down to a minimum of %min_drum_hit_interval%s between hits after %max_stacks% attacks. If no attacks are made, the intervals gradually increase.<br><br>Using Primal Roar counts as %primal_roar_stacks% attacks.",
+   "vi": "Đòn đánh của Beastmaster hoặc đơn vị anh ta điều khiển ở gần sẽ khiến anh ta đánh trống, gây sát thương cho mục tiêu xung quanh và hồi máu cho Beastmaster cùng các đơn vị của anh ta theo một phần sát thương gây ra. Mỗi đòn đánh rút ngắn nhịp trống, nhanh nhất %min_drum_hit_interval% giây sau %max_stacks% đòn. Không đánh thì nhịp chậm dần.<br><br>Dùng Primal Roar tính bằng %primal_roar_stacks% đòn đánh."
+  },
+  "beastmaster_summon_raptor:shard": {
+   "en": "Increases Hawk duration by %bonus_duration%s and summons an additional Hawk.",
+   "vi": "Tăng %bonus_duration% giây thời gian của Hawk và gọi thêm một Hawk.",
+   "plain": "Tăng thời gian của Hawk và gọi thêm một Hawk."
+  },
+  "beastmaster_summon_thunderhide:scepter_new": {
+   "en": "Beastmaster calls forth an Ancient Thunderhide to fight alongside him. The Thunderhide can Slam the ground to damage and slow nearby enemies, and beats its Thunderhide Drum as Beastmaster or Beastmaster's units attack, increasing their damage and max health.",
+   "vi": "Beastmaster gọi một Ancient Thunderhide chiến đấu cùng. Thunderhide dùng Slam đập đất gây sát thương và làm chậm địch xung quanh, và đánh trống Thunderhide Drum khi Beastmaster hoặc đơn vị của anh ta đánh, tăng sát thương và máu tối đa cho họ."
+  },
+  "beastmaster_wild_axes:shard": {
+   "en": "Beastmaster's attacks on enemy heroes also apply the Wild Axes debuff of its corresponding level.",
+   "vi": "Đòn đánh của Beastmaster lên hero địch cũng gây hiệu ứng Wild Axes theo cấp tương ứng."
+  },
+  "bloodseeker_blood_mist:scepter_new": {
+   "en": "Bloodseeker sprays his blood continuously in the area around him, losing health to damage and slow his enemies. While active, Sanguivore's healing is increased. Cannot be turned off while on cooldown. <br><br>Additionally, passively turns all your overheal from your own abilities into an all damage barrier up to 50% of Bloodseeker's Max Health. Barrier amount decays by %barrier_decay_pct%%% per second.",
+   "vi": "Bloodseeker phun máu liên tục quanh mình, tự mất máu để gây sát thương và làm chậm địch. Khi bật, hồi máu từ Sanguivore tăng lên. Không tắt được khi đang hồi chiêu.<br><br>Ngoài ra, lượng hồi máu vượt quá máu tối đa từ kỹ năng của chính mình được đổi thành khiên chặn mọi loại sát thương, tối đa 50% máu tối đa của Bloodseeker. Khiên giảm %barrier_decay_pct%%% mỗi giây."
+  },
+  "bloodseeker_bloodrage:shard": {
+   "en": "Bloodseeker's Bloodrage attacks now deal %max_health_dmg_pct%%% of the target's max health as <font color=\"#d8ae53\">Pure</font> damage.",
+   "vi": "Đòn đánh khi có Bloodrage của Bloodseeker gây thêm sát thương Thuần (Pure) bằng %max_health_dmg_pct%%% máu tối đa của mục tiêu."
+  },
+  "bloodseeker_rupture:scepter": {
+   "en": "Increases initial damage and grants %AbilityCharges% Rupture Charges. Decreases cooldown by %bonus_AbilityCooldown%s.",
+   "vi": "Tăng sát thương ban đầu và cho %AbilityCharges% lượt Rupture. Giảm %bonus_AbilityCooldown% giây hồi chiêu."
+  },
+  "bounty_hunter_shuriken_toss:scepter": {
+   "en": "Increases cast range and applies Jinada on hit.",
+   "vi": "Tăng tầm dùng và áp Jinada khi trúng."
+  },
+  "bounty_hunter_wind_walk_ally:shard_new": {
+   "en": "Applies Shadow Walk and all of its bonuses to the target ally. Allied fade time is %fade_time%s. Does not break Bounty Hunter's invisibility when cast.",
+   "vi": "Trao Shadow Walk cùng mọi hiệu ứng cho đồng minh được chọn. Thời gian tàng hình dần của đồng minh: %fade_time% giây. Không làm Bounty Hunter mất tàng hình khi dùng."
+  },
+  "brewmaster_liquid_courage:shard": {
+   "en": "Liquid Courage can be activated to toss a strong drink to a teammate or yourself to gain the effects of Liquid Courage and %max_hp_regen%%% Max HP Regen per second. Increases speed increase.<br><br>Lasts %drink_duration% seconds.",
+   "vi": "Kích hoạt Liquid Courage để ném một chai rượu mạnh cho đồng đội hoặc bản thân: nhận hiệu ứng Liquid Courage và hồi %max_hp_regen%%% máu tối đa mỗi giây. Tăng mức tăng tốc.<br><br>Kéo dài %drink_duration% giây."
+  },
+  "brewmaster_primal_split:scepter": {
+   "en": "Primal Split gains %scepter_bonus_levels% max and current level, improving the Brewlings and their abilities.<br><br>Allows Primal Split to be cancelled early, and causes the Brewlings to be Brewed Up when Primal Split begins.",
+   "vi": "Primal Split tăng %scepter_bonus_levels% cấp tối đa và cấp hiện tại, mạnh hơn cả Brewling lẫn kỹ năng của chúng.<br><br>Huỷ Primal Split sớm được, và các Brewling được Brewed Up ngay khi Primal Split bắt đầu."
+  },
+  "brewmaster_primal_split_cancel:scepter_new": {
+   "en": "Cancel the Primal Split.",
+   "vi": "Huỷ Primal Split."
+  },
+  "bristleback_bristleback:scepter": {
+   "en": "Adds active ability to Bristleback. Bristleback rotates towards the targeted direction and, after %activation_delay%s, forcefully ejects %activation_num_quill_sprays% sequential Quill Sprays in a tight conical pattern out of his back every %activation_spray_interval%s. Bristleback's facing is locked during this time, he is disarmed, and his speed is reduced by %activation_movement_speed_pct%%%.",
+   "vi": "Thêm kỹ năng chủ động cho Bristleback: xoay về hướng chỉ định, sau %activation_delay% giây bắn liên tiếp %activation_num_quill_sprays% lần Quill Spray hình nón hẹp từ sau lưng, mỗi %activation_spray_interval% giây một lần. Trong lúc này không đổi hướng được, bị cấm đánh và giảm %activation_movement_speed_pct%%% tốc chạy."
+  },
+  "bristleback_hairball:shard_new": {
+   "en": "Coughs a quill-packed hairball towards the target location. Erupts at the location, hitting enemies with Viscous Nasal Goo stacks and Quill Spray.",
+   "vi": "Ho ra một búi lông đầy gai về vị trí chỉ định. Nổ tại đó, gây tầng Viscous Nasal Goo và Quill Spray lên kẻ địch trúng."
+  },
+  "broodmother_insatiable_hunger:shard": {
+   "en": "While Hunger is active, the bonus damage is increased by %shard_damage_per_tick%%% every %shard_damage_tick_interval%s.",
+   "vi": "Khi Hunger đang bật, sát thương cộng thêm tăng %shard_damage_per_tick%%% mỗi %shard_damage_tick_interval% giây."
+  },
+  "broodmother_sticky_snare:scepter_new": {
+   "en": "Broodmother may create up to %count% invisible web lines touching any existing web. Enemy Heroes that cross the web line will spring the trap, becoming rooted, revealed in fog, and take damage over time.  Multiple Heroes can trip on the same line until it's destroyed after being initially triggered.  Broodmother's team is alerted via the minimap when an enemy has triggered the snare.",
+   "vi": "Broodmother tạo được tối đa %count% sợi tơ tàng hình nối với lưới có sẵn. Hero địch đi qua sợi tơ sẽ sập bẫy: bị trói chân, lộ vị trí trong sương mù và mất máu theo thời gian. Sau khi kích hoạt, nhiều hero có thể vướng cùng một sợi cho tới khi nó bị phá. Đội Broodmother được báo trên bản đồ nhỏ khi có địch dính bẫy."
+  },
+  "centaur_double_edge:shard": {
+   "en": "Causes Double Edge to slow enemy heroes and increase Centaur's strength per hero hit for a short time. Duration refreshes per stack, up to a max of %shard_max_stacks% stacks.",
+   "vi": "Double Edge làm chậm hero địch và tăng Sức mạnh của Centaur trong thời gian ngắn cho mỗi hero trúng. Thời gian làm mới theo mỗi tầng, tối đa %shard_max_stacks% tầng."
+  },
+  "centaur_work_horse:scepter_new": {
+   "en": "Centaur hitches a cart behind him. While active, Centaur gains the benefit of Stampede for the current level of Stampede, and can cast Hitch a Ride on a target ally.",
+   "vi": "Centaur kéo một chiếc xe phía sau. Khi bật, Centaur có hiệu ứng Stampede theo cấp hiện tại và dùng được Hitch a Ride lên một đồng minh."
+  },
+  "chaos_knight_chaos_bolt:shard": {
+   "en": "Causes Chaos Bolt to create a Phantasm illusion to attack the target. This illusion deals Chaos Knight's full damage and has %illusion_effectiveness%%% item potency.",
+   "vi": "Chaos Bolt tạo một ảo ảnh Phantasm tấn công mục tiêu. Ảo ảnh gây toàn bộ sát thương của Chaos Knight và có %illusion_effectiveness%%% hiệu lực vật phẩm."
+  },
+  "chaos_knight_phantasm:scepter": {
+   "en": "Gains a passive component.  When an illusion of Chaos Knight is created, there is a %bonus_illusion_chance%%% chance to create an additional illusion under Chaos Knight's control.<br><br>When Phantasm is activated, also creates an illusion of allied heroes globally.",
+   "vi": "Thêm phần nội tại: mỗi khi ảo ảnh của Chaos Knight được tạo, có %bonus_illusion_chance%%% cơ hội tạo thêm một ảo ảnh do Chaos Knight điều khiển.<br><br>Khi dùng Phantasm, tạo thêm ảo ảnh của các hero đồng minh trên toàn bản đồ."
+  },
+  "chaos_knight_reality_rift:shard": {
+   "en": "Allows Reality Rift to be cast on any enemy hero that is within 1200 range of you or one of your illusions. Gathers all of your illusions and your hero and teleports them to the target enemy.",
+   "vi": "Reality Rift dùng được lên bất kỳ hero địch nào trong phạm vi 1200 quanh bạn hoặc ảo ảnh của bạn. Gom tất cả ảo ảnh và hero của bạn, dịch chuyển tới mục tiêu."
+  },
+  "chen_hand_of_god:scepter": {
+   "en": "Decreases the cooldown of Hand of God to %AbilityCooldown%s and it becomes a channelled spell that lasts for up to %AbilityChannelTime% seconds. The initial heal happens at the start of the channel, and while channeling other nearby allied units become debuff immune with %debuff_immune_resist%%% magic resistance and the power of the heal over time is increased by %nearby_hot_boost%%%.",
+   "vi": "Giảm hồi chiêu Hand of God còn %AbilityCooldown% giây và biến nó thành phép vận tối đa %AbilityChannelTime% giây. Hồi máu tức thì xảy ra lúc bắt đầu vận; trong lúc vận, đồng minh gần đó miễn nhiễm hiệu ứng xấu với %debuff_immune_resist%%% kháng phép và lượng hồi máu theo thời gian tăng %nearby_hot_boost%%%."
+  },
+  "chen_holy_persuasion:shard": {
+   "en": "Allows Holy Persuasion to target Ancient creeps. Can control up to 1/2/3 Ancient creeps based on Hand of God's level. Additionally levels up some abilities of creeps by 1 level.",
+   "vi": "Holy Persuasion dùng được lên lính rừng Ancient. Điều khiển tối đa 1/2/3 lính Ancient theo cấp Hand of God. Ngoài ra nâng 1 cấp một số kỹ năng của lính."
+  },
+  "clinkz_burning_army:scepter_new": {
+   "en": "Summons a row of Burning Skeleton Archers in the target location.",
+   "vi": "Gọi một hàng Skeleton Archer rực lửa tại vị trí chỉ định."
+  },
+  "clinkz_burning_barrage:shard_new": {
+   "en": "CHANNELED - Clinkz channels and shoots multiple piercing arrows in the target direction that hit all enemy units dealing a percentage of Clinkz' attack damage and applying attack modifiers.",
+   "vi": "VẬN CHIÊU - Clinkz vận và bắn nhiều mũi tên xuyên thấu về hướng chỉ định, trúng mọi kẻ địch, gây một phần trăm sát thương đánh của Clinkz và kèm hiệu ứng đòn đánh."
+  },
+  "crystal_maiden_crystal_clone:shard_new": {
+   "en": "Slides in a direction, creating a crystal clone of herself in her place and disjointing incoming projectiles. If the clone takes enough damage or times out, it shatters, Frostbiting enemies in a %frostbite_radius% AoE around its place. The Clone can also be destroyed by Crystal Maiden's own spells.",
+   "vi": "Trượt về một hướng, để lại bản sao pha lê tại chỗ cũ và né đạn đang bay tới. Nếu bản sao nhận đủ sát thương hoặc hết giờ, nó vỡ ra, gây Frostbite lên kẻ địch trong vùng %frostbite_radius% quanh chỗ đó. Phép của chính Crystal Maiden cũng phá được bản sao."
+  },
+  "crystal_maiden_freezing_field:scepter": {
+   "en": "Allows you to move, cast and attack during Freezing Field. Can still be interrupted by enemies. You move %shard_self_movement_speed_slow_pct%%% slower during this. Increases total number of explosions by %shard_bonus_explosion%%%. Applies Frostbite to any unit that has been standing in the Freezing Field for over %frostbite_delay%s.",
+   "vi": "Di chuyển, dùng phép và đánh được trong Freezing Field. Vẫn có thể bị địch ngắt. Khi đó chạy chậm hơn %shard_self_movement_speed_slow_pct%%%. Tăng tổng số vụ nổ thêm %shard_bonus_explosion%%%. Mục tiêu đứng trong Freezing Field quá %frostbite_delay% giây bị dính Frostbite."
+  },
+  "dark_seer_normal_punch:scepter_new": {
+   "en": "Passive ability. Causes Dark Seer's next attack on a hero to have True Strike, knock a replica out of the victim, damaging and stunning them based on how far Dark Seer has moved in the past %recent_duration% seconds. Max power is reached after %max_distance% distance moved.",
+   "vi": "Kỹ năng nội tại. Đòn đánh kế tiếp của Dark Seer lên hero chắc chắn trúng (True Strike), đánh bật một bản sao ra khỏi mục tiêu, gây sát thương và choáng theo quãng đường Dark Seer đã di chuyển trong %recent_duration% giây gần nhất. Mạnh nhất sau %max_distance% quãng đường."
+  },
+  "dark_seer_surge:shard": {
+   "en": "Surged units leave behind a %trail_radius% radius trail that lasts %trail_duration%s, slows enemies around it by %trail_move_slow%%% and deals %trail_damage% damage per second in %trail_damage_interval%s intervals. Can be put on alt-cast to disable the trail.",
+   "vi": "Đơn vị được Surge để lại vệt bán kính %trail_radius% tồn tại %trail_duration% giây, làm chậm %trail_move_slow%%% kẻ địch xung quanh và gây %trail_damage% sát thương mỗi giây, mỗi %trail_damage_interval% giây một nhịp. Đặt ở chế độ dùng phụ (alt-cast) để tắt vệt."
+  },
+  "dark_willow_cursed_crown:shard": {
+   "en": "Cursed Crown creates %shard_bramble_amount% brambles in a %shard_spawn_radius% radius around the target after the counter ends. Triggers even upon dispel. Cursed Crown cooldown reduced by 1.5 seconds.",
+   "vi": "Khi đếm ngược của Cursed Crown kết thúc, tạo %shard_bramble_amount% bụi gai trong bán kính %shard_spawn_radius% quanh mục tiêu. Vẫn kích hoạt kể cả khi bị giải. Giảm 1,5 giây hồi chiêu Cursed Crown."
+  },
+  "dark_willow_shadow_realm:scepter": {
+   "en": "Attacking no longer takes Dark Willow out of Shadow Realm. Each attack still has bonus damage based on the duration of the buff.",
+   "vi": "Đánh thường không còn làm Dark Willow thoát Shadow Realm. Mỗi đòn vẫn được cộng sát thương theo thời gian hiệu ứng."
+  },
+  "dawnbreaker_break_of_dawn:scepter": {
+   "en": "Break of Dawn provides healing amplification equal to the current damage increase.",
+   "vi": "Break of Dawn tăng hiệu quả hồi máu bằng đúng mức tăng sát thương hiện tại."
+  },
+  "dawnbreaker_fire_wreath:shard": {
+   "en": "Dawnbreaker gains debuff immunity with %immunity_resist%%% magic resistance and free movement during Starbreaker. Dawnbreaker is slowed by %shard_movement_penalty%%% down to a minimum of %movement_speed%.",
+   "vi": "Dawnbreaker miễn nhiễm hiệu ứng xấu, có %immunity_resist%%% kháng phép và di chuyển tự do khi Starbreaker. Dawnbreaker bị chậm %shard_movement_penalty%%%, thấp nhất còn %movement_speed%."
+  },
+  "dawnbreaker_luminosity:scepter": {
+   "en": "Dawnbreaker gets <span class=\"GameplayVariable\">2</span> Luminosity attacks every time she powers up.",
+   "vi": "Mỗi lần nạp năng lượng, Dawnbreaker được 2 đòn Luminosity."
+  },
+  "dawnbreaker_solar_guardian:scepter": {
+   "en": "Solar Guardian's aura follows Dawnbreaker for %scepter_aura_duration%s after landing.",
+   "vi": "Hào quang Solar Guardian đi theo Dawnbreaker %scepter_aura_duration% giây sau khi đáp."
+  },
+  "dazzle_innate_weave:shard": {
+   "en": "Applying a stack of Weave heals an ally for %ally_heal% per stack of Weave.",
+   "vi": "Mỗi tầng Weave áp lên đồng minh hồi cho họ %ally_heal% máu.",
+   "plain": "Mỗi tầng Weave áp lên đồng minh còn hồi máu cho họ."
+  },
+  "dazzle_nothl_projection:shard": {
+   "en": "Increases Nothl Projection's cast range by %shard_cast_range_bonus% and leash range by %shard_leash_range_bonus%.",
+   "vi": "Tăng %shard_cast_range_bonus% tầm dùng Nothl Projection và %shard_leash_range_bonus% khoảng cách tối đa."
+  },
+  "dazzle_shadow_wave:scepter": {
+   "en": "Shadow Wave can now target and bounce between enemies in addition to allies. When bouncing to an enemy, they will take damage and heal nearby allies equal to %scepter_heal_pct%%% of the normal healing and damage values. Dazzle will also perform an attack against any enemy that Shadow Wave bounces to.",
+   "vi": "Shadow Wave nhắm và nảy được giữa cả kẻ địch lẫn đồng minh. Khi nảy sang kẻ địch, chúng mất máu và đồng minh gần đó được hồi bằng %scepter_heal_pct%%% lượng hồi và sát thương thường. Dazzle cũng đánh một đòn vào mỗi kẻ địch mà Shadow Wave nảy tới."
+  },
+  "dazzle_through_the_realm:shard_new": {
+   "en": "Only active during Nothl Projection. Dazzle pulls his body through the Nothl Realm to his spirit. Nothl Projection ends upon return.<br><br>Cannot be cast if Dazzle's body is rooted or leashed.",
+   "vi": "Chỉ dùng được trong Nothl Projection: Dazzle kéo thân xác qua Nothl Realm tới chỗ linh hồn. Nothl Projection kết thúc khi về tới.<br><br>Không dùng được nếu thân xác Dazzle đang bị trói chân hoặc bị xích."
+  },
+  "death_prophet_carrion_swarm:shard": {
+   "en": "Crypt Swarm has %AbilityCharges% charges with a %AbilityCooldown%s cooldown between uses. Crypt Swarm slows enemies by %slow_movement_pct%%% for %slow_duration%s.",
+   "vi": "Crypt Swarm có %AbilityCharges% lượt, mỗi lượt hồi %AbilityCooldown% giây. Crypt Swarm làm chậm kẻ địch %slow_movement_pct%%% trong %slow_duration% giây."
+  },
+  "death_prophet_spirit_siphon:scepter": {
+   "en": "Spirit Siphon steals %attack_slow% attack speed from each afflicted enemy hero. Spirit Siphon drains an additional %max_health_damage_pct%%% of the target's maximum health per second.",
+   "vi": "Spirit Siphon hút %attack_slow% tốc đánh từ mỗi hero địch bị dính, và hút thêm %max_health_damage_pct%%% máu tối đa của mục tiêu mỗi giây."
+  },
+  "disruptor_kinetic_fence:shard_new": {
+   "en": "After a short formation time, creates a wall out of kinetic energy that enemies cannot pass.  Enemies touching the wall are struck by Electromagnetic Repulsion with %strike_knockback_pct_tooltip_only%%% reduced knockback.",
+   "vi": "Sau một lúc hình thành, tạo bức tường năng lượng mà kẻ địch không đi qua được. Kẻ địch chạm tường bị Electromagnetic Repulsion đánh bật, lực đẩy giảm %strike_knockback_pct_tooltip_only%%%."
+  },
+  "disruptor_kinetic_field:shard": {
+   "en": "Causes enemies that touch the field to be struck by Electromagnetic Repulsion with %strike_knockback_pct_tooltip_only%%% reduced knockback.",
+   "vi": "Kẻ địch chạm vào vùng bị Electromagnetic Repulsion đánh bật, lực đẩy giảm %strike_knockback_pct_tooltip_only%%%."
+  },
+  "disruptor_static_storm:scepter": {
+   "en": "Mutes items.",
+   "vi": "Khoá vật phẩm (mute)."
+  },
+  "disruptor_thunder_strike:shard": {
+   "en": "Increases the cast range and strike count of Thunder Strike. It can now also be ground targeted, where it will lie dormant for up to %shard_ground_delay% seconds and attach to the first enemy that comes within the radius.",
+   "vi": "Tăng tầm dùng và số lần đánh của Thunder Strike. Có thể chỉ định mặt đất: nằm chờ tối đa %shard_ground_delay% giây và bám vào kẻ địch đầu tiên bước vào vùng."
+  },
+  "doom_bringer_devour:shard": {
+   "en": "Devour has %AbilityCharges% charges and can target Ancients. Stolen creep abilities have %bonus_aoe_pct%%% increased AoE and %bonus_spell_amp_pct%%% increased spell amplification.",
+   "vi": "Devour có %AbilityCharges% lượt và nuốt được lính Ancient. Kỹ năng lấy từ lính tăng %bonus_aoe_pct%%% phạm vi và %bonus_spell_amp_pct%%% khuếch đại phép."
+  },
+  "doom_bringer_doom:scepter": {
+   "en": "Doom applies Break to enemies. Allies in a %scepter_aura_radius% radius around the doomed target also suffer the effects of Doom. Allows Doom to be self-cast to affect enemies around himself with Doom.",
+   "vi": "Doom gây vô hiệu nội tại (Break). Đồng minh của mục tiêu trong bán kính %scepter_aura_radius% cũng chịu hiệu ứng Doom. Doom dùng được lên bản thân để gây Doom cho kẻ địch quanh mình."
+  },
+  "dragon_knight_elder_dragon_form:scepter": {
+   "en": "Increases the current level of Dragon Form by one. Adds a Level 4 Black Dragon that has free pathing, bonus magic resistance, and increased other bonuses.",
+   "vi": "Tăng cấp hiện tại của Dragon Form thêm một. Thêm Rồng Đen cấp 4: đi xuyên vật cản, cộng kháng phép và tăng các chỉ số khác."
+  },
+  "dragon_knight_fireball:shard_new": {
+   "en": "Ignites an area, dealing damage over time that lingers on enemies in it. Has reduced cast range when melee.",
+   "vi": "Đốt cháy một vùng, gây sát thương theo thời gian còn bám trên kẻ địch đứng trong đó. Tầm dùng ngắn hơn khi ở dạng cận chiến."
+  },
+  "drow_ranger_frost_arrows:scepter": {
+   "en": "Frost Arrows now apply a Hypothermia stack to enemies, increasing damage from Frost Arrows and reducing their Health Restoration per stack. If an enemy dies with Hypothermia stacks, they burst and deal damage per stack and slow in an area around it.",
+   "vi": "Frost Arrows gây tầng Hypothermia lên kẻ địch: mỗi tầng tăng sát thương nhận từ Frost Arrows và giảm hồi máu. Kẻ địch chết khi còn tầng Hypothermia sẽ vỡ ra, gây sát thương theo số tầng và làm chậm xung quanh."
+  },
+  "drow_ranger_glacier:shard_new": {
+   "en": "Drow creates a hill of ice beneath her, knocking away nearby enemies. Units on the hill gain flying vision and Drow and her ranged allies gain bonus attack range. Drow gains additional damage while on the Glacier and attacking targets below her.<br><br>The front of the hill obscures vision and cannot be moved through except by Drow. Does not interrupt Multishot when cast.",
+   "vi": "Drow tạo một đồi băng dưới chân, đẩy văng kẻ địch gần đó. Đơn vị đứng trên đồi có tầm nhìn trên cao; Drow và đồng minh đánh xa được cộng tầm đánh. Drow gây thêm sát thương khi đứng trên Glacier đánh mục tiêu bên dưới.<br><br>Mặt trước của đồi che tầm nhìn và chỉ Drow mới đi qua được. Dùng không làm ngắt Multishot."
+  },
+  "earth_spirit_geomagnetic_grip:shard": {
+   "en": "Decreases cooldown to %AbilityCooldown%s and increases allied unit cast range and pull speed.",
+   "vi": "Giảm hồi chiêu còn %AbilityCooldown% giây, tăng tầm dùng lên đồng minh và tốc độ kéo."
+  },
+  "earth_spirit_petrify:scepter_new": {
+   "en": "Earth Spirit temporarily enchants a hero, granting them the properties of a Stone Remnant. After a short duration the remnant shatters, releasing the hero and damaging nearby enemies. < br><br>Can be cast on Stone Remnants. Has a 5 second cooldown when used that way.<br>Has a larger cast range when cast on an ally hero.",
+   "vi": "Earth Spirit tạm thời yểm một hero, cho hero đó tính chất của Stone Remnant. Sau một lúc remnant vỡ ra, thả hero và gây sát thương cho kẻ địch gần đó.<br><br>Dùng được lên Stone Remnant, khi đó hồi chiêu 5 giây.<br>Tầm dùng xa hơn khi dùng lên hero đồng minh."
+  },
+  "earthshaker_enchant_totem:scepter": {
+   "en": "Enchant Totem becomes a ground target ability, causing Earthshaker to jump in the air and land at the target spot, casting Enchant Totem there.  Self-casting the ability will behave in the original form, without jumping. Grants Enchant Totem a cleaving attack.",
+   "vi": "Enchant Totem thành kỹ năng chỉ định mặt đất: Earthshaker nhảy lên và đáp xuống điểm chỉ định, dùng Enchant Totem tại đó. Dùng lên bản thân thì như cũ, không nhảy. Enchant Totem có thêm đòn chém lan."
+  },
+  "earthshaker_fissure:shard": {
+   "en": "Reduces Fissure cooldown and releases an Aftershock along its path that stuns for a shortened duration when Earthshaker casts another ability.",
+   "vi": "Giảm hồi chiêu Fissure và tạo Aftershock dọc đường nứt, gây choáng ngắn hơn mỗi khi Earthshaker dùng kỹ năng khác."
+  },
+  "elder_titan_ancestral_spirit:scepter": {
+   "en": "Causes Elder Titan to become debuff immune and gain %immunity_resist%%% magic resistance for %scepter_magic_immune_per_hero% seconds per affected enemy Hero when the spirit returns.",
+   "vi": "Khi tinh linh quay về, Elder Titan miễn nhiễm hiệu ứng xấu và được %immunity_resist%%% kháng phép trong %scepter_magic_immune_per_hero% giây cho mỗi hero địch bị dính."
+  },
+  "elder_titan_echo_stomp:shard": {
+   "en": "Lowers Cooldown. Echo Stomp may be placed on alt-cast to allow Elder Titan to take the place of the Astral Spirit as it completes its stomp.",
+   "vi": "Giảm hồi chiêu. Echo Stomp đặt được ở chế độ dùng phụ (alt-cast) để Elder Titan thế chỗ Astral Spirit khi nó dậm xong."
+  },
+  "elder_titan_natural_order:shard": {
+   "en": "Every %tick_rate%s that enemy heroes stay under the effect of Natural Order, their armor is reduced by %armor_per_tick%, and magic resistance is reduced by %magic_resistance_per_tick%%%. Stacks up to %max_stacks% times.",
+   "vi": "Mỗi %tick_rate% giây hero địch còn đứng trong Natural Order bị giảm %armor_per_tick% giáp và %magic_resistance_per_tick%%% kháng phép. Cộng dồn tối đa %max_stacks% lần.",
+   "plain": "Hero địch càng đứng lâu trong Natural Order càng bị giảm thêm giáp và kháng phép (cộng dồn theo thời gian)."
+  },
+  "ember_spirit_fire_remnant:scepter": {
+   "en": "Increases cast range, initial remnant speed, and maximum charges.",
+   "vi": "Tăng tầm dùng, tốc độ bay ban đầu của remnant và số lượt tối đa."
+  },
+  "ember_spirit_fire_remnant:shard": {
+   "en": "If an enemy hero dies near Ember Spirit, a Fire Remnant charge will be replenished. Additionally, when Ember Spirit dies a Fire Remnant is spawned at his location.",
+   "vi": "Nếu hero địch chết gần Ember Spirit, hồi lại một lượt Fire Remnant. Ngoài ra khi Ember Spirit chết, một Fire Remnant xuất hiện tại chỗ anh ta."
+  },
+  "ember_spirit_immolation:shard": {
+   "en": "Grants Fire Remnants the current level of Immolation, and increases the damage per second and radius.",
+   "vi": "Fire Remnant có Immolation theo cấp hiện tại, đồng thời tăng sát thương mỗi giây và bán kính."
+  },
+  "enchantress_bunny_hop:shard_new": {
+   "en": "Leaps backward, dodges incoming projectiles, and launches an Impetus attack on the %attack_targets% furthest enemy units within Enchantress' attack range + %bonus_attack_range%.",
+   "vi": "Nhảy lùi về sau, né đạn đang bay tới và bắn đòn Impetus vào %attack_targets% kẻ địch xa nhất trong tầm đánh của Enchantress cộng %bonus_attack_range%."
+  },
+  "enchantress_enchant:scepter": {
+   "en": "Enchantress can control multiple creeps at a time.",
+   "vi": "Enchantress điều khiển được nhiều lính cùng lúc."
+  },
+  "enchantress_little_friends:scepter_new": {
+   "en": "Enchantress roots an enemy unit. All creeps, ally, enemy and neutral within a radius will gain bonus movement and attack speed and attack the chosen target for %duration% seconds.",
+   "vi": "Enchantress trói chân một kẻ địch. Mọi lính (phe ta, phe địch, rừng) trong bán kính được cộng tốc chạy, tốc đánh và tấn công mục tiêu đó trong %duration% giây."
+  },
+  "enigma_black_hole:scepter": {
+   "en": "Black Hole deals additional damage equivalent to %scepter_pct_damage%%% of the unit's Max Health per second and does a non-interrupting pull towards it in a %scepter_radius% AoE. Pulls at a rate of %scepter_drag_speed%.",
+   "vi": "Black Hole gây thêm sát thương mỗi giây bằng %scepter_pct_damage%%% máu tối đa của mục tiêu và hút nhẹ (không ngắt) mục tiêu trong vùng %scepter_radius% về tâm, tốc độ hút %scepter_drag_speed%."
+  },
+  "enigma_malefice:shard": {
+   "en": "Increases Malefice stun duration by %shard_bonus_stun_duration_tooltip%s and creates an Eidolon next to enemy Hero targets every instance of Malefice stun. These Eidolons will not multiply further.",
+   "vi": "Tăng %shard_bonus_stun_duration_tooltip% giây choáng của Malefice và tạo một Eidolon cạnh hero địch mỗi lần Malefice gây choáng. Các Eidolon này không tự nhân lên nữa."
+  },
+  "faceless_void_time_dilation:shard": {
+   "en": "Increases slow per stack. Provides Faceless Void with stacks that increase his attack and movement speed. Amount of stacks is equal to the total amount of Time Dilation stacks applied to enemies at the moment of the cast and linearly fades out over the duration.",
+   "vi": "Tăng mức làm chậm mỗi tầng. Faceless Void nhận số tầng bằng tổng tầng Time Dilation đang áp lên kẻ địch lúc dùng, mỗi tầng tăng tốc đánh và tốc chạy, giảm dần đều trong thời gian hiệu lực."
+  },
+  "faceless_void_time_walk:scepter": {
+   "en": "Applies a Time Lock to all units at the landing destination.",
+   "vi": "Gây Time Lock lên mọi mục tiêu ở điểm đáp."
+  },
+  "faceless_void_time_walk_reverse:scepter_new": {
+   "en": "Available for 1.5 seconds after landing Time Walk. If used in this period, you will reverse your time walk back to your previous cast location. Does not affect health or proc scepter hits.",
+   "vi": "Dùng được trong 1,5 giây sau khi Time Walk tới nơi: quay ngược về chỗ vừa Time Walk. Không ảnh hưởng máu và không kích hoạt đòn Scepter."
+  },
+  "furion_curse_of_the_forest:shard_new": {
+   "en": "Nature's Prophet and his treants curse enemies they attack, slowing them and dealing damage per second. Curses from different attackers stack. Each attacker's curse has an independent duration that can be refreshed by further attacks from the same unit that applied it.",
+   "vi": "Nature's Prophet và các treant của anh ta nguyền kẻ địch bị đánh, làm chậm và gây sát thương mỗi giây. Lời nguyền từ những kẻ đánh khác nhau cộng dồn. Mỗi lời nguyền có thời gian riêng, làm mới khi chính đơn vị đó đánh tiếp."
+  },
+  "furion_wrath_of_nature:scepter": {
+   "en": "Entangles all enemies it hits. Duration scales from %scepter_min_entangle_duration%s up to %scepter_max_entangle_duration%s seconds at max bounce.",
+   "vi": "Trói chân mọi kẻ địch trúng. Thời gian trói tăng từ %scepter_min_entangle_duration% giây lên tối đa %scepter_max_entangle_duration% giây ở lần nảy cuối."
+  },
+  "grimstroke_dark_portrait:scepter_new": {
+   "en": "Creates an ink illusion of a target enemy hero. Illusion is debuff immune, has %immunity_resist%%% magic resistance, and has bonus movement speed and attack damage.",
+   "vi": "Tạo ảo ảnh mực của một hero địch được chọn. Ảo ảnh miễn nhiễm hiệu ứng xấu, có %immunity_resist%%% kháng phép, được cộng tốc chạy và sát thương đánh."
+  },
+  "grimstroke_spirit_walk:shard": {
+   "en": "Ink Swell dispels the allied unit when cast. Causes Ink Swell to deal %shard_bonus_damage_pct%%% more damage and heal the target for %shard_heal_pct%%% of the damage Ink Swell deals.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Ink Swell giải hiệu ứng cho đồng minh khi dùng. Ink Swell gây thêm %shard_bonus_damage_pct%%% sát thương và hồi máu cho mục tiêu bằng %shard_heal_pct%%% sát thương Ink Swell gây ra.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "gyrocopter_homing_missile:shard": {
+   "en": "Homing Missiles now constantly fires the current level of Rocket Barrage in a %shard_radius% area of effect after %shard_delay% second of being cast. This Rocket Barrage prioritizes the Homing Missile target.",
+   "vi": "Sau %shard_delay% giây kể từ khi dùng, Homing Missile liên tục bắn Rocket Barrage theo cấp hiện tại trong vùng %shard_radius%. Rocket Barrage này ưu tiên mục tiêu của Homing Missile."
+  },
+  "gyrocopter_side_gunner_spawn_ability:scepter_new": {
+   "en": "Gyrocopter gains a Side Gunner that attacks enemy units in a %AbilityCastRange% unit radius every %sidegunner_fire_rate%s with his attack. Prioritizes furthest unit away within its range.",
+   "vi": "Gyrocopter có thêm Side Gunner tự bắn kẻ địch trong bán kính %AbilityCastRange% mỗi %sidegunner_fire_rate% giây bằng đòn đánh của mình. Ưu tiên mục tiêu xa nhất trong tầm."
+  },
+  "hoodwink_decoy:scepter_new": {
+   "en": "Hoodwink turns invisible, increasing her movement speed, and creates a decoy illusion that starts aiming a decreased damage Sharpshooter at the nearest enemy hero. If the illusion is attacked or hit by a targeted ability, it is destroyed and it throws a lesser bushwhack towards the enemy.",
+   "vi": "Hoodwink tàng hình, tăng tốc chạy và tạo ảo ảnh mồi bắt đầu ngắm Sharpshooter (giảm sát thương) vào hero địch gần nhất. Nếu ảo ảnh bị đánh hoặc trúng phép chỉ định, nó biến mất và ném một Bushwhack yếu hơn về phía kẻ địch."
+  },
+  "hoodwink_hunters_boomerang:shard_new": {
+   "en": "Tosses a boomerang in an arc. Upon contact, it returns to Hoodwink.  The boomerang will deal damage as it passes through or hits enemies, and apply a debuff that causes affected enemies to be slowed and be more vulnerable to spell damage.",
+   "vi": "Ném boomerang theo đường cong, chạm vào thì quay về Hoodwink. Boomerang gây sát thương khi bay qua hoặc trúng kẻ địch, và gây hiệu ứng làm chậm, tăng sát thương phép nhận vào."
+  },
+  "hoodwink_sharpshooter:scepter": {
+   "en": "Increases arrow speed and movement speed slow.",
+   "vi": "Tăng tốc bay mũi tên và mức làm chậm tốc chạy."
+  },
+  "huskar_berserkers_blood:shard": {
+   "en": "Huskar can activate Berserker's Blood for a health cost to cauterize himself. Dispels Huskar, then after a delay, heals for the amount of health consumed plus an additional bonus per debuff dispelled.<br/><br/>DISPEL TYPE: Basic Dispel",
+   "vi": "Huskar kích hoạt Berserker's Blood bằng cách tốn máu để tự cầm máu: giải hiệu ứng cho Huskar, sau một lúc hồi lại lượng máu đã tốn cộng thêm theo mỗi hiệu ứng xấu được giải.<br/><br/>LOẠI GIẢI: Giải cơ bản"
+  },
+  "huskar_burning_spear:scepter": {
+   "en": "Burning Spears launches an additional %multishot_targets% spears onto random enemies within Huskar's attack range.",
+   "vi": "Burning Spears bắn thêm %multishot_targets% ngọn giáo vào kẻ địch ngẫu nhiên trong tầm đánh của Huskar.",
+   "plain": "Burning Spears bắn thêm ngọn giáo vào kẻ địch ngẫu nhiên trong tầm đánh của Huskar."
+  },
+  "huskar_life_break:scepter": {
+   "en": "Forces the enemy target to attack Huskar and increases cast range.",
+   "vi": "Buộc kẻ địch bị chọn phải đánh Huskar và tăng tầm dùng."
+  },
+  "invoker_emp:shard": {
+   "en": "Increases damage for each point of mana drained by EMP and pulls enemy units into the EMP's center at %drag_speed% units per second.",
+   "vi": "Tăng sát thương theo mỗi điểm mana EMP đốt được và hút kẻ địch về tâm EMP với tốc độ %drag_speed% mỗi giây."
+  },
+  "invoker_emp_ad:shard": {
+   "en": "Increases damage for each point of mana drained by EMP and pulls enemy units into the EMP's center at %shard_drag_speed% units per second.",
+   "vi": "Tăng sát thương theo mỗi điểm mana EMP đốt được và hút kẻ địch về tâm EMP với tốc độ %shard_drag_speed% mỗi giây."
+  },
+  "invoker_exort:scepter": {
+   "en": "Grants %scepter_bonus_levels% current and max level.",
+   "vi": "Tăng %scepter_bonus_levels% cấp hiện tại và cấp tối đa."
+  },
+  "invoker_ghost_walk:shard": {
+   "en": "Ghost Walk now also applies %ice_wall_damage_multiplier%x the Ice Wall Damage Per Second to enemy heroes in its area of effect.",
+   "vi": "Ghost Walk gây thêm sát thương bằng %ice_wall_damage_multiplier% lần sát thương mỗi giây của Ice Wall lên hero địch trong vùng."
+  },
+  "invoker_ice_wall:scepter": {
+   "en": "Ice Wall becomes Ice Floe, Vector Targeted. After a delay, Ice Floe appears as a %wall_width% width Ice Wall. Enemy heroes in its area for longer than %root_delay% seconds become rooted and take magic damage based on <font color='#7998b5'>Quas</font>.",
+   "vi": "Ice Wall thành Ice Floe, chỉ định theo hướng (vector). Sau một lúc, Ice Floe hiện ra thành bức tường băng rộng %wall_width%. Hero địch đứng trong vùng quá %root_delay% giây bị trói chân và mất máu phép theo cấp Quas."
+  },
+  "invoker_quas:scepter": {
+   "en": "Grants %scepter_bonus_levels% current and max level.",
+   "vi": "Tăng %scepter_bonus_levels% cấp hiện tại và cấp tối đa."
+  },
+  "invoker_sun_strike:scepter": {
+   "en": "Creates a Cataclysm when Sun Strike is double tapped. Puts it on a %cataclysm_cooldown% second cooldown. Creates %cataclysm_count% visible %cataclysm_damage_pct%%% damage Sun Strikes within %cataclysm_min_range%-%cataclysm_max_range% range of each enemy hero.",
+   "vi": "Bấm đúp Sun Strike để tạo Cataclysm, khiến Sun Strike hồi %cataclysm_cooldown% giây. Tạo %cataclysm_count% Sun Strike nhìn thấy được, mỗi cái gây %cataclysm_damage_pct%%% sát thương, trong khoảng %cataclysm_min_range%-%cataclysm_max_range% quanh mỗi hero địch."
+  },
+  "invoker_sun_strike:shard": {
+   "en": "If Sun Strike damages an enemy Hero, a Forge Spirit of current level is created at the location.",
+   "vi": "Nếu Sun Strike trúng hero địch, tạo một Forge Spirit theo cấp hiện tại tại chỗ đó."
+  },
+  "invoker_sun_strike_ad:scepter": {
+   "en": "Adds Cataclysm. Launched when Sun Strike is double tapped. Puts it on a %cataclysm_cooldown% second cooldown. Creates %cataclysm_count% visible Sun Strikes within %cataclysm_min_range%-%cataclysm_max_range% range of each enemy hero.",
+   "vi": "Thêm Cataclysm: tung khi bấm đúp Sun Strike, khiến Sun Strike hồi %cataclysm_cooldown% giây. Tạo %cataclysm_count% Sun Strike nhìn thấy được trong khoảng %cataclysm_min_range%-%cataclysm_max_range% quanh mỗi hero địch."
+  },
+  "invoker_tornado:scepter": {
+   "en": "Tornado spawns twisters along its path. They persist for Tornado's duration plus additional time based on <font color='#7998b5'>Quas</font>, dealing damage based on <font color='#d671a9'>Wex</font> in a %twister_radius% radius every %twister_tick_rate% seconds. (half damage to creeps.)",
+   "vi": "Tornado tạo các cơn lốc nhỏ dọc đường đi. Chúng tồn tại bằng thời gian của Tornado cộng thêm theo cấp Quas, gây sát thương theo cấp Wex trong bán kính %twister_radius% mỗi %twister_tick_rate% giây (lính nhận một nửa)."
+  },
+  "invoker_wex:scepter": {
+   "en": "Grants %scepter_bonus_levels% current and max level.",
+   "vi": "Tăng %scepter_bonus_levels% cấp hiện tại và cấp tối đa."
+  },
+  "jakiro_liquid_fire:shard": {
+   "en": "Jakiro's Liquid Fire has no mana cost and no longer shares a cooldown with Liquid Frost.",
+   "vi": "Liquid Fire của Jakiro không tốn mana và không còn dùng chung hồi chiêu với Liquid Frost."
+  },
+  "jakiro_liquid_ice:shard": {
+   "en": "Jakiro's Liquid Frost has no mana cost and no longer shares a cooldown with Liquid Fire.",
+   "vi": "Liquid Frost của Jakiro không tốn mana và không còn dùng chung hồi chiêu với Liquid Fire."
+  },
+  "jakiro_macropyre:scepter": {
+   "en": "Increases Macropyre duration and causes it to deal Pure damage. Jakiro emits two walls of ice along the edges of the Macropyre that slow any enemies trying to cross them by %ice_edge_movement_slow%%%.",
+   "vi": "Tăng thời gian Macropyre và chuyển thành sát thương Thuần (Pure). Jakiro tạo hai bức tường băng dọc hai mép Macropyre, làm chậm %ice_edge_movement_slow%%% kẻ địch cố vượt qua."
+  },
+  "juggernaut_blade_fury:scepter": {
+   "en": "Allows Juggernaut to attack his enemies during Blade Fury even while moving. These attacks deal %scepter_attack_damage_pct%%% damage and Item Potency.",
+   "vi": "Juggernaut đánh được kẻ địch trong Blade Fury kể cả khi đang di chuyển. Các đòn này gây %scepter_attack_damage_pct%%% sát thương và hiệu lực vật phẩm."
+  },
+  "juggernaut_healing_ward:shard": {
+   "en": "Increases ward healing and health.",
+   "vi": "Tăng lượng hồi máu và máu của ward."
+  },
+  "keeper_of_the_light_radiant_bind:shard": {
+   "en": "Grants %AbilityCharges% charges.",
+   "vi": "Cho %AbilityCharges% lượt dùng."
+  },
+  "keeper_of_the_light_spirit_form:shard": {
+   "en": "Increases illuminate heal.",
+   "vi": "Tăng lượng hồi máu của Illuminate."
+  },
+  "keeper_of_the_light_will_o_wisp:scepter_new": {
+   "en": "Summons Ignis Fatuus at the targeted area. Alternates on and off, drawing enemies closer with its mesmerising flicker.",
+   "vi": "Gọi Ignis Fatuus tại vùng chỉ định. Đèn lúc sáng lúc tắt, hút kẻ địch lại gần bằng ánh chập chờn mê hoặc."
+  },
+  "kez_kazurai_katana:shard": {
+   "en": "Kez lifesteals %lifesteal_pct%%% from the impale. If the impale comes from behind the target, the target is stunned. Increases max burst stacks.",
+   "vi": "Kez hút máu %lifesteal_pct%%% từ cú xiên. Nếu xiên từ phía sau mục tiêu, mục tiêu bị choáng. Tăng số tầng bùng nổ tối đa."
+  },
+  "kez_shodo_sai:shard": {
+   "en": "Parrying creates a stronger Mark that deals additional stun and critical damage.",
+   "vi": "Đỡ đòn (parry) tạo dấu ấn mạnh hơn, gây thêm choáng và sát thương chí mạng."
+  },
+  "kez_switch_weapons:scepter": {
+   "en": "Casting a weapon ability that would set its alternate weapon ability on cooldown does not do so if it's the first one used within %scepter_cooldown_timer% seconds after casting Switch Discipline or if it was already on cooldown.<br><br>Casting any weapon ability refreshes the cooldown of Switch Discipline.",
+   "vi": "Dùng một kỹ năng vũ khí mà lẽ ra khiến kỹ năng của vũ khí kia hồi chiêu sẽ không làm vậy nếu đó là kỹ năng đầu tiên dùng trong %scepter_cooldown_timer% giây sau Switch Discipline, hoặc nếu kỹ năng kia vốn đang hồi.<br><br>Dùng bất kỳ kỹ năng vũ khí nào cũng làm mới hồi chiêu của Switch Discipline."
+  },
+  "kunkka_ghostship:scepter": {
+   "en": "Ghostship creates a fleet of %fleet_count% ships at the target point on a %fleet_interval% second interval. Each ship now also fires %num_cannon_volleys% waves of cannonballs from the port and starboard side, plus %forward_cannon_count% straight ahead, that deal %cannon_ball_damage_pct%%% of Ghostship's damage as they pass through enemies.",
+   "vi": "Ghostship tạo hạm đội %fleet_count% tàu tại điểm chỉ định, cách nhau %fleet_interval% giây. Mỗi tàu bắn %num_cannon_volleys% loạt đạn pháo từ hai mạn và %forward_cannon_count% phát thẳng phía trước, mỗi viên gây %cannon_ball_damage_pct%%% sát thương của Ghostship khi bay qua kẻ địch."
+  },
+  "kunkka_tidal_wave:shard_new": {
+   "en": "Releases a Tidal Wave that spawns behind Kunkka. Deals damage and drags enemies along it. Enemies cannot attack while being dragged.",
+   "vi": "Tạo Tidal Wave xuất hiện phía sau Kunkka, gây sát thương và cuốn kẻ địch theo. Kẻ địch bị cuốn không đánh được."
+  },
+  "largo_amphibian_rhapsody:scepter": {
+   "en": "Largo can play two songs per beat by strumming both at the same time.",
+   "vi": "Largo chơi được hai bài mỗi nhịp bằng cách gảy cả hai cùng lúc."
+  },
+  "largo_encore:shard": {
+   "en": "Whenever Largo applies a Unit Target buff to a friendly hero, he also gets the buff.<br><br>If Largo targets himself, the buff is also applied to the nearest allied hero within the cast range of the targeted ability.",
+   "vi": "Mỗi khi Largo áp hiệu ứng có lợi chỉ định mục tiêu lên hero đồng minh, anh ta cũng nhận hiệu ứng đó.<br><br>Nếu Largo tự nhắm bản thân, hiệu ứng cũng áp lên hero đồng minh gần nhất trong tầm dùng của kỹ năng."
+  },
+  "largo_song_fight_song:scepter": {
+   "en": "Deals additional %damage_per_stack% magic damage per Groovin' stack when this song is used in double-strumming.",
+   "vi": "Gây thêm %damage_per_stack% sát thương phép cho mỗi tầng Groovin' khi bài này được dùng trong lượt gảy đôi."
+  },
+  "legion_commander_duel:scepter": {
+   "en": "When Legion Commander wins a duel, Press the Attack is automatically triggered around her.",
+   "vi": "Khi Legion Commander thắng một trận Duel, Press the Attack tự kích hoạt quanh cô."
+  },
+  "legion_commander_overwhelming_odds:shard": {
+   "en": "Overwhelming Odds has larger radius and grants an all damage barrier based on the damage it deals to enemy heroes.",
+   "vi": "Overwhelming Odds có bán kính lớn hơn và tạo khiên chặn mọi loại sát thương theo lượng sát thương gây lên hero địch."
+  },
+  "legion_commander_press_the_attack:scepter": {
+   "en": "Increases movement speed and becomes an %radius% area of effect ability, and always affects Legion Commander when used.",
+   "vi": "Tăng tốc chạy, thành kỹ năng vùng bán kính %radius% và luôn tác dụng lên Legion Commander khi dùng."
+  },
+  "leshrac_greater_lightning_storm:scepter_new": {
+   "en": "Leshrac emits an aura that disarms and constantly dispels nearby enemy units. Leshrac also constantly dispels himself.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Leshrac toả hào quang cấm đánh và liên tục giải hiệu ứng có lợi của kẻ địch gần đó. Leshrac cũng liên tục tự giải hiệu ứng cho mình.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "leshrac_split_earth:shard": {
+   "en": "Causes Split Earth to repeat in the same location %shard_max_count% additional times, with a %shard_secondary_delay% second delay between each one. Each time the radius increases by %shard_radius_increase%. Split Earth echo location is visible to both teams.",
+   "vi": "Split Earth lặp lại thêm %shard_max_count% lần tại cùng chỗ, cách nhau %shard_secondary_delay% giây. Mỗi lần bán kính tăng %shard_radius_increase%. Vị trí lặp lại cả hai đội đều thấy."
+  },
+  "lich_ice_spire:shard_new": {
+   "en": "Creates an Ice Spire at the target spot, slowing enemies around it. When destroyed it will create a Frost Blast around it.<br><br>Chain Frost can be cast on the Spire and can bounce to the Spire and damage the spire by 1 pip if there are no other enemies in range.<br><br>Lich can cast Frost Shield on the Spire. Each Frost Shield tick will heal the spire by 1 pip.",
+   "vi": "Tạo Ice Spire tại điểm chỉ định, làm chậm kẻ địch xung quanh. Khi bị phá sẽ tạo Frost Blast quanh nó.<br><br>Chain Frost dùng được lên Spire và nảy sang Spire, trừ 1 nấc máu của Spire nếu không còn kẻ địch nào trong tầm.<br><br>Lich dùng được Frost Shield lên Spire. Mỗi nhịp Frost Shield hồi cho Spire 1 nấc."
+  },
+  "lich_sinister_gaze:scepter": {
+   "en": "Sinister Gaze becomes an Area of Effect ability, affecting units within a radius of %aoe_scepter% in the target area. Sinister Gaze allows Lich to cast other abilities while channeling it.",
+   "vi": "Sinister Gaze thành kỹ năng vùng, tác dụng lên mục tiêu trong bán kính %aoe_scepter% tại vùng chỉ định. Lich dùng được kỹ năng khác trong lúc vận Sinister Gaze."
+  },
+  "life_stealer_infest:scepter": {
+   "en": "Increases cast range and reduces cooldown to %bonus_AbilityCooldown%s.  Infest may target enemy heroes for a short duration, attacking them from the inside while increasing Lifestealer's regeneration rate.",
+   "vi": "Tăng tầm dùng và giảm hồi chiêu còn %bonus_AbilityCooldown% giây. Infest nhắm được hero địch trong thời gian ngắn, tấn công từ bên trong đồng thời tăng tốc hồi máu của Lifestealer."
+  },
+  "life_stealer_infest:shard": {
+   "en": "Infest explosion applies a %dot_duration%s duration Open Wounds to enemies in the damage radius. Consuming a creep with Infest drenches enemies in blood which deals damage over time based on the host's remaining health.",
+   "vi": "Vụ nổ của Infest gây Open Wounds %dot_duration% giây lên kẻ địch trong vùng sát thương. Nuốt lính bằng Infest sẽ phun máu lên kẻ địch, gây sát thương theo thời gian theo lượng máu còn lại của vật chủ."
+  },
+  "lina_flame_cloak:scepter_new": {
+   "en": "Grants Lina unobstructed movement and increases her spell damage and magic resistance.",
+   "vi": "Lina đi xuyên vật cản, tăng sát thương phép và kháng phép."
+  },
+  "lina_laguna_blade:shard": {
+   "en": "Casting Laguna Blade temporarily supercharges Lina, granting her stacks of Fiery Soul.",
+   "vi": "Dùng Laguna Blade nạp năng lượng tạm thời cho Lina, cho thêm tầng Fiery Soul."
+  },
+  "lion_finger_of_death:scepter": {
+   "en": "Finger of Death gains area of effect damage on the initial cast, and increases duration and cleave damage on its subsequent melee attacks.",
+   "vi": "Finger of Death gây sát thương theo vùng ở lần dùng đầu, đồng thời tăng thời gian và sát thương chém lan của các đòn đánh cận chiến sau đó."
+  },
+  "lion_mana_drain:shard": {
+   "en": "Causes Mana Drain to affect up to %shard_bonus_targets% additional enemies and increases break distance. Lion becomes Debuff Immune with %magic_resist%%% magic resistance while channeling.",
+   "vi": "Mana Drain tác dụng thêm tối đa %shard_bonus_targets% kẻ địch và tăng khoảng cách đứt dây. Lion miễn nhiễm hiệu ứng xấu và có %magic_resist%%% kháng phép khi đang vận."
+  },
+  "lone_druid_entangle:scepter": {
+   "en": "Entangle applies %hits_required% stacks to enemy heroes in the area and has increased radius. Enemies no longer have protection from gaining stacks while Entangled.",
+   "vi": "Entangle gây %hits_required% tầng lên hero địch trong vùng và có bán kính lớn hơn. Kẻ địch không còn được bảo vệ khỏi việc nhận tầng khi đang bị Entangle."
+  },
+  "lone_druid_savage_roar:shard": {
+   "en": "Applies a basic dispel and grants allies in an area around the caster bonus movement and attack speed. Replicates between Lone Druid and Spirit Bear regardless of castability on the other.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Giải hiệu ứng cơ bản và cộng tốc chạy, tốc đánh cho đồng minh quanh người dùng. Tác dụng cho cả Lone Druid và Spirit Bear dù bên kia có dùng được hay không.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "lone_druid_spirit_bear_fetch:shard_new": {
+   "en": "Grabs the Target Ally, Enemy or Rune, and uncontrollably drags them towards Lone Druid for the duration. Enemies receive damage every %tick_rate%s. When dragging a unit, they are Rooted. ",
+   "vi": "Tóm đồng minh, kẻ địch hoặc rune được chọn và kéo không cưỡng lại được về phía Lone Druid trong thời gian hiệu lực. Kẻ địch mất máu mỗi %tick_rate% giây. Đơn vị bị kéo cũng bị trói chân."
+  },
+  "lone_druid_spirit_bear_summon_druid:scepter_new": {
+   "en": "If Lone Druid were to die while the Spirit Bear is alive and within %attack_leash_range_tooltip% range of him, he is not killed. His spirit is stored with the Spirit Bear until the druid is summoned with an active cast of this ability. Killing the Spirit Bear while it keeps Lone Druid's spirit will kill the druid as well.<br><br>Passively increases the Spirit Bear's attack leash range by %bonus_attack_leash_range%.",
+   "vi": "Nếu Lone Druid chết trong khi Spirit Bear còn sống và ở trong khoảng %attack_leash_range_tooltip% quanh anh ta, anh ta không chết. Linh hồn được giữ trong Spirit Bear cho tới khi gọi druid về bằng cách dùng kỹ năng này. Giết Spirit Bear khi nó đang giữ linh hồn thì druid cũng chết.<br><br>Nội tại: tăng %bonus_attack_leash_range% phạm vi đánh của Spirit Bear quanh chủ."
+  },
+  "lone_druid_spirit_link:scepter": {
+   "en": "Lone Druid severs his link to his Spirit Bear, and connects to the target allied hero, sharing the Spirit Link bonuses with them for %duration%s. Armor sharing and attack speed are increased by %active_bonus%%%. Damage done by the ally heals Lone Druid, as well as the other way around.<br><br> The Spirit Bear is feared for the duration of the transformation, unless he has his own Aghanim's Scepter.",
+   "vi": "Lone Druid cắt liên kết với Spirit Bear và nối với hero đồng minh được chọn, chia sẻ hiệu ứng Spirit Link với họ trong %duration% giây. Lượng giáp chia sẻ và tốc đánh tăng %active_bonus%%%. Sát thương đồng minh gây ra hồi máu cho Lone Druid và ngược lại.<br><br>Spirit Bear bị hoảng sợ (Fear) trong thời gian biến hình, trừ khi nó có Aghanim's Scepter riêng."
+  },
+  "luna_eclipse:scepter": {
+   "en": "Allows Luna to cast Eclipse on an allied unit or herself and have its effects follow them, or cast it on an area. Increases total beams, reduces duration, removes the limit on beams per unit, and makes the beams appear twice as fast.",
+   "vi": "Luna dùng được Eclipse lên đồng minh hoặc bản thân và hiệu ứng đi theo họ, hoặc dùng lên một vùng. Tăng tổng số tia, giảm thời gian, bỏ giới hạn số tia mỗi mục tiêu và tia rơi nhanh gấp đôi."
+  },
+  "luna_lucent_beam:shard": {
+   "en": "Grants Luna an attack damage bonus buff every time an enemy hero is hit by Lucent Beam. Lucent Beams created by Eclipse grant %damage_buff_from_eclipse_pct%%% of the damage amount.",
+   "vi": "Mỗi khi hero địch trúng Lucent Beam, Luna được cộng sát thương đánh. Lucent Beam do Eclipse tạo cho %damage_buff_from_eclipse_pct%%% lượng cộng đó.",
+   "plain": "Mỗi khi hero địch trúng Lucent Beam, Luna được cộng sát thương đánh. Lucent Beam do Eclipse tạo cho một phần lượng cộng đó."
+  },
+  "luna_lunar_orbit:shard": {
+   "en": "Increases damage reduction. While active, Luna gains %bonus_movement_speed%%% bonus movement speed.",
+   "vi": "Tăng giảm sát thương nhận vào. Khi bật, Luna được thêm %bonus_movement_speed%%% tốc chạy."
+  },
+  "lycan_summon_wolves:shard": {
+   "en": "Increases the number of wolves summoned. Grants all summoned wolves the ability Hightail, an active ability that gives them phased movement, evasion, movespeed, and attack speed.",
+   "vi": "Tăng số sói được gọi. Mọi con sói có kỹ năng Hightail: chủ động đi xuyên vật cản, né đòn, tăng tốc chạy và tốc đánh."
+  },
+  "lycan_wolf_bite:scepter_new": {
+   "en": "Lycan bites an allied hero or creep-hero, granting them Shapeshift properties. While shapeshifted this way, the target counts as a unit under Lycan's control for Pack Hunter.",
+   "vi": "Lycan cắn một hero hoặc lính-hero đồng minh, cho họ tính chất Shapeshift. Khi biến hình theo cách này, mục tiêu được tính là đơn vị do Lycan điều khiển đối với Pack Hunter."
+  },
+  "magnataur_greater_shockwave:scepter_new": {
+   "en": ".",
+   "vi": "."
+  },
+  "magnataur_horn_toss:scepter_new": {
+   "en": "Magnus tosses any enemies in front of him, launching them to his rear. Enemies take damage, spend %air_duration% seconds in the air, and are stunned while in the air and an additional amount of time after landing.",
+   "vi": "Magnus hất mọi kẻ địch phía trước ra sau lưng. Kẻ địch mất máu, bay trên không %air_duration% giây, bị choáng khi ở trên không và thêm một lúc sau khi tiếp đất."
+  },
+  "magnataur_skewer:shard": {
+   "en": "Increases range and deals additional damage when skewering enemies into trees or cliffs.",
+   "vi": "Tăng tầm và gây thêm sát thương khi xiên kẻ địch vào cây hoặc vách núi."
+  },
+  "marci_companion_run:shard": {
+   "en": "Increases damage. Rebound can be cast on enemies, and causes Marci to also get the speed boost when she casts it.",
+   "vi": "Tăng sát thương. Rebound dùng được lên kẻ địch, và Marci cũng được tăng tốc khi dùng."
+  },
+  "marci_unleash:scepter": {
+   "en": "Reduces Unleash cooldown by %scepter_cooldown_reduction% seconds and causes Unleash to apply a basic dispel on Marci. While Unleash is Active, all of Marci's abilities unleash pulses when cast. All of Marci's unleash pulses will silence units for %pulse_silence_duration% seconds.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Giảm %scepter_cooldown_reduction% giây hồi chiêu Unleash và Unleash giải hiệu ứng cơ bản cho Marci. Khi Unleash đang bật, mọi kỹ năng của Marci đều phát xung khi dùng. Mọi xung của Marci gây câm lặng %pulse_silence_duration% giây.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "mars_arena_of_blood:scepter": {
+   "en": "Lowers cooldown by %bonus_AbilityCooldown%s and increases duration. If an enemy is killed in the Arena, Mars and all of his allies inside the Arena restore %arena_kill_buff_heal_pct%%%  of their max health and mana and get a %arena_kill_buff_damage_pct%%%  attack damage buff for %arena_kill_buff_duration%s. This effect stacks.",
+   "vi": "Giảm %bonus_AbilityCooldown% giây hồi chiêu và tăng thời gian. Nếu có kẻ địch bị hạ trong Arena, Mars và mọi đồng minh trong Arena hồi %arena_kill_buff_heal_pct%%% máu và mana tối đa, được tăng %arena_kill_buff_damage_pct%%% sát thương đánh trong %arena_kill_buff_duration% giây. Hiệu ứng cộng dồn."
+  },
+  "mars_bulwark:scepter": {
+   "en": "Creates %soldier_count% invulnerable soldiers on both sides of Mars front while Bulwark is toggled on. Soldiers move alongside Mars, dealing his attacks that have bonus damage, knock back and slow approaching enemies. An enemy can only be attacked by one soldier at a time.",
+   "vi": "Tạo %soldier_count% lính bất tử hai bên phía trước Mars khi bật Bulwark. Lính đi theo Mars, đánh bằng đòn của Mars kèm sát thương cộng thêm, đẩy lùi và làm chậm kẻ địch lao tới. Mỗi kẻ địch chỉ bị một lính đánh cùng lúc.",
+   "plain": "Tạo lính bất tử hai bên phía trước Mars khi bật Bulwark. Lính đi theo Mars, đánh bằng đòn của Mars kèm sát thương cộng thêm, đẩy lùi và làm chậm kẻ địch lao tới. Mỗi kẻ địch chỉ bị một lính đánh cùng lúc."
+  },
+  "mars_spear:shard": {
+   "en": "Spear of Mars impales up to %max_impale_targets% heroes and leaves a fire trail behind that deals damage over time and slows movement speed.",
+   "vi": "Spear of Mars xiên tối đa %max_impale_targets% hero và để lại vệt lửa phía sau, gây sát thương theo thời gian và làm chậm tốc chạy."
+  },
+  "medusa_cold_blooded:shard_new": {
+   "en": "When Medusa is targeted with a spell, a single-target Mystic Snake is sent back towards the enemy that turns them into stone for %stone_form_scepter_base_tooltip%s.",
+   "vi": "Khi Medusa bị nhắm bằng phép, một Mystic Snake đơn mục tiêu bay ngược về kẻ dùng phép, hoá đá chúng trong %stone_form_scepter_base_tooltip% giây."
+  },
+  "medusa_split_shot:scepter": {
+   "en": "Allows on-hit effects to apply to the secondary attacks from Split Shot. Increases arrow count.",
+   "vi": "Hiệu ứng khi đánh trúng áp dụng cả cho các mũi tên phụ của Split Shot. Tăng số mũi tên."
+  },
+  "meepo_divided_we_stand:shard": {
+   "en": "Divided We Stand can be cast to pick up the target friendly Meepo or creep, disarming Meepo and disabling them. Use the sub-ability to throw the carried unit at the target, dealing damage and slowing enemies within %radius_tooltip% radius of the impact.<br><br>If the carried target is a Meepo, it shares damage with the carrier. The carried target will be dropped if not thrown in time.",
+   "vi": "Dùng Divided We Stand để nhấc một Meepo hoặc lính đồng minh lên, Meepo bị cấm đánh và mục tiêu bị vô hiệu. Dùng kỹ năng phụ để ném mục tiêu đang mang về điểm chỉ định, gây sát thương và làm chậm kẻ địch trong bán kính %radius_tooltip% quanh chỗ rơi.<br><br>Nếu mục tiêu là Meepo thì chia sẻ sát thương với người mang. Không ném kịp thì mục tiêu bị thả xuống."
+  },
+  "meepo_fling_release:shard_new": {
+   "en": "Throws the Meepo or creep carried by Divided We Stand at the target, dealing damage in a %impact_radius% radius and slowing on impact.<br><br>If the carried target is a Meepo, it shares damage with the carrier. The carried target will be dropped after %hold_duration% seconds.",
+   "vi": "Ném Meepo hoặc lính đang mang bằng Divided We Stand vào mục tiêu, gây sát thương trong bán kính %impact_radius% và làm chậm khi rơi.<br><br>Nếu mục tiêu là Meepo thì chia sẻ sát thương với người mang. Mục tiêu tự rơi xuống sau %hold_duration% giây."
+  },
+  "meepo_megameepo_fling:scepter_new": {
+   "en": "In MegaMeepo form, Meepo flings the topmost meepo towards a target within a %AbilityCastRange% range, dealing damage and slowing their movement speed.",
+   "vi": "Ở dạng MegaMeepo, Meepo ném Meepo trên cùng vào mục tiêu trong khoảng %AbilityCastRange%, gây sát thương và làm chậm tốc chạy."
+  },
+  "meepo_petrify:scepter_new": {
+   "en": "Digs into the ground for a short duration, dispelling Meepo and causing him to become invulnerable and untargetable for %duration%s. Restores %hp_restore%%% of his max health over that duration.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Chui xuống đất một lúc, giải hiệu ứng cho Meepo, khiến Meepo bất tử và không bị nhắm tới trong %duration% giây. Hồi %hp_restore%%% máu tối đa trong thời gian đó.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "mirana_arrow:scepter": {
+   "en": "Causes Sacred Arrow to release a Starstorm on enemies along the travel path of the primary arrow, releasing a second Starstorm that deals less damage to the impacted unit.",
+   "vi": "Sacred Arrow tung Starstorm lên kẻ địch dọc đường bay của mũi tên chính, và tung thêm một Starstorm thứ hai gây ít sát thương hơn lên mục tiêu bị trúng."
+  },
+  "mirana_celestial_quiver:shard": {
+   "en": "Grants %quiver_restore% temporary Charges while Leap's buff is active.",
+   "vi": "Cho %quiver_restore% lượt tạm thời khi đang có hiệu ứng Leap."
+  },
+  "mirana_leap:shard": {
+   "en": "Grants +%additional_charges% Leap charge.",
+   "vi": "Thêm %additional_charges% lượt Leap."
+  },
+  "monkey_king_boundless_strike:shard": {
+   "en": "Boundless Strike applies Primal Spring with %spring_channel_pct%%% of the max channeling duration power to enemies along the staff and at the end of the staff. When Boundless Strike is set to alt-cast, Monkey King leaps to the target position and Primal Spring damage is dealt around the jump area instead.",
+   "vi": "Boundless Strike gây Primal Spring với %spring_channel_pct%%% sức mạnh của lần vận tối đa lên kẻ địch dọc cây gậy và ở đầu gậy. Khi bật cách dùng phụ (alt-cast), Monkey King nhảy tới vị trí mục tiêu và sát thương Primal Spring gây quanh chỗ đáp."
+  },
+  "monkey_king_wukongs_command:scepter": {
+   "en": "Spawns a monkey soldier near Monkey King at regular intervals. Soldiers do not spawn while invisible or on trees. Soldiers only attack buildings when Monkey King himself is nearby. Soldiers can now gain Jingu Mastery charges independently.",
+   "vi": "Định kỳ tạo một lính khỉ gần Monkey King. Không tạo lính khi đang tàng hình hoặc đứng trên cây. Lính chỉ đánh công trình khi Monkey King ở gần. Lính tự tích lượt Jingu Mastery riêng."
+  },
+  "morphling_morph_agi:shard": {
+   "en": "Morphling can shift attributes while stunned. Reduces mana cost.",
+   "vi": "Morphling chuyển đổi chỉ số được cả khi đang bị choáng. Giảm mana tiêu tốn."
+  },
+  "morphling_morph_str:shard": {
+   "en": "Morphling can shift attributes while stunned. Reduces mana cost.",
+   "vi": "Morphling chuyển đổi chỉ số được cả khi đang bị choáng. Giảm mana tiêu tốn."
+  },
+  "morphling_replicate:scepter": {
+   "en": "While Morph is active, every time Morphling casts a unit-targeted spell, %scepter_echo_count% lesser replicants appear one after another %scepter_echo_cast_delay% seconds apart, and cast it again at a nearby target, or the same target if no other valid targets are available. Every echo is weaker, dealing less damage, healing less health, and applying shorter buffs/debuffs than the previous one.",
+   "vi": "Khi đang Morph, mỗi lần Morphling dùng phép chỉ định mục tiêu, %scepter_echo_count% bản sao nhỏ lần lượt xuất hiện cách nhau %scepter_echo_cast_delay% giây và dùng lại phép đó lên một mục tiêu gần đó (hoặc chính mục tiêu cũ nếu không còn mục tiêu hợp lệ). Mỗi bản sao yếu dần: gây ít sát thương hơn, hồi ít máu hơn và hiệu ứng ngắn hơn bản trước."
+  },
+  "muerta_dead_shot:scepter": {
+   "en": "Dead Shot damage is increased. Dead Shot expands after it ricochets and pierces through enemy heroes as it fears them.",
+   "vi": "Tăng sát thương Dead Shot. Dead Shot nở rộng sau khi nảy và xuyên qua hero địch, làm chúng hoảng sợ (Fear)."
+  },
+  "muerta_pierce_the_veil:shard": {
+   "en": "Muerta gains %spell_lifesteal%%% Spell Lifesteal during Pierce the Veil.<br>While Pierce the Veil is active Muerta permanently gains %spell_amp_steal%%% spell amplification each time she kills an enemy Hero or they die in her vicinity. Bonus applies retroactively.",
+   "vi": "Muerta được %spell_lifesteal%%% hút máu bằng phép khi đang Pierce the Veil.<br>Trong lúc Pierce the Veil, mỗi khi Muerta hạ hero địch hoặc hero địch chết gần cô, cô được vĩnh viễn thêm %spell_amp_steal%%% khuếch đại phép. Cộng thêm áp dụng ngược cho cả những lần trước.",
+   "plain": "Muerta được hút máu bằng phép khi đang Pierce the Veil.<br>Trong lúc Pierce the Veil, mỗi khi Muerta hạ hero địch hoặc hero địch chết gần cô, cô được vĩnh viễn thêm khuếch đại phép (áp dụng ngược cho cả những lần trước)."
+  },
+  "muerta_spectral_slug:shard_new": {
+   "en": "Muerta shoots a spectral bullet at an enemy, dealing damage, knocking them back, and turning them ethereal for %duration%s - rendering them immune to physical damage and unable to attack. The target is slowed and %bonus_spell_damage_pct%%% more vulnerable to magic damage. Enemies will not be knocked out of Muerta's attack range.",
+   "vi": "Muerta bắn một viên đạn ma vào kẻ địch: gây sát thương, đẩy lùi và biến mục tiêu thành dạng hư ảnh (ethereal) trong %duration% giây — miễn sát thương vật lý và không đánh được. Mục tiêu bị làm chậm và nhận thêm %bonus_spell_damage_pct%%% sát thương phép. Kẻ địch không bị đẩy ra khỏi tầm đánh của Muerta."
+  },
+  "naga_siren_ensnare:scepter": {
+   "en": "Increases cast range and projectile speed.  Allows Ensnare to target and affect Debuff Immune units. Ensnare applies Break.",
+   "vi": "Tăng tầm dùng và tốc bay. Ensnare nhắm và tác dụng được lên mục tiêu miễn nhiễm hiệu ứng xấu. Ensnare gây vô hiệu nội tại (Break)."
+  },
+  "naga_siren_reel_in:scepter": {
+   "en": "Allows Reel In to affect Spell Immune units.",
+   "vi": "Reel In tác dụng cả lên mục tiêu miễn nhiễm phép."
+  },
+  "naga_siren_song_of_the_siren:shard": {
+   "en": "Allies in range of Song of the Siren recover a percentage of their health and mana per second.",
+   "vi": "Đồng minh trong vùng Song of the Siren hồi một phần trăm máu và mana mỗi giây."
+  },
+  "necrolyte_death_seeker:shard_new": {
+   "en": "Necrophos turns into a large Death Pulse towards the target unit's position. Once it arrives to the location, the Death Pulse spreads towards nearby enemies and allies.",
+   "vi": "Necrophos hoá thành một Death Pulse lớn lao tới vị trí mục tiêu. Tới nơi, Death Pulse lan ra kẻ địch và đồng minh gần đó."
+  },
+  "necrolyte_heartstopper_aura:scepter": {
+   "en": "Heartstopper Aura's Health Decay is increased by %heal_regen_to_damage%%% of Necrophos's current health regeneration.",
+   "vi": "Lượng mất máu của Heartstopper Aura tăng thêm %heal_regen_to_damage%%% tốc hồi máu hiện tại của Necrophos."
+  },
+  "nevermore_necromastery:scepter": {
+   "en": "Increases max souls.",
+   "vi": "Tăng số linh hồn tối đa."
+  },
+  "nevermore_requiem:scepter": {
+   "en": "Reduces cooldown and causes Requiem of Souls to return back to Shadow Fiend. The wave back to Shadow Fiend heals him for all the damage it dealt.",
+   "vi": "Giảm hồi chiêu và Requiem of Souls quay ngược về Shadow Fiend. Sóng quay về hồi máu cho Shadow Fiend bằng toàn bộ sát thương nó gây ra."
+  },
+  "nevermore_shadowraze1:shard": {
+   "en": "Cooldown reduced by %cooldown_reduction_on_hero_hit%s per enemy hero hit. Applies a stacking %movement_speed_debuff%%% movement speed debuff on enemies hit.",
+   "vi": "Giảm %cooldown_reduction_on_hero_hit% giây hồi chiêu cho mỗi hero địch trúng. Kẻ địch trúng bị giảm %movement_speed_debuff%%% tốc chạy, cộng dồn."
+  },
+  "nevermore_shadowraze2:shard": {
+   "en": "Cooldown reduced by %cooldown_reduction_on_hero_hit%s per enemy hero hit. Applies a stacking %movement_speed_debuff%%% movement speed debuff on enemies hit.",
+   "vi": "Giảm %cooldown_reduction_on_hero_hit% giây hồi chiêu cho mỗi hero địch trúng. Kẻ địch trúng bị giảm %movement_speed_debuff%%% tốc chạy, cộng dồn."
+  },
+  "nevermore_shadowraze3:shard": {
+   "en": "Cooldown reduced by %cooldown_reduction_on_hero_hit%s per enemy hero hit. Applies a stacking %movement_speed_debuff%%% movement speed debuff on enemies hit.",
+   "vi": "Giảm %cooldown_reduction_on_hero_hit% giây hồi chiêu cho mỗi hero địch trúng. Kẻ địch trúng bị giảm %movement_speed_debuff%%% tốc chạy, cộng dồn."
+  },
+  "night_stalker_heart_of_darkness:shard": {
+   "en": "Heart of Darkness now also applies to mana regeneration at night with the same values as health regeneration. Increases the duration of night time by %nighttime_increase%s.",
+   "vi": "Heart of Darkness tăng cả hồi mana vào ban đêm với mức như hồi máu. Kéo dài ban đêm thêm %nighttime_increase% giây."
+  },
+  "night_stalker_hunter_in_the_night:scepter": {
+   "en": "Increases bonus movement speed by %bonus_bonus_movement_speed_pct_night%%% and attack speed by %bonus_bonus_attack_speed_night%. Killing an enemy hero resets all basic ability cooldowns.",
+   "vi": "Ban đêm tăng thêm %bonus_bonus_movement_speed_pct_night%%% tốc chạy và %bonus_bonus_attack_speed_night% tốc đánh. Hạ hero địch làm mới hồi chiêu mọi kỹ năng cơ bản."
+  },
+  "night_stalker_hunter_in_the_night:shard": {
+   "en": "Hunter in the Night may be cast on a creep, instantly killing it and restoring some of Night Stalker's maximum health and mana. Cannot target ancients during the daytime.",
+   "vi": "Hunter in the Night dùng được lên lính, giết ngay lập tức và hồi một phần máu, mana tối đa cho Night Stalker. Ban ngày không dùng lên lính Ancient được."
+  },
+  "night_stalker_void:shard": {
+   "en": "Void now affects all units in a radius around the target.",
+   "vi": "Void tác dụng lên mọi đơn vị trong bán kính quanh mục tiêu."
+  },
+  "nyx_assassin_burrow:scepter_new": {
+   "en": "Nyx Assassin buries himself beneath the battlefield over a short duration. Once burrowed, Spiked Carapace instantly stuns nearby enemies when cast, the range of Mind Flare and Impale is increased, and Impale's cooldown is decreased. While burrowed, Nyx Assassin is stationary, unable to attack, and invisible. Nyx Assassin gains damage reduction from all damage sources, and Scarab Metabolism is always active at %scarab_metabolism_multiplier%x strength.",
+   "vi": "Nyx Assassin chui xuống đất trong một lúc ngắn. Khi đã chui: Spiked Carapace làm choáng ngay kẻ địch gần đó khi dùng, tăng tầm Mind Flare và Impale, giảm hồi chiêu Impale. Khi ở dưới đất Nyx đứng yên, không đánh được và tàng hình; được giảm sát thương từ mọi nguồn, và Scarab Metabolism luôn bật với sức mạnh gấp %scarab_metabolism_multiplier% lần."
+  },
+  "nyx_assassin_vendetta:shard": {
+   "en": "Decreases cooldown by %bonus_AbilityCooldown%s. For the first %free_pathing_duration%s of Vendetta, Nyx is hasted and has unobstructed pathing.",
+   "vi": "Giảm %bonus_AbilityCooldown% giây hồi chiêu. Trong %free_pathing_duration% giây đầu của Vendetta, Nyx được tăng tốc và đi xuyên vật cản."
+  },
+  "obsidian_destroyer_arcane_orb:scepter": {
+   "en": "Arcane Orb bounces to an additional target for %bounce_damage_reduction%%% less damage.",
+   "vi": "Arcane Orb nảy sang thêm một mục tiêu, sát thương giảm %bounce_damage_reduction%%%.",
+   "plain": "Arcane Orb nảy sang thêm một mục tiêu với sát thương giảm."
+  },
+  "obsidian_destroyer_astral_imprisonment:shard": {
+   "en": "Astral Imprisonment now deals damage in an area. Also allows allies to move at %allied_movement_speed_pct%%% movement speed during Astral Imprisonment (they are visible, but untargettable and can't perform any other actions).",
+   "vi": "Astral Imprisonment gây sát thương theo vùng. Đồng minh bị nhốt vẫn di chuyển được với %allied_movement_speed_pct%%% tốc chạy (vẫn bị thấy nhưng không bị nhắm tới và không làm được gì khác)."
+  },
+  "obsidian_destroyer_objurgation:scepter": {
+   "en": "Increases max mana to barrier. Damage that would bring Outworld Destroyer below %automatic_trigger_threshold%%% health is prevented. When that happens, Outworld Destroyer receives a strong dispel and gains an undispellable instance of Objurgation. This effect cannot occur more than once every %automatic_trigger_cd% seconds.",
+   "vi": "Tăng lượng mana tối đa chuyển thành khiên. Sát thương khiến Outworld Destroyer tụt dưới %automatic_trigger_threshold%%% máu bị chặn lại; khi đó Outworld Destroyer được giải mạnh và nhận một Objurgation không giải được. Hiệu ứng này tối đa một lần mỗi %automatic_trigger_cd% giây."
+  },
+  "ogre_magi_fireblast:scepter": {
+   "en": "Fireblast is refined, reducing cooldown by %bonus_AbilityCooldown%s and increasing cast speed by %bonus_cast_speed%%%.",
+   "vi": "Fireblast được tinh luyện: giảm %bonus_AbilityCooldown% giây hồi chiêu và tăng %bonus_cast_speed%%% tốc ra chiêu."
+  },
+  "ogre_magi_smash:shard_new": {
+   "en": "Creates a shield around the target ally, absorbing a percentage of the damage of next %attacks% attacks from enemy heroes. When damage is absorbed, a fireball is launched at the attacker. Can be cast on towers.",
+   "vi": "Tạo khiên quanh đồng minh được chọn, hấp thụ một phần sát thương của %attacks% đòn đánh kế tiếp từ hero địch. Mỗi lần hấp thụ, bắn một quả cầu lửa vào kẻ đánh. Dùng được lên trụ."
+  },
+  "ogre_magi_unrefined_fireblast:scepter_new": {
+   "en": "Blasts an enemy unit with a wave of fire, dealing %base_damage% + %str_multiplier%x Ogre's Strength in damage and stunning the target. Its mana cost is %scepter_mana%%% of Ogre Magi's current mana.",
+   "vi": "Phóng sóng lửa vào một kẻ địch, gây %base_damage% + %str_multiplier%x Sức mạnh của Ogre sát thương và làm choáng. Tốn %scepter_mana%%% mana hiện tại của Ogre Magi."
+  },
+  "omniknight_guardian_angel:scepter": {
+   "en": "Guardian Angel has global radius, affects buildings, and amplifies health restoration.",
+   "vi": "Guardian Angel có tác dụng toàn bản đồ, áp lên cả công trình và tăng hiệu quả hồi máu."
+  },
+  "omniknight_purification:shard": {
+   "en": "After a %recast_delay%s delay, the target is Purified again with %recast_effectiveness_pct%%% effectiveness.",
+   "vi": "Sau %recast_delay% giây, mục tiêu được Purify thêm lần nữa với %recast_effectiveness_pct%%% hiệu quả."
+  },
+  "oracle_rain_of_destiny:shard_new": {
+   "en": "Brings forth rain to the target area. Enemies standing in the area receive damage and have reduced Heal Amplification. Allies in the area heal and have increased incoming Heal Amplification.",
+   "vi": "Gọi mưa xuống vùng chỉ định. Kẻ địch đứng trong vùng mất máu và bị giảm hiệu quả hồi máu. Đồng minh trong vùng được hồi máu và tăng hiệu quả nhận hồi máu."
+  },
+  "pangolier_rollup:shard_new": {
+   "en": "Pangolier curls into an immobile protective ball, gaining debuff immunity, %magic_resistance%%% magic resistance, and allowing him to turn. Can be cast during Rolling Thunder to temporarily hit the brakes. Can cast Rolling Thunder and Shield Crash during Roll Up. If enemies attack Pangolier during this, he will roll away from the attacker, applying Rolling Thunder damage/stun if there are enemies in the way.",
+   "vi": "Pangolier cuộn thành quả bóng đứng yên để phòng thủ: miễn nhiễm hiệu ứng xấu, %magic_resistance%%% kháng phép và xoay hướng được. Dùng trong Rolling Thunder để phanh tạm thời. Dùng được Rolling Thunder và Shield Crash khi đang Roll Up. Nếu bị địch đánh lúc này, Pangolier lăn ra xa kẻ đánh, gây sát thương / choáng của Rolling Thunder nếu có địch cản đường."
+  },
+  "pangolier_shield_crash:scepter": {
+   "en": "Causes Shield Crash to cast a 2-attack Swashbuckle every 90 degrees around your hero that deals %scepter_damage_outgoing_tooltip%%% damage.",
+   "vi": "Shield Crash tung một Swashbuckle 2 đòn mỗi 90 độ quanh hero, gây %scepter_damage_outgoing_tooltip%%% sát thương."
+  },
+  "phantom_assassin_blur:shard": {
+   "en": "Decreases Cooldown by %bonus_AbilityCooldown%s. Any time Phantom Assassin gets a hero kill, her ability cooldowns advance %cooldown_refund_pct%%% of their max cooldown values.",
+   "vi": "Giảm %bonus_AbilityCooldown% giây hồi chiêu. Mỗi khi Phantom Assassin hạ được hero, hồi chiêu các kỹ năng của cô tiến nhanh %cooldown_refund_pct%%% thời gian hồi tối đa."
+  },
+  "phantom_assassin_fan_of_knives:scepter_new": {
+   "en": "Phantom Assassin releases sharp blades around her, dealing a percentage of each victim's max health on impact and applying Break.",
+   "vi": "Phantom Assassin phóng lưỡi dao sắc quanh mình, gây sát thương theo phần trăm máu tối đa của mỗi mục tiêu và gây vô hiệu nội tại (Break)."
+  },
+  "phantom_lancer_juxtapose:shard": {
+   "en": "Adds an active ability to Juxtapose. Renders Phantom Lancer invisible for up to %invis_duration% seconds while generating a duplicate image to confuse enemies. His movement speed is increased by %invis_movespeed%%% during this invisibility.",
+   "vi": "Thêm kỹ năng chủ động cho Juxtapose: Phantom Lancer tàng hình tối đa %invis_duration% giây và tạo một ảo ảnh để đánh lừa địch. Tốc chạy tăng %invis_movespeed%%% khi tàng hình."
+  },
+  "phantom_lancer_phantom_edge:scepter": {
+   "en": "Increases Range. Whenever Phantom Lancer Rushes through enemies, he creates Juxtapose illusions that attack them. Additionally, every %illusion_spawn_travel_distance% units rushed creates a Juxtapose illusion that rushes to the target alongside Phantom Lancer.",
+   "vi": "Tăng tầm. Mỗi khi Phantom Lancer lao qua kẻ địch, tạo ảo ảnh Juxtapose đánh chúng. Ngoài ra cứ mỗi %illusion_spawn_travel_distance% khoảng lao lại tạo một ảo ảnh Juxtapose cùng lao tới mục tiêu với Phantom Lancer."
+  },
+  "phantom_lancer_spirit_lance:scepter": {
+   "en": "Spirit Lance bounces once on enemies, prioritizing Heroes. Increases Spirit Lance illusion damage.",
+   "vi": "Spirit Lance nảy thêm một lần sang kẻ địch, ưu tiên hero. Tăng sát thương ảo ảnh của Spirit Lance."
+  },
+  "phoenix_fire_spirits:shard": {
+   "en": "Causes Fire Spirits to become a passive charge-based ability. Has 7 second replenish time.",
+   "vi": "Fire Spirits thành kỹ năng nội tại theo lượt. Hồi lại sau 7 giây."
+  },
+  "phoenix_sun_ray:shard": {
+   "en": "Allows Sun Ray to be cast during Supernova.",
+   "vi": "Dùng được Sun Ray trong lúc Supernova."
+  },
+  "phoenix_supernova:scepter": {
+   "en": "Increases Supernova's pip health and allows Phoenix to cast Supernova on an allied hero, bringing both into the sun to be reborn together.",
+   "vi": "Tăng máu (số nấc) của Supernova và cho Phoenix dùng Supernova lên một hero đồng minh, đưa cả hai vào mặt trời để cùng hồi sinh."
+  },
+  "primal_beast_rock_throw:shard_new": {
+   "en": "Primal Beast throws a rock at the target location that stuns enemies and deals %base_damage% + %damage_str_pct%%% STR damage. The rock cannot be thrown within a minimum range of Primal Beast. After landing, the rock splits into 3 additional fragments that land behind the initial target location.<br><br> Rock Throw increases stacks of Uproar for each hero hit.",
+   "vi": "Primal Beast ném đá vào vị trí chỉ định, làm choáng kẻ địch và gây %base_damage% + %damage_str_pct%%% Sức mạnh sát thương. Không ném được quá gần Primal Beast. Khi rơi, tảng đá vỡ thành 3 mảnh rơi phía sau điểm mục tiêu.<br><br>Mỗi hero trúng Rock Throw cộng tầng Uproar."
+  },
+  "primal_beast_uproar:scepter": {
+   "en": "When Primal Beast activates Uproar, he releases %projectile_waves% waves of %projectiles_per_stack% projectiles per stack of uproar each in a circle around him. Projectiles deal damage and Break enemies hit. After a short delay, each projectile splinters in two.",
+   "vi": "Khi Primal Beast kích hoạt Uproar, anh ta phóng %projectile_waves% đợt, mỗi đợt %projectiles_per_stack% viên cho mỗi tầng Uproar, toả tròn quanh mình. Mỗi viên gây sát thương và vô hiệu nội tại (Break) kẻ địch trúng. Sau một lúc, mỗi viên tách làm hai."
+  },
+  "puck_dream_coil:scepter": {
+   "en": "All enemies affected by Dream Coil are attacked at a rate equal to %attack_rate_pct%%% of Puck's attack rate. The attacks continue while the target is stunned if they break the Dream Coil.",
+   "vi": "Mọi kẻ địch dính Dream Coil bị đánh với tốc độ bằng %attack_rate_pct%%% tốc đánh của Puck. Vẫn tiếp tục đánh khi mục tiêu bị choáng vì làm đứt Dream Coil."
+  },
+  "puck_phase_shift:shard": {
+   "en": "Puck's attacks deal bonus magic damage. Puck attacks all enemies within its attack range every time it phase shifts.",
+   "vi": "Đòn đánh của Puck gây thêm sát thương phép. Mỗi lần Phase Shift, Puck đánh mọi kẻ địch trong tầm đánh."
+  },
+  "pudge_meat_hook:shard": {
+   "en": "Increases range. When Meat Hook hits an enemy, it deals bonus damage based on the distance pulled.",
+   "vi": "Tăng tầm. Khi Meat Hook trúng kẻ địch, gây thêm sát thương theo khoảng cách kéo."
+  },
+  "pudge_rot:scepter": {
+   "en": "Increases Rot radius by %bonus_rot_radius%, damage by %bonus_rot_damage%, and causes it to reduce enemy Health Restoration by %scepter_rot_regen_reduction_pct%%%.",
+   "vi": "Tăng bán kính Rot thêm %bonus_rot_radius%, sát thương thêm %bonus_rot_damage%, và giảm %scepter_rot_regen_reduction_pct%%% hồi máu của kẻ địch."
+  },
+  "pugna_life_drain:shard": {
+   "en": "Life Drain can target your Nether Ward, causing life drain to refract to all enemy heroes within %abilitycastrange% units of the ward for %shard_damage_pct_from_ward%%% of its normal value. The effect is interrupted if the ward is destroyed.",
+   "vi": "Life Drain nhắm được Nether Ward của bạn, khiến dây hút máu toả sang mọi hero địch trong khoảng %abilitycastrange% quanh ward với %shard_damage_pct_from_ward%%% hiệu quả bình thường. Ward bị phá thì hiệu ứng ngừng."
+  },
+  "pugna_nether_ward:shard": {
+   "en": "Increases cast range to %AbilityCastRange%.",
+   "vi": "Tăng tầm dùng lên %AbilityCastRange%."
+  },
+  "pugna_oblivion_savant:scepter": {
+   "en": "Gains %AbilityCharges% charges with a %AbilityChargeRestoreTime% restore time. Pugna can cast any of his abilities an additional time, consuming an Oblivion Savant charge instead.",
+   "vi": "Có %AbilityCharges% lượt, mỗi lượt hồi %AbilityChargeRestoreTime% giây. Pugna dùng thêm một lần bất kỳ kỹ năng nào của mình bằng cách tiêu một lượt Oblivion Savant."
+  },
+  "queenofpain_blink:shard": {
+   "en": "Releases a sonic boom when Queen of Pain blinks, at both her starting and ending locations. Deals %shard_damage% damage in a %shard_aoe% AoE and silences the target for %shard_duration% seconds.",
+   "vi": "Khi Queen of Pain blink, tạo tiếng nổ siêu thanh ở cả điểm đi và điểm đến: gây %shard_damage% sát thương trong vùng %shard_aoe% và câm lặng mục tiêu %shard_duration% giây."
+  },
+  "queenofpain_shadow_strike:scepter": {
+   "en": "Causes Shadow Strike to become a %aoe_radius% AoE Spell. When Shadow Strike ends or is re-applied to an enemy Hero, the target emits a Scream of Pain, hitting any nearby enemies.",
+   "vi": "Shadow Strike thành phép vùng bán kính %aoe_radius%. Khi Shadow Strike hết hoặc được áp lại lên hero địch, mục tiêu phát ra Scream of Pain trúng mọi kẻ địch gần đó."
+  },
+  "rattletrap_jetpack:shard_new": {
+   "en": "Clockwerk activates a jetpack, gaining flying movement, flying vision, and bonus movement speed. Clockwerk has a severely-limited turn rate during this time and cannot attack. Jetpack can be toggled on and off for the duration of the buff.",
+   "vi": "Clockwerk bật ba lô phản lực: bay, tầm nhìn trên không và cộng tốc chạy. Trong lúc này xoay người rất chậm và không đánh được. Bật/tắt được trong thời gian hiệu ứng."
+  },
+  "rattletrap_overclocking:scepter_new": {
+   "en": "Supercharges Clockwerk's abilities:<br><br><b>Battery Assault</b>: Increased radius and affects all enemies in its range.<br><b>Power Cogs</b>: Radius increased, and Clockwerk's armor while near Power Cogs is increased.<br><b>Rocket Flares</b>: Increased damage, vision and slow duration, and fire additional rockets to either side of the target.<br><b>Hookshot</b>: Stun radius and duration increased.<br><b>Jetpack</b>: Moves faster.<br><br>Clockwerk's movement and attack speed become slowed to a crawl after the duration runs out.",
+   "vi": "Nạp năng lượng cho các kỹ năng của Clockwerk:<br><br><b>Battery Assault</b>: tăng bán kính và đánh mọi kẻ địch trong tầm.<br><b>Power Cogs</b>: tăng bán kính, Clockwerk được thêm giáp khi đứng gần Power Cogs.<br><b>Rocket Flares</b>: tăng sát thương, tầm nhìn và thời gian làm chậm, bắn thêm tên lửa hai bên mục tiêu.<br><b>Hookshot</b>: tăng bán kính và thời gian choáng.<br><b>Jetpack</b>: bay nhanh hơn.<br><br>Hết thời gian, tốc chạy và tốc đánh của Clockwerk bị giảm cực mạnh."
+  },
+  "razor_eye_of_the_storm:scepter": {
+   "en": "Causes Eye of the Storm to strike two different units instead of one and can damage structures. When striking buildings, it will only target towers, barracks, and the Ancient.",
+   "vi": "Eye of the Storm đánh hai mục tiêu khác nhau thay vì một và gây sát thương được lên công trình. Khi đánh công trình chỉ nhắm trụ, nhà lính và Ancient."
+  },
+  "razor_static_link:shard": {
+   "en": "Increases Cast Range. Slows Razor's target by %move_speed_factor%x the amount of damage stolen while the link is active.",
+   "vi": "Tăng tầm dùng. Làm chậm mục tiêu của Razor gấp %move_speed_factor% lần lượng sát thương đã hút khi dây nối còn.",
+   "plain": "Tăng tầm dùng. Static Link còn làm chậm tốc chạy mục tiêu của Razor theo lượng sát thương đã hút khi dây nối còn."
+  },
+  "razor_storm_surge:shard": {
+   "en": "While Eye of the Storm is active, strike chance is %eye_of_the_storm_chance_multiplier%x as high, strike cooldown is reduced by %strike_cd_reduction_during_storm%s, and Lightning strikes all enemies within Eye of the Storm's radius. Does not apply to the same enemy twice from a single instance.",
+   "vi": "Khi Eye of the Storm đang bật, cơ hội đánh sét cao gấp %eye_of_the_storm_chance_multiplier% lần, hồi của sét giảm %strike_cd_reduction_during_storm% giây, và sét đánh mọi kẻ địch trong bán kính Eye of the Storm. Mỗi lần không đánh cùng một kẻ địch hai lần."
+  },
+  "riki_smoke_screen:shard": {
+   "en": "Enemies caught in the smoke screen have their armor reduced by %armor_reduction% and cannot be targeted by their allies.",
+   "vi": "Kẻ địch trong màn khói bị giảm %armor_reduction% giáp và đồng đội của chúng không nhắm tới chúng được."
+  },
+  "riki_tricks_of_the_trade:scepter": {
+   "en": "Increases Cast Range to %AbilityCastRange%. Allows you to target an allied unit, hiding inside them for the duration. While hiding in an allied unit, they have %scepter_movespeed%%% bonus movement speed, and Tricks of the Trade lasts %scepter_bonus_duration%s longer and does an additional %scepter_bonus_attacks% attacks.",
+   "vi": "Tăng tầm dùng lên %AbilityCastRange%. Chọn được đồng minh để trốn bên trong họ suốt thời gian hiệu lực. Khi trốn trong đồng minh, họ được thêm %scepter_movespeed%%% tốc chạy, Tricks of the Trade kéo dài thêm %scepter_bonus_duration% giây và đánh thêm %scepter_bonus_attacks% đòn."
+  },
+  "ringmaster_spotlight:shard_new": {
+   "en": "Ringmaster shines %spotlight_count% spotlights that sweep over an area. Enemies in the light have a chance to miss their attacks and are revealed if invisible. Illusions hit by the beam fade away, losing a percentage of their maximum health each second. These effects linger for %linger_duration% seconds after leaving the light.",
+   "vi": "Ringmaster chiếu %spotlight_count% đèn quét qua một vùng. Kẻ địch dưới ánh đèn có cơ hội đánh trượt và bị lộ nếu đang tàng hình. Ảo ảnh trúng chùm sáng mờ dần, mất một phần trăm máu tối đa mỗi giây. Hiệu ứng còn %linger_duration% giây sau khi rời ánh đèn."
+  },
+  "ringmaster_the_box:scepter": {
+   "en": "Escape Act has %max_charges% charges. When the box pops open, Impalement Art daggers are thrown in all directions, and all enemies around it take damage.",
+   "vi": "Escape Act có %max_charges% lượt. Khi chiếc hộp bật mở, dao Impalement Art phóng ra mọi hướng và mọi kẻ địch xung quanh mất máu."
+  },
+  "rubick_spell_steal:scepter": {
+   "en": "Increases the number of spells that can be stolen to 2. Increases cast range, and upgrades stolen spells to their Scepter version.",
+   "vi": "Tăng số phép cướp được lên 2. Tăng tầm dùng và phép cướp được nâng lên bản Scepter."
+  },
+  "rubick_spell_steal:shard": {
+   "en": "Upgrades stolen spells to their Shard version.",
+   "vi": "Phép cướp được nâng lên bản Shard."
+  },
+  "rubick_telekinesis:shard": {
+   "en": "Allows you to target yourself or allies with Telekinesis. Throw distance is increased to %max_land_distance% and throw delay is reduced to %shard_teammate_throw_delay% seconds.",
+   "vi": "Dùng được Telekinesis lên bản thân hoặc đồng minh. Khoảng ném tăng lên %max_land_distance%, độ trễ khi ném đồng đội giảm còn %shard_teammate_throw_delay% giây."
+  },
+  "sandking_burrowstrike:scepter": {
+   "en": "Increases Cast Range. Sand King leaves behind a trail of spines, that, after a %spine_duration%s delay, create Stinger attack areas along the path, that apply %spine_damage_pct%%% of Stinger damage to enemies hit.",
+   "vi": "Tăng tầm dùng. Sand King để lại vệt gai trên đường đi; sau %spine_duration% giây chúng tạo vùng đánh Stinger dọc đường, gây %spine_damage_pct%%% sát thương Stinger lên kẻ địch trúng."
+  },
+  "sandking_epicenter:scepter": {
+   "en": "When the pulses start, %scepter_explosions_per_pulse% Stinger attack areas are created every %spine_tick_rate%s at random locations, each measuring %scepter_explosion_radius_pct%%% of the Epicenter's current radius, that apply %spine_damage_pct%%% of Stinger damage to enemies hit. Shard pulses cause %shard_explosions_per_pulse% attack(s).",
+   "vi": "Khi các nhịp bắt đầu, cứ mỗi %spine_tick_rate% giây tạo %scepter_explosions_per_pulse% vùng đánh Stinger ở vị trí ngẫu nhiên, mỗi vùng bằng %scepter_explosion_radius_pct%%% bán kính hiện tại của Epicenter, gây %spine_damage_pct%%% sát thương Stinger lên kẻ địch trúng. Nhịp từ Shard tạo %shard_explosions_per_pulse% vùng.",
+   "plain": "Khi các nhịp Epicenter bắt đầu, liên tục tạo các vùng đánh Stinger ở vị trí ngẫu nhiên trong vùng Epicenter, gây một phần sát thương Stinger lên kẻ địch trúng. Nhịp từ Shard cũng tạo vùng đánh."
+  },
+  "sandking_epicenter:shard": {
+   "en": "Every %shard_interval%s causes a small single Epicenter Pulse around Sand King.",
+   "vi": "Cứ mỗi %shard_interval% giây tạo một nhịp Epicenter nhỏ quanh Sand King."
+  },
+  "sandking_scorpion_strike:shard": {
+   "en": "A Caustic Finale explosion that deals %caustic_damage_pct%%% damage is created around every enemy hero hit in Stinger's innermost radius. Does not apply to strikes created by Aghanim's Scepter upgrade.",
+   "vi": "Mỗi hero địch trúng vùng trong cùng của Stinger sẽ bị một vụ nổ Caustic Finale gây %caustic_damage_pct%%% sát thương quanh nó. Không áp dụng cho các đòn do nâng cấp Aghanim's Scepter tạo ra.",
+   "plain": "Mỗi hero địch trúng vùng trong cùng của Stinger sẽ bị một vụ nổ Caustic Finale gây sát thương quanh nó. Không áp dụng cho các đòn do nâng cấp Aghanim's Scepter tạo ra."
+  },
+  "shadow_demon_demonic_cleanse:shard_new": {
+   "en": "Cleanses the target allied unit, removing negative buffs for the duration.  At the end of the duration, the unit is healed. Units under the effect of Disruption can still be affected by Demonic Cleanse.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Thanh tẩy đồng minh được chọn, xoá hiệu ứng xấu trong suốt thời gian. Hết thời gian thì mục tiêu được hồi máu. Mục tiêu đang dính Disruption vẫn nhận được Demonic Cleanse.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "shadow_demon_demonic_purge:scepter": {
+   "en": "Causes Demonic Purge to break and gain %max_charges% charges.",
+   "vi": "Demonic Purge gây vô hiệu nội tại (break) và có %max_charges% lượt dùng."
+  },
+  "shadow_shaman_fowl_play:shard": {
+   "en": "Increases the amount of time incoming damage is reduced to %damage_reduction_duration% seconds. When Fowl Play is triggered, Shadow Shaman becomes invulnerable for %invuln_duration% seconds. %chicken_illusions% additional uncontrollable chickens are created that last for %ally_voodoo_duration% seconds. While Shadow Shaman is transformed, he can now use items.",
+   "vi": "Thời gian giảm sát thương nhận vào tăng lên %damage_reduction_duration% giây. Khi Fowl Play kích hoạt, Shadow Shaman bất tử %invuln_duration% giây, và tạo thêm %chicken_illusions% con gà không điều khiển được tồn tại %ally_voodoo_duration% giây. Khi đang bị biến hình, Shadow Shaman dùng được vật phẩm.",
+   "plain": "Thời gian giảm sát thương nhận vào tăng lên %damage_reduction_duration% giây. Khi Fowl Play kích hoạt, Shadow Shaman bất tử %invuln_duration% giây và tạo thêm vài con gà không điều khiển được. Khi đang bị biến hình, Shadow Shaman dùng được vật phẩm."
+  },
+  "shadow_shaman_mass_serpent_ward:shard": {
+   "en": "Allows to create a Mega Ward using the Urnaconda ability.",
+   "vi": "Tạo được Mega Ward bằng kỹ năng Urnaconda."
+  },
+  "shadow_shaman_shackles:scepter": {
+   "en": "Increase cast range. Every %scepter_shock_interval% seconds, shackled units emit a radial Ether Shock hitting all other units within %scepter_shock_radius% of the target for %scepter_shock_pct%%% of Ether Shock's normal damage. Shackles can now also be cast on allies and Mass Serpent Wards that stay within %ally_break_range% units of Shadow Shaman. Allied units are not disabled by Shackle.",
+   "vi": "Tăng tầm dùng. Cứ mỗi %scepter_shock_interval% giây, mục tiêu bị trói phát ra Ether Shock tỏa tròn, trúng mọi đơn vị khác trong khoảng %scepter_shock_radius% quanh mục tiêu với %scepter_shock_pct%%% sát thương Ether Shock thường. Shackles dùng được lên đồng minh và Mass Serpent Ward ở trong khoảng %ally_break_range% quanh Shadow Shaman; đồng minh không bị vô hiệu bởi Shackle."
+  },
+  "shadow_shaman_urnaconda:shard_new": {
+   "en": "Throw a snake jar at the target location, damaging all enemies in the AoE and creating a Massive Serpent Ward that has %megaward_multiplier_tooltip%x the base Serpent Ward damage and pip health there that lasts %ward_duration%s.",
+   "vi": "Ném bình rắn vào vị trí chỉ định, gây sát thương mọi kẻ địch trong vùng và tạo một Massive Serpent Ward có sát thương và số nấc máu gấp %megaward_multiplier_tooltip% lần Serpent Ward thường, tồn tại %ward_duration% giây."
+  },
+  "shredder_flamethrower:shard_new": {
+   "en": "Releases a flame in the direction Timbersaw is facing. Applies a debuff that deals damage per second and slows enemy movement speed. Affects buildings for reduced damage.",
+   "vi": "Phun lửa về hướng Timbersaw đang nhìn, gây hiệu ứng mất máu mỗi giây và làm chậm tốc chạy kẻ địch. Tác dụng lên công trình với sát thương giảm."
+  },
+  "shredder_reactive_armor:scepter": {
+   "en": "Reactive Armor can now be activated to get max stacks and %initial_shield% damage barrier. Grants Timbersaw %shield_per_sec% + %shield_per_sec_per_enemy% barrier amount per second for each enemy hero within %radius% radius of Timbersaw up to a maximum of %max_shield%. After %duration% seconds, Timbersaw deals damage to every hero within %explosion_radius% radius equal to %base_explosion% + his remaining barrier amount and loses all of his barrier.",
+   "vi": "Reactive Armor kích hoạt được để nhận ngay số tầng tối đa và khiên %initial_shield% sát thương. Timbersaw được thêm %shield_per_sec% + %shield_per_sec_per_enemy% khiên mỗi giây cho mỗi hero địch trong bán kính %radius%, tối đa %max_shield%. Sau %duration% giây, Timbersaw gây sát thương cho mọi hero trong bán kính %explosion_radius% bằng %base_explosion% + lượng khiên còn lại, rồi mất toàn bộ khiên."
+  },
+  "silencer_brain_drain:shard": {
+   "en": "Increases the Intelligence stolen per kill.",
+   "vi": "Tăng lượng Trí tuệ hút được mỗi lần hạ mục tiêu."
+  },
+  "silencer_glaives_of_wisdom:shard": {
+   "en": "Causes Glaives of Wisdom to bounce %bounce_count% time to a random enemy within %bounce_range% range and increases intelligence steal.",
+   "vi": "Glaives of Wisdom nảy %bounce_count% lần sang kẻ địch ngẫu nhiên trong phạm vi %bounce_range% và hút thêm Trí tuệ."
+  },
+  "silencer_global_silence:scepter": {
+   "en": "Global Silence applies Arcane Curse to heroes for the duration of Global Silence.",
+   "vi": "Global Silence gây Arcane Curse lên các hero trong suốt thời gian Global Silence."
+  },
+  "skeleton_king_mortal_strike:shard": {
+   "en": "Mortal Strike hits curse their target, causing them to take %curse_damage_pct%%% of the initial attack damage again as <font color=\"#d8ae53\">Pure</font> damage after a %curse_delay% second delay. Vampiric Spirit's lifesteal applies to the curse damage.",
+   "vi": "Đòn Mortal Strike nguyền mục tiêu: sau %curse_delay% giây, mục tiêu nhận lại %curse_damage_pct%%% sát thương của đòn đánh đó dưới dạng sát thương Thuần (Pure). Hút máu của Vampiric Spirit áp dụng cả cho sát thương nguyền."
+  },
+  "skeleton_king_reincarnation:scepter": {
+   "en": "Reduces cooldown.",
+   "vi": "Giảm hồi chiêu."
+  },
+  "skeleton_king_vampiric_spirit:scepter": {
+   "en": "Turns Vampiric Spirit into an aura, allowing allied heroes to turn into wraiths when slain. Extends wraith duration.",
+   "vi": "Vampiric Spirit thành hào quang, hero đồng minh bị hạ sẽ hoá thành bóng ma. Kéo dài thời gian bóng ma."
+  },
+  "skywrath_mage_ancient_seal:scepter": {
+   "en": "Anytime Skywrath Mage casts Ancient Seal, a different random target within %scepter_radius% range of the original target will be affected by the same ability. Heroes will take priority.",
+   "vi": "Mỗi khi Skywrath Mage dùng Ancient Seal, một mục tiêu ngẫu nhiên khác trong phạm vi %scepter_radius% quanh mục tiêu gốc cũng bị dính. Ưu tiên hero."
+  },
+  "skywrath_mage_arcane_bolt:shard": {
+   "en": "When Skywrath Mage casts Arcane Bolt, %total_bolt_count% bolts are created, one aimed at the original target, and two others aimed at random enemies within %extra_bolt_search_radius% range of the original target. Heroes will take priority.",
+   "vi": "Khi Skywrath Mage dùng Arcane Bolt, tạo %total_bolt_count% tia: một tia vào mục tiêu gốc, hai tia vào kẻ địch ngẫu nhiên trong khoảng %extra_bolt_search_radius% quanh mục tiêu gốc. Ưu tiên hero."
+  },
+  "skywrath_mage_concussive_shot:scepter": {
+   "en": "When Skywrath Mage casts Concussive Shot, a different random target within %scepter_radius% range of the original target will be hit with the same ability. Heroes will take priority.",
+   "vi": "Khi Skywrath Mage dùng Concussive Shot, một mục tiêu ngẫu nhiên khác trong khoảng %scepter_radius% quanh mục tiêu gốc cũng trúng. Ưu tiên hero."
+  },
+  "skywrath_mage_mystic_flare:scepter": {
+   "en": "When Skywrath Mage casts Mystic Flare, another Mystic Flare will be created on the position of a different random target enemy within %scepter_radius% range of the original target. Heroes will take priority.",
+   "vi": "Khi Skywrath Mage dùng Mystic Flare, tạo thêm một Mystic Flare tại vị trí một kẻ địch ngẫu nhiên khác trong khoảng %scepter_radius% quanh mục tiêu gốc. Ưu tiên hero."
+  },
+  "slardar_seaborn_sentinel:scepter": {
+   "en": "Provides additional HP Regen, Armor and Status Resistance while in a puddle, trail, or river. Increases puddle/trail radius by %scepter_puddle_radius_tooltip%%% and puddle/trail duration by %scepter_puddle_duration_increase_tooltip%s.",
+   "vi": "Thêm hồi máu, giáp và kháng hiệu ứng khi đứng trong vũng nước, vệt nước hoặc sông. Tăng %scepter_puddle_radius_tooltip%%% bán kính và %scepter_puddle_duration_increase_tooltip% giây thời gian của vũng/vệt nước."
+  },
+  "slardar_slithereen_crush:scepter": {
+   "en": "Increases Slithereen Crush puddle radius and duration.",
+   "vi": "Tăng bán kính và thời gian vũng nước của Slithereen Crush."
+  },
+  "slardar_slithereen_crush:shard": {
+   "en": "Slithereen Crush now applies Corrosive Haze for a short time to units affected.",
+   "vi": "Slithereen Crush gây Corrosive Haze trong thời gian ngắn lên đơn vị bị trúng."
+  },
+  "slark_depth_shroud:shard_new": {
+   "en": "Creates a cloud at the target location. All allies inside the radius are hidden and affected by Shadow Dance.",
+   "vi": "Tạo đám mây tại vị trí chỉ định. Mọi đồng minh trong vùng được che giấu và nhận hiệu ứng Shadow Dance."
+  },
+  "slark_pounce:scepter": {
+   "en": "Provides charges and increases range.",
+   "vi": "Cho thêm lượt dùng và tăng tầm."
+  },
+  "snapfire_firesnap_cookie:shard": {
+   "en": "Firesnap cookies become even more potent, healing the target and launching a Mortimer Kiss that does %shard_damage_multiplier_tooltip%%% impact damage to the landing destination.",
+   "vi": "Bánh Firesnap mạnh hơn: hồi máu cho mục tiêu và bắn một Mortimer Kiss gây %shard_damage_multiplier_tooltip%%% sát thương va chạm tại điểm đáp."
+  },
+  "snapfire_gobble_up:scepter_new": {
+   "en": "Mortimer gobbles up a creep or an allied hero, which he can then spit towards enemies. The unit stays in his belly up to %max_time_in_belly% seconds.",
+   "vi": "Mortimer nuốt một lính hoặc hero đồng minh để sau đó nhổ về phía kẻ địch. Đơn vị ở trong bụng tối đa %max_time_in_belly% giây."
+  },
+  "snapfire_spit_creep:scepter_new": {
+   "en": "Mortimer spits out the unit that's in his mouth, causing impact damage and stun in a large area. The glob leaves a pool of firespit based on the current level of Mortimer Kisses, that slows and applies damage over time. Spit Out has a no minimum launch range.",
+   "vi": "Mortimer nhổ đơn vị đang ngậm ra, gây sát thương va chạm và choáng trên vùng rộng. Chỗ rơi để lại vũng lửa theo cấp hiện tại của Mortimer Kisses, làm chậm và gây sát thương theo thời gian. Spit Out không có tầm ném tối thiểu."
+  },
+  "sniper_assassinate:scepter": {
+   "en": "Causes Assassinate to fire quicker and stun the enemy target.",
+   "vi": "Assassinate bắn nhanh hơn và làm choáng mục tiêu."
+  },
+  "sniper_concussive_grenade:shard": {
+   "en": "Reduces cooldown, increases damage, and allows the knockback to affect Sniper as well.",
+   "vi": "Giảm hồi chiêu, tăng sát thương và lực đẩy lùi tác dụng cả lên Sniper."
+  },
+  "spectre_dispersion:shard": {
+   "en": "Dispersion can be activated to increase the amount absorbed and reflected by Dispersion by %activation_bonus_pct%%% of its base values for %activation_duration%s. Cooldown %activation_cooldown%. Manacost %activation_manacost%.",
+   "vi": "Kích hoạt Dispersion để tăng lượng hấp thụ và phản sát thương thêm %activation_bonus_pct%%% giá trị gốc trong %activation_duration% giây. Hồi chiêu %activation_cooldown%. Tốn %activation_manacost% mana."
+  },
+  "spectre_haunt:scepter": {
+   "en": "The first time Spectre uses Reality on a Haunt illusion, enemies in a %fear_aoe% area around the target are Feared away from Spectre for %fear_duration%s and have their movement speed slowed by %fear_movespeed_slow%%%.<br><br>Reduces cooldown by %scepter_cooldown_reduction_tooltip%s.",
+   "vi": "Lần đầu Spectre dùng Reality lên ảo ảnh Haunt, kẻ địch trong vùng %fear_aoe% quanh mục tiêu bị hoảng sợ bỏ chạy khỏi Spectre %fear_duration% giây và bị chậm %fear_movespeed_slow%%% tốc chạy.<br><br>Giảm %scepter_cooldown_reduction_tooltip% giây hồi chiêu."
+  },
+  "spectre_reality:shard": {
+   "en": "Reality also casts Spectral Dagger on the illusion's target.",
+   "vi": "Reality cũng tung Spectral Dagger vào mục tiêu của ảo ảnh."
+  },
+  "spirit_breaker_charge_of_darkness:shard": {
+   "en": "Increases Charge of Darkness Bonus Speed by %bonus_movement_speed%.",
+   "vi": "Tăng tốc chạy cộng thêm của Charge of Darkness thêm %bonus_movement_speed%.",
+   "plain": "Tăng tốc chạy cộng thêm của Charge of Darkness."
+  },
+  "spirit_breaker_greater_bash:scepter": {
+   "en": "Increases knockback. If a knocked-back enemy collides with another enemy, the second enemy is bashed (creeps only receive %cascading_bashes_creep_penalty%%% damage), and the original target takes %cascading_bashes_damage_multiplier%%% of Greater Bash's damage again.",
+   "vi": "Tăng lực đẩy lùi. Nếu kẻ địch bị đẩy va vào kẻ địch khác, kẻ thứ hai cũng bị bash (lính chỉ nhận %cascading_bashes_creep_penalty%%% sát thương), và mục tiêu ban đầu nhận lại %cascading_bashes_damage_multiplier%%% sát thương Greater Bash."
+  },
+  "spirit_breaker_nether_strike:scepter": {
+   "en": "Greatly increases knockback.",
+   "vi": "Tăng mạnh lực đẩy lùi."
+  },
+  "spirit_breaker_planar_pocket:shard_new": {
+   "en": "Barathrum gains magic resistance and distorts reality around the selected hero, making any unit-targeted spells cast by enemy heroes get redirected towards Spirit Breaker. Can be cast on both allied and enemy heroes, but only spells cast by enemies of Spirit Breaker will be redirected.",
+   "vi": "Barathrum được cộng kháng phép và bẻ cong không gian quanh hero được chọn: phép chỉ định mục tiêu của hero địch bị chuyển hướng về Spirit Breaker. Dùng được lên cả đồng minh và hero địch, nhưng chỉ phép của kẻ địch Spirit Breaker mới bị chuyển hướng."
+  },
+  "storm_spirit_electric_rave:shard_new": {
+   "en": "Grants Storm Spirit and allied heroes within %radius% AoE of him %charges% Overload charges. Provides 40 Attack Speed. Lasts up to %duration% seconds or until the charges are depleted.",
+   "vi": "Cho Storm Spirit và hero đồng minh trong vùng %radius% quanh anh ta %charges% lượt Overload. Cộng 40 tốc đánh. Kéo dài tối đa %duration% giây hoặc tới khi hết lượt."
+  },
+  "storm_spirit_electric_vortex:scepter": {
+   "en": "Electric Vortex affects all enemies within a radius around Storm Spirit.",
+   "vi": "Electric Vortex tác dụng lên mọi kẻ địch trong bán kính quanh Storm Spirit."
+  },
+  "storm_spirit_overload:shard": {
+   "en": "Can be activated to grant Storm Spirit and nearby allied heroes %shard_activation_charges% Overload charges. Provides bonus Attack Speed. Lasts up to %shard_activation_duration% seconds or until the charges are depleted.",
+   "vi": "Kích hoạt để cho Storm Spirit và hero đồng minh gần đó %shard_activation_charges% lượt Overload. Cộng tốc đánh. Kéo dài tối đa %shard_activation_duration% giây hoặc tới khi hết lượt."
+  },
+  "sven_storm_bolt:scepter": {
+   "en": "Increases cast range to %AbilityCastRange% and applies a basic dispel on the target. Affects invulnerable units. If alt-cast, it deals an additional %scepter_bonus_damage% damage and Sven travels with the Storm Hammer.",
+   "vi": "Tăng tầm dùng lên %AbilityCastRange% và giải hiệu ứng cơ bản lên mục tiêu. Tác dụng cả lên đơn vị bất tử. Nếu dùng cách phụ (alt-cast), gây thêm %scepter_bonus_damage% sát thương và Sven bay theo Storm Hammer."
+  },
+  "sven_warcry:shard": {
+   "en": "Increases radius and bonus movement speed. Warcry is now undispellable and provides a %base_barrier_amount% physical damage barrier.",
+   "vi": "Tăng bán kính và tốc chạy cộng thêm. Warcry không giải được và tạo khiên chặn %base_barrier_amount% sát thương vật lý."
+  },
+  "techies_minefield_sign:scepter_new": {
+   "en": "Plant a warning sign, causing Proximity Mines within its radius to be invulnerable and deal %bonus_mine_damage_pct%%% more damage. Only one sign can exist at a time. Lasts %lifetime% seconds.<br><br>When an enemy Hero walks within %trigger_radius% units of a minefield sign, the %aura_radius% units area around the sign will become a minefield for %minefield_duration% seconds, dealing damage to enemy Heroes any time they move within its area. Minefield Sign is destroyed after this effect ends.",
+   "vi": "Cắm biển cảnh báo: Proximity Mine trong bán kính trở nên bất tử và gây thêm %bonus_mine_damage_pct%%% sát thương. Mỗi lúc chỉ có một biển. Tồn tại %lifetime% giây.<br><br>Khi hero địch đi vào trong khoảng %trigger_radius% quanh biển, vùng %aura_radius% quanh biển thành bãi mìn trong %minefield_duration% giây, gây sát thương cho hero địch mỗi khi chúng di chuyển trong vùng. Biển bị phá sau khi hiệu ứng kết thúc."
+  },
+  "techies_mutually_assured_destruction:shard": {
+   "en": "M.A.D. becomes an active ability. Increases max mana as damage amount. Techies plant a M.A.D. which can be detonated manually with a sub-ability. Only one M.A.D. from the active ability can be placed at a time.",
+   "vi": "M.A.D. thành kỹ năng chủ động. Tăng lượng mana tối đa tính thành sát thương. Techies đặt một M.A.D. có thể tự kích nổ bằng kỹ năng phụ. Mỗi lúc chỉ đặt được một M.A.D. từ kỹ năng chủ động."
+  },
+  "techies_remote_mines:scepter": {
+   "en": "Increases damage and cast range.",
+   "vi": "Tăng sát thương và tầm dùng."
+  },
+  "techies_squees_scope:shard_new": {
+   "en": "Techies gains %attack_range_tooltip% attack range and attack projectile speed for each point of attack speed.",
+   "vi": "Techies được thêm %attack_range_tooltip% tầm đánh và tốc bay đạn cho mỗi điểm tốc đánh."
+  },
+  "techies_stasis_trap:scepter": {
+   "en": "Increases cast range.",
+   "vi": "Tăng tầm dùng."
+  },
+  "templar_assassin_psionic_trap:scepter": {
+   "en": "When activated, traps now silence affected enemies.",
+   "vi": "Khi kích hoạt, bẫy gây câm lặng kẻ địch bị dính."
+  },
+  "templar_assassin_refraction:shard": {
+   "en": "Increases bonus damage. Refraction can be cast while disabled.",
+   "vi": "Tăng sát thương cộng thêm. Dùng được Refraction khi đang bị khống chế."
+  },
+  "templar_assassin_trap_teleport:scepter_new": {
+   "en": "CHANNELED - Allows Templar Assassin to teleport to any Psionic Trap after channeling for %abilitychanneltime% seconds, detonating it upon arrival as if it was fully charged and instantly dealing %extra_damage% bonus damage. Channeling Psionic Projection does not break Meld.",
+   "vi": "VẬN CHIÊU - Templar Assassin dịch chuyển tới bất kỳ Psionic Trap nào sau %abilitychanneltime% giây vận, kích nổ bẫy khi tới như thể đã nạp đầy và gây ngay %extra_damage% sát thương cộng thêm. Vận Psionic Projection không làm mất Meld."
+  },
+  "terrorblade_demon_zeal:shard_new": {
+   "en": "Costs part of Terrorblade's current HP to cast, providing Terrorblade and nearby illusions bonus movement, HP Regen and attack speed. Does not affect Reflection illusions. Can't be cast while in Metamorphosis and Metamorphosis will remove Demon Zeal.",
+   "vi": "Tốn một phần máu hiện tại của Terrorblade để dùng, cộng tốc chạy, hồi máu và tốc đánh cho Terrorblade và ảo ảnh gần đó. Không tác dụng lên ảo ảnh của Reflection. Không dùng được khi đang Metamorphosis, và Metamorphosis sẽ xoá Demon Zeal."
+  },
+  "terrorblade_terror_wave:scepter_new": {
+   "en": "Causes a wave to travel outwards in all directions forcing enemy heroes to become Feared upon impact and dealing damage, and grants Terrorblade Metamorphosis for a short time.",
+   "vi": "Tạo sóng lan ra mọi hướng khiến hero địch trúng sóng bị hoảng sợ (Fear) và mất máu, đồng thời cho Terrorblade Metamorphosis trong thời gian ngắn."
+  },
+  "tidehunter_dead_in_the_water:shard_new": {
+   "en": "Tidehunter attaches a heavy anchor to an enemy hero. The hero is leashed while attached to the anchor. Attempting to move more than %chain_length% units away from the anchor forces the hero to %max_movement_speed% move speed, dragging the anchor behind them. The anchor has %attacks_to_destroy% pip health.",
+   "vi": "Tidehunter gắn một mỏ neo nặng vào hero địch. Hero bị xích khi còn dính neo. Cố đi xa hơn %chain_length% so với neo thì tốc chạy bị ép còn %max_movement_speed% và phải kéo neo theo. Neo có %attacks_to_destroy% nấc máu."
+  },
+  "tidehunter_gush:scepter": {
+   "en": "Gush becomes a ground targeted wave ability that affects enemy units in a line.  Decreases cooldown.",
+   "vi": "Gush thành sóng nước chỉ định mặt đất, trúng kẻ địch trên một đường thẳng. Giảm hồi chiêu."
+  },
+  "tinker_deploy_turrets:scepter": {
+   "en": "Turrets missiles have %bonus_missile_range%%% faster attack interval, increased range, and increased speed.",
+   "vi": "Tên lửa của trụ có nhịp bắn nhanh hơn %bonus_missile_range%%%, tầm xa hơn và bay nhanh hơn."
+  },
+  "tinker_laser:scepter": {
+   "en": "Upgrades Tinker's Laser into a Shrink Ray, reducing the main target's size, current health, and maximum health by %scepter_reduction_pct%%% (stacking). Does not pierce debuff immunity.",
+   "vi": "Nâng Laser của Tinker thành Shrink Ray: giảm kích thước, máu hiện tại và máu tối đa của mục tiêu chính %scepter_reduction_pct%%% (cộng dồn). Không xuyên miễn nhiễm hiệu ứng xấu."
+  },
+  "tinker_march_of_the_machines:scepter": {
+   "en": "March of the Machines applies a non-stacking heal over time when passing through allied heroes.",
+   "vi": "March of the Machines hồi máu theo thời gian (không cộng dồn) cho hero đồng minh khi robot đi qua."
+  },
+  "tinker_warp_grenade:shard_new": {
+   "en": "Throws a flare towards an enemy, dealing damage, teleporting them away, slowing them and reducing their Cast and Attack Range for %debuff_duration% seconds.<br><br>The target is teleported further the closer they are to Tinker.",
+   "vi": "Bắn pháo sáng vào kẻ địch: gây sát thương, dịch chuyển chúng ra xa, làm chậm và giảm tầm dùng phép, tầm đánh trong %debuff_duration% giây.<br><br>Mục tiêu càng gần Tinker thì bị dịch chuyển càng xa."
+  },
+  "tiny_grow:shard": {
+   "en": "Units tossed by Toss or trees tossed by Tree Throw or Tree Volley now deal additional damage and slow in a larger area of effect at their landing location.",
+   "vi": "Đơn vị bị Toss ném, hoặc cây ném bằng Tree Throw / Tree Volley gây thêm sát thương và làm chậm trên vùng rộng hơn tại chỗ rơi."
+  },
+  "tiny_tree_channel:scepter_new": {
+   "en": "CHANNELED - Tiny channels to throw random trees within range towards the targeted area. Deals Tiny's attack with Tree Throw bonuses.",
+   "vi": "VẬN CHIÊU - Tiny vận để ném cây ngẫu nhiên trong tầm vào vùng chỉ định. Gây sát thương bằng đòn đánh của Tiny kèm cộng thêm của Tree Throw."
+  },
+  "treant_eyes_in_the_forest:shard_new": {
+   "en": "Treant Protector enchants a tree, which grants him unobstructed vision in that location. The eyes last for %duration% seconds and are invisible, but are destroyed if their host tree is destroyed or if they are attacked directly.",
+   "vi": "Treant Protector yểm một cái cây, cho tầm nhìn không bị che tại đó. Mắt tồn tại %duration% giây và tàng hình, nhưng mất nếu cây bị chặt hoặc bị đánh trực tiếp."
+  },
+  "treant_living_armor:shard": {
+   "en": "Increases the Damage Blocked by Living Armor. Treant now also passively benefits from Living Armor, with the damage block resetting after not taking damage for %passive_reset_cd% seconds.",
+   "vi": "Tăng sát thương chặn của Living Armor. Treant cũng được nội tại Living Armor, lượng chặn làm mới sau %passive_reset_cd% giây không nhận sát thương.",
+   "plain": "Tăng sát thương chặn của Living Armor. Treant cũng được nội tại Living Armor, lượng chặn làm mới sau một lúc không nhận sát thương."
+  },
+  "treant_overgrowth:scepter": {
+   "en": "Decreases Cooldown to %AbilityCooldown% seconds. When casting Overgrowth, Treant Protector draws power from the soil, greatly increasing his size for %bloom_duration% seconds. While enlarged, he gains phased movement with a fixed speed of %movement_speed%, %strength_bonus%%% bonus Strength, and a splashing attack that deals %splash_pct%%% of his attack damage in a %splash_radius% unit radius.",
+   "vi": "Giảm hồi chiêu còn %AbilityCooldown% giây. Khi dùng Overgrowth, Treant Protector hút sức mạnh từ đất, to lớn hơn nhiều trong %bloom_duration% giây. Khi to ra: đi xuyên vật cản với tốc chạy cố định %movement_speed%, thêm %strength_bonus%%% Sức mạnh và đòn đánh lan gây %splash_pct%%% sát thương đánh trong bán kính %splash_radius%."
+  },
+  "treant_super_bloom:scepter_new": {
+   "en": "Treant grows massive in size for %duration% seconds. While enlarged, he gains phased movement with a fixed speed of %movement_speed%, %strength_bonus%%% bonus Strength, and a splashing attack that deals %splash_pct%%% of his attack damage in a %splash_radius% unit radius.",
+   "vi": "Treant to lớn hơn nhiều trong %duration% giây. Khi to ra: đi xuyên vật cản với tốc chạy cố định %movement_speed%, thêm %strength_bonus%%% Sức mạnh và đòn đánh lan gây %splash_pct%%% sát thương đánh trong bán kính %splash_radius%."
+  },
+  "troll_warlord_fervor:shard": {
+   "en": "Grants Troll %base_chance%%% + %extra_attack_chance_per_stack%%% chance per Fervor stack of firing an additional ranged attack to any unit within its ranged attack range plus %range_buffer% when attacking an enemy unit.",
+   "vi": "Khi đánh kẻ địch, Troll có %base_chance%%% + %extra_attack_chance_per_stack%%% mỗi tầng Fervor cơ hội bắn thêm một đòn đánh xa vào mục tiêu bất kỳ trong tầm đánh xa cộng %range_buffer%."
+  },
+  "troll_warlord_whirling_axes_melee:scepter": {
+   "en": "Causes Whirling Axes (Melee) to dispel Troll Warlord. Reduces cooldown and mana cost.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Whirling Axes (Cận chiến) giải hiệu ứng cho Troll Warlord. Giảm hồi chiêu và mana.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "troll_warlord_whirling_axes_ranged:scepter": {
+   "en": "Causes Whirling Axes (Ranged) to dispel enemies. Reduces cooldown and mana cost.<br><br>DISPEL TYPE: Basic Dispel",
+   "vi": "Whirling Axes (Đánh xa) giải hiệu ứng có lợi của kẻ địch. Giảm hồi chiêu và mana.<br><br>LOẠI GIẢI: Giải cơ bản"
+  },
+  "tusk_drinking_buddies:shard_new": {
+   "en": "Tusk reaches out to tag an allied unit, pulling them closer. Once tagged, both Tusk and his tagged ally gain movement speed and armor.",
+   "vi": "Tusk với tay chạm vào một đồng minh, kéo họ lại gần. Sau đó cả Tusk lẫn đồng minh được tăng tốc chạy và giáp."
+  },
+  "tusk_walrus_kick:scepter_new": {
+   "en": "Kicks the closest enemy unit in the drawn direction, stunning, damaging, and slowing them. Also deals damage to all heroes within %search_radius% radius of its landing area. Cooldown is reduced by %creep_cooldown_reduction_pct%%% if kicking a creep.",
+   "vi": "Đá kẻ địch gần nhất theo hướng vẽ, làm choáng, gây sát thương và làm chậm. Cũng gây sát thương cho mọi hero trong bán kính %search_radius% quanh chỗ rơi. Giảm %creep_cooldown_reduction_pct%%% hồi chiêu nếu đá lính."
+  },
+  "undying_bite:shard_new": {
+   "en": "Undying sinks his teeth into his target, dealing his attack damage plus bonus physical damage and healing himself for the amount dealt.<br><br>Biting a hero turns them into a zombie for %zombie_duration%s: becoming melee, silenced, %zombie_slow%%% slowed, and dealing %zombie_damage_reduction%%% less damage. Bitten creeps die and become a controllable zombie for %creep_zombie_duration%s.",
+   "vi": "Undying cắn mục tiêu, gây sát thương bằng đòn đánh cộng thêm sát thương vật lý và tự hồi máu bằng lượng gây ra.<br><br>Hero bị cắn hoá zombie trong %zombie_duration% giây: thành cận chiến, bị câm lặng, chậm %zombie_slow%%% và gây ít hơn %zombie_damage_reduction%%% sát thương. Lính bị cắn chết và thành zombie điều khiển được trong %creep_zombie_duration% giây."
+  },
+  "undying_decay:scepter": {
+   "en": "Increases strength steal.",
+   "vi": "Tăng lượng Sức mạnh hút được."
+  },
+  "undying_tombstone:shard": {
+   "en": "Tombstone can be cast on an allied hero to bunker inside of the tombstone. Heroes that enter the Tombstone cannot leave for %tombstone_bunker_cd% seconds nor can they re-enter after leaving. If the tombstone is destroyed with a hero inside, that hero gets stunned for %tombstone_stun_penalty% seconds.",
+   "vi": "Tombstone dùng được lên hero đồng minh để họ trú bên trong bia mộ. Hero đã vào không ra được trong %tombstone_bunker_cd% giây và ra rồi thì không vào lại được. Nếu bia bị phá khi có hero bên trong, hero đó bị choáng %tombstone_stun_penalty% giây."
+  },
+  "ursa_earthshock:shard": {
+   "en": "Earthshock applies %fury_swipe_stacks_on_hit% Fury Swipes to enemies hit.",
+   "vi": "Earthshock gây %fury_swipe_stacks_on_hit% tầng Fury Swipes lên kẻ địch trúng."
+  },
+  "ursa_enrage:scepter": {
+   "en": "Reduces cooldown and allows Ursa to use Enrage while disabled.",
+   "vi": "Giảm hồi chiêu và Ursa dùng được Enrage khi đang bị khống chế."
+  },
+  "vengefulspirit_command_aura:scepter": {
+   "en": "Increases self multiplier. Upon death, creates a strong illusion of Vengeful Spirit that deals full damage, and can cast all of her spells.<br><br>If the illusion is alive when Vengeful Spirit respawn, she will take its place. XP earned by her illusion is given to her. Strong Illusions are not instantly killed by spells.",
+   "vi": "Tăng hệ số lên bản thân. Khi chết, tạo một ảo ảnh mạnh của Vengeful Spirit gây toàn bộ sát thương và dùng được mọi phép của cô.<br><br>Nếu ảo ảnh còn sống khi Vengeful Spirit hồi sinh, cô thế chỗ ảo ảnh. Kinh nghiệm ảo ảnh kiếm được thuộc về cô. Ảo ảnh mạnh không bị phép giết ngay."
+  },
+  "vengefulspirit_magic_missile:shard": {
+   "en": "Bounces once on an enemy, prioritizing heroes, within %bounce_range_pct%%% of Magic Missile's current cast range from the first target.",
+   "vi": "Nảy thêm một lần sang kẻ địch (ưu tiên hero) trong khoảng %bounce_range_pct%%% tầm dùng hiện tại của Magic Missile tính từ mục tiêu đầu."
+  },
+  "venomancer_noxious_plague:scepter": {
+   "en": "Decreases cooldown by %bonus_AbilityCooldown% seconds. Infected units have decreased magic resistance. Additional spreads from hero targets deal full impact damage.",
+   "vi": "Giảm %bonus_AbilityCooldown% giây hồi chiêu. Mục tiêu bị nhiễm bị giảm kháng phép. Các lần lây tiếp từ mục tiêu là hero gây đủ sát thương va chạm."
+  },
+  "venomancer_poison_sting:shard": {
+   "en": "Whenever Poison Sting is applied, it deals extra damage equal to %debuff_dmg%%% of the attacker's base damage for every debuff the enemy has from Venomancer or a unit he controls.",
+   "vi": "Mỗi lần Poison Sting áp lên, gây thêm sát thương bằng %debuff_dmg%%% sát thương gốc của kẻ đánh cho mỗi hiệu ứng xấu mà kẻ địch đang dính từ Venomancer hoặc đơn vị anh ta điều khiển.",
+   "plain": "Mỗi lần Poison Sting áp lên, gây thêm sát thương theo sát thương gốc của kẻ đánh cho mỗi hiệu ứng xấu mà kẻ địch đang dính từ Venomancer hoặc đơn vị anh ta điều khiển."
+  },
+  "venomancer_sepsis:scepter": {
+   "en": "Increases base damage per debuff.",
+   "vi": "Tăng sát thương gốc theo mỗi hiệu ứng xấu."
+  },
+  "venomancer_sepsis:shard": {
+   "en": "Plague Wards also deal Septic Shock damage based on their attack damage.",
+   "vi": "Plague Ward cũng gây sát thương Septic Shock theo sát thương đánh của chúng."
+  },
+  "venomancer_venomous_gale:shard": {
+   "en": "Increases cast range and projectile speed by %shard_travel_tooltip%%%. When Venomous Gale impacts enemy heroes, %num_created_wards_tooltip% Plague Wards are created around them.",
+   "vi": "Tăng tầm dùng và tốc bay thêm %shard_travel_tooltip%%%. Khi Venomous Gale trúng hero địch, tạo %num_created_wards_tooltip% Plague Ward quanh chúng."
+  },
+  "viper_corrosive_skin:scepter": {
+   "en": "Corrosive Skin applies %effect_multiplier%x the attack speed slow to enemies that are within %effect_multiplier_distance% distance of Viper.  Viper's Corrosive Skin Magic Resistance and Damage per Second are gradually increased while he is in Nethertoxin, up to %nethertoxin_bonus_pct%%% increased effect after %nethertoxin_bonus_pct_max_duration_tooltip%s.",
+   "vi": "Corrosive Skin làm chậm tốc đánh gấp %effect_multiplier% lần với kẻ địch trong khoảng %effect_multiplier_distance% quanh Viper. Kháng phép và sát thương mỗi giây của Corrosive Skin tăng dần khi Viper đứng trong Nethertoxin, tối đa tăng %nethertoxin_bonus_pct%%% sau %nethertoxin_bonus_pct_max_duration_tooltip% giây."
+  },
+  "viper_nose_dive:scepter_new": {
+   "en": "Viper slams into the ground, releasing a Nethertoxin and splattering each enemy in a %corrosive_radius% AoE for %effect_duration% seconds with the effect of Corrosive Skin.",
+   "vi": "Viper đập xuống đất, phun ra Nethertoxin và văng hiệu ứng Corrosive Skin lên mỗi kẻ địch trong vùng %corrosive_radius% trong %effect_duration% giây."
+  },
+  "viper_poison_attack:shard": {
+   "en": "Increases max stacks, and causes Poison Attack to lower armor per stack and to affect buildings for reduced damage.",
+   "vi": "Tăng số tầng tối đa; Poison Attack giảm giáp theo mỗi tầng và tác dụng lên công trình với sát thương giảm."
+  },
+  "visage_gravekeepers_cloak:shard": {
+   "en": "Gains an active component, allowing Visage to use Stone Form, stunning enemies for <span class=\"GameplayVariable\">0.8 / 1.0 / 1.2</span> seconds in an <span class=\"GameplayVariable\">375</span> area around it, dealing <span class=\"GameplayVariable\">60 / 100 / 140</span> damage and becoming invulnerable for <span class=\"GameplayVariable\">6</span> seconds.  Restores up to %shard_hp_restoration_pct%%% of your health.",
+   "vi": "Thêm phần chủ động: Visage hoá đá (Stone Form), làm choáng kẻ địch 0,8 / 1,0 / 1,2 giây trong vùng 375 quanh mình, gây 60 / 100 / 140 sát thương và bất tử trong 6 giây. Hồi tối đa %shard_hp_restoration_pct%%% máu."
+  },
+  "visage_silent_as_the_grave:scepter": {
+   "en": "Increases movement speed, damage, and duration. Turns Visage and familiars invisible for the duration until the flying movement is lost.",
+   "vi": "Tăng tốc chạy, sát thương và thời gian. Visage và các familiar tàng hình trong thời gian hiệu lực cho tới khi mất khả năng bay."
+  },
+  "void_spirit_aether_remnant:shard": {
+   "en": "Creates an additional watcher path that rotates around the remnant.  The remnant now provides True Sight, and no longer triggers on creeps, instead dealing %creep_damage_pct%%% damage to them every second in both paths. Does not reveal wards.",
+   "vi": "Thêm một đường tuần tra xoay quanh remnant. Remnant cho True Sight, không còn bị kích hoạt bởi lính mà gây %creep_damage_pct%%% sát thương lên lính mỗi giây ở cả hai đường. Không làm lộ ward."
+  },
+  "void_spirit_resonant_pulse:scepter": {
+   "en": "Causes Resonant Pulse to silence and gain %max_charges% charges.",
+   "vi": "Resonant Pulse gây câm lặng (silence) và có %max_charges% lượt dùng."
+  },
+  "warlock_eldritch_summoning:shard": {
+   "en": "Increases the health and explosion damage of minor imps.",
+   "vi": "Tăng máu và sát thương nổ của các imp nhỏ."
+  },
+  "warlock_rain_of_chaos:scepter": {
+   "en": "Calls %number_of_golems_scepter% Golems.",
+   "vi": "Gọi %number_of_golems_scepter% Golem."
+  },
+  "warlock_shadow_word:scepter": {
+   "en": "Increases Effect Radius. Shadow Word now applies to %additional_targets% additional units in a %cast_aoe% radius, prioritizing heroes. The healing and damage on the additional targets is reduced by %secondary_reduction%%%.",
+   "vi": "Tăng bán kính hiệu ứng. Shadow Word tác dụng thêm lên %additional_targets% đơn vị trong bán kính %cast_aoe%, ưu tiên hero. Hồi máu và sát thương lên các mục tiêu thêm giảm %secondary_reduction%%%.",
+   "plain": "Tăng bán kính hiệu ứng. Shadow Word tác dụng thêm lên các đơn vị xung quanh (ưu tiên hero); hồi máu và sát thương lên các mục tiêu thêm giảm bớt."
+  },
+  "warlock_upheaval:shard": {
+   "en": "While channeling, Warlock spawns a minor imp every %imps_interval% seconds that lasts for %minor_imp_duration% seconds and explodes dealing damage to all enemies around them upon death.",
+   "vi": "Trong lúc vận, Warlock tạo một imp nhỏ mỗi %imps_interval% giây, tồn tại %minor_imp_duration% giây và nổ khi chết, gây sát thương mọi kẻ địch xung quanh."
+  },
+  "weaver_geminate_attack:shard": {
+   "en": "Geminate Attack will also hit units within %shard_beetle_search_range% range of the original target that have The Swarm beetles attached to them.",
+   "vi": "Geminate Attack đánh thêm cả các mục tiêu đang bị bọ The Swarm bám trong khoảng %shard_beetle_search_range% quanh mục tiêu gốc."
+  },
+  "weaver_shukuchi:shard": {
+   "en": "Shukuchi puts a mark on enemies it damages that last %geminate_attack_mark_duration% seconds. %shukuchi_attack_delay%s after Weaver exits Shukuchi, enemies with a mark within %shukuchi_attack_mark_radius% range will also be attacked with a secondary Geminate attack ",
+   "vi": "Shukuchi đánh dấu kẻ địch bị gây sát thương trong %geminate_attack_mark_duration% giây. %shukuchi_attack_delay% giây sau khi Weaver thoát Shukuchi, kẻ địch có dấu trong khoảng %shukuchi_attack_mark_radius% cũng bị đánh thêm một đòn Geminate phụ."
+  },
+  "weaver_time_lapse:scepter": {
+   "en": "Decreases cooldown.",
+   "vi": "Giảm hồi chiêu."
+  },
+  "weaver_time_lapse_ally:scepter_new": {
+   "en": "Weaver warps an allied Hero backward to whatever position it was in five seconds earlier - restoring the HP and mana it had at that time. Shares a cooldown with Time Lapse.\n\nDISPEL TYPE: Strong Dispel",
+   "vi": "Weaver kéo một hero đồng minh về lại vị trí của họ năm giây trước — khôi phục máu và mana lúc đó. Dùng chung hồi chiêu với Time Lapse.\n\nLOẠI GIẢI: Giải mạnh"
+  },
+  "windrunner_gale_force:shard_new": {
+   "en": "Vector Targeted. Summons a strong wind that pushes all enemies in the target area towards the target direction.",
+   "vi": "Chỉ định theo hướng (vector). Gọi cơn gió mạnh đẩy mọi kẻ địch trong vùng về hướng chỉ định."
+  },
+  "windrunner_tailwind:scepter": {
+   "en": "Attacks grant Tailwind. Tailwind lasts longer and is undispellable.",
+   "vi": "Đánh thường tạo Tailwind. Tailwind kéo dài hơn và không giải được."
+  },
+  "winter_wyvern_arctic_burn:scepter": {
+   "en": "Causes Arctic Burn to be a toggle ability, draining mana every second when active. Increases Winter Wyvern's movement speed.",
+   "vi": "Arctic Burn thành kỹ năng bật/tắt, tốn mana mỗi giây khi bật. Tăng tốc chạy của Winter Wyvern."
+  },
+  "winter_wyvern_cold_embrace:shard": {
+   "en": "Reduces cooldown by %shard_cooldown_reduction% seconds. Allied units gain bonus attack damage when emerging from the icy cocoon.",
+   "vi": "Giảm %shard_cooldown_reduction% giây hồi chiêu. Đồng minh được cộng sát thương đánh khi thoát khỏi kén băng."
+  },
+  "wisp_spirits:scepter": {
+   "en": "Spirits now passively spawn around Io constantly every second up to the max. Spirits colliding with enemy Heroes slows them briefly. Can be activated to explode spirits.",
+   "vi": "Tinh linh liên tục tự xuất hiện quanh Io mỗi giây tới mức tối đa. Tinh linh va vào hero địch làm chúng chậm trong chốc lát. Kích hoạt để cho tinh linh nổ."
+  },
+  "wisp_tether:shard": {
+   "en": "Tether damages enemies touching it. Io is healed for %damage_to_heal%%% of the damage done.",
+   "vi": "Tether gây sát thương cho kẻ địch chạm vào dây. Io hồi máu bằng %damage_to_heal%%% sát thương gây ra."
+  },
+  "witch_doctor_death_ward:scepter": {
+   "en": "Death Ward attacks bounce between nearby enemies.",
+   "vi": "Đòn đánh của Death Ward nảy giữa các kẻ địch gần nhau."
+  },
+  "witch_doctor_voodoo_switcheroo:shard_new": {
+   "en": "Turns Witch Doctor into a Death Ward briefly with reduced attack speed. He is hidden during this time.",
+   "vi": "Biến Witch Doctor thành Death Ward trong chốc lát với tốc đánh giảm. Witch Doctor được che giấu trong lúc này."
+  },
+  "zuus_cloud:scepter_new": {
+   "en": "Creates a storm cloud anywhere on the map that automatically casts Lightning Bolt on nearby enemies.",
+   "vi": "Tạo đám mây giông ở bất kỳ đâu trên bản đồ, tự động đánh Lightning Bolt vào kẻ địch gần đó."
+  },
+  "zuus_lightning_hands:shard_new": {
+   "en": "Zeus gains bonus attack speed and his attacks create Arc Lightnings that deal a percentage of its damage. Can be toggled off to stop this effect.",
+   "vi": "Zeus được cộng tốc đánh và đòn đánh tạo Arc Lightning gây một phần trăm sát thương của nó. Tắt được để ngừng hiệu ứng này."
+  }
+ }
+}

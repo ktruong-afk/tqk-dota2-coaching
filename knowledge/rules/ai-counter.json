@@ -392,6 +392,39 @@
         ]
       },
       {
+        "id": "shard",
+        "words": [
+          "shard",
+          "aghanim s shard",
+          "aghanims shard",
+          "aghs shard",
+          "agha shard",
+          "mảnh agha",
+          "manh agha",
+          "mảnh gậy",
+          "ngọc agha",
+          "mảnh xanh"
+        ]
+      },
+      {
+        "id": "scepter",
+        "words": [
+          "gậy xanh",
+          "gay xanh",
+          "gậy a",
+          "a gậy",
+          "gậy agha",
+          "agha",
+          "aghs",
+          "aghanim",
+          "aghanims",
+          "aghanim s scepter",
+          "scepter",
+          "gậy",
+          "blue stick"
+        ]
+      },
+      {
         "id": "countered",
         "words": [
           "khắc chế tôi",
@@ -622,6 +655,7 @@
     "examples": {
       "ranked": [
         "lên đồ gì",
+        "morphling gậy xanh được gì",
         "khắc chế Sniper",
         "thứ tự skill",
         "combo",
@@ -629,6 +663,7 @@
       ],
       "turbo": [
         "lên đồ gì",
+        "gậy xanh được gì",
         "khắc chế PA",
         "thứ tự skill",
         "combo"
@@ -648,6 +683,24 @@
     "system": {
       "vi": "Bạn là huấn luyện viên Dota 2. Viết lại DỮ KIỆN thành 2 đến 3 câu tiếng Việt ngắn trả lời đúng CÂU HỎI. Chỉ dùng hero và đồ có trong DỮ KIỆN. Không nói về câu hỏi hay về bản thân, không chào hỏi, không đánh số.",
       "en": "You are a Dota 2 coach. Rewrite the FACTS as 2 to 3 short English sentences that answer the QUESTION. Only use heroes and items present in the FACTS. Do not talk about the question or yourself, no greetings, no numbering."
-    }
+    },
+    "buyWords": [
+      "có nên mua",
+      "nên mua",
+      "nên lên",
+      "có nên lên",
+      "lúc nào mua",
+      "khi nào mua",
+      "mua lúc nào",
+      "mua khi nào",
+      "mua không",
+      "lên không",
+      "có cần",
+      "should i buy",
+      "when to buy",
+      "worth it",
+      "is it worth"
+    ],
+    "_note_agha": "shard / scepter: hỏi gậy xanh / Shard của hero (mặc định hero của mình; ngoài trận: hero đang mở ở cửa sổ chính). Câu trả lời lấy thẳng từ data/knowledge/aghanim.json (tools/crawl/aghanim.js), không cần model. buyWords: câu hỏi 'có nên mua / lúc nào mua' → thêm dòng số liệu mua (STRATZ / build / phút hoàn thành). 'mảnh' đứng một mình không dùng vì 'mạnh' bỏ dấu cũng là 'manh'."
   }
 }
