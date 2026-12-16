@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2026.12.16-1",
+  "version": "2026.12.16-2",
   "patch": "7.42",
-  "createdAt": "2026-12-16T10:48:58.932Z",
+  "createdAt": "2026-12-16T11:33:42.347Z",
   "packs": {
     "hero-bundles": {
       "files": {
@@ -1035,8 +1035,8 @@
           "size": 44164
         },
         "rules/ai-counter.json": {
-          "sha256": "71b1e22248a9f283919fdfe61f5be35d7c80589556000599b79cca2553f50604",
-          "size": 2876
+          "sha256": "2aa42410a2e22ebf60f3bf465736e31c4f031763b221476886b66de265bbcd77",
+          "size": 7318
         },
         "rules/ai-prompts.json": {
           "sha256": "4f25235610b661f3f52211b9282602110f60f6ae94fa2993dc6eba07d944751a",
@@ -1523,12 +1523,12 @@
     "locales": {
       "files": {
         "en.json": {
-          "sha256": "13bfaea3e38e8d1810987949e2713f84feed51a82b6d951d49cdad722e20b1f9",
-          "size": 94677
+          "sha256": "58e1334839874545e7ec5bc613180a5f0bb01e86e9892b815667fd5bd5a57d6e",
+          "size": 95312
         },
         "vi.json": {
-          "sha256": "fc78392adecff01a425f4b327163509731b922a61321d8c6b0902c27b186c0bf",
-          "size": 106045
+          "sha256": "f7fe6e04ffe64d2a70c764fd072d82840e763cd8110e6c8d582e25ccded19738",
+          "size": 106733
         }
       }
     },

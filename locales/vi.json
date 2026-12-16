@@ -1749,5 +1749,15 @@
  "plugin.note_title": "Tiện ích",
  "plugin.settings_title": "Tiện ích (core tải về)",
  "plugin.from_pack": "tải về",
- "plugin.from_bundled": "đi kèm"
+ "plugin.from_bundled": "đi kèm",
+ "hubbar.ask": "Hỏi trợ lý AI (cách khắc chế hero)",
+ "ask.title": "Hỏi trợ lý AI",
+ "ask.ph": "Vd: khắc chế Sniper",
+ "ask.send": "Gửi (Enter)",
+ "ask.enemies": "Đội địch:",
+ "ask.chip": "Khắc chế {name}",
+ "ask.help": "Trợ lý hiện trả lời cách khắc chế một hero. Thử: “khắc chế Sniper”, “counter PA”, “lên đồ gì chống Medusa”.",
+ "ask.not_counter": "Trợ lý hiện chỉ trả lời cách khắc chế hero. Thử: “khắc chế {name}”.",
+ "ask.off": "Phần trợ lý AI đang tắt.",
+ "ask.hint": "Hỏi cách khắc chế một hero, vd: “khắc chế Sniper”, “counter PA”. Esc để đóng."
 }

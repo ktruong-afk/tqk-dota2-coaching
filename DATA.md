@@ -3,7 +3,7 @@
 Dữ liệu soạn sẵn mà app **Dota 2 Coaching** tự kiểm và tải về (Cài đặt → Dữ liệu & cập nhật).
 App chỉ tải file có mã SHA-256 khác bản đang dùng, kiểm mã băm từng file và áp dụng khi mở lại app.
 
-- Phiên bản dữ liệu: **2026.12.16-1** · patch Dota **7.42**
+- Phiên bản dữ liệu: **2026.12.16-2** · patch Dota **7.42**
 - Danh sách file + mã băm: [`manifest.json`](manifest.json) (do `tools/publish-data.js` trong mã nguồn app tạo — **không sửa tay**)
 - Cấu hình từ xa của app: [`config/app.json`](config/app.json) (xem `config/README.md`)
 

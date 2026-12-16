@@ -1749,5 +1749,15 @@
  "plugin.note_title": "Add-ons",
  "plugin.settings_title": "Add-ons (downloaded cores)",
  "plugin.from_pack": "downloaded",
- "plugin.from_bundled": "bundled"
+ "plugin.from_bundled": "bundled",
+ "hubbar.ask": "Ask the AI assistant (how to counter a hero)",
+ "ask.title": "Ask the AI assistant",
+ "ask.ph": "e.g. counter Sniper",
+ "ask.send": "Send (Enter)",
+ "ask.enemies": "Enemy team:",
+ "ask.chip": "Counter {name}",
+ "ask.help": "The assistant currently answers how to counter a hero. Try: “counter Sniper”, “how to beat PA”, “items against Medusa”.",
+ "ask.not_counter": "The assistant only answers how to counter a hero for now. Try: “counter {name}”.",
+ "ask.off": "The AI assistant is turned off.",
+ "ask.hint": "Ask how to counter a hero, e.g. “counter Sniper”, “how to beat PA”. Esc to close."
 }
