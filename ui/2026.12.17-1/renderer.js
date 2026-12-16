@@ -2099,7 +2099,24 @@
     async function openHero(id) {
         return openHeroGuide(id, state.settings.mode === 'demo' ? 'train' : 'guide');
     }
-    window.DotaOpenHero = id => openHeroGuide(id);
+    window.DotaOpenHero = (id, o) => {
+        // o.keep (Hỏi nhanh): hero này đang mở sẵn → chỉ đưa khung phải về tab hero, không tải / vẽ lại
+        if (o && o.keep && state.heroId === id && state.build && state.buildState !== 'error') {
+            if (window.DotaRightTab) window.DotaRightTab('hero');
+            if (window.DotaHeroModal) window.DotaHeroModal.open();
+            return;
+        }
+        return openHeroGuide(id);
+    };
+    // Trợ lý AI ngoài trận: hero đang mở ở cửa sổ lớn (Hero & Guide / Luyện hero) làm "hero của mình" khi hỏi không nêu tên
+    window.DotaSelectedHero = () => { const h = state.byId[state.heroId] || state.byId[state.myHeroId]; return h ? h.key : null; };
+    // Đang trong trận? (GSI có dữ liệu trong 45 s và chưa hết trận) — ngoài trận thì danh sách "10 hero của trận cũ" không dùng nữa
+    window.DotaLiveMatch = () => {
+        const g = state.gsi || {};
+        if (!g.connected || !g.seen || Date.now() - g.seen > 45000) return false;
+        const gs = String((g.last && g.last.map && g.last.map.game_state) || '');
+        return !!gs && !/POST_GAME|DISCONNECT|INIT|WAIT_FOR_PLAYERS/.test(gs);
+    };
     // Luyện hero mở NGAY trong khối chi tiết ở panel phải (không chuyển màn bên trái — chuyển màn bị giật)
     window.DotaOpenTraining = id => {
         if (window.DotaUx && window.DotaUx.kind && window.DotaUx.kind()) window.DotaUx.close();
@@ -2129,6 +2146,8 @@
         state.build = null;
         if (window.DotaRightTab) window.DotaRightTab('hero');
         renderHeroHead();
+        const sk0 = $('hero-skills-box');
+        if (sk0 && window.DotaHeroSkills && state.byId[id]) { sk0.classList.remove('hidden'); sk0.classList.add('flex'); window.DotaHeroSkills.render(sk0, id); }
         if (window.DotaHeroModal) window.DotaHeroModal.open();
         setHeroTab(tab || 'guide');
         // chờ 2 khung hình: khối + hiệu ứng mở đã lên màn rồi mới vẽ phần nặng
@@ -2168,11 +2187,14 @@
         if (htabs) { htabs.classList.toggle('hidden', !h); htabs.classList.toggle('flex', !!h); }
         const box = $('build-box');
         box.innerHTML = '';
+        const sk = $('hero-skills-box');
+        if (sk) { sk.classList.toggle('hidden', !h); sk.classList.toggle('flex', !!h); }
         $('guide-box').classList.toggle('hidden', !h);
         $('guide-box').classList.toggle('flex', !!h);
         const list = $('hero-list');
         if (!h) return;
         const myPos = state.draft.allies[state.draft.mySlot] === h.id ? state.draft.pos.allies[state.draft.mySlot] : ({ Carry: 1, Mid: 2, Offlane: 3, Support: 4 }[state.settings.role] || 3);
+        if (sk && window.DotaHeroSkills) window.DotaHeroSkills.render(sk, h.id);   // cùng hero → không vẽ lại
         window.DotaGuides.renderEnemyPlan($('enemy-plan-box'), { heroId: h.id, enemyKeys: state.draft.enemies.filter(Boolean).map(id => state.byId[id].key), pos: myPos });
         window.DotaGuides.renderForHero($('guide-box'), h.id, { role: state.settings.role, position: state.draft.allies[state.draft.mySlot] === h.id ? state.draft.pos.allies[state.draft.mySlot] : null });
         $('hero-head-img').src = heroImg(h);

@@ -87,6 +87,8 @@
 
     // 10 hero trong trận: hero của mình + đồng đội + địch (Draft ở cửa sổ lớn cũng ghi vào session)
     async function matchHeroes() {
+        // cửa sổ lớn ngoài trận (về menu / mất kết nối Dota): session còn hero của trận cũ → không dùng, "@" tìm mọi hero
+        if (typeof window.DotaLiveMatch === 'function' && !window.DotaLiveMatch()) return [];
         let s = null;
         try { s = await api.getSession(); } catch { /* chưa có session */ }
         const out = [];
@@ -106,7 +108,7 @@
             pool = data.items.map(x => ({ x, s: Math.max(score(x.name, f), score(x.key, f), x.ini === f ? 90 : f.length > 1 && x.ini.startsWith(f) ? 55 : 0,
                 Object.keys(ALIAS).some(a => ALIAS[a] === x.key && a.startsWith(f)) && f ? (ALIAS[f] === x.key ? 95 : 70) : 0) }));
         } else {
-            const src = trigger === '@' ? heroes10 : data.heroes;
+            const src = trigger === '@' && heroes10.length ? heroes10 : data.heroes; // "@" ngoài trận = mọi hero
             pool = src.map(x => ({ x, s: Math.max(score(x.name, f), score(x.key, f), initials(x.key) === f ? 70 : 0) }));
         }
         // có kết quả khớp rõ (chứa chuỗi) thì bỏ các kết quả chỉ khớp rải rác ký tự
@@ -135,8 +137,8 @@
             title = title ? title + ' · ' + it.name : it.name;
             let d = null;
             try { d = api.itemGet ? await api.itemGet(key) : null; } catch { /* không có chi tiết */ }
-            const abil = ((d && d.lines) || []).filter(l => !/^(Active|Passive|Toggle|Chủ động|Bị động)\b/.test(l) || l.length > 24);
-            const head = ((d && d.lines) || []).find(l => /^(Active|Passive|Toggle|Chủ động|Bị động)\b/.test(l));
+            const abil = ((d && d.lines) || []).filter(l => !/^(Active|Passive|Toggle|Use|Upgrade|Chủ động|Bị động|Bật\/tắt|Sử dụng|Nâng cấp)\b/.test(l) || l.length > 24);
+            const head = ((d && d.lines) || []).find(l => /^(Active|Passive|Toggle|Use|Upgrade|Chủ động|Bị động|Bật\/tắt|Sử dụng|Nâng cấp)\b/.test(l));
             const rule = data.rules[key] || await tipOf(it);
             if (mode === 'hud') {
                 if (head || abil[0]) lines.push(short((head ? head + ' — ' : '') + (abil[0] || ''), 120));
@@ -195,6 +197,7 @@
         itemKeys.slice(0, 3).forEach(k => { if (data.rules[k]) out.push(`${(data.itemByKey[k] || {}).name || k}: ${data.rules[k]}`); });
         return out;
     }
+    const META_LINE = /\b(the user|let me|i should|i need to|i will|i'll|okay,|first,|as an ai)\b|\[(name|ability|role|hero|item)\]/i;
     const AI_ERR = { off: 'chat.err_off', backend_not_local: 'chat.err_local', backend_url: 'chat.err_local', timeout: 'chat.err_timeout', empty: 'chat.err_empty' };
 
     async function answer(payload, opts) {
@@ -202,9 +205,36 @@
         const { text, heroes, items, info } = payload;
         const mode = opts.mode;
         const free = text.replace(/[@#!][^\s@#!]+/g, '').replace(/[\s?.,!]+/g, ' ').trim();
+        const AQ0 = window.DotaAICounter;
+        // "!hero" (chọn hero bất kỳ): trả lời NGAY ở khung Hỏi nhanh qua trợ lý (không mở panel phải trống);
+        // chỉ có chip → tóm tắt hero (lên đồ · gậy xanh · bị khắc bởi); có kèm câu hỏi → trả lời câu đó cho hero này
+        if (info.length && AQ0 && AQ0.assist && (!AQ0.isOn || await AQ0.isOn())) {
+            const h = data.byId[info[0]];
+            if (h) {
+                const r = await AQ0.assist(free || '', { hero: h.key, overview: !free });
+                if (r) {
+                    // cửa sổ lớn: khung phải hiện trang hero (kỹ năng, Scepter / Shard, lên đồ) — đang mở sẵn thì không vẽ lại
+                    if (mode === 'main' && window.DotaOpenHero) window.DotaOpenHero(h.id, { keep: true });
+                    const actions = [];
+                    return { kind: r.aiLines ? 'ai' : 'local', title: r.title || h.name, head: text, lines: mode === 'hud' ? (r.aiLines || r.lines || []).slice(0, 3) : (r.aiLines || (r.full && r.full.length ? r.full : r.lines) || []).slice(0, 8), rows: r.rows, evId: r.mode && r.mode.event, actions };
+                }
+            }
+        }
         if (info.length) return heroAnswer(info, mode);
         if (items.length && !heroes.length) return itemAnswer(items, mode, text);
         if (!heroes.length && !items.length && !free) return { kind: 'error', title: t('prompt.title'), lines: [], warn: [t('prompt.empty')] };
+        // MỌI câu hỏi đi qua TRỢ LÝ (core ai-counter): hiểu ý + ngữ cảnh (hero của mình, chế độ) → dữ kiện từ dữ liệu
+        // → model chỉ diễn đạt lại (có bộ kiểm). Không bao giờ in chữ thô của model.
+        const AQ = window.DotaAICounter;
+        if (AQ && AQ.assist && !items.length && (!AQ.isOn || await AQ.isOn())) {
+            const r = await AQ.assist(text);
+            // câu hỏi về 1 hero (vd "morphling gậy xanh"): cửa sổ lớn mở trang hero đó ở khung phải
+            const hk = r && typeof r.hero === 'string' ? r.hero : '';
+            const hx = hk && Object.values(data.byId).find(x => x && x.key === hk);
+            if (mode === 'main' && hx && window.DotaOpenHero) window.DotaOpenHero(hx.id, { keep: true });
+            if (r) return { kind: r.aiLines ? 'ai' : 'local', title: r.title || t('prompt.title'), head: text,
+                lines: mode === 'hud' ? (r.aiLines || r.lines || []).slice(0, 3) : (r.aiLines || (r.full && r.full.length ? r.full : r.lines) || []).slice(0, 8), rows: r.rows, evId: r.mode && r.mode.event };
+        }
         const facts = await mentionFacts(heroes, items);
         if (!data.ai && !(await refreshAi())) {
             if (facts.length) return { kind: 'local', title: t('prompt.local_title'), head: text, lines: facts.slice(0, mode === 'hud' ? 3 : 6) };
@@ -217,7 +247,9 @@
         ctx.mentionFacts = facts.join('\n');
         try {
             const r = await api.coachChat({ question: text, context: ctx, mentions: { heroes, items } });
-            if (r && r.ok) return { kind: 'ai', title: t('chat.note_title'), head: text, lines: r.lines || [] };
+            // luồng cũ (core trợ lý tắt): bỏ dòng "nghĩ thành tiếng" / chỗ trống mẫu của model nhỏ
+            const clean = (r && r.ok ? r.lines || [] : []).filter(l => !META_LINE.test(String(l)));
+            if (clean.length) return { kind: 'ai', title: t('chat.note_title'), head: text, lines: clean };
             if (facts.length) return { kind: 'local', title: t('prompt.local_title'), head: text, lines: facts.slice(0, 3), warn: [t(AI_ERR[r && r.error] || 'chat.err_unreachable')] };
             return { kind: 'error', title: t('chat.note_title'), head: text, lines: [], warn: [t(AI_ERR[r && r.error] || 'chat.err_unreachable')] };
         } catch {
@@ -257,7 +289,14 @@
         const menu = el('div', 'pr-menu');
         menu.hidden = true;
         menu.setAttribute('role', 'listbox');
-        const hint = el('div', 'pr-hint', t('prompt.hint'));
+        // gợi ý thân thiện; phím tắt (@ # ! /ghi ↑) để trong dấu "?" (rê chuột)
+        const hint = el('div', 'pr-hint');
+        const hintTxt = el('span', 'pr-hint-txt', t('prompt.hint'));
+        const hintKeys = el('span', 'pr-hint-keys', '?');
+        hintKeys.dataset.tip = t('prompt.hint_keys'); // tooltip chung của app (icons.js: data-tip)
+        hintKeys.dataset.tipPos = 'top';
+        hintKeys.setAttribute('aria-label', t('prompt.hint_keys'));
+        hint.append(hintTxt, ' ', hintKeys);
         host.append(row, menu, hint);
 
         const st = { trig: null, q: '', list: [], sel: 0, range: null, hist: -1, busy: false, heroes10: [], composing: false };
@@ -299,9 +338,9 @@
         function render() {
             menu.innerHTML = '';
             if (!st.trig) return close();
-            const head = el('div', 'pr-menu-head', t(st.trig === '@' ? 'prompt.menu_match' : st.trig === '#' ? 'prompt.menu_items' : 'prompt.menu_heroes') + (st.list.length ? ' · ' + st.list.length : ''));
+            const head = el('div', 'pr-menu-head', t(st.trig === '@' ? (st.heroes10.length ? 'prompt.menu_match' : 'prompt.menu_all') : st.trig === '#' ? 'prompt.menu_items' : 'prompt.menu_heroes') + (st.list.length ? ' · ' + st.list.length : ''));
             menu.appendChild(head);
-            if (!st.list.length) menu.appendChild(el('div', 'pr-empty', st.trig === '@' && !st.heroes10.length ? t('prompt.no_match_heroes') : t('prompt.no_result')));
+            if (!st.list.length) menu.appendChild(el('div', 'pr-empty', t('prompt.no_result')));
             st.list.forEach((x, i) => {
                 const it = el('div', 'pr-opt' + (i === st.sel ? ' on' : ''));
                 it.setAttribute('role', 'option');
@@ -312,7 +351,7 @@
                 it.appendChild(ic);
                 it.appendChild(highlight(x.name, st.q));
                 const meta = st.trig === '#' ? (x.cost ? x.cost.toLocaleString('vi-VN') : x.neutral ? 'T' + x.neutral : '')
-                    : st.trig === '@' ? t('prompt.side_' + (x.side || 'ally')) : (x.roles || []).slice(0, 1).join('');
+                    : st.trig === '@' && x.side ? t('prompt.side_' + x.side) : (x.roles || []).slice(0, 1).join('');
                 if (meta) it.appendChild(el('span', 'pr-meta' + (x.side ? ' pr-side-' + x.side : ''), meta));
                 it.onmousedown = e => { e.preventDefault(); st.sel = i; pick(); };
                 menu.appendChild(it);
@@ -502,7 +541,7 @@
             }
         });
         send.onclick = () => submit();
-        window.addEventListener('i18n-changed', () => { ed.dataset.ph = t('prompt.placeholder'); hint.textContent = t('prompt.hint'); send.title = t('prompt.send'); });
+        window.addEventListener('i18n-changed', () => { ed.dataset.ph = t('prompt.placeholder'); hintTxt.textContent = t('prompt.hint'); hintKeys.dataset.tip = t('prompt.hint_keys'); hintKeys.setAttribute('aria-label', t('prompt.hint_keys')); send.title = t('prompt.send'); });
         load();
         return { focus: () => { ed.focus(); placeEnd(); }, ask: text => { setText(text); return submit(); }, el: ed, close };
     }
@@ -523,6 +562,11 @@
         box.appendChild(head);
         if (ans.head) box.appendChild(el('div', 'pr-res-q', '“' + ans.head + '”'));
         (ans.lines || []).forEach(l => box.appendChild(el('div', 'pr-res-line' + (ans.kind === 'busy' ? ' is-busy' : ''), (ans.kind === 'ai' || ans.kind === 'local' ? '• ' : '') + l)));
+        if (ans.rows && ans.rows.length && window.DotaAICounter && window.DotaAICounter.renderRows) {
+            const rows = el('div', 'as-rows');
+            box.appendChild(rows);
+            window.DotaAICounter.renderRows(rows, ans.rows, ans.evId, 30);
+        }
         (ans.warn || []).forEach(l => box.appendChild(el('div', 'pr-res-warn', l)));
         if (ans.actions && ans.actions.length) {
             const acts = el('div', 'pr-res-acts');
@@ -542,10 +586,15 @@
         if (!wrap || !box || !res) return;
         mount(box, { mode: 'main', onAnswer: ans => renderResult(res, ans) });
         const show = on => { wrap.hidden = !on; };
-        document.addEventListener('dota-prompt-ai', e => show(!!e.detail));
         window.addEventListener('dota-ai-changed', () => refreshAi());
         window.addEventListener('focus', () => refreshAi());
-        load().then(() => show(data.ai));
+        // hiện cả khi chưa bật AI nhưng core ai-counter đang bật (hỏi khắc chế vẫn trả lời từ dữ liệu)
+        let counterOn = false;
+        const AQ = window.DotaAICounter;
+        const recheck = async () => { counterOn = !!(AQ && AQ.isOn && await AQ.isOn()); show(data.ai || counterOn); };
+        document.addEventListener('dota-prompt-ai', e => show(!!e.detail || counterOn));
+        window.addEventListener('focus', recheck);
+        load().then(recheck);
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initMain); else initMain();
 })();

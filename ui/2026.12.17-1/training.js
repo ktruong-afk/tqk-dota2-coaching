@@ -59,20 +59,21 @@
             });
             out.push(card(t('train.stats'), tbl, p(t('train.stats_note'), 'text-3xs text-dim')));
         }
+        // Kỹ năng: khối dùng chung với khung phải (hero-skills.js — phím, hồi chiêu / mana, nội tại, Scepter / Shard);
+        // phần Google soạn (cách dùng, mẹo) của bài thay mô tả gốc
         const ab = el('div', 'flex flex-col gap-2');
-        i.abilities.forEach(x => {
-            const au = l.authored && l.authored.abilities[x.id];
-            const row = el('div', 'flex gap-3 items-start');
-            row.appendChild(spellIcon({ name: x.name, icon: `abilities/${x.id}.png` }, st.imgBase, 40));
-            const body = el('div', 'min-w-0 flex-1 flex flex-col gap-0.5');
-            const t1 = el('div', 'flex items-center gap-2');
-            t1.append(el('span', 'text-sm font-semibold', x.name), el('span', 'text-3xs text-dim', [x.behavior, x.cd ? t('train.cd', { n: Array.isArray(x.cd) ? x.cd.join('/') : x.cd }) : '', x.mana ? t('train.mana', { n: Array.isArray(x.mana) ? x.mana.join('/') : x.mana }) : ''].filter(Boolean).join(' · ')));
-            body.appendChild(t1);
-            body.appendChild(el('div', 'text-xs text-muted', au && au.how_to_use ? au.how_to_use : (x.desc || '')));
-            if (au && au.tips.length) body.appendChild(el('div', 'text-3xs text-accent', au.tips.join(' · ')));
-            row.appendChild(body);
-            ab.appendChild(row);
-        });
+        if (window.DotaHeroSkills && st.heroId != null) {
+            window.DotaHeroSkills.render(ab, st.heroId, { title: false, extra: id => { const au = l.authored && l.authored.abilities[id]; return au ? { text: au.how_to_use || '', tips: au.tips || [] } : null; } });
+        } else {
+            i.abilities.forEach(x => {
+                const row = el('div', 'flex gap-3 items-start');
+                row.appendChild(spellIcon({ name: x.name, icon: `abilities/${x.id}.png` }, st.imgBase, 40));
+                const body = el('div', 'min-w-0 flex-1 flex flex-col gap-0.5');
+                body.append(el('span', 'text-sm font-semibold', x.name), el('div', 'text-xs text-muted', x.desc || ''));
+                row.appendChild(body);
+                ab.appendChild(row);
+            });
+        }
         out.push(card(t('train.abilities'), ab));
         if (i.facets.length) out.push(card(t('train.facets'), list(i.facets.map(f => `${f.title}: ${f.description}`.replace(/\n+/g, ' ')))));
         return out;
@@ -161,6 +162,8 @@
         const out = [];
         const a = l.authored && l.authored.counters;
         const ctr = l.counters;
+        const aic = window.DotaAICounter && window.DotaAICounter.card(l.heroKey); // phần AI tách riêng (ai-counter.js); null khi không có
+        if (aic) out.push(aic);
         if (a && a.length) {
             const wrap = el('div', 'flex flex-col gap-2');
             a.forEach(x => {

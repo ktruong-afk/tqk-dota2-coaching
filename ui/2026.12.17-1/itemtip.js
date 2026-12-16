@@ -143,7 +143,7 @@
         const out = [];
         if (!d) return out;
         const lines = (d.lines || []).filter(Boolean);
-        const isHead = l => /^(Active|Passive|Toggle|Chủ động|Bị động)\b|:$/.test(l);
+        const isHead = l => /^(Active|Passive|Toggle|Use|Upgrade|Chủ động|Bị động|Bật\/tắt|Sử dụng|Nâng cấp)\b|:$/.test(l);
         let i = lines.findIndex(isHead);
         if (i < 0) i = 0;
         for (let k = i; k < lines.length && out.length < 3; k++) out.push({ head: isHead(lines[k]), text: lines[k] });
@@ -291,7 +291,7 @@
         }
         if (d && d.lines && d.lines.length) {
             body.appendChild(el('div', 'itp-sec', tt('items.ability')));
-            d.lines.forEach(l => body.appendChild(el('div', /^(Active|Passive|Toggle|Chủ động|Bị động)\b|:$/.test(l) ? 'itp-desc-head' : 'itp-desc-line', l)));
+            d.lines.forEach(l => body.appendChild(el('div', /^(Active|Passive|Toggle|Use|Upgrade|Chủ động|Bị động|Bật\/tắt|Sử dụng|Nâng cấp)\b|:$/.test(l) ? 'itp-desc-head' : 'itp-desc-line', l)));
         }
         if (d && d.notes) body.appendChild(el('div', 'itp-notes', d.notes));
         if (d && d.neutralNote) body.appendChild(el('div', 'itp-notes', d.neutralNote));

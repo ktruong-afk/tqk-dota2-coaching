@@ -457,3 +457,26 @@ img[src*="/items/"], img[src*="%2Fitems%2F"] { cursor: pointer; }
 .ev-top-kind { margin-left: auto; font-size: 10px; color: var(--muted, #888); white-space: nowrap; flex: none; }
 .ev-rec-late { background: rgb(245 158 11 / .2); color: #fbbf24; }
 .ev-pool summary { color: var(--text-dim, #94a3b8); }
+.pr-hint { display: flex; align-items: center; gap: 4px; }
+.pr-hint-keys { display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--line, rgba(255,255,255,.2)); font-size: 9.5px; cursor: help; flex: none; }
+
+/* Khối Kỹ năng của hero (hero-skills.js): khung phải Hero & Guide + Luyện hero */
+.hs-list { display: flex; flex-direction: column; gap: 10px; }
+.hs-row { display: flex; gap: 12px; align-items: flex-start; }
+.hs-row.hs-sub { opacity: .8; }
+.hs-body { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.hs-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.hs-name { font-size: 14px; font-weight: 600; }
+.hs-badge { font-size: 10px; line-height: 1.5; padding: 0 6px; border-radius: 999px; border: 1px solid var(--line2, #3a3f4b); color: var(--muted, #9aa3b2); white-space: nowrap; }
+.hs-badge.hs-sc { color: #7cc4ff; border-color: rgba(124,196,255,.45); }
+.hs-badge.hs-sh { color: #b9a4ff; border-color: rgba(185,164,255,.45); }
+.hs-badge.hs-innate { color: #f2c46d; border-color: rgba(242,196,109,.45); }
+.hs-badge.hs-key { font-weight: 700; letter-spacing: .05em; }
+.hs-meta { font-size: 10px; color: var(--dim, #7d8594); }
+.hs-desc { font-size: 12px; color: var(--muted, #9aa3b2); }
+.hs-tips { font-size: 10px; color: var(--accent, #6fd3a8); }
+.hs-up { font-size: 12px; padding-left: 8px; border-left: 2px solid currentColor; }
+.hs-up.hs-sc { color: #9fd3ff; }
+.hs-up.hs-sh { color: #cbbcff; }
+.hs-up b { font-weight: 600; }
+.hs-msg { font-size: 12px; color: var(--muted, #9aa3b2); }

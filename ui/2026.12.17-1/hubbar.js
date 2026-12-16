@@ -31,6 +31,7 @@ document.addEventListener('contextmenu', e => { if (!e.target.closest('input,tex
     if (api.onNotesHidden) api.onNotesHidden(showNotes);
     const showLayout = on => {
         layoutEditing = !!on;
+        if (layoutEditing && typeof setAsk === 'function') setAsk(false);
         setIcon(btn('layout'), on ? 'check' : 'move');
         btn('layout').classList.toggle('on', layoutEditing);
         document.body.classList.toggle('editing', layoutEditing);
@@ -64,6 +65,82 @@ document.addEventListener('contextmenu', e => { if (!e.target.closest('input,tex
     api.onLayoutEdit(info => showLayout(!!(info && info.on)));
     btn('layout').onclick = async () => { showLayout(await api.editLayout(!layoutEditing)); hideTip(); };
     api.onLayoutState(showLayout);
+    // ---------- Tập trung khắc chế 1 hero (phần AI tách riêng: ai-counter.js + core ai-counter) ----------
+    // Nút chỉ hiện khi core ai-counter đang bật. Bấm → dải chọn hero GỌN (hero địch game đã cho thấy + ô gõ tên) bật xuống;
+    // chọn xong dải đóng, nút đổi thành ảnh hero đang khắc. Lời khuyên KHÔNG hiện trong khung: core tự nhắc thành dòng tip
+    // lúc chờ (đang chết / ở nhà / vừa mua đồ). Chỉ khi dải mở mới cho cửa sổ nhận phím (hub:focus); đóng → trả focus về Dota.
+    const AQ = window.DotaAICounter;
+    const askBox = $('b-ask');
+    let askUi = null, askFocused = false, focusNow = null, focusSig = null;
+    const askOpen = () => !!askBox && !askBox.hidden;
+    function paintFocus(f) {
+        focusNow = f || null;
+        const sig = focusNow ? focusNow.key + '|' + (focusNow.img || '') : '';
+        if (sig === focusSig) return; // không đổi → không vẽ lại nút
+        focusSig = sig;
+        const b = btn('ask');
+        if (focusNow && focusNow.img) {
+            b.removeAttribute('data-icon-done');
+            const im = document.createElement('img');
+            im.className = 'bar-face'; im.alt = '';
+            im.onerror = () => { if (focusNow && b.contains(im)) setIcon(b, 'crosshair'); }; // chưa có ảnh hero → icon
+            im.src = focusNow.img;
+            b.replaceChildren(im);
+        } else setIcon(b, focusNow ? 'crosshair' : 'message-circle-question');
+        b.classList.toggle('has-focus', !!focusNow);
+        b.setAttribute('aria-label', focusNow ? t('ask.focus_on', { name: focusNow.name }) : t('hubbar.ask'));
+        requestAnimationFrame(fit);
+    }
+    function setAsk(on) {
+        if (!askBox || !AQ) return;
+        on = !!on && !layoutEditing;
+        if (askOpen() === on && askFocused === on) return;
+        // trợ lý: nút nhanh theo chế độ (Lên đồ / Khắc chế… / Thứ tự skill / Combo / Chọn 1 trong 3) + ô hỏi + khung trả lời gọn
+        if (on && !askUi) askUi = AQ.mountAssist($('b-ask-box'), {
+            mode: 'hud',
+            onFocusPick: f => paintFocus(f),
+            onBusy: v => btn('ask').classList.toggle('busy', !!v),
+            onSize: () => requestAnimationFrame(fit),
+            // khung trả lời tự ẩn (hết giờ / bấm ✕) khi cửa sổ không còn nhận phím → đóng hẳn khối
+            onCardOpen: open => { if (!open && !askFocused) setAsk(false); },
+        });
+        askBox.hidden = !on;
+        btn('ask').classList.toggle('on', on);
+        hideTip();
+        if (api.hubFocus && askFocused !== on) { askFocused = on; api.hubFocus('hubbar', on).catch(() => {}); }
+        requestAnimationFrame(fit);
+        if (on) setTimeout(() => askUi.open(), 0);
+    }
+    // bấm ra ngoài (Dota / cửa sổ lớn của app): trả phím về Dota NGAY; còn khung trả lời thì để nó tự ẩn theo giờ,
+    // không còn thì đóng hẳn — khối góc không đè lâu lên cửa sổ khác
+    window.addEventListener('blur', () => {
+        if (!askOpen()) return;
+        if (askUi && askUi.hasCard()) {
+            askUi.collapse();
+            if (api.hubFocus && askFocused) { askFocused = false; api.hubFocus('hubbar', false).catch(() => {}); }
+            askUi.armHide();
+            requestAnimationFrame(fit);
+        } else setAsk(false);
+    });
+    btn('ask').onclick = () => setAsk(!askOpen());
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && askOpen()) { e.preventDefault(); setAsk(false); } });
+    document.addEventListener('visibilitychange', () => { if (document.hidden && askOpen()) setAsk(false); if (!document.hidden) syncFocus(); });
+    // hết trận / trận mới: core tự bỏ hero đang khắc → hỏi lại trạng thái (không đổi thì không vẽ lại)
+    async function syncFocus() { if (AQ && askAvail) paintFocus(await AQ.focusState()); }
+    let askAvail = null;
+    async function checkAsk() {
+        const on = !!(AQ && askBox && await AQ.isOn());
+        if (on !== askAvail) {
+            askAvail = on;
+            btn('ask').hidden = !on;
+            if (!on) { setAsk(false); paintFocus(null); }
+            requestAnimationFrame(fit);
+        }
+        if (on) syncFocus();
+    }
+    checkAsk();
+    setInterval(checkAsk, 30000); // core bật / tắt từ xa, tải xong core mới, hết trận
+
     btn('settings').onclick = () => { hideTip(); (api.hubOpenMain ? api.hubOpenMain('hudcfg', 'hud') : api.openScreen('hudcfg', 'hud')); };
 
     // tooltip: hiện sau 250ms, bật xuống dưới nút, mũi tên chỉ đúng nút; cửa sổ nới xuống cho đủ chỗ
@@ -75,6 +152,7 @@ document.addEventListener('contextmenu', e => { if (!e.target.closest('input,tex
         if (b.dataset.act === 'layout' && layoutEditing) text = t('layout.done');
         if (b.dataset.act === 'notes' && notesHidden) text = t('hubbar.notes_hidden');
         if (b.dataset.act === 'irp' && irpTrain) text = t('hubbar.irp_on');
+        if (b.dataset.act === 'ask' && focusNow) text = t('ask.focus_on', { name: focusNow.name });
         const r = b.getBoundingClientRect();
         tipOn = true; tipBtn = b;
         if (api.hubtipShow) api.hubtipShow({ hover: true, src: 'hubbar', side: 'below', x: Math.round(r.left + r.width / 2), y: Math.round(r.bottom),

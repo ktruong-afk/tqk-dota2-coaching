@@ -23,10 +23,18 @@
         if (!st.backend) st.backend = {};   // chưa cấu hình AI / lỗi đọc cấu hình: coi như "không dùng"
         if (!st.mcp) st.mcp = { enabled: false, port: 28285 };
         const kind = el('select', 'field');
-        [['none', t('ai.kind_none')], ['ollama', 'Ollama'], ['lmstudio', 'LM Studio']].forEach(([v, l]) => { const o = el('option', '', l); o.value = v; kind.appendChild(o); });
+        // "Dota Coach AI" (app đi kèm, chạy model trên máy này) chỉ có ở bản app hiểu loại này (có aiDetect)
+        const kinds = [['none', t('ai.kind_none')], ['ollama', 'Ollama'], ['lmstudio', 'LM Studio']];
+        if (typeof api.aiDetect === 'function') kinds.splice(1, 0, ['companion', t('ai.kind_companion')]);
+        kinds.forEach(([v, l]) => { const o = el('option', '', l); o.value = v; kind.appendChild(o); });
         kind.value = st.backend.kind || 'none';
-        const url = el('input', 'field'); url.placeholder = 'http://127.0.0.1:11434/v1'; url.value = st.backend.url || ''; url.maxLength = 200;
-        const model = el('input', 'field'); model.placeholder = 'dota-coach'; model.value = st.backend.model || ''; model.maxLength = 100;
+        if (kind.value !== (st.backend.kind || 'none')) kind.value = 'none';
+        const PH = { companion: ['http://127.0.0.1:18790/v1', ''], ollama: ['http://127.0.0.1:11434/v1', 'qwen3:0.6b'], lmstudio: ['http://127.0.0.1:1234/v1', ''] };
+        const url = el('input', 'field'); url.value = st.backend.url || ''; url.maxLength = 200;
+        const model = el('input', 'field'); model.value = st.backend.model || ''; model.maxLength = 100;
+        const ph = () => { const p = PH[kind.value] || ['', '']; url.placeholder = p[0]; model.placeholder = p[1]; };
+        ph();
+        kind.addEventListener('change', () => { ph(); if (kind.value === 'ollama' && !model.value.trim()) model.value = 'qwen3:0.6b'; });
         const msg = el('div', 'text-xs');
         const say = (text, bad) => { msg.className = 'text-xs ' + (bad ? 'text-bad' : 'text-good'); msg.textContent = text; };
         const save = el('button', 'btn'); save.textContent = t('ai.save');
@@ -39,14 +47,22 @@
         test.onclick = async () => {
             await save.onclick();
             const r = await api.aiTest();
-            if (r.ok) say(t('ai.test_ok', { n: r.models.length, list: r.models.slice(0, 4).join(', ') }));
-            else say(r.error === 'off' ? t('ai.test_off') : t('ai.test_fail'), true);
+            const want = model.value.trim();
+            if (r.ok && want && kind.value === 'ollama' && !r.models.includes(want)) say(t('ai.test_no_model', { model: want }), true);
+            else if (r.ok) say(t('ai.test_ok', { n: r.models.length, list: r.models.slice(0, 4).join(', ') }));
+            else say(r.error === 'off' ? t('ai.test_off') : kind.value === 'companion' ? t('ai.test_fail_companion') : t('ai.test_fail'), true);
         };
         const row = el('div', 'grid grid-cols-3 gap-3');
         row.append(field(t('ai.f_kind'), kind), field(t('ai.f_url'), url), field(t('ai.f_model'), model));
         const acts = el('div', 'flex items-center gap-2');
         acts.append(save, test, msg);
-        box.append(row, acts, el('p', 'text-2xs text-dim', t('ai.model_note')));
+        const found = el('p', 'text-xs text-good');
+        found.hidden = true;
+        box.append(row, acts, found, el('p', 'text-2xs text-dim', t('ai.model_note')));
+        // đã có app Dota Coach AI đang chạy mà chưa chọn nguồn nào → gợi ý chọn
+        if (typeof api.aiDetect === 'function' && kind.value === 'none') {
+            api.aiDetect().then(d => { if (d && d.companion && kind.value === 'none') { found.textContent = t('ai.companion_found'); found.hidden = false; } }).catch(() => {});
+        }
 
         // ---- MCP ----
         box.appendChild(el('div', 'section-title mt-3', t('mcp.title')));
