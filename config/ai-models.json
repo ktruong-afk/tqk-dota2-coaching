@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16",
-  "_note": "Danh sach model cho Dota Coach AI. Ban that nam o repo tai nguyen: config/ai-models.json (app tai ve, khong co mang thi dung ban nhung trong exe nay). Them model: them 1 muc trong models (id chu thuong, url Hugging Face /resolve/main/...gguf). TODO sha256: may dong goi khong vao duoc huggingface.co / github.com nen sha256 dang de trong; app van kiem kich thuoc + dau file GGUF. Lay sha256 tu trang file tren Hugging Face (muc 'SHA256' cua LFS) hoac chay: node ai-host/tools/build.js in ra sha256 bo chay, roi dien vao. sizeMb lay theo bang tai cua bartowski (tham khao, chi de hien va kiem dung luong o dia). extraArgs '--reasoning-budget 0' = tat che do suy nghi dai cua Qwen3 (tra loi nhanh, ngan).",
+  "updatedAt": "2026-12-17",
+  "_note": "Danh sach model cho Dota Coach AI. Ban that nam o repo tai nguyen: config/ai-models.json (app tai ve, khong co mang thi dung ban nhung trong exe nay). Them model: them 1 muc trong models (id chu thuong, url Hugging Face /resolve/main/...gguf). sha256: lay tu Hugging Face (muc SHA256 cua LFS) va GitHub release (digest); app tu kiem khi tai. sizeMb lay theo bang tai cua bartowski (tham khao, chi de hien va kiem dung luong o dia). extraArgs '--reasoning-budget 0' = tat che do suy nghi dai cua Qwen3 (tra loi nhanh, ngan).",
   "engine": {
     "version": "b12359",
     "variants": {
       "cpu": {
         "name": "CPU",
         "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12359/llama-b12359-bin-win-cpu-x64.zip",
-        "sha256": "",
-        "sizeMb": 0
+        "sha256": "837c1655e87df3b66989f4be33a792a1399c785bf259038dc75c900096683e69",
+        "sizeMb": 25
       },
       "vulkan": {
         "name": "GPU (Vulkan)",
         "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12359/llama-b12359-bin-win-vulkan-x64.zip",
-        "sha256": "",
-        "sizeMb": 0,
+        "sha256": "e8d18c6e4210cca87e7307c2ea78363ac8d158e4e1397358ec96ab70b53a0d5e",
+        "sizeMb": 38,
         "extraArgs": ["-ngl", "99"]
       }
     }
@@ -27,7 +27,7 @@
       "sizeMb": 484,
       "ramGb": 1.5,
       "url": "https://huggingface.co/bartowski/Qwen_Qwen3-0.6B-GGUF/resolve/main/Qwen_Qwen3-0.6B-Q4_K_M.gguf",
-      "sha256": "",
+      "sha256": "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14",
       "chatTemplate": "Qwen3 ChatML, mau nam san trong GGUF (--jinja). Tat suy nghi bang --reasoning-budget 0 hoac /no_think.",
       "default": true,
       "extraArgs": ["--reasoning-budget", "0"],
@@ -39,7 +39,7 @@
       "sizeMb": 805,
       "ramGb": 2,
       "url": "https://huggingface.co/bartowski/Qwen_Qwen3-0.6B-GGUF/resolve/main/Qwen_Qwen3-0.6B-Q8_0.gguf",
-      "sha256": "",
+      "sha256": "c159d1518f16bc42533d9a09f034eb598b670341adc2b08b9a9751614aea71eb",
       "chatTemplate": "Qwen3 ChatML (--jinja).",
       "extraArgs": ["--reasoning-budget", "0"],
       "desc": { "vi": "Cùng model, ít nén hơn: câu chữ chuẩn hơn một chút.", "en": "Same model, less compressed: slightly better wording." }
@@ -50,7 +50,7 @@
       "sizeMb": 1280,
       "ramGb": 3,
       "url": "https://huggingface.co/bartowski/Qwen_Qwen3-1.7B-GGUF/resolve/main/Qwen_Qwen3-1.7B-Q4_K_M.gguf",
-      "sha256": "",
+      "sha256": "72c5c3cb38fa32d5256e2fe30d03e7a64c6c79e668ad84057e3bd66e250b24fb",
       "chatTemplate": "Qwen3 ChatML (--jinja).",
       "extraArgs": ["--reasoning-budget", "0"],
       "desc": { "vi": "Thông minh hơn, cần máy mạnh hơn.", "en": "Smarter, needs a stronger PC." }
