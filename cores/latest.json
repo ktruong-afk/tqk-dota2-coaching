@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T10:48:52.773Z",
+ "updatedAt": "2026-12-16T11:33:28.720Z",
  "cores": {
   "ai-counter": {
-   "version": "1.0.0",
+   "version": "1.1.0",
    "minHost": 1
   },
   "alerts": {
@@ -49,7 +49,7 @@
  },
  "all": {
   "ai-counter": {
-   "version": "1.0.0",
+   "version": "1.1.0",
    "minHost": 1
   },
   "alerts": {

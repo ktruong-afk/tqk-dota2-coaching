@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "ai-counter",
+ "version": "1.1.0",
+ "minHost": 1,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T11:33:28.026Z",
+ "files": {
+  "main.js": {
+   "sha256": "0a3c356a19ffdde263aa9ac1c6f03b18d91e539ff6c8ef6e73500332575e5b10",
+   "size": 14723
+  },
+  "locale-vi.json": {
+   "sha256": "8f5f14eba24c2a6a12e94e51eea79f2aab548b86765b8631ce2e5c7eb1dad252",
+   "size": 724
+  },
+  "locale-en.json": {
+   "sha256": "a40432f4aafeb3758dd4c96f5b72218d54216f3a013225a31e6034d158fa3231",
+   "size": 628
+  }
+ },
+ "title": "Khắc chế hero (AI)"
+}

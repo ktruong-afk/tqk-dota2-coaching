@@ -1,0 +1,15 @@
+{
+  "f.target": "Hero cần khắc chế: {hero}.",
+  "f.counters": "Hero thắng {hero} nhiều nhất (trận xếp hạng): {list}.",
+  "f.counter_one": "{name} (thắng hơn {pct}%, {games} trận)",
+  "f.no_counters": "Chưa đủ số trận để biết hero nào thắng {hero}.",
+  "f.weak": "Điểm yếu của {hero}: {list}.",
+  "f.weak_one": "{label} ({why})",
+  "f.items": "Đồ khắc chế: {list}.",
+  "f.item_one": "{name} ({cap})",
+  "t.pick": "Chọn {list}: các hero này thắng {hero} nhiều nhất.",
+  "t.weak": "{hero} yếu trước {list}.",
+  "t.items": "Nên mua {list}.",
+  "t.none": "Chưa đủ dữ liệu để gợi ý cách khắc chế {hero}.",
+  "or": " hoặc "
+}
