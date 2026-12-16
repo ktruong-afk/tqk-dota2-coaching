@@ -1,0 +1,36 @@
+/* Ô hỏi trợ lý AI (ai-counter.js · mountAsk): dùng chung cho khối góc trên-phải trong trận (hubbar) và cửa sổ lớn.
+   CSS thuần dùng biến token của app. Phần AI tách riêng: bỏ file này + ai-counter.js là app như cũ. */
+.aq { display: flex; flex-direction: column; gap: 6px; color: var(--text-main); font-size: 12.5px; line-height: 1.45; }
+.aq-row { display: flex; align-items: center; gap: 4px; }
+.aq-input { flex: 1; min-width: 0; height: 30px; padding: 0 9px; border-radius: 8px; outline: none;
+    background: color-mix(in srgb, var(--bg-main, #0b0f14) 70%, transparent); color: var(--text-main);
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border-color, #334155)); font: inherit; }
+.aq-input:focus { border-color: var(--accent); }
+.aq-input::placeholder { color: var(--text-dim); }
+.aq-send { width: 30px; height: 30px; flex: none; border-radius: 8px; display: grid; place-items: center; cursor: pointer;
+    border: 0; background: var(--accent); color: var(--on-accent, #fff); }
+.aq-send svg { width: 15px; height: 15px; }
+.aq-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.aq-chips[hidden], .aq-out[hidden] { display: none; }
+.aq-chips-label { font-size: 11px; color: var(--text-dim); margin-right: 2px; }
+.aq-chip { height: 22px; padding: 0 8px; border-radius: 9999px; cursor: pointer; font: inherit; font-size: 11.5px;
+    color: var(--text-main); background: color-mix(in srgb, var(--bg-card, #1e293b) 80%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+.aq-chip:hover { border-color: var(--accent); }
+.aq-out { padding: 7px 9px; border-radius: 9px; background: rgb(0 0 0 / .28); }
+.aq-title { font-weight: 700; color: var(--accent); margin-bottom: 2px; }
+.aq-line { margin-top: 2px; }
+.aq-line.is-busy { color: var(--text-dim); }
+.aq-meta { margin-top: 5px; font-size: 10.5px; color: var(--text-dim); }
+.aq-warn { margin-top: 4px; font-size: 11px; color: #fbbf24; }
+.light-theme .aq-out { background: rgb(255 255 255 / .55); }
+
+/* cửa sổ lớn: nút "Hỏi trợ lý AI" ở thanh trên mở khung này */
+.aq-pop { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; width: 360px; padding: 10px 12px; border-radius: 12px;
+    background: var(--bg-secondary); border: 1.5px solid var(--accent); box-shadow: 0 10px 30px rgb(0 0 0 / .35); }
+.aq-pop[hidden] { display: none; }
+.aq-pop-head { display: flex; align-items: center; gap: 6px; font-weight: 700; margin-bottom: 8px; }
+.aq-pop-head span { flex: 1; }
+.aq-pop-x { width: 22px; height: 22px; border: 0; background: none; color: var(--text-dim); cursor: pointer; display: grid; place-items: center; }
+.aq-pop-x svg { width: 14px; height: 14px; }
+.aq-pop-hint { margin-top: 6px; font-size: 10.5px; color: var(--text-dim); }

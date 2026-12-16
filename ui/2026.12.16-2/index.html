@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <!-- SỬA CHO TAURI: thêm http://ipc.localhost (IPC của Tauri) và http://dota-asset.localhost (ảnh trong storage/cache/img). Electron vẫn dùng được vì đều là nguồn chỉ đọc. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' ipc: http://ipc.localhost http://dota-asset.localhost; script-src 'self' http://dota-asset.localhost; img-src 'self' file: data: blob: http://dota-asset.localhost; media-src 'self' blob: data: http://dota-asset.localhost; style-src 'self' 'unsafe-inline' http://dota-asset.localhost; font-src 'self' http://dota-asset.localhost; object-src 'none'">
+    <!-- Gói giao diện: chạy ĐẦU TIÊN, nạp bản đã ký trong storage nếu có (ui-boot.js / ui_pack.rs) -->
+    <script src="ui-boot.js"></script>
+    <title>Dota 2 Coaching</title>
+    <link rel="stylesheet" href="assets/fonts/be-vietnam-pro.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="anim.css">
+    <link rel="stylesheet" href="ux.css">
+    <link rel="stylesheet" href="ai-counter.css">
+    <script src="assets/gsap.min.js"></script>
+    <script src="i18n.js"></script>
+    <script src="icons.js"></script>
+</head>
+<body>
+    <!-- ===== Thanh trên (chế độ đầy đủ) ===== -->
+    <header class="full:flex hud:hidden items-center gap-3 px-4 h-12 border-b border-line bg-panel/80 shrink-0">
+        <div class="flex items-center gap-2 font-semibold text-md whitespace-nowrap shrink-0">
+            <img src="assets/logo/logo.svg" alt="" class="w-7 h-7 shrink-0">
+            <span class="hidden 2xl:inline">Dota 2 Coaching</span>
+        </div>
+        <!-- Menu điều hướng nằm ở cột trái (#sidebar) -->
+        <div class="ml-auto flex items-center gap-1">
+            <span id="gsi-pill" class="chip pointer-events-none"><span id="gsi-dot" class="w-2 h-2 rounded-full bg-bad"></span><span id="gsi-text" data-i18n="index.chua_noi_dota">Chưa nối Dota</span></span>
+            <button class="btn-icon" id="btn-font-down" title="Chữ nhỏ lại (Ctrl −)" data-i18n-title="index.tip.chu_nho_lai_ctrl"><i data-icon="a-arrow-down"></i></button>
+            <button class="btn-icon" id="btn-font-up" title="Chữ to lên (Ctrl +)" data-i18n-title="index.tip.chu_to_len_ctrl"><i data-icon="a-arrow-up"></i></button>
+            <select id="profile-select" class="field h-7 px-2 text-xs w-auto" style="max-width: 9rem" title="Người dùng đang dùng — bấm để đổi" data-i18n-title="uprof.select_tip"></select>
+            <select id="lang-select" class="field h-7 px-2 text-xs w-auto" title="Ngôn ngữ / Language" data-i18n-title="index.tip.language"></select>
+            <div class="relative">
+                <button class="btn-icon" id="btn-ask" title="Hỏi trợ lý AI" data-i18n-title="ask.title" aria-haspopup="dialog" aria-expanded="false" hidden><i data-icon="message-circle-question"></i></button>
+                <div id="ask-pop" class="aq-pop" role="dialog" hidden>
+                    <div class="aq-pop-head"><span data-i18n="ask.title">Hỏi trợ lý AI</span><button class="aq-pop-x" id="ask-pop-x" type="button" title="Đóng" data-i18n-title="ux.close"><i data-icon="x"></i></button></div>
+                    <div id="ask-pop-box"></div>
+                    <div class="aq-pop-hint" data-i18n="ask.hint">Hỏi cách khắc chế một hero, vd: “khắc chế Sniper”, “counter PA”.</div>
+                </div>
+            </div>
+            <button class="btn-icon relative" data-go="history" id="btn-history" title="Lịch sử trận" data-i18n-title="nav.history"><i data-icon="history"></i><span id="history-dot" class="hdr-dot" hidden title="Có guide từ trận vừa chơi đang chờ lưu" data-i18n-title="guide.card_dot"></span></button>
+            <button class="btn-icon" data-go="community" title="Cộng đồng" data-i18n-title="cm.title"><i data-icon="users"></i></button>
+            <button class="btn-icon" data-go="patch" title="Patch 7.42" data-i18n-title="nav.patch"><i data-icon="sparkles"></i></button>
+            <button class="btn-icon" data-go="contact" title="Liên hệ / Ủng hộ" data-i18n-title="contact.title"><i data-icon="heart"></i></button>
+            <button class="btn-icon" id="btn-theme" title="Đổi giao diện sáng / tối" data-i18n-title="index.tip.doi_giao_dien_sang_toi"><i data-icon="moon"></i></button>
+            <div class="relative">
+                <button class="btn-icon" id="btn-accent" title="Màu giao diện" data-i18n-title="theme.pick" aria-haspopup="true" aria-expanded="false"><span class="theme-swatch"></span></button>
+                <div id="accent-pop" class="theme-pop hidden" role="menu"></div>
+            </div>
+            <button class="btn-icon" id="btn-settings" data-go="hudcfg" title="Cài đặt" data-i18n-title="nav.settings"><i data-icon="settings"></i></button>
+            <button class="acct-chip" id="acct-chip" type="button" aria-haspopup="dialog"></button>
+            <button class="btn-icon" id="btn-hud" title="Thu nhỏ thành HUD luôn nổi" data-i18n-title="index.tip.thu_nho_thanh_hud_luon_noi"><i data-icon="picture-in-picture-2"></i></button>
+        </div>
+    </header>
+
+    <!-- Dota đang chạy nhưng app không nhận được dữ liệu: nguyên nhân thường gặp nhất là thiếu launch option -->
+    <div id="gsi-banner" class="hidden hud:hidden shrink-0 items-center justify-center gap-3 px-4 py-2 bg-warn/15 border-b border-line text-sm">
+        <span id="gsi-banner-text"></span>
+        <button id="gsi-banner-launch" class="btn-primary"></button>
+        <button id="gsi-banner-copy" class="btn">-gamestateintegration</button>
+    </div>
+
+    <main class="flex-1 min-h-0 flex">
+    <div class="split" id="app-split">
+        <div class="split-left" id="app-left">
+            <!-- Tài khoản: tự đăng nhập khi mở app; chưa đăng nhập thì hiện khung đăng nhập gọn (renderer.js → renderAcct) -->
+            <div id="hub-tabs" class="hidden items-center gap-1.5 px-3 py-2 border-b border-line shrink-0">
+                <button class="chip on" data-hub="turbo" data-i18n="hub.turbo">Turbo</button>
+                <button class="chip" data-hub="ranked" data-i18n="hub.ranked">Ranked</button>
+                <button class="chip" data-hub="event" data-i18n="hub.event">Event Madness</button>
+                <span id="hub-phase" class="ml-auto text-2xs text-dim"></span>
+            </div>
+        <!-- ===== S0 Chọn mode ===== -->
+        <section id="screen-mode" class="screen flex-1 overflow-y-auto flex-col items-center justify-center gap-6 p-8">
+            <div class="text-center">
+                <h1 class="text-2xl font-semibold" data-i18n="index.hom_nay_choi_che_do_nao">Hôm nay chơi chế độ nào?</h1>
+                <p class="text-muted mt-1" data-i18n="index.hot_pick_va_ti_le_thang">Hot pick và tỉ lệ thắng sẽ tính riêng theo chế độ và bậc rank anh chọn.</p>
+            </div>
+            <div class="grid grid-cols-3 gap-4 w-full max-w-3xl">
+                <button class="mode-card" data-mode="turbo">
+                    <span class="text-2xl text-accent"><i data-icon="sparkles"></i></span>
+                    <span class="text-lg font-semibold">Turbo</span>
+                    <span class="text-muted text-xs" data-i18n="index.tran_nhanh_vang_va_kinh_nghiem">Trận nhanh, vàng và kinh nghiệm gấp đôi. Số liệu từ toàn bộ trận Turbo.</span>
+                </button>
+                <button class="mode-card" data-mode="rank">
+                    <span class="text-2xl text-accent"><i data-icon="trophy"></i></span>
+                    <span class="text-lg font-semibold">Rank</span>
+                    <span class="text-muted text-xs" data-i18n="index.all_pick_xep_hang_so_lieu">All Pick xếp hạng. Số liệu tách theo từng bậc rank.</span>
+                </button>
+                <button class="mode-card" data-mode="demo">
+                    <span class="text-2xl text-accent"><i data-icon="sparkles"></i></span>
+                    <span class="text-lg font-semibold">Demo</span>
+                    <span class="text-muted text-xs" data-i18n="mode.demo_desc">Thử tướng (Hero Demo): chọn hero bất kỳ để xem skill, guide và đồ. Không cần số liệu thống kê.</span>
+                </button>
+            </div>
+            <div id="bracket-box" class="w-full max-w-2xl text-center hidden">
+                <div class="section-title mb-2" data-i18n="index.bac_rank_cua_anh">Bậc rank của anh</div>
+                <div id="bracket-chips" class="flex flex-wrap justify-center gap-1.5"></div>
+            </div>
+            <div id="role-box-s0" class="w-full max-w-2xl text-center">
+                <div class="section-title mb-2" data-i18n="index.vai_tro_muon_choi">Vai trò muốn chơi</div>
+                <div id="role-chips-s0" class="flex flex-wrap justify-center gap-1.5"></div>
+            </div>
+            <div id="level-box-s0" class="w-full max-w-2xl text-center">
+                <div class="section-title mb-2" data-i18n="index.trinh_do_cua_anh_tips_trong">Trình độ của anh (tips trong trận theo mức này)</div>
+                <div id="level-chips-s0" class="flex flex-wrap justify-center gap-1.5"></div>
+            </div>
+        </section>
+
+        <!-- ===== Patch 7.42 (theo dõi Rework / Buff / Nerf) ===== -->
+        <section id="screen-patch" class="screen flex-1 overflow-y-auto p-6">
+            <div id="patch-host" class="center-col flex flex-col gap-4"></div>
+        </section>
+
+        <!-- ===== S1 Hot pick ===== -->
+        <section id="screen-hot" class="screen flex-1 min-h-0 flex-col">
+            <div class="flex flex-wrap items-center gap-2 px-4 py-3 border-b border-line">
+                <button class="chip on" id="hot-mode-chip" title="Đổi chế độ / bậc rank" data-i18n-title="index.tip.doi_che_do_bac_rank"><i data-icon="filter"></i><span id="hot-mode-text"></span></button>
+                <div id="role-chips-s1" class="flex flex-wrap gap-1.5"></div>
+                <div class="ml-auto flex items-center gap-2">
+                    <span id="data-age" class="text-2xs text-dim"></span>
+                    <div class="relative">
+                        <span class="absolute left-2.5 top-2 text-dim"><i data-icon="search"></i></span>
+                        <input id="hot-search" class="field pl-8 w-48" placeholder="Tìm hero…" data-i18n-placeholder="index.ph.tim_hero">
+                    </div>
+                </div>
+            </div>
+            <p id="hot-note" class="px-4 pt-3 text-2xs text-dim" data-i18n="index.bam_vao_hero_de_xem_cach">Bấm vào hero để xem cách lên đồ. Điểm = tỉ lệ thắng (đã làm mượt) 60% + độ phổ biến 40%.</p>
+            <div id="hot-grid" class="flex-1 overflow-y-auto p-4 pt-2 grid auto-rows-max gap-2 content-start" style="grid-template-columns: repeat(auto-fill, minmax(132px, 168px)); justify-content: center;"></div>
+        </section>
+
+        <!-- ===== S2 Draft ===== -->
+        <section id="screen-draft" class="screen flex-1 min-h-0">
+            <div class="flex-1 min-w-0 flex flex-col">
+                <div class="px-4 pt-3 pb-1 flex items-center gap-2">
+                    <span class="section-title text-radiant" data-i18n="draft.ally_top">Đội mình 0/5</span>
+                    <span class="text-2xs text-dim ml-auto" data-i18n="draft.ally_hint">Bấm ô của anh rồi chọn hero bên phải.</span>
+                </div>
+                <div id="ally-slots" class="px-4 grid grid-cols-5 gap-1.5"></div>
+                <div class="px-4 pt-3 pb-1 flex items-center gap-2">
+                    <span class="section-title text-dire" data-i18n="draft.enemy_top">Đội địch 0/5</span>
+                    <span class="text-2xs text-dim ml-auto" data-i18n="draft.enemy_hint">Bấm ô rồi chọn hero bên phải, hoặc gõ tên.</span>
+                </div>
+                <div id="enemy-slots" class="px-4 grid grid-cols-5 gap-1.5"></div>
+                <div class="px-4 pt-3 pb-1 flex items-center gap-2">
+                    <span class="section-title" data-i18n="draft.counter_bottom">Gợi ý counter</span>
+                    <span class="text-2xs text-dim ml-auto" data-i18n="draft.counter_bottom_hint">Theo từng tướng địch đã pick.</span>
+                </div>
+                <div id="counter-cards" class="px-4 grid counter-cards gap-1.5"></div>
+                <div id="dmg-draft" class="hidden"></div>
+                <div class="px-4 flex items-center gap-2">
+                    <div class="relative flex-1">
+                        <span class="absolute left-2.5 top-2 text-dim"><i data-icon="search"></i></span>
+                        <input id="draft-search" class="field pl-8 w-full" placeholder="Tên / viết tắt + Enter" title="Gõ tên hoặc viết tắt (am, wr, cm…) rồi Enter để điền vào ô đang chọn" data-i18n-placeholder="index.ph.go_ten_hoac_viet_tat_am">
+                    </div>
+                    <button class="btn" id="btn-draft-detect" title="Chọn 1 ảnh chụp màn hình Dota (F12 của Steam) để tự điền 10 hero" data-i18n-title="detect.btn_tip" data-i18n="detect.btn"><i data-icon="image"></i>Nhận hero từ ảnh</button>
+                    <button class="btn" data-go="detecttest" title="Thử nhận hero khi xem trận người khác — không điền Draft" data-i18n-title="dtest.open_tip" data-i18n="dtest.open"><i data-icon="eye"></i>Thử nhận hero</button>
+                    <button class="btn" id="btn-draft-clear" title="Xoá hết draft" data-i18n-title="index.tip.xoa_het_draft" data-i18n="index.lam_lai"><i data-icon="refresh-cw"></i>Làm lại</button>
+                </div>
+                <p id="draft-hint" class="px-4 pt-1.5 text-2xs text-dim"></p>
+                <p id="draft-mode-note" class="hidden px-4 pt-1 text-2xs text-warn" data-i18n="draft.info_mode"></p>
+                <div class="draft-nav px-4 py-3 mt-4 border-t border-line flex flex-col items-center gap-1.5 shrink-0">
+                    <div class="flex items-center justify-center gap-2">
+                        <button class="btn" data-go="mode"><i data-icon="arrow-left"></i><span data-i18n="hub.prev_mode">Prev: Chọn mode</span></button>
+                        <button id="btn-draft-next" class="btn-primary" data-go="live"><span data-i18n="hub.next_live">Next: Vào trận</span><i data-icon="arrow-right"></i></button>
+                    </div>
+                    <span class="text-2xs text-dim text-center" data-i18n="hub.next_hint">Xong draft thì bấm Next. App vào trận và theo dõi trực tiếp.</span>
+                </div>
+                <div id="draft-grid" class="hidden flex-1 overflow-y-auto p-4 pt-2 grid auto-rows-max gap-1.5 content-start" style="grid-template-columns: repeat(auto-fill, minmax(92px, 124px)); justify-content: center;"></div>
+            </div>
+            <aside class="hidden">
+                <div class="p-3 border-b border-line">
+                    <div id="sug-title" class="section-title mb-2" data-i18n="index.goi_y_cho_phe_minh">Gợi ý cho phe mình</div>
+                    <div id="sug-tabs" class="flex gap-1.5">
+                        <button class="chip on" data-sug="meta"><i data-icon="trending-up"></i>Meta</button>
+                        <button class="chip" data-sug="counter"><i data-icon="crosshair"></i>Counter</button>
+                        <button class="chip opacity-50" data-sug="combo" title="Sắp có" data-i18n-title="index.tip.can_token_stratz_phase_6"><i data-icon="handshake"></i>Combo</button>
+                    </div>
+                </div>
+                <div id="sug-note" class="px-3 pt-2 text-2xs text-dim"></div>
+                <div id="sug-list" class="flex-1 overflow-y-auto p-2"></div>
+            </aside>
+        </section>
+
+        <!-- ===== Luyện hero (mode Demo): giới thiệu · sát thương · combo · đi chung · khắc chế · bài tập ===== -->
+
+        <!-- ===== Combo theo hero: soạn tay + tự gợi ý + combo của anh (renderer/combo-history.js) ===== -->
+        <section id="screen-combo" class="screen flex-1 min-h-0">
+            <aside class="w-60 shrink-0 border-r border-line flex flex-col">
+                <div class="p-3 border-b border-line relative">
+                    <span class="absolute left-5 top-5 text-dim"><i data-icon="search"></i></span>
+                    <input id="cb-search" class="field pl-8 w-full" placeholder="Tìm hero (wd, invoker…)" data-i18n-placeholder="index.ph.tim_hero_wd_invoker">
+                </div>
+                <div id="cb-heroes" class="flex-1 overflow-y-auto p-2 flex flex-col gap-0.5"></div>
+            </aside>
+            <div class="center-col flex-1 min-w-0 overflow-y-auto p-5 flex flex-col gap-4">
+                <div id="cb-head" class="flex items-center gap-3"></div>
+                <div class="grid gap-4" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+                    <div class="flex flex-col gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="section-title" data-i18n="index.combo_cua_hero">Combo của hero</span>
+                            <button class="btn-primary ml-auto h-7" id="cb-new" data-i18n="index.them_combo"><i data-icon="plus"></i>Thêm combo</button>
+                        </div>
+                        <div id="cb-list" class="flex flex-col gap-2"></div>
+                    </div>
+                    <div id="cb-editor" class="panel p-4 flex flex-col gap-3 self-start sticky top-0"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Lịch sử trận: hero, đồ theo phút, thứ tự skill, combo đã dùng → đối chiếu ===== -->
+        <section id="screen-history" class="screen flex-1 min-h-0">
+            <aside class="w-64 shrink-0 border-r border-line flex flex-col">
+                <div class="p-3 border-b border-line flex flex-col gap-2">
+                    <div class="flex items-center gap-2">
+                        <span class="section-title" data-i18n="index.tran_da_choi">Trận đã chơi</span>
+                        <span id="hs-count" class="text-2xs text-dim ml-auto"></span>
+                    </div>
+                    <select id="hs-filter" class="field w-full"></select>
+                </div>
+                <div id="hs-list" class="flex-1 overflow-y-auto p-2 flex flex-col gap-1"></div>
+                <div id="hs-guides" class="border-t border-line p-3 flex flex-col gap-2 max-h-72 overflow-y-auto"></div>
+            </aside>
+            <div id="hs-detail" class="center-col flex-1 min-w-0 overflow-y-auto p-5 flex flex-col gap-4"></div>
+        </section>
+
+        <!-- ===== Cấu hình HUD trong trận: 4 vị trí, độ trong suốt, loại thông báo → vị trí ===== -->
+        <section id="screen-hudcfg" class="screen center-col flex-1 overflow-y-auto flex-col gap-4 p-5">
+            <div>
+                <h2 class="text-xl font-semibold" data-i18n="index.cau_hinh_hud_trong_tran">Cấu hình HUD trong trận</h2>
+                <p class="text-xs text-muted mt-1" data-i18n-html="index.vao_tran_app_tu_mo_hub">Vào trận app tự mở <b>hub mini</b> (bấm được) và 3 <b>bảng chữ</b> trong suốt <b>Trên · Dưới · Trái</b> (không chặn chuột của game). Chọn mỗi loại thông báo hiện ở đâu. Có màn hình phụ nhỏ? Bấm nút "Sắp xếp vị trí" ở khối góc trên-phải rồi kéo hub và các bảng chữ sang đó.</p>
+            </div>
+
+            <div class="panel p-4" id="accent-panel">
+                <div class="section-title mb-1" data-i18n="theme.title">Màu giao diện</div>
+                <p class="text-2xs text-dim mb-3" data-i18n="theme.hint">Chọn 1 trong 7 màu nhấn. Áp ngay cho bảng lớn, hub mini và các bảng chữ trong trận.</p>
+                <div id="accent-settings" class="theme-dots"></div>
+            </div>
+
+            <div class="panel p-4">
+                <div class="flex items-center gap-2 mb-2">
+                    <span class="section-title" data-i18n="index.loai_thong_bao_vi_tri">Loại thông báo → vị trí</span>
+                    <button class="btn ml-auto" id="hud-test-all" data-i18n="index.thu_tat_ca"><i data-icon="bell-ring"></i>Thử tất cả</button>
+                </div>
+                <table class="route-table">
+                    <thead><tr id="hud-route-head"></tr></thead>
+                    <tbody id="hud-routes"></tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="panel p-4">
+                    <div class="section-title mb-2" data-i18n="index.do_trong_suot_tung_vi_tri">Độ trong suốt từng vị trí</div>
+                    <div id="hud-opacity"></div>
+                    <p class="text-2xs text-dim mt-2" data-i18n="index.ap_len_ca_khung_100_ro">Áp lên cả khung. 100% = rõ nhất; kéo thấp để nhìn xuyên qua cảnh game.</p>
+                </div>
+                <div class="panel p-4 flex flex-col gap-2">
+                    <div class="section-title mb-1" data-i18n="index.vi_tri_tu_dong">Vị trí & tự động</div>
+                    <button class="btn" id="hud-edit"><i data-icon="move"></i><span data-i18n="index.sap_xep_vi_tri_keo_cac">Sắp xếp vị trí (kéo các bảng) · Ctrl+Shift+L</span></button>
+                    <button class="btn" id="hud-reset" data-i18n="index.dua_ve_vi_tri_mac_dinh"><i data-icon="rotate-ccw"></i>Đưa về vị trí mặc định</button>
+                    <button class="btn" id="hud-open" data-i18n="index.mo_hud_ngay_de_xem"><i data-icon="picture-in-picture-2"></i>Mở HUD ngay để xem</button>
+                    <label class="flex items-center gap-2 text-sm mt-1"><input type="checkbox" id="hud-autohub"> <span data-i18n="index.tu_mo_hub_mini_khi_vao">Tự mở hub mini khi vào trận</span></label>
+                    <div class="section-title mt-2" data-i18n="index.tips_trong_tran">Tips trong trận</div>
+                    <div id="tip-level-chips" class="flex flex-wrap gap-1.5"></div>
+                    <div id="tip-every-chips" class="flex flex-wrap gap-1.5"></div>
+                    <div id="tips-settings" class="flex flex-col gap-2 mt-1"></div>
+                    <div id="usercombo-settings" class="flex flex-col gap-2 mt-1"></div>
+                    <p class="text-2xs text-dim" data-i18n="index.vi_tri_tu_luu_theo_tung">Vị trí tự lưu theo từng màn hình. Rút màn hình phụ ra thì bấm "Đưa về vị trí mặc định".</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="panel p-4 flex flex-col gap-2">
+                    <div class="section-title" data-i18n="index.ket_noi_dota_2_gsi">Kết nối Dota 2 (GSI)</div>
+                    <div id="gsi-setup-status" class="text-sm" data-i18n="index.dang_kiem_tra">Đang kiểm tra…</div>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="btn-primary" id="gsi-setup-install" data-i18n="index.cai_cap_nhat_ket_noi"><i data-icon="check"></i>Cài / cập nhật kết nối</button>
+                        <button class="btn" id="gsi-setup-remove" data-i18n="index.go"><i data-icon="trash-2"></i>Gỡ</button>
+                    </div>
+                    <!-- Cờ -gamestateintegration: bật hộ, không cần vào Steam -->
+                    <div id="gsi-flag-status" class="text-sm mt-1"></div>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="btn-primary" id="gsi-launch-dota" data-i18n="gsi.launch"><i data-icon="gamepad-2"></i>Mở Dota 2 (bật GSI)</button>
+                        <button class="btn" id="gsi-flag-apply" data-i18n="gsi.flag_apply"><i data-icon="check"></i>Cài vào Steam vĩnh viễn</button>
+                    </div>
+                    <p id="gsi-flag-msg" class="text-2xs text-dim"></p>
+                    <label class="flex items-start gap-2 text-xs mt-1"><input type="checkbox" id="detect-enabled" class="mt-0.5"> <span data-i18n="detect.enable">Tự nhận hero 2 phe khi anh bấm F12 trong trận (chỉ đọc ảnh chụp của Steam trong thư mục Dota, không tự chụp).</span></label>
+                    <label class="flex items-start gap-2 text-xs"><input type="checkbox" id="detect-auto" class="mt-0.5"> <span data-i18n="set.detect_auto">Tự nhận hero ở màn chọn tướng (app tự chụp dải trên cùng màn hình Dota mỗi ~2 giây, không cần bấm F12).</span></label>
+                    <label class="flex items-start gap-2 text-xs"><input type="checkbox" id="detect-cleanup" class="mt-0.5"> <span data-i18n="set.detect_cleanup">Hết trận tự xoá ảnh F12 app đã dùng (file rác).</span></label>
+                    <button class="btn h-7 self-start" data-go="detecttest" data-i18n="dtest.open"><i data-icon="eye"></i>Thử nhận hero</button>
+                    <label class="flex items-start gap-2 text-xs mt-1"><input type="checkbox" id="samples-enabled" class="mt-0.5"> <span data-i18n="samples.enable">Thu mẫu để dạy app tự nhận chế độ chơi và hero 2 phe: lúc chọn tướng / đầu trận app chụp riêng dải trên cùng màn hình + lưu dữ liệu GSI, chỉ lưu trên máy anh.</span></label>
+                    <button class="btn h-7 self-start" id="samples-open" data-i18n="samples.open"><i data-icon="external-link"></i>Mở thư mục mẫu</button>
+                    <div id="capture-settings" class="flex flex-col gap-1 mt-1"></div>
+                    <p class="text-2xs text-dim" data-i18n-html="index.ghi_1_file_cau_hinh_vao">Ghi 1 file cấu hình vào thư mục Dota (cách chính thức của Valve để game gửi thông tin trận cho app). Sau đó trên Steam: Dota 2 → Properties → Launch Options thêm <b>-gamestateintegration</b>, rồi mở lại Dota.</p>
+                </div>
+                <div class="panel p-4 flex flex-col gap-2">
+                    <div class="section-title" data-i18n="index.cap_nhat">Cập nhật</div>
+                    <div id="update-status" class="text-sm" data-i18n="index.dang_kiem_tra">Đang kiểm tra…</div>
+                    <div id="update-progress" class="hidden h-1.5 rounded-full bg-line overflow-hidden"><div id="update-bar" class="h-full bg-accent" style="width:0%"></div></div>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="btn" id="update-check" data-i18n="index.kiem_tra_cap_nhat"><i data-icon="refresh-cw"></i>Kiểm tra cập nhật</button>
+                        <button class="btn-primary hidden" id="update-download" data-i18n="index.tai_ve"><i data-icon="download"></i>Tải về</button>
+                        <button class="btn-primary hidden" id="update-install" data-i18n="index.cai_ngay_app_tu_mo_lai"><i data-icon="check"></i>Cài ngay (app tự mở lại)</button>
+                    </div>
+                    <p id="update-data" class="text-2xs text-dim"></p>
+                    <div class="border-t border-line pt-2 mt-1 flex flex-col gap-2">
+                        <div class="text-xs font-semibold" data-i18n="datasync.title">Dữ liệu soạn sẵn (bài luyện, coach, kiến thức)</div>
+                        <div id="datasync-status" class="text-xs text-dim"></div>
+                        <div id="datasync-progress" class="hidden h-1.5 rounded-full bg-line overflow-hidden"><div id="datasync-bar" class="h-full bg-accent" style="width:0%"></div></div>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="btn h-7" id="datasync-check" data-i18n="datasync.check"><i data-icon="refresh-cw"></i>Kiểm tra dữ liệu</button>
+                            <button class="btn-primary h-7 hidden" id="datasync-download" data-i18n="datasync.download"><i data-icon="download"></i>Tải dữ liệu mới</button>
+                            <button class="btn-primary h-7 hidden" id="datasync-restart" data-i18n="datasync.restart"><i data-icon="refresh-cw"></i>Mở lại app để dùng</button>
+                            <button class="btn h-7 hidden" id="datasync-reset" data-i18n="datasync.reset"><i data-icon="x"></i>Về dữ liệu gốc</button>
+                        </div>
+                    </div>
+                    <!-- Cấu hình từ xa (config/app.json trên GitHub): chưa có thì chỉ báo 1 dòng, không phải lỗi -->
+                    <p id="remote-cfg-status" class="text-2xs text-dim"></p>
+                    <!-- Gói log lỗi: gom log đã che token / mật khẩu / email để gửi cho người làm app -->
+                    <div class="border-t border-line pt-2 mt-1 flex flex-col gap-2">
+                        <div class="text-xs font-semibold" data-i18n="logs.title">Báo lỗi</div>
+                        <p class="text-2xs text-dim" data-i18n="logs.hint">Gom log lỗi của app thành 1 file zip (đã che token, mật khẩu, API key, email; không có ảnh) để gửi cho người làm app.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="btn h-7" id="log-bundle" data-i18n="logs.bundle"><i data-icon="package"></i>Tạo gói log lỗi</button>
+                            <button class="btn h-7" id="log-open" data-i18n="logs.open"><i data-icon="external-link"></i>Mở thư mục</button>
+                            <button class="btn h-7 hidden" id="log-upload" data-i18n="logs.upload"><i data-icon="upload"></i>Gửi lên server</button>
+                        </div>
+                        <div id="log-status" class="text-2xs text-dim"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giọng đọc: nguồn giọng cắm được (Windows / máy chủ chuẩn OpenAI: AI chạy trên máy hoặc dịch vụ trả phí) -->
+            <div class="panel p-4 flex flex-col gap-2">
+                <div class="section-title" data-i18n="voice.title">Giọng nói</div>
+                <label class="flex items-center gap-2 text-sm"><input type="checkbox" id="voice-enabled"> <span data-i18n="voice.enable">Đọc thông báo bằng giọng nói (chọn loại ở cột "Đọc" trong bảng trên)</span></label>
+                <div class="grid grid-cols-2 gap-3">
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.provider">Nguồn giọng</span>
+                        <select id="voice-provider" class="field"><option value="pack" data-i18n="voice.provider_pack">Giọng thu sẵn (khuyên dùng, không cần tải gì)</option><option value="system" data-i18n="voice.provider_system">Giọng Windows (miễn phí, offline)</option><option value="vieneu" class="contrib-only hidden" data-i18n="voice.provider_vieneu">VieNeu-TTS (AI tiếng Việt, cần chạy máy chủ)</option><option value="openai" data-i18n="voice.provider_openai">Máy chủ chuẩn OpenAI (AI chạy trên máy / dịch vụ trả phí)</option></select></label>
+                    <label class="flex flex-col gap-1 text-xs" id="voice-system-box"><span data-i18n="voice.system_voice">Giọng</span>
+                        <select id="voice-system" class="field"></select></label>
+                </div>
+                <div id="voice-pack-box" class="flex flex-col gap-1 hidden">
+                    <p id="voice-pack-status" class="text-2xs text-muted"></p>
+                    <label class="flex items-center gap-2 text-xs"><input type="checkbox" id="voice-pack-fallback"> <span data-i18n="voice.pack_fallback">Câu chưa có giọng thu sẵn: đọc tạm bằng giọng Windows (mặc định tắt: chỉ hiện chữ)</span></label>
+                </div>
+                <div id="voice-vieneu-box" class="grid grid-cols-2 gap-3 hidden">
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.base_url">Địa chỉ máy chủ</span><input id="voice-vieneu-base" class="field" placeholder="http://127.0.0.1:8000"></label>
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.vieneu_voice">Giọng đọc (1 giọng chuẩn)</span><select id="voice-vieneu-voice" class="field"></select></label>
+                    <div class="col-span-2 flex items-center gap-2"><button class="btn h-7 text-xs" id="voice-vieneu-check" data-i18n="voice.vieneu_check">Kiểm tra máy chủ</button><span id="voice-vieneu-status" class="text-2xs text-muted"></span></div>
+                </div>
+                <div id="voice-contrib-box" class="flex flex-col gap-2 border-t border-line pt-3 hidden">
+                    <div class="text-xs font-semibold" data-i18n="voice.contrib_title">Đóng góp giọng (VieNeu)</div>
+                    <p id="voice-contrib-status" class="text-2xs text-muted"></p>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="btn h-7 text-xs" id="voice-contrib-render" data-i18n="voice.contrib_render">Render &amp; gửi câu còn thiếu</button>
+                        <button class="btn h-7 text-xs hidden" id="voice-contrib-stop" data-i18n="voice.contrib_stop">Dừng</button>
+                        <button class="btn h-7 text-xs" id="voice-contrib-upload" data-i18n="voice.contrib_upload">Gửi lên server giọng</button>
+                    </div>
+                    <p id="voice-contrib-msg" class="text-2xs"></p>
+                </div>
+                <div id="voice-openai-box" class="grid grid-cols-2 gap-3 hidden">
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.base_url">Địa chỉ máy chủ</span><input id="voice-base" class="field" placeholder="http://localhost:8880/v1"></label>
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.api_key">Key (để trống nếu chạy trên máy)</span><input id="voice-key" type="password" class="field" autocomplete="off"></label>
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.model">Model</span><input id="voice-model" class="field" placeholder="kokoro / tts-1"></label>
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.voice_name">Tên giọng (tuỳ máy chủ)</span><input id="voice-name" class="field"></label>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="text-xs w-20" data-i18n="voice.rate">Tốc độ</span><input type="range" id="voice-rate" min="0.6" max="1.8" step="0.1" class="flex-1 accent-[var(--accent)]"><span id="voice-rate-val" class="text-xs w-10 text-right tabular-nums"></span>
+                    <button class="btn" id="voice-test" data-i18n="voice.test"><i data-icon="bell-ring"></i>Nghe thử</button>
+                </div>
+                <p id="voice-msg" class="text-2xs"></p>
+                <div id="voice-text" class="flex flex-col gap-2 border-t border-line pt-3">
+                    <label class="flex flex-col gap-1 text-xs"><span data-i18n="voice.pron_title">Cách đọc tên tiếng Anh (hero, đồ, thuật ngữ)</span>
+                        <select id="voice-pron" class="field"><option value="auto" data-i18n="voice.pron_auto">Tự động theo giọng</option><option value="vi-spell" data-i18n="voice.pron_vi">Luôn đọc kiểu Việt</option><option value="keep" data-i18n="voice.pron_keep">Giữ nguyên tên tiếng Anh</option><option value="raw" data-i18n="voice.pron_raw">Không chuẩn hoá</option></select></label>
+                    <div class="flex flex-col gap-1">
+                        <span class="text-xs" data-i18n="voice.cmp_title">So sánh cách đọc cùng 1 câu</span>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <input id="voice-cmp-text" class="field flex-1 min-w-[14rem]">
+                            <button class="btn h-7 text-xs" data-cmp="raw" data-i18n="voice.cmp_raw">Gốc</button>
+                            <button class="btn h-7 text-xs" data-cmp="vi-spell" data-i18n="voice.cmp_vi">Kiểu Việt</button>
+                            <button class="btn h-7 text-xs" data-cmp="keep" data-i18n="voice.cmp_keep">Giữ tên Anh</button>
+                        </div>
+                        <p class="text-2xs text-dim" data-i18n="voice.cmp_hint">Bấm để nghe bằng giọng đang chọn.</p>
+                        <p id="voice-cmp-out" class="text-2xs text-muted"></p>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <span class="text-xs" data-i18n="voice.lex_title">Từ của anh (ưu tiên cao nhất)</span>
+                        <p id="voice-lex-info" class="text-2xs text-muted"></p>
+                        <div id="voice-lex-rows" class="flex flex-col gap-1"></div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <input id="voice-lex-match" class="field flex-1 min-w-[8rem]" data-i18n-placeholder="voice.lex_match" placeholder="Chữ gốc (vd Roshan)">
+                            <input id="voice-lex-say" class="field flex-1 min-w-[8rem]" data-i18n-placeholder="voice.lex_say" placeholder="Cách đọc (vd Rô san)">
+                            <button class="btn h-7 text-xs" id="voice-lex-listen" data-i18n="voice.lex_listen">Nghe</button>
+                            <button class="btn-primary h-7 text-xs" id="voice-lex-add" data-i18n="voice.lex_add">Thêm</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="voice-lab" class="flex flex-col gap-2 border-t border-line pt-3">
+                    <div class="section-title" data-i18n="voice.lab_title">Thử giọng &amp; so sánh</div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="voice-lab-engine" class="field w-48"><option value="system" data-i18n="voice.lab_system">Giọng Windows</option><option value="pack" data-i18n="voice.provider_pack_short">Giọng thu sẵn</option><option value="vieneu" class="contrib-only hidden">VieNeu-TTS</option><option value="openai" data-i18n="voice.lab_openai">Máy chủ OpenAI</option></select>
+                        <input id="voice-lab-text" class="field flex-1" data-i18n-placeholder="voice.lab_placeholder" placeholder="Gõ câu muốn nghe thử">
+                        <button class="btn-primary" id="voice-lab-run" data-i18n="voice.lab_run"><i data-icon="bell-ring"></i>Đọc thử</button>
+                    </div>
+                    <div id="voice-lab-samples" class="flex flex-wrap gap-1.5"></div>
+                    <p id="voice-lab-result" class="text-2xs text-muted"></p>
+                </div>
+                <p class="text-2xs text-dim" data-i18n="voice.help">Giọng Windows tiếng Việt: Settings → Time & language → Speech → thêm giọng Vietnamese (Microsoft An). AI chạy trên máy: chạy máy chủ TTS có API chuẩn OpenAI (vd Kokoro-FastAPI, openedai-speech) rồi điền địa chỉ. Key chỉ lưu trên máy anh, không đi theo file hồ sơ.</p>
+            </div>
+
+            <div class="panel p-4 flex flex-col gap-3" id="uprof-panel">
+                <div class="section-title" data-i18n="uprof.title">Người dùng (profile)</div>
+                <p class="text-xs text-muted" data-i18n="uprof.intro">Mỗi người dùng có cài đặt, combo, lịch sử trận và token riêng. Gắn Steam ID cho profile thì vào trận app tự chuyển đúng người.</p>
+                <div id="uprof-hint" class="hidden items-center gap-3 rounded-xl border border-accent/40 bg-accent/10 px-3 py-2 text-xs"></div>
+                <div id="uprof-list" class="flex flex-col gap-2"></div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <input id="uprof-new-name" class="field w-48" maxlength="40" placeholder="Tên người dùng mới" data-i18n-placeholder="uprof.new_name">
+                    <input id="uprof-new-steam" class="field w-60" placeholder="Steam ID (tuỳ chọn)" data-i18n-placeholder="uprof.new_steam">
+                    <button class="btn-primary" id="uprof-add" data-i18n="uprof.add"><i data-icon="plus"></i>Thêm và dùng</button>
+                </div>
+                <p id="uprof-msg" class="text-xs text-muted"></p>
+                <p class="text-2xs text-dim" data-i18n="uprof.steam_help">Steam ID: dán số 9 chữ số trong link OpenDota / Dotabuff của anh, hoặc SteamID64 (17 chữ số). Chỉ để app nhận ra người chơi, không gửi đi đâu. Nếu Dota không báo Steam ID thì vẫn đổi tay được.</p>
+            </div>
+
+            <div class="panel p-4 flex flex-col gap-3" id="ai-panel"></div>
+
+            <div class="panel p-4 flex flex-col gap-3" id="dcfg-panel">
+                <div class="section-title" data-i18n="dcfg.title">Cấu hình game Dota 2 (phím tắt, đồ hoạ…)</div>
+                <p class="text-xs text-muted" data-i18n="dcfg.intro">Chơi ở nhà → lưu lại. Ra tiệm net, nếu cài đặt bị người khác hoặc Steam Cloud đè mất → bấm Khôi phục là có lại. Mỗi profile có kho riêng.</p>
+                <div id="dcfg-state" class="text-xs text-muted"></div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <input id="dcfg-name" class="field w-60" maxlength="40" placeholder="Tên bản lưu (vd: Ở nhà)" data-i18n-placeholder="dcfg.name_ph">
+                    <button class="btn-primary" id="dcfg-save" data-i18n="dcfg.save"><i data-icon="download"></i>Lưu cấu hình hiện tại</button>
+                </div>
+                <div id="dcfg-list" class="flex flex-col gap-2"></div>
+                <p id="dcfg-msg" class="text-xs text-muted"></p>
+                <p class="text-2xs text-dim" data-i18n="dcfg.help">Nên đóng Dota 2 trước khi khôi phục. Steam Cloud có thể tải bản cũ về đè lại khi mở game: ở tiệm net, khôi phục xong rồi mở Dota; nếu vẫn bị đè, tắt "Keep game saves in the Steam Cloud" trong Properties của Dota 2. Gắn Steam ID cho profile để app chọn đúng tài khoản Steam.</p>
+            </div>
+
+            <div class="panel p-4 flex flex-col gap-2">
+                <div class="section-title" data-i18n="index.ho_so_ca_nhan_xuat_nhap">Sao lưu profile đang dùng (xuất / nhập)</div>
+                <p class="text-xs text-muted" data-i18n-html="index.luu_cau_hinh_hud_vi_tri">Lưu cấu hình HUD, vị trí các bảng, combo anh tự soạn và lịch sử trận ra 1 file <b>.json</b>. Mang sang máy net, cài lại hoặc tải bản app mới thì bấm Nhập là có lại hết. File không chứa token STRATZ / GSI.</p>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button class="btn-primary" id="profile-export" data-i18n="index.xuat_ho_so"><i data-icon="download"></i>Xuất hồ sơ</button>
+                    <button class="btn" id="profile-import" data-i18n="index.nhap_ho_so"><i data-icon="upload"></i>Nhập hồ sơ</button>
+                    <span id="profile-msg" class="text-xs text-muted"></span>
+                </div>
+                <p class="text-2xs text-dim" data-i18n="index.khi_nhap_cai_dat_va_combo">Khi nhập: cài đặt và combo lấy theo file; lịch sử được gộp (trận đã có thì giữ); vị trí bảng nằm ngoài màn hình của máy này thì bỏ qua.</p>
+            </div>
+        </section>
+
+        <!-- ===== S4 Trong trận (HUD) ===== -->
+        <!-- ===== Liên hệ / Ủng hộ ===== -->
+        <section id="screen-contact" class="screen center-col flex-1 overflow-y-auto flex-col gap-4 p-5">
+            <div>
+                <h2 class="text-xl font-semibold" data-i18n="contact.title">Liên hệ / Ủng hộ</h2>
+                <p class="text-xs text-muted mt-1" data-i18n="contact.intro">App miễn phí. Nếu app giúp anh em leo rank, mời tác giả ly cà phê để có thêm thời gian làm bản web / iPhone và cập nhật dữ liệu mỗi patch.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="panel p-4 flex flex-col gap-2">
+                    <div class="section-title" data-i18n="contact.contact">Liên hệ</div>
+                    <div class="text-md font-semibold" id="ct-name"></div>
+                    <div class="flex items-center gap-2 text-sm"><i data-icon="phone"></i><span id="ct-phone"></span><button class="btn h-6 ml-auto" data-copy="phone" data-i18n="contact.copy"><i data-icon="copy"></i>Chép</button></div>
+                    <div class="flex items-center gap-2 text-sm"><i data-icon="mail"></i><span id="ct-email"></span><button class="btn h-6 ml-auto" data-copy="email" data-i18n="contact.copy"><i data-icon="copy"></i>Chép</button></div>
+                    <div class="flex items-center gap-2 text-sm"><i data-icon="globe"></i><a href="#" id="ct-site" class="underline"></a></div>
+                </div>
+                <div class="panel p-4 flex flex-col gap-2">
+                    <div class="section-title" data-i18n="contact.donate">Ủng hộ / Donate</div>
+                    <div class="contact-donate">
+                        <img id="ct-qr" alt="VietQR" class="rounded bg-white shrink-0">
+                        <div class="flex flex-col gap-1 text-sm min-w-0">
+                            <div class="flex items-center gap-2"><i data-icon="landmark"></i><b id="ct-bank"></b></div>
+                            <div><span class="text-muted" data-i18n="contact.account">Số tài khoản:</span> <b id="ct-acc"></b> <button class="btn h-6" data-copy="account" data-i18n="contact.copy"><i data-icon="copy"></i>Chép</button></div>
+                            <div><span class="text-muted" data-i18n="contact.holder">Chủ tài khoản:</span> <span id="ct-holder"></span></div>
+                            <div><span class="text-muted" data-i18n="contact.branch">Chi nhánh:</span> <span id="ct-branch"></span></div>
+                            <div><span class="text-muted">SWIFT/BIC:</span> <span id="ct-swift"></span></div>
+                            <div class="text-xs text-muted mt-1" data-i18n="contact.qr_hint">Quét mã bằng app ngân hàng bất kỳ (VietQR), tự nhập số tiền.</div>
+                            <div class="text-xs text-ok hidden" id="ct-copied" data-i18n="contact.copied">Đã chép.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Thử nhận hero từ ảnh F12 (không điền Draft) ===== -->
+        <section id="screen-detecttest" class="screen center-col flex-1 overflow-y-auto flex-col gap-4 p-5">
+            <div>
+                <h2 class="text-xl font-semibold" data-i18n="dtest.title">Thử nhận hero từ ảnh F12</h2>
+                <p class="text-xs text-muted mt-1" data-i18n="dtest.intro">Bật thử → vào xem trận của người khác (hoặc trận của anh) → bấm F12 lúc thấy đủ 10 hero trên cùng. App chỉ HIỆN kết quả ở đây, không điền vào Draft. Kết quả + ảnh dải trên được lưu trong thư mục kết quả để chỉnh độ chính xác.</p>
+            </div>
+            <div class="panel p-4 flex flex-wrap items-center gap-2">
+                <button class="btn" id="dt-toggle"></button>
+                <button class="btn" id="dt-file" data-i18n="dtest.file"><i data-icon="image"></i>Thử với ảnh có sẵn</button>
+                <button class="btn" id="dt-recal" title="Xóa vị trí 10 ô đã lưu, lần sau dò lại" data-i18n-title="dtest.recal_tip" data-i18n="dtest.recal"><i data-icon="rotate-ccw"></i>Dò lại vị trí</button>
+                <button class="btn" id="dt-open" data-i18n="dtest.open_dir"><i data-icon="external-link"></i>Mở thư mục kết quả</button>
+                <div class="w-full text-xs text-muted" id="dt-status"></div>
+            </div>
+            <div id="dt-results" class="flex flex-col gap-4"></div>
+        </section>
+
+        <section id="screen-event" class="screen flex-1 min-h-0 flex-col">
+            <div class="flex items-center gap-2 px-4 py-3 border-b border-line">
+                <h2 class="text-md font-semibold" data-i18n="hub.event">Event Madness</h2>
+                <span class="text-2xs text-dim ml-auto" data-i18n="event.note">Thông tin sự kiện tự cập nhật, không cần cập nhật app.</span>
+            </div>
+            <div id="event-host" class="flex-1 overflow-y-auto p-4 flex flex-col gap-3"></div>
+        </section>
+
+        <!-- ===== Cong dong: dang nhap thanh vien + dang bai ===== -->
+        <section id="screen-training" class="screen center-col flex-1 overflow-y-auto flex-col gap-4 p-5"><div id="training-host" class="flex flex-col gap-4"></div></section>
+        <section id="screen-community" class="screen center-col flex-1 overflow-y-auto flex-col gap-4 p-5">
+            <h2 class="text-xl font-semibold" data-i18n="cm.title">Cộng đồng</h2>
+            <div id="cm-box" class="panel p-4 flex flex-col gap-3 w-full max-w-2xl"></div>
+        </section>
+
+        <section id="screen-live" class="screen flex-1 min-h-0 flex-col">
+            <div class="hud:flex full:hidden items-center gap-2 px-3 h-9 border-b border-line bg-panel shrink-0" style="-webkit-app-region: drag">
+                <span id="hud-dot" class="w-2 h-2 rounded-full bg-bad"></span>
+                <span id="hud-status" class="text-2xs text-muted truncate" data-i18n="index.dang_cho_dota_2">Đang chờ Dota 2…</span>
+                <span id="hud-clock" class="ml-auto font-semibold tabular-nums">--:--</span>
+                <button class="btn-icon w-6 h-6 text-sm" id="btn-full" title="Mở lại cửa sổ đầy đủ" data-i18n-title="index.tip.mo_lai_cua_so_day_du" style="-webkit-app-region: no-drag"><i data-icon="maximize-2"></i></button>
+            </div>
+
+
+            <!-- Băng cảnh báo: hiện khi bị dí / bị khống chế -->
+            <div id="danger" class="hidden mx-3 mt-3 rounded-xl bg-bad text-white px-3 py-2.5 items-center gap-3 shadow-pop">
+                <span class="text-xl"><i data-icon="triangle-alert"></i></span>
+                <div class="min-w-0">
+                    <div id="danger-title" class="font-semibold text-md" data-i18n="index.thoat_ngay">THOÁT NGAY</div>
+                    <div id="danger-body" class="text-xs opacity-90"></div>
+                </div>
+                <div id="danger-keys" class="ml-auto flex gap-1"></div>
+            </div>
+
+
+            <div class="flex-1 overflow-y-auto p-3 full:p-5 full:max-w-3xl full:w-full full:mx-auto">
+                <div id="live-wait" class="text-muted text-xs mb-3" data-i18n-html="index.chua_co_du_lieu_tran_mo">Chưa có dữ liệu trận. Mở Dota 2 (Launch Options có <code>-gamestateintegration</code>) và vào trận hoặc Demo Hero.</div>
+
+                <!-- Sửa đội hình trong trận (14/12): app nhận hero kém thì chọn lại ở đây — chỉ hiện khi đang có trận -->
+                <div id="live-roster" class="panel p-3 mb-4 flex-col gap-2 hidden"></div>
+
+                <!-- Tab Địch: đồ địch thấy lần cuối + đối sách -->
+                    <h3 class="text-md font-semibold" data-i18n="index.1_doi_dich">1. Đội địch</h3>
+                <div class="live-pane mb-5 flex flex-col gap-2" data-pane="enemy">
+                    <div id="dmg-live" class="panel p-3"></div>
+                    <p class="text-2xs text-dim" data-i18n="index.do_dich_lay_tu_nhan_dien">Đồ địch lấy từ nhận diện màn hình khi anh bấm chọn hero địch (đang thử nghiệm).</p>
+                    <div id="enemy-list" class="flex flex-col gap-2"></div>
+                </div>
+
+                <!-- Tab Lane: địch cùng lane + đối sách + ước tính kill -->
+                    <h3 class="text-md font-semibold">2. Lane</h3>
+                <div class="live-pane mb-5 flex flex-col gap-3" data-pane="lane">
+                    <div class="panel p-3 flex flex-col gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="section-title" data-i18n="index.dich_cung_lane">Địch cùng lane</span>
+                            <span id="lane-name" class="chip pointer-events-none ml-auto"></span>
+                        </div>
+                        <div id="lane-enemies" class="flex flex-wrap gap-1.5"></div>
+                        <p class="text-3xs text-dim" data-i18n="index.app_doan_theo_lane_anh_dang">App đoán theo lane anh đang đứng + vai trò hay chơi của hero địch. Bấm hero để thêm / bỏ.</p>
+                    </div>
+                    <div class="panel p-3 flex flex-col gap-2">
+                        <div class="section-title" data-i18n="index.doi_sach_di_lane">Đối sách đi lane</div>
+                        <div id="lane-tips" class="flex flex-col gap-2 text-xs"></div>
+                    </div>
+                    <div class="panel p-3 flex flex-col gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="section-title" data-i18n="index.uoc_tinh_kill">Ước tính kill</span>
+                            <div class="ml-auto flex items-center gap-1 text-2xs text-muted">
+                                <span data-i18n="index.cap_dich">Cấp địch</span>
+                                <button class="btn-icon w-6 h-6" id="kill-lv-down" title="Giảm cấp địch" data-i18n-title="index.tip.giam_cap_dich">−</button>
+                                <b id="kill-lv" class="tabular-nums w-5 text-center text-fg">1</b>
+                                <button class="btn-icon w-6 h-6" id="kill-lv-up" title="Tăng cấp địch" data-i18n-title="index.tip.tang_cap_dich"><i data-icon="plus"></i></button>
+                            </div>
+                        </div>
+                        <div id="kill-targets" class="flex flex-wrap gap-1.5"></div>
+                        <div id="kill-result" class="text-xs"></div>
+                        <p class="text-3xs text-dim" data-i18n="index.chi_tinh_skill_dang_san_sang">Chỉ tính skill đang sẵn sàng của anh; địch coi như chưa có đồ. Nhìn thanh máu địch trong game để so.</p>
+                    </div>
+                </div>
+
+                <!-- Tab Tổng quan -->
+                    <h3 class="text-md font-semibold" data-i18n="index.3_hero_cua_anh">3. Hero của anh</h3>
+                <div class="live-pane mb-5 flex flex-col gap-3" data-pane="overview">
+                    <div id="live-hero" class="hidden items-center gap-2">
+                        <img id="live-hero-img" class="w-20 aspect-[16/9] object-cover rounded" alt="">
+                        <div>
+                            <div id="live-hero-name" class="font-semibold text-md"></div>
+                            <div id="live-hero-sub" class="text-2xs text-muted"></div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-4 gap-1.5">
+                        <div class="stat"><b id="live-kda">0/0/0</b><span>K/D/A</span></div>
+                        <div class="stat"><b id="live-lh">0/0</b><span>LH/DN</span></div>
+                        <div class="stat"><b id="live-gold">0</b><span data-i18n="index.vang">Vàng</span></div>
+                        <div class="stat"><b id="live-gpm">0/0</b><span>GPM/XPM</span></div>
+                    </div>
+                    <div id="live-next" class="hidden panel p-2.5 flex items-center gap-2.5">
+                        <div id="live-next-img" class="item-chip"></div>
+                        <div class="min-w-0">
+                            <div class="section-title" data-i18n="index.mon_tiep_theo">Món tiếp theo</div>
+                            <div id="live-next-name" class="font-semibold text-sm truncate"></div>
+                            <div id="live-next-gold" class="text-2xs text-muted"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="section-title mb-1" data-i18n="index.ky_nang">Kỹ năng</div>
+                        <div id="live-abilities" class="flex flex-wrap gap-1"></div>
+                    </div>
+                    <div>
+                        <div class="section-title mb-1" data-i18n="index.do">Đồ</div>
+                        <div id="live-items" class="flex flex-wrap gap-1"></div>
+                    </div>
+                    <div>
+                        <div class="section-title mb-1" data-i18n="index.moc_gio">Mốc giờ</div>
+                        <div id="live-timers" class="grid grid-cols-[1fr_auto] gap-x-3 gap-y-0.5 tabular-nums text-xs"></div>
+                    </div>
+                    <div>
+                        <div class="section-title mb-1" data-i18n="index.nhac_nho">Nhắc nhở</div>
+                        <ul id="live-tips" class="text-xs flex flex-col gap-1"></ul>
+                    </div>
+                    <div>
+                        <div class="section-title mb-1" data-i18n="sit.live_title">Gợi ý theo tình huống</div>
+                        <div id="live-situations" class="text-xs flex flex-col gap-1.5"></div>
+                    </div>
+                </div>
+
+                <!-- Tab Combo: theo hero của anh (soạn sẵn / tự gợi ý / của anh) -->
+                    <h3 class="text-md font-semibold">4. Combo</h3>
+                <div class="live-pane mb-5 flex flex-col gap-3" data-pane="combo">
+                    <div id="combo-orbs" class="hidden flex-wrap items-center gap-1.5"></div>
+                    <div id="combo-list" class="flex flex-col gap-2"></div>
+                </div>
+                </div>
+        </section>
+            <!-- Ô PROMPT cho AI (prompt.js): chỉ hiện khi đã cấu hình AI. @ hero trong trận · # item · ! mọi hero -->
+            <div id="prompt-main" class="pr-main-wrap" hidden>
+                <div class="pr-main-title"><i data-icon="sparkles"></i><span data-i18n="prompt.title">Hỏi nhanh</span></div>
+                <div id="prompt-main-box"></div>
+                <div id="prompt-main-res" class="pr-res" hidden></div>
+            </div>
+        </div>
+        <div class="split-bar" id="split-bar" title="Kéo để đổi tỉ lệ 2 khung" data-i18n-title="split.resize"></div>
+        <div class="split-right" id="split-right">
+                    <div class="rp-head">
+                        <div class="rp-tabs" role="tablist">
+                            <button class="rp-tab on" data-rtab="hero" title="Hero theo bảng chữ cái" data-i18n-title="rp.tab_hero_tip"><i data-icon="shield"></i><span data-i18n="nav.hero">Hero &amp; Guide</span></button>
+                            <button class="rp-tab" data-rtab="hot" title="Sắp xếp lại lưới theo tỉ lệ pick / thắng hiện tại" data-i18n-title="rp.tab_hot_tip"><i data-icon="flame"></i><span data-i18n="hot.tab">Hot pick</span></button>
+                            <button class="rp-tab" data-rtab="item" title="Cửa hàng item như trong game: Cơ bản, Nâng cấp, Quái rừng" data-i18n-title="items.tab_tip"><i data-icon="package"></i><span data-i18n="items.tab">Item</span></button>
+                        </div>
+                    </div>
+                    <!-- Tab Item: danh sách item (items.js). Lưới dựng 1 lần, lọc bằng ẩn/hiện; rê chuột = tooltip, bấm = popover (itemtip.js) -->
+                    <div id="rpane-item" class="flex flex-col hidden">
+                        <div class="hero-filter item-filter">
+                            <span class="label" data-i18n="items.filter">Lọc item</span>
+                            <input id="item-filter" placeholder="Tìm item…" data-i18n-placeholder="items.filter_ph" autocomplete="off">
+                        </div>
+                        <div class="shop-tabs" role="tablist">
+                            <button class="shop-tab on" type="button" role="tab" data-shop-tab="basic" data-i18n="items.tab_basic">Cơ bản</button>
+                            <button class="shop-tab" type="button" role="tab" data-shop-tab="upgrades" data-i18n="items.tab_upgrades">Nâng cấp</button>
+                            <button class="shop-tab" type="button" role="tab" data-shop-tab="neutral" data-i18n="items.tab_neutral">Quái rừng</button>
+                        </div>
+                        <div id="item-list" class="shop-root"></div>
+                        <div id="item-empty" class="rp-hot-note hidden" data-i18n="items.empty">Không có item khớp bộ lọc.</div>
+                    </div>
+                    <div id="rpane-hero" class="flex flex-col">
+                        <div class="hero-filter">
+                            <span class="label" data-i18n="hero.filter">Lọc hero</span>
+                            <input id="hero-filter" placeholder="Tìm hero…" data-i18n-placeholder="hero.filter_ph" autocomplete="off">
+                            <button class="chip" id="btn-hero-list" title="Hiện / ẩn danh sách hero" data-i18n-title="hero.list_tip" data-i18n="hero.list">Danh sách</button>
+                            <button class="chip" id="btn-pick-enemy" title="Bấm hero để điền vào ô địch bên trái" data-i18n-title="hero.pick_enemy_tip" data-i18n="hero.pick_enemy">Chọn cho địch</button>
+                        </div>
+                        <div id="rp-hot-note" class="rp-hot-note hidden"></div>
+                        <div id="rp-draft-hint" class="rp-hot-note hidden" data-i18n="rp.draft_hint">Bấm hero = điền vào ô Draft · giữ Alt hoặc bấm chuột phải để xem chi tiết</div>
+                        <div id="hero-list" class="rp-grid"></div>
+                        <div id="hero-pane-home" class="hidden"></div>
+                        <div id="hero-pane" class="p-3 flex flex-col gap-3">
+            <div id="hero-empty" class="text-muted" data-i18n="index.chua_co_hero_chon_o_hot">Chưa có hero. Chọn ở Hot pick, hoặc vào trận để app tự nhận hero anh pick.</div>
+            <div id="hero-head" class="hidden items-center gap-4">
+                <img id="hero-head-img" class="w-40 aspect-[16/9] object-cover rounded-lg border border-line" alt="">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2">
+                        <h2 id="hero-head-name" class="text-2xl font-semibold"></h2>
+                        <span id="hero-head-you" class="chip on hidden" data-i18n="index.hero_cua_anh"><i data-icon="user"></i>Hero của anh</span>
+                    </div>
+                    <div id="hero-head-roles" class="text-muted text-xs mt-1"></div>
+                    <div id="hero-head-stats" class="text-xs mt-1 tabular-nums"></div>
+                </div>
+                <div class="ml-auto flex gap-2">
+                    <button class="btn hidden" id="btn-hero-train" data-i18n="hero.train_btn"><i data-icon="target"></i>Luyện hero</button>
+                    <button class="btn" id="btn-hero-back" data-i18n="hero.back"><i data-icon="x"></i>Đóng</button>
+                    <button class="btn" data-go="draft" data-i18n="index.ve_draft"><i data-icon="users"></i>Về draft</button>
+                    <button class="btn" id="btn-hero-od" title="Mở trang hero trên OpenDota" data-i18n-title="index.tip.mo_trang_hero_tren_opendota"><i data-icon="external-link"></i>OpenDota</button>
+                </div>
+            </div>
+            <!-- Dải tab trong khối chi tiết hero: Hero & Guide | Luyện hero (renderer.js → setHeroTab) -->
+            <div id="hero-tabs" class="hero-tabs hidden" role="tablist">
+                <button class="hero-tab on" data-htab="guide" role="tab" aria-selected="true"><i data-icon="shield"></i><span data-i18n="hero.tab_guide">Guide</span></button>
+                <button class="hero-tab" data-htab="train" role="tab" aria-selected="false"><i data-icon="target"></i><span data-i18n="hero.tab_train">Luyện hero</span></button>
+            </div>
+            <div id="hero-train-host" class="hero-train-host flex flex-col gap-4"></div>
+            <!-- Guide gợi ý cho hero này (hero · vị trí · patch): xem, đặt làm đang dùng, nhập / xuất -->
+            <div id="guide-box" class="panel p-4 hidden flex-col gap-3"></div>
+            <!-- Đồ chống đội địch theo vị trí của anh (bộ tính coach) -->
+            <div id="enemy-plan-box" class="panel p-4 hidden flex-col gap-3"></div>
+            <div id="dmg-hero" class="panel p-3 hidden"></div>
+            <div id="build-box" class="grid grid-cols-4 gap-3"></div>
+            <p id="build-note" class="text-2xs text-dim"></p>
+            <!-- Item rừng: gợi ý theo hero + đội địch, và danh mục đầy đủ theo tier -->
+            <div id="neutral-box" class="panel p-4 hidden flex-col gap-3"></div>
+            <!-- Tips đầy đủ (hub lớn): theo trình độ, chia giai đoạn trận; hub nhỏ / bảng chữ chỉ hiện từng tip lúc đang chơi -->
+            <div id="tips-box" class="panel p-4 hidden flex-col gap-3"></div>
+        
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </main>
+
+    <script src="shared.js"></script>
+    <script src="voice.js"></script>
+    <script src="guides.js"></script>
+    <script src="items.js"></script>
+    <script src="itemtip.js"></script>
+    <script src="training.js"></script>
+    <script src="ai-counter.js"></script>
+    <script src="patch.js"></script>
+    <script src="ai-settings.js"></script>
+    <script src="prompt.js"></script>
+    <script src="tips-settings.js"></script>
+    <script src="combo-rec.js"></script>
+    <script src="hub-icons.js"></script>
+    <script src="hub-settings.js"></script>
+    <script src="combo-history.js"></script>
+    <!-- Popup dùng chung (ux.css / renderer.js → uxModal): các màn phụ mở từ header + đăng nhập -->
+    <div id="ux-modal" class="ux-modal" hidden>
+        <div class="ux-backdrop" data-ux-close></div>
+        <div class="ux-card" role="dialog" aria-modal="true" aria-labelledby="ux-modal-title" tabindex="-1">
+            <div class="ux-head">
+                <h2 id="ux-modal-title" class="ux-title"></h2>
+                <button class="btn-icon ux-close" type="button" data-ux-close title="Đóng" data-i18n-title="ux.close"><i data-icon="x"></i></button>
+            </div>
+            <div class="ux-body" id="ux-modal-body"></div>
+        </div>
+    </div>
+    <div id="acct-home" hidden><div id="acct-box" class="acct-box"></div></div>
+    <script src="bg.js"></script>
+    <script src="fx.js"></script>
+    <script src="renderer.js"></script>
+    <script src="onboarding.js"></script>
+    <script src="netpanel.js"></script>
+    <script src="update-all.js"></script>
+    <script src="plugins-settings.js"></script>
+</body>
+</html>

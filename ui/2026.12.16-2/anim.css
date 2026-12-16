@@ -1,0 +1,64 @@
+/* Chuyển động cho cửa sổ chính (không nạp ở HUD / mini để khỏi tốn tài nguyên khi đang chơi).
+   Chỉ dùng transform / opacity / box-shadow (rẻ, không làm giật layout). Tắt hết khi hệ điều hành bật "giảm chuyển động". */
+:root {
+    --ease-out: cubic-bezier(.22, 1, .36, 1);
+    --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+/* --- Chuyển màn: do GSAP lo (renderer.js → playEnter: màn trượt lên + các khung vào so le ngắn).
+   KHÔNG đặt thêm animation CSS cho .screen.on ở đây để khỏi chồng 2 hệ hiệu ứng.
+   Nội dung tải sau (lưới hero, gợi ý, guide…), popover, ảnh: renderer/fx.js (chỉ lần đầu / khi người dùng thao tác). --- */
+@keyframes fade-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* Gợi ý / thông báo nhỏ hiện ra khi hết "hidden" */
+#uprof-hint:not(.hidden) { animation: fade-in .3s var(--ease-out) both; }
+
+/* --- Thanh bước (nav) --- */
+.chip { transition-property: color, background-color, border-color, transform, box-shadow; transition-duration: .18s; transition-timing-function: var(--ease-out); }
+.chip:hover { transform: translateY(-1px); }
+.chip:active { transform: translateY(0) scale(.96); }
+#steps .chip.on { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 16%, transparent), 0 4px 14px -6px color-mix(in srgb, var(--accent) 70%, transparent); }
+.chip svg, .chip [data-icon] { transition: transform .25s var(--ease-spring); }
+.chip:hover svg, .chip.on svg { transform: scale(1.12); }
+
+/* --- Nút --- */
+.btn, .btn-primary, .btn-icon { transition-property: color, background-color, border-color, transform, box-shadow; transition-duration: .18s; transition-timing-function: var(--ease-out); }
+.btn:hover:not(:disabled), .btn-primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .55); }
+.btn-primary:hover:not(:disabled) { box-shadow: 0 8px 20px -8px color-mix(in srgb, var(--accent) 80%, transparent); }
+.btn:active:not(:disabled), .btn-primary:active:not(:disabled), .btn-icon:active:not(:disabled) { transform: translateY(0) scale(.95); box-shadow: none; transition-duration: .06s; }
+.btn-icon:hover:not(:disabled) svg, .btn-icon:hover:not(:disabled) [data-icon] { transform: scale(1.15) rotate(-4deg); }
+.btn-icon svg, .btn-icon [data-icon] { transition: transform .25s var(--ease-spring); }
+.btn:disabled, .btn-primary:disabled { opacity: .5; cursor: not-allowed; }
+
+/* --- Ô nhập --- */
+.field { transition: border-color .18s var(--ease-out), box-shadow .18s var(--ease-out), background-color .18s; }
+.field:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+
+/* --- Thẻ hero --- */
+.hero-tile { transition-property: transform, filter, opacity; transition-duration: .22s; transition-timing-function: var(--ease-out); }
+.hero-tile img { transition: transform .45s var(--ease-out); }
+/* card vát góc: không dùng box-shadow (sẽ thành khung chữ nhật quanh góc vát) — glow do app.css lo */
+.hero-tile:hover { transform: translateY(-2px); }
+.hero-tile:hover img { transform: scale(1.06); }
+.hero-tile:active { transform: translateY(0) scale(.98); transition-duration: .06s; }
+
+/* --- Khung: viền sáng nhẹ khi rê chuột --- */
+.panel { transition: border-color .25s var(--ease-out); }
+.screen .panel:hover { border-color: var(--accent-line); }
+
+/* --- Chấm trạng thái nối Dota: nhịp thở khi đã nối --- */
+@keyframes dot-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-green) 60%, transparent); } 70% { box-shadow: 0 0 0 7px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+#gsi-dot { transition: background-color .3s; }
+#gsi-dot.bg-ok { animation: dot-pulse 2.2s ease-out infinite; }
+
+/* --- Cuộn mượt + thanh cuộn mảnh --- */
+.screen { scroll-behavior: smooth; }
+.screen::-webkit-scrollbar, .screen *::-webkit-scrollbar { width: 8px; height: 8px; }
+.screen::-webkit-scrollbar-thumb, .screen *::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }
+.screen::-webkit-scrollbar-thumb:hover, .screen *::-webkit-scrollbar-thumb:hover { background-color: var(--text-dim); }
+
+/* --- Người dùng bật "giảm chuyển động" của hệ điều hành: tắt hết --- */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    .btn:hover, .btn-primary:hover, .chip:hover, .hero-tile:hover { transform: none !important; }
+}

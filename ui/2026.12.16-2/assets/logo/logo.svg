@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Dota 2 Coaching: khiên = bản đồ, sông chéo chia Radiant (dưới trái) / Dire (trên phải) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2025"/><stop offset="1" stop-color="#111215"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".22" r=".75">
+      <stop offset="0" stop-color="#e3533c" stop-opacity=".35"/><stop offset="1" stop-color="#e3533c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f26a52"/><stop offset="1" stop-color="#c23a24"/>
+    </linearGradient>
+    <linearGradient id="rad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d6cf"/>
+    </linearGradient>
+    <clipPath id="shield"><path d="M256 76 L404 126 V250 C404 342 342 404 256 442 C170 404 108 342 108 250 V126 Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <g clip-path="url(#shield)">
+    <path d="M52 52 C200 180 300 300 470 480 L40 520 Z" fill="url(#rad)"/>
+    <path d="M52 52 C200 180 300 300 470 480 L472 -20 L40 -20 Z" fill="url(#dire)"/>
+    <path d="M52 52 C200 180 300 300 470 480" fill="none" stroke="#141518" stroke-width="30"/>
+  </g>
+  <!-- hai nhà chính -->
+  <circle cx="190" cy="348" r="20" fill="#111215"/>
+  <circle cx="326" cy="178" r="20" fill="#111215"/>
+</svg>
