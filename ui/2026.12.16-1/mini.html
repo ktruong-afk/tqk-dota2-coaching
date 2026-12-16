@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <!-- SỬA CHO TAURI: thêm http://ipc.localhost + http://dota-asset.localhost -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' ipc: http://ipc.localhost http://dota-asset.localhost; script-src 'self' http://dota-asset.localhost; img-src 'self' file: data: blob: http://dota-asset.localhost; media-src 'self' blob: data: http://dota-asset.localhost; style-src 'self' 'unsafe-inline' http://dota-asset.localhost; font-src 'self' http://dota-asset.localhost; object-src 'none'">
+    <!-- Gói giao diện: chạy ĐẦU TIÊN, nạp bản đã ký trong storage nếu có (ui-boot.js / ui_pack.rs) -->
+    <script src="ui-boot.js"></script>
+    <title>Dota 2 HUD</title>
+    <link rel="stylesheet" href="assets/fonts/be-vietnam-pro.css">
+    <link rel="stylesheet" href="app.css">
+    <script src="i18n.js"></script>
+    <script src="icons.js"></script>
+    <style>
+        /* thu gọn hub mini: chỉ còn dòng trạng thái trên cùng */
+        .mini-panel.collapsed > :not(header) { display: none !important; }
+        .mini-panel.collapsed > header { border-bottom: 0; }
+        /* Hub dạng nút nhỏ (mặc định): 1 cột nút dọc; bấm nút → gợi ý hiện ở bảng trên / dưới / trái */
+        body.docked #mini { display: none; }
+        body:not(.docked) #m-dock { display: none; }
+        /* body là flex dọc (app.css): không cho cột nút giãn hết bề rộng cửa sổ — cửa sổ co theo bề rộng thật của cột (fitMini) */
+        body.docked { align-items: flex-end; }
+        /* Hub dạng nút: chỉ là các nút bấm để 3 bảng chữ hiện gợi ý — nền mờ nhẹ đủ thấy nút, KHÔNG viền / bóng nặng */
+        .dock { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 5px; border-radius: 14px;
+            background: color-mix(in srgb, var(--bg-secondary) 72%, transparent);
+            /* Hub bên phải cần nổi rõ trên nền game: viền màu nhấn (bảng chữ trên/dưới/trái vẫn không viền) */
+            border: 1.5px solid var(--accent); box-shadow: none;
+            backdrop-filter: blur(6px); }
+        /* Tay nắm kéo hub (thay ảnh hero cũ): kéo để di chuyển cột icon */
+        .dock-grip { width: 22px; height: 6px; border-radius: 9999px; margin: 0 0 3px; cursor: grab;
+            background: color-mix(in srgb, var(--text-dim) 45%, transparent); }
+        .dock-grip:hover { background: var(--accent); }
+        .dock-icons { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+        .dock-btn { position: relative; width: 34px; height: 34px; border-radius: 9px; display: inline-flex; align-items: center; justify-content: center;
+            color: var(--text-muted); font-size: 16px; border: 1px solid transparent; transition: background-color .15s, color .15s, border-color .15s; }
+        .dock-btn:hover { background: var(--bg-card-hover); color: var(--text-main); }
+        .dock-btn.on { color: var(--on-accent); background: var(--accent); border-color: transparent; }
+        .dock-btn .badge { position: absolute; right: -3px; top: -3px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 8px;
+            background: rgb(0 0 0 / .8); color: #fff; font-size: 9px; font-weight: 700; line-height: 15px; text-align: center; pointer-events: none; }
+        .dock-btn:disabled { opacity: .35; cursor: default; }
+        .dock-sep { width: 22px; height: 1px; background: color-mix(in srgb, var(--text-dim) 35%, transparent); margin: 2px 0; }
+        /* Popover CHAT (AI gợi ý chiến thuật) bên trái cột nút: #d-row > #d-chat.dock-pop + .dock.
+           KHÔNG đặt display ở đây — mini.js bật / tắt bằng style="display:none". Nền mờ, không viền / bóng nặng. */
+        #d-row { display: flex; align-items: flex-start; gap: 6px; }
+        .dock-pop { width: 260px; padding: 9px 10px; border-radius: 12px; border: 1.5px solid var(--accent); box-shadow: none;
+            background: color-mix(in srgb, var(--bg-secondary) 88%, transparent); backdrop-filter: blur(6px);
+            color: var(--text-main); font-size: 12px; line-height: 1.45; }
+        .dock-pop > * + * { margin-top: 6px; }
+        .dock-pop-title { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); }
+        .dock-pop-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+        .dock-pop-hint { font-size: 10.5px; color: var(--text-dim); }
+        .dock-pop input, .dock-pop textarea { width: 100%; min-height: 30px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--box-line);
+            background: var(--bg-input); color: var(--text-main); font: inherit; outline: none; }
+        .dock-pop input:focus, .dock-pop textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+        /* Nút gợi ý nhanh: bấm là ra luôn (không cần gõ) — nằm trên cùng, to, dễ bấm trong trận */
+        .dock-pop-chips { flex-direction: column; flex-wrap: nowrap; gap: 4px; }
+        .dock-pop .chip { width: 100%; height: auto; min-height: 30px; padding: 5px 10px; font-size: 12px; justify-content: flex-start; text-align: left; white-space: normal; border-radius: 8px; }
+        .dock-pop .chip:hover { border-color: var(--accent); color: var(--text-main); }
+        /* ===== Hub phải (hub-icons.js): icon theo giai đoạn, tự báo, tooltip trái có mũi tên, tự mờ ===== */
+        .dock-btn.dim { opacity: .38; }
+        /* ===== IRP chế độ luyện ===== */
+        body.irp-train #d-icons { display: none; }
+        body.irp-train #d-train { display: flex !important; }
+        #d-train .dock-btn img { width: 26px; height: 26px; border-radius: 6px; object-fit: cover; pointer-events: none; }
+        #d-train .dock-btn.cur { border-color: var(--accent); box-shadow: 0 0 0 1.5px var(--accent) inset; color: var(--text-main); }
+        #d-train .dock-btn.on { background: var(--accent-soft, rgba(80,160,255,.25)); border-color: var(--accent); }
+        #d-train .dock-btn.off { opacity: .4; }
+        #d-train .dock-btn .ok { position: absolute; right: -3px; bottom: -3px; width: 14px; height: 14px; border-radius: 7px; background: var(--ok, #3fb950);
+            color: #fff; font-size: 9px; line-height: 14px; text-align: center; pointer-events: none; }
+        #d-train .dock-btn.small { height: 22px; font-size: 12px; }
+        #d-train .irp-label { font-size: 10px; font-weight: 700; letter-spacing: .06em; color: var(--text-dim); text-transform: uppercase; }
+        /* "Ghi combo": chấm đỏ, nhấp nháy khi đang ghi */
+        #d-train .dock-btn.rec .rec-dot { width: 12px; height: 12px; border-radius: 9999px; background: #ef4444; box-shadow: 0 0 0 2px rgb(239 68 68 / .25); }
+        #d-train .dock-btn.rec.on { border-color: #ef4444; background: rgb(239 68 68 / .14); }
+        #d-train .dock-btn.rec.on .rec-dot { animation: irp-rec 1s ease-in-out infinite; }
+        @keyframes irp-rec { 50% { opacity: .45; transform: scale(.82); } }
+        #d-train .irp-draft { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 3px 0; border-top: 1px dashed var(--accent); border-bottom: 1px dashed var(--accent); }
+        #d-train .dock-btn.ok-btn { color: var(--ok, #3fb950); }
+        #d-train .dock-btn.mine::after { content: '★'; position: absolute; left: -3px; top: -4px; font-size: 10px; color: var(--accent); pointer-events: none; }
+        @media (prefers-reduced-motion: reduce) { #d-train .dock-btn.rec.on .rec-dot { animation: none; } }
+        /* combo làm được trong trận thật (nút nhỏ dưới cột icon) */
+        body.irp-train #d-live { display: none !important; }
+        #d-live .dock-btn { height: 30px; }
+        #d-live .dock-btn img { width: 22px; height: 22px; border-radius: 5px; object-fit: cover; pointer-events: none; }
+        #d-live .dock-btn.on { background: var(--accent-soft, rgba(80,160,255,.25)); border-color: var(--accent); }
+        #d-plug .dock-btn { height: 30px; }
+        body.irp-train #d-plug { display: none !important; }
+        #d-live .irp-label { font-size: 10px; font-weight: 700; letter-spacing: .06em; color: var(--text-dim); text-transform: uppercase; }
+        /* nhắc chừng realtime: nút combo đang tập nháy khi đúng bước, rung khi sai */
+        @keyframes irp-cue-pop { 40% { transform: scale(1.15); filter: brightness(1.5); } }
+        @keyframes irp-cue-shake { 20% { transform: translateX(-3px); } 40% { transform: translateX(3px); } 60% { transform: translateX(-2px); } 80% { transform: translateX(2px); } }
+        .dock-btn.cue-step, .dock-btn.cue-done { animation: irp-cue-pop .35s ease-out 1; }
+        .dock-btn.cue-wrong, .dock-btn.cue-slow { animation: irp-cue-shake .4s ease-in-out 1; border-color: var(--warn, #f59e0b) !important; }
+        @media (prefers-reduced-motion: reduce) { .dock-btn[class*="cue-"] { animation: none !important; } }
+        .dock-btn.dim:hover { opacity: .85; }
+        .dock-btn .hdot { position: absolute; right: 3px; top: 3px; width: 7px; height: 7px; border-radius: 9999px;
+            background: var(--accent); box-shadow: 0 0 0 1.5px var(--bg-secondary); pointer-events: none; }
+        .dock-btn .hdot.warn { background: #f59e0b; }
+        .dock-btn.lit { color: var(--accent); border-color: var(--accent); }
+        /* vòng đếm ngược quanh icon mốc giờ (conic-gradient, --p = 0…1) */
+        .dock-btn.ring::before { content: ''; position: absolute; inset: -2px; border-radius: 11px; padding: 2px; pointer-events: none;
+            /* vệt nền mờ cả vòng (track) + phần đã chạy màu nhấn */
+            background: conic-gradient(var(--accent) calc(var(--p, 0) * 360deg), color-mix(in srgb, var(--accent) 22%, transparent) 0);
+            -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+        /* icon rune sáng nhẹ ~20 giây trước bounty / power */
+        @keyframes hubGlow { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 0%, transparent); }
+            50% { box-shadow: 0 0 12px 2px color-mix(in srgb, var(--accent) 65%, transparent); } }
+        .dock-btn.glow { color: var(--accent); animation: hubGlow 1.6s ease-in-out infinite; }
+        html.perf-lite .dock-btn.glow { animation: none; box-shadow: 0 0 8px 1px color-mix(in srgb, var(--accent) 55%, transparent); }
+        /* tự mờ khi chuột không ở gần; rê tới / đang báo / đang mở popover thì rõ */
+        body.hub-fade .dock { opacity: var(--hub-fade, .4); transition: opacity .25s; }
+        body.hub-fade:hover .dock, body.hub-fade.alerting .dock, body.hub-fade.pop-open .dock { opacity: 1; }
+        /* đang Luyện hero: cột là bài tập đang làm (bước combo, ✓, Prev/Next) -> luôn rõ, không tự mờ.
+           Trước: mờ 40% như cột thường -> trên nền map sáng (tuyết) gần như không thấy icon. */
+        body.hub-fade.irp-train .dock { opacity: 1; }
+        /* tooltip icon: ~110px, bật ra ngoài bên TRÁI cột, mũi tên chỉ đúng nút */
+        .hub-tip { position: fixed; z-index: 60; width: 122px; padding: 6px 8px; text-wrap: pretty; border-radius: 8px; pointer-events: none;
+            background: var(--bg-secondary); border: 1.5px solid var(--accent); color: var(--text-main);
+            font-size: var(--hub-tip-fs, 11px); line-height: 1.35; }
+        .hub-tip[hidden] { display: none; }
+        /* mũi tên = tam giác ĐẶC liền viền: lớp ngoài màu viền, lớp trong màu nền (không hở, đẹp cả tối/sáng) */
+        .hub-tip::before, .hub-tip::after { content: ''; position: absolute; width: 0; height: 0; border-style: solid; border-color: transparent; }
+        .hub-tip::before { right: -8px; top: calc(var(--ay, 10px) - 2px); border-width: 7px 0 7px 8px; border-left-color: var(--accent); }
+        .hub-tip::after { right: -5.5px; top: calc(var(--ay, 10px) - 0.5px); border-width: 5.5px 0 5.5px 6.5px; border-left-color: var(--bg-secondary); }
+        .hub-tip-t { font-weight: 700; }
+        .hub-tip-x { margin-top: 3px; color: var(--text-main); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; text-wrap: pretty; }
+        .hub-tip-k { margin-top: 3px; font-size: .9em; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+        /* popover chọn địch cùng lane / hẹn giờ */
+        .hub-lane-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+        .hub-lane-grid .mini-hero { width: 100%; }
+        .hub-timer-row { display: flex; align-items: center; gap: 6px; }
+        .hub-timer-name { flex: 1; min-width: 0; font-weight: 600; }
+        .hub-timer-left { font-variant-numeric: tabular-nums; color: var(--text-muted); min-width: 34px; text-align: right; }
+        .hub-timer-left { white-space: nowrap; }
+        .hub-timer-def { color: var(--text-dim); font-size: .9em; }
+        .hub-timer-row .chip { width: auto; min-height: 26px; padding: 2px 8px; }
+        .hub-timer-row .chip.on { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+        .hub-mem-tag { white-space: nowrap; font-size: 10px; padding: 1px 6px; border-radius: 9999px; background: var(--accent-soft); color: var(--accent); }
+        /* thông báo định tuyến tới "hub" (Cấu hình HUD): hiện bên trái cột icon, chỉ khi có */
+        :root { color-scheme: normal; background: transparent; } /* cửa sổ trong suốt: không tô nền canvas tối */
+        /* Sắp xếp vị trí: cả cột kéo được (giữ chuột ở bất kỳ đâu), viền nét đứt + nhãn, nền theo --edit-bg */
+        /* 13/12 review: khung nét đứt ÔM SÁT cột icon (không bao cả cửa sổ — cửa sổ rộng hơn để chứa tooltip) */
+        body.mini-body.layout-edit { cursor: move; outline: none; background: transparent !important; } /* ghi đè luật chung body.layout-edit của app.css */
+        /* chỉ 1 lớp viền nét đứt: tắt viền liền của cột khi đang sắp xếp */
+        body.layout-edit .dock { opacity: 1 !important; border-color: transparent !important; outline: 2px dashed var(--accent); outline-offset: 0; }
+        body.layout-edit .dock-grip { background: var(--accent); }
+        body.layout-edit .dock-btn, body.layout-edit .dock-pop { pointer-events: none; }
+        .hub-edit-tag { display: none; width: 112px; padding: 4px 6px; font-size: 11px; line-height: 1.35; font-weight: 600; color: var(--accent);
+            text-shadow: 0 1px 3px rgb(0 0 0 / .95); align-self: center; }
+        /* nhãn không còn nằm lơ lửng bên trái: chỉ hiện ở title của cột icon (rê chuột) */
+        body.layout-edit .hub-edit-tag { display: none; }
+        #d-notify { width: 240px; display: flex; flex-direction: column; gap: 4px; }
+        #d-notify:not(:has(.hub-toast, .hub-note, #m-danger.flex)) { display: none; }
+        /* Xác nhận đội hình địch (nhận diện): bấm icon để bỏ / thêm, ✓ để xác nhận */
+        /* ===== Ô PROMPT (prompt.js) — dùng chung cửa sổ lớn + hub trong trận ===== */
+        .pr-host { position: relative; }
+        .pr-row { display: flex; align-items: flex-end; gap: 6px; }
+        .pr-input { flex: 1; min-width: 0; min-height: 32px; max-height: 96px; overflow-y: auto; padding: 6px 10px; border-radius: 8px;
+            border: 1px solid var(--box-line); background: var(--bg-input); color: var(--text-main); font-size: 12.5px; line-height: 1.55;
+            outline: none; white-space: pre-wrap; word-break: break-word; cursor: text; }
+        .pr-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+        .pr-input:empty::before { content: attr(data-ph); color: var(--text-dim); pointer-events: none; }
+        .pr-send { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; border: 0;
+            background: var(--accent); color: var(--on-accent); cursor: pointer; }
+        .pr-send svg { width: 16px; height: 16px; }
+        .pr-host.is-busy .pr-send { opacity: .45; cursor: progress; }
+        .pr-hint { font-size: 10.5px; color: var(--text-dim); margin-top: 4px; }
+        .pr-tok { display: inline-flex; align-items: center; gap: 2px; margin: 0 1px; padding: 0 2px 0 6px; border-radius: 6px; font-weight: 600;
+            font-size: 12px; line-height: 19px; vertical-align: baseline; user-select: all; white-space: nowrap;
+            background: var(--accent-soft); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+        .pr-tok-item { background: color-mix(in srgb, #eab308 16%, transparent); color: #facc15; border-color: color-mix(in srgb, #eab308 45%, transparent); }
+        .pr-tok-info { background: color-mix(in srgb, #a855f7 16%, transparent); color: #c084fc; border-color: color-mix(in srgb, #a855f7 45%, transparent); }
+        .pr-tok-x { border: 0; background: none; color: inherit; opacity: .6; font-size: 13px; line-height: 1; padding: 0 3px; cursor: pointer; }
+        .pr-tok-x:hover { opacity: 1; }
+        .pr-menu { margin-top: 4px; width: 100%; max-width: 300px; max-height: 352px; overflow-y: auto; padding: 4px; border-radius: 10px;
+            border: 1.5px solid var(--accent); background: var(--bg-secondary); }
+        .pr-menu-head { padding: 2px 6px 4px; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); }
+        .pr-opt { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 6px; border-radius: 7px; cursor: pointer; color: var(--text-main); font-size: 12.5px; }
+        .pr-opt.on, .pr-opt:hover { background: var(--accent-soft); }
+        .pr-opt.on { box-shadow: inset 2px 0 0 var(--accent); }
+        .pr-ico { flex: none; width: 34px; height: 22px; border-radius: 4px; overflow: hidden; background: rgb(255 255 255 / .06); }
+        .pr-ico-item { width: 30px; }
+        .pr-ico img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .pr-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .pr-name b { color: var(--accent); font-weight: 700; }
+        .pr-meta { flex: none; font-size: 11px; color: #facc15; font-variant-numeric: tabular-nums; }
+        .pr-side-me { color: var(--accent); } .pr-side-ally { color: #4ade80; } .pr-side-enemy { color: #f87171; }
+        .pr-empty { padding: 6px 8px; font-size: 12px; color: var(--text-dim); }
+        /* Hub trong trận: ô prompt trong popover (dropdown nằm trong luồng, cửa sổ tự giãn) */
+        .pr-hud .pr-menu { max-width: none; }
+        .pr-hud .pr-hint { display: none; }
+            /* 14/12: chọn skill cho bảng trái (popover bên trái cột icon) */
+        .hub-sk-list { display: flex; flex-direction: column; gap: 2px; max-height: 360px; overflow-y: auto; }
+        .hub-sk-row { display: flex; align-items: center; gap: 6px; padding: 2px 4px; border-radius: 6px; cursor: pointer; font-size: 12px; opacity: .6; }
+        .hub-sk-row.on { opacity: 1; background: rgb(255 255 255 / .06); }
+        .hub-sk-row input { flex: none; width: 14px; height: 14px; margin: 0; accent-color: var(--accent, #38bdf8); }
+        .hub-sk-list { min-width: 220px; }
+        .hub-sk-name { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .hub-sk-tag { font-size: 9px; padding: 0 4px; border-radius: 4px; background: rgb(56 189 248 / .2); color: #7dd3fc; }
+    </style>
+</head>
+<body class="mini-body docked">
+    <!-- Hub dạng nút nhỏ: không có chữ giải thích ở đây; mỗi nút đẩy gợi ý sang bảng chữ (trên / dưới / trái) -->
+    <!-- Hàng ngang: popover chat (mở sang TRÁI) + cột nút; fit() trong mini.js đo cả hàng để cửa sổ đủ rộng -->
+    <div id="d-row" style="display:flex;flex-direction:row;align-items:flex-start;gap:6px">
+    <div id="d-chat" class="dock-pop" hidden style="display:none" role="dialog" aria-label="Hỏi AI chiến thuật" data-i18n-aria-label="chat.title">
+        <div class="dock-pop-title" data-i18n="chat.title">Hỏi AI chiến thuật</div>
+        <div class="dock-pop-chips" role="group">
+            <button class="chip" data-q="chat.q_now" data-i18n="chat.q_now">Nên đánh / đẩy gì bây giờ?</button>
+            <button class="chip" data-q="chat.q_item" data-i18n="chat.q_item">Lên món gì tiếp?</button>
+            <button class="chip" data-q="chat.q_team" data-i18n="chat.q_team">Đánh team thế nào với đội hình này?</button>
+            <button class="chip" data-q="chat.q_lane" data-i18n="chat.q_lane">Lane đang khó, làm sao?</button>
+        </div>
+        <input id="d-chat-q" type="text" maxlength="200" autocomplete="off" placeholder="Hỏi ngắn, vd: lên món gì tiếp?" data-i18n-placeholder="chat.placeholder">
+        <!-- Ô PROMPT (prompt.js): @ hero trong trận · # item · ! mọi hero; trả lời ở bảng chữ -->
+        <div id="d-chat-prompt"></div>
+        <div class="dock-pop-hint" data-i18n="prompt.hud_hint">@ hero trong trận · # item · ! mọi hero · Enter gửi · Esc đóng. Trả lời hiện ở bảng chữ.</div>
+    </div>
+    <!-- Thông báo định tuyến tới hub (Cấu hình HUD → vị trí "Hub mini"): bên trái cột icon -->
+    <div id="d-notify">
+        <div id="m-danger" class="hidden rounded-lg bg-bad text-white px-2.5 py-2 items-center gap-2">
+            <span class="text-base"><i data-icon="triangle-alert"></i></span>
+            <div id="m-danger-title" class="min-w-0 flex-1 font-semibold text-sm"></div>
+            <div id="m-danger-keys"></div>
+        </div>
+        <div id="m-notify-toast"></div>
+        <div id="m-notify-note"></div>
+    </div>
+    <div id="hub-edit-tag" class="hub-edit-tag"></div>
+    <!-- Popover phụ: chọn nhanh 2 địch cùng lane (chuột phải icon lane) / bảng hẹn giờ bấm tay -->
+    <div id="d-pop" class="dock-pop" hidden style="display:none"></div>
+    <!-- CỘT PHẢI: chỉ icon gợi ý gameplay theo hero (+ icon prompt). Nút hệ thống ở khối góc trên-phải (hubbar.html) -->
+    <div id="m-dock" class="dock">
+        <div class="dock-grip" data-tauri-drag-region style="-webkit-app-region: drag" aria-label="Kéo để di chuyển"></div>
+        <div id="d-icons" class="dock-icons"></div>
+        <!-- IRP chế độ LUYỆN (irp.rs): Prev ▲ · bài tập · Next ▼ · combo theo túi đồ — thay lớp icon gameplay -->
+        <div id="d-train" class="dock-icons" hidden></div>
+        <!-- Trận thật (chế độ thường): combo LÀM ĐƯỢC với đồ đang có — bấm để xem từng bước trên bảng chữ -->
+        <div id="d-live" class="dock-icons" hidden></div>
+        <!-- Tính năng thêm bằng core (plugin): nút khai báo trong core.json (buttons) — bấm → core nhận uiAction -->
+        <div id="d-plug" class="dock-icons" hidden></div>
+    </div>
+    </div>
+    <!-- Tooltip icon (bật sang trái, có mũi tên) -->
+    <div id="hub-tip" class="hub-tip" hidden></div>
+    <div id="mini" class="mini-panel">
+        <!-- Dòng trạng thái: kéo để di chuyển -->
+        <header class="flex items-center gap-2 px-3 h-9 border-b border-line" data-tauri-drag-region style="-webkit-app-region: drag">
+            <span id="m-dot" class="w-2 h-2 rounded-full bg-bad"></span>
+            <b id="m-clock" class="tabular-nums">--:--</b>
+            <span id="m-next" class="text-2xs text-muted truncate"></span>
+            <div class="ml-auto flex items-center" style="-webkit-app-region: no-drag">
+                <button class="btn-icon w-7 h-7 text-sm" id="m-collapse" title="Thu gọn / mở rộng hub mini" aria-label="Thu gọn / mở rộng hub mini" aria-expanded="true">▾</button>
+                <button class="btn-icon w-7 h-7 text-sm" id="m-layout" title="Sắp xếp vị trí 3 bảng chữ trên / dưới / trái (kéo để di chuyển, kể cả sang màn hình phụ)" data-i18n-title="mini.tip.sap_xep_vi_tri_3_bang"><i data-icon="move"></i></button>
+                <button class="btn-icon w-7 h-7 text-sm" id="m-notes" title="Ẩn / hiện ghi chú ở giữa màn hình" data-i18n-title="mini.tip.an_hien_ghi_chu_o_giua"><i data-icon="eye"></i></button>
+                <button class="btn-icon w-7 h-7 text-sm" id="m-help-btn" title="Bị đè lane? Xem cách xử lý" data-i18n-title="mini.tip.bi_de_lane_xem_cach_xu"><i data-icon="circle-help"></i></button>
+            </div>
+        </header>
+
+        <!-- Lane: chọn 2 hero địch đi cùng lane -->
+        <section class="px-3 pt-2.5">
+            <div class="flex items-center gap-2 mb-1.5">
+                <span class="section-title" data-i18n="mini.dich_cung_lane">Địch cùng lane</span>
+                <span id="m-lane" class="text-3xs text-dim ml-auto"></span>
+            </div>
+            <div id="m-enemies" class="flex gap-1"></div>
+            <div id="m-lane-hint" class="text-3xs text-dim mt-1.5"></div>
+            <button id="m-help-inline" class="btn w-full mt-2 h-7" data-i18n="mini.bi_de_lane_cach_xu_ly"><i data-icon="circle-help"></i>Bị đè lane? Cách xử lý</button>
+        </section>
+
+        <!-- Trợ giúp khi bị đè lane -->
+        <section id="m-help" class="hidden px-3 pt-2.5">
+            <div class="flex items-center gap-2 mb-1.5">
+                <span class="section-title" data-i18n="mini.khi_bi_de_lane">Khi bị đè lane</span>
+                <button class="btn-icon w-6 h-6 ml-auto text-xs" id="m-help-close" title="Đóng" data-i18n-title="mini.tip.dong"><i data-icon="x"></i></button>
+            </div>
+            <div id="m-help-list" class="flex flex-col gap-1"></div>
+        </section>
+
+        <!-- Combo của hero đang chơi (soạn sẵn / tự gợi ý / của anh) -->
+        <section id="m-combo-sec" class="hidden px-3 pt-2.5">
+            <div class="flex items-center gap-2 mb-1.5">
+                <span class="section-title">Combo</span>
+                <span id="m-combo-src" class="text-3xs text-dim"></span>
+                <button class="btn-icon w-6 h-6 ml-auto text-xs" id="m-combo-edit" title="Sửa / thêm combo của anh (mở bảng lớn)" data-i18n-title="mini.tip.sua_them_combo_cua_anh_mo"><i data-icon="pencil"></i></button>
+            </div>
+            <div id="m-combo" class="flex flex-col gap-1.5 text-xs"></div>
+        </section>
+
+        <!-- Skill -->
+        <section class="px-3 py-2.5">
+            <div class="section-title mb-1.5" id="m-skill-title" data-i18n="mini.nang_skill">Nâng skill</div>
+            <div id="m-skill" class="text-xs"></div>
+        </section>
+    </div>
+    <script src="shared.js"></script>
+    <script src="prompt.js"></script>
+    <script src="hub-icons.js"></script>
+    <script src="mini.js"></script>
+</body>
+</html>

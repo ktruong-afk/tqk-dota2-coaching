@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' ipc: http://ipc.localhost http://dota-asset.localhost; script-src 'self' http://dota-asset.localhost; img-src 'self' file: data: blob: http://dota-asset.localhost; media-src 'self' blob: data: http://dota-asset.localhost; style-src 'self' 'unsafe-inline' http://dota-asset.localhost; font-src 'self' http://dota-asset.localhost; object-src 'none'">
+    <!-- Gói giao diện: chạy ĐẦU TIÊN, nạp bản đã ký trong storage nếu có (ui-boot.js / ui_pack.rs) -->
+    <script src="ui-boot.js"></script>
+    <title>Dota 2 HUD bar</title>
+    <link rel="stylesheet" href="assets/fonts/be-vietnam-pro.css">
+    <link rel="stylesheet" href="app.css">
+    <script src="i18n.js"></script>
+    <script src="icons.js"></script>
+    <style>
+        :root { color-scheme: normal; background: transparent; }
+        /* Khối nhỏ góc TRÊN-PHẢI: nút hệ thống (không phải gameplay). Trong suốt, viền màu nhấn như hub. */
+        body.mini-body { align-items: flex-end; }
+        .bar { display: inline-flex; align-items: center; gap: 2px; padding: 3px 4px; border-radius: 10px;
+            background: color-mix(in srgb, var(--bg-secondary) 72%, transparent); border: 1.5px solid var(--accent);
+            box-shadow: none; backdrop-filter: blur(6px); }
+        .bar-grip { width: 6px; height: 20px; border-radius: 9999px; margin: 0 2px 0 1px; cursor: grab;
+            background: color-mix(in srgb, var(--text-dim) 45%, transparent); }
+        .bar-dot { width: 7px; height: 7px; border-radius: 9999px; margin: 0 3px; }
+        .bar-clock { font-size: 11px; font-variant-numeric: tabular-nums; color: var(--text-muted); padding: 0 3px; }
+        .bar-btn { position: relative; width: 26px; height: 26px; border-radius: 7px; display: inline-flex; align-items: center; justify-content: center;
+            color: var(--text-muted); font-size: 14px; border: 1px solid transparent; transition: background-color .15s, color .15s; }
+        .bar-btn:hover { background: var(--bg-card-hover); color: var(--text-main); }
+        .bar-btn.on { color: var(--on-accent); background: var(--accent); }
+        /* ghi chú đang ẨN: nút báo rõ trạng thái (màu cảnh báo) */
+        .bar-btn.warn { color: var(--warn, #f59e0b); border-color: color-mix(in srgb, var(--warn, #f59e0b) 55%, transparent); }
+        body.hub-fade .bar { opacity: var(--hub-fade, .4); transition: opacity .25s; }
+        body.hub-fade:hover .bar { opacity: 1; }
+        /* tooltip của khối góc: bật XUỐNG dưới nút (sát mép trên màn hình), có mũi tên */
+        .bar-tip { position: fixed; z-index: 60; width: max-content; max-width: 122px; padding: 5px 8px; text-wrap: pretty; border-radius: 8px; pointer-events: none;
+            background: var(--bg-secondary); border: 1.5px solid var(--accent); color: var(--text-main);
+            font-size: var(--hub-tip-fs, 11px); line-height: 1.35; }
+        .bar-tip[hidden] { display: none; }
+        /* mũi tên tam giác ĐẶC liền viền (cùng kiểu tooltip hub) */
+        .bar-tip::before, .bar-tip::after { content: ''; position: absolute; width: 0; height: 0; border-style: solid; border-color: transparent; }
+        .bar-tip::before { top: -8px; right: calc(var(--axr, 12px) - 2px); border-width: 0 7px 8px 7px; border-bottom-color: var(--accent); }
+        .bar-tip::after { top: -5.5px; right: calc(var(--axr, 12px) - 0.5px); border-width: 0 5.5px 6.5px 5.5px; border-bottom-color: var(--bg-secondary); }
+        #wrap { display: flex; flex-direction: column; align-items: flex-end; }
+        /* Thanh sắp xếp vị trí (chỉ hiện khi đang sắp xếp) */
+        .bar-edit { display: none; align-items: center; gap: 6px; padding: 0 4px; font-size: 11px; color: var(--text-main); }
+        body.editing .bar-edit { display: inline-flex; }
+        body.editing .bar-clock, body.editing .bar-dot { display: none; }
+        .bar-edit input[type=range] { width: 84px; accent-color: var(--accent); }
+        .bar-edit .val { width: 30px; text-align: right; font-variant-numeric: tabular-nums; color: var(--text-muted); }
+        body.editing #bar { outline: 2px dashed var(--accent); outline-offset: 0; border-color: transparent; cursor: move; }  /* chỉ 1 lớp viền nét đứt */
+    </style>
+</head>
+<body class="mini-body">
+    <div id="wrap">
+        <div id="bar" class="bar">
+            <div class="bar-grip" data-tauri-drag-region style="-webkit-app-region: drag" aria-label="Kéo để di chuyển"></div>
+            <span id="b-dot" class="bar-dot bg-bad"></span>
+            <span id="b-clock" class="bar-clock">--:--</span>
+            <span class="bar-edit" id="b-edit">
+                <span id="b-edit-label">Nền bảng</span>
+                <input type="range" id="b-edit-bg" min="0" max="60" step="5" value="0" aria-label="Độ mờ nền khi sắp xếp">
+                <span class="val" id="b-edit-val">0%</span>
+                <button class="bar-btn" data-act="reset" data-hint="hubbar.reset" aria-label="Về mặc định"><i data-icon="rotate-ccw"></i></button>
+            </span>
+            <button class="bar-btn" data-act="irp" data-hint="hubbar.irp" aria-label="Chế độ luyện"><i data-icon="target"></i></button>
+            <button class="bar-btn" data-act="notes" data-hint="hubbar.notes" aria-label="Ẩn / hiện ghi chú"><i data-icon="eye"></i></button>
+            <button class="bar-btn" data-act="layout" data-hint="hubbar.layout" aria-label="Sắp xếp vị trí bảng"><i data-icon="move"></i></button>
+            <button class="bar-btn" data-act="settings" data-hint="hubbar.settings" aria-label="Cài đặt hub"><i data-icon="settings"></i></button>
+        </div>
+    </div>
+    <div id="b-tip" class="bar-tip" hidden></div>
+    <script src="shared.js"></script>
+    <script src="hub-icons.js"></script>
+    <script src="hubbar.js"></script>
+</body>
+</html>
