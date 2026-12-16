@@ -1,11 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T11:33:28.720Z",
+ "updatedAt": "2026-12-16T15:46:01.001Z",
  "cores": {
-  "ai-counter": {
-   "version": "1.1.0",
-   "minHost": 1
-  },
   "alerts": {
    "version": "1.0.2",
    "minHost": 1
@@ -49,8 +45,8 @@
  },
  "all": {
   "ai-counter": {
-   "version": "1.1.0",
-   "minHost": 1
+   "version": "1.3.0",
+   "minHost": 2
   },
   "alerts": {
    "version": "1.0.2",
@@ -99,6 +95,10 @@
   "training": {
    "version": "1.0.0",
    "minHost": 1
+  },
+  "item-text": {
+   "version": "1.0.0",
+   "minHost": 2
   }
  }
 }

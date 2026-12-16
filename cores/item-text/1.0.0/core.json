@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "id": "item-text",
+ "version": "1.0.0",
+ "minHost": 2,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T15:46:00.672Z",
+ "files": {
+  "main.js": {
+   "sha256": "992a4fd595a27b9aacc52d2c23e861ea6956f9cdfadecf085741c894ecb12c2d",
+   "size": 6587
+  }
+ },
+ "title": "Mô tả item tiếng Việt (đồ shop, đồ rừng, ngọc)"
+}
