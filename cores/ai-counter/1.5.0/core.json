@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "id": "ai-counter",
+ "version": "1.5.0",
+ "minHost": 2,
+ "load": [
+  "assist.js",
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-16T17:39:29.855Z",
+ "files": {
+  "assist.js": {
+   "sha256": "ccaf2551d38f1eeddd6ead655f03b1a806f85a6addddd0225b88e55698331273",
+   "size": 50138
+  },
+  "main.js": {
+   "sha256": "1378db15fa032ae45116fc670932742706338f48d891e9582530243143c33017",
+   "size": 49831
+  },
+  "locale-vi.json": {
+   "sha256": "4f1b6eadebe83eb25c58b1bc9d73450417d35ebb680ec0402c976b5e515c4d0e",
+   "size": 6804
+  },
+  "locale-en.json": {
+   "sha256": "7455924d59e1797db3dbe16e096eba9ca8929212d8a3479616ce9dfe4f43ca12",
+   "size": 6083
+  }
+ },
+ "title": "Khắc chế hero (AI)",
+ "subscribe": [
+  "gsi",
+  "itemBought",
+  "matchEnd"
+ ],
+ "settings": [
+  {
+   "key": "tips",
+   "type": "bool",
+   "label": "s.tips",
+   "default": true
+  },
+  {
+   "key": "voice",
+   "type": "bool",
+   "label": "s.voice",
+   "default": false
+  }
+ ],
+ "gsiEveryMs": 1000
+}
