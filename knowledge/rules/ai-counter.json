@@ -227,5 +227,427 @@
       "medusa": "medusa",
       "dusa": "medusa"
     }
+  },
+  "_note_focus": "focus: chế độ TẬP TRUNG KHẮC CHẾ 1 hero trong trận (người chơi chọn ở khối góc trên-phải). Tip đi qua đường dòng nhắc chung (loại 'Tip của tiện ích'), chỉ hiện lúc chờ: đang chết (respawn còn >= deadMinRespawn giây, cách tip trước >= deadGapSec), đứng ở nhà (trong bán kính fountain quanh giếng phe mình, cách tip trước >= cooldownSec), vừa mua đồ (dòng món kế + vàng còn thiếu, cách nhau >= buyCooldownSec). Không hiện khi đang đánh (máu < fight.hpPct% hoặc tụt >= fight.dropPct% trong fight.recentSec giây). Hết hàng chờ thì chờ cycleCooldownSec giây mới quay lại. tipChars / minChars: độ dài 1 dòng tip. reach: địch có dep nào trong enemyTags (đánh xa mỏng / cần đứng đúng chỗ) thì hero mình cần cách áp sát (tag myTags của skill / đồ), không có thì gợi ý items. maxNeeds: số nhu cầu xét; maxAiTips: số dòng tip lấy từ câu trả lời model. system / question: câu lệnh gửi model khi chọn hero tập trung. Dòng món kế lúc vừa mua chỉ hiện khi có ý mới: đủ vàng, món kế đổi, hoặc lần đầu còn thiếu <= buyNearGold vàng; không hiện trước phút buyMinClock giây (đồ khởi đầu). GSI không có vị trí hero thì bỏ qua khoảnh khắc 'ở nhà'.",
+  "focus": {
+    "tipChars": 70,
+    "minChars": 12,
+    "maxNeeds": 4,
+    "maxAiTips": 5,
+    "ttl": 9000,
+    "cooldownSec": 60,
+    "deadGapSec": 20,
+    "deadMinRespawn": 5,
+    "buyCooldownSec": 25,
+    "buyGapSec": 15,
+    "cycleCooldownSec": 180,
+    "fight": {
+      "hpPct": 35,
+      "dropPct": 6,
+      "recentSec": 4
+    },
+    "fountain": {
+      "radius": 1600,
+      "radiant": [
+        -7000,
+        -6550
+      ],
+      "dire": [
+        6900,
+        6350
+      ]
+    },
+    "reach": {
+      "sev": 3,
+      "enemyTags": [
+        "dep:ranged_fragile",
+        "dep:needs_position"
+      ],
+      "myTags": [
+        "def:escape_blink",
+        "def:escape_dash",
+        "def:escape_push"
+      ],
+      "items": [
+        "blink",
+        "force_staff"
+      ]
+    },
+    "maxTokens": 180,
+    "system": {
+      "vi": "Bạn là huấn luyện viên Dota 2 đang nhắc người chơi giữa trận. Chỉ dùng DỮ KIỆN được cho, không thêm hero hay đồ nào khác. Viết 3 đến 5 câu tiếng Việt RẤT NGẮN (mỗi câu dưới 12 từ), mỗi câu một ý: dùng skill / đồ đang có thế nào, nên mua đồ gì tiếp theo và vì sao. Không chào hỏi, không đánh số.",
+      "en": "You are a Dota 2 coach reminding the player mid-game. Use ONLY the given FACTS, never add other heroes or items. Write 3 to 5 VERY SHORT English sentences (under 12 words each), one idea each: how to use the skills / items already owned, what to buy next and why. No greetings, no numbering."
+    },
+    "question": {
+      "vi": "Mình nên đánh {hero} thế nào?",
+      "en": "How should I fight {hero}?"
+    },
+    "buyMinClock": 30,
+    "buyNearGold": 800
+  },
+  "_note_assist": "assist: TRỢ LÝ theo chế độ (cores/ai-counter/assist.js). intents: thứ tự dò ý câu hỏi (cụm từ so không dấu, cả từ). modes.<chế độ>: data = nguồn build (ranked | turbo), quick = nút nhanh, tips = ghi đè luật focus khi nhắc lúc chờ (turbo chờ ngắn hơn; demo off = không nhắc lúc chờ, trả lời ngay). events: customgamename / tên map nhận ra event. selfFix: điểm yếu của hero MÌNH → đồ tự cứu. seasonalRe: đồ / skill mùa lễ hội bị bỏ ngoài event. cardLines: số dòng hiện trong khung trong trận (còn lại thành tip lúc chờ). hideSec: khung trả lời trong trận tự ẩn sau N giây (bấm ghim để giữ).",
+  "assist": {
+    "cardLines": 3,
+    "hideSec": 14,
+    "lineChars": 140,
+    "liveMs": 15000,
+    "minCoreCost": 400,
+    "maxTokens": 160,
+    "defaultEvent": "midway",
+    "seasonalRe": "dark_carnival|seasonal|frostivus|diretide|famango|_event|cheese|winter_|halloween",
+    "events": {
+      "midway": [
+        "dark_carnival"
+      ]
+    },
+    "eventStages": [
+      [
+        0,
+        "early"
+      ],
+      [
+        720,
+        "mid"
+      ],
+      [
+        1500,
+        "late"
+      ]
+    ],
+    "modes": {
+      "ranked": {
+        "data": "ranked",
+        "quick": [
+          "build",
+          "counter",
+          "skills",
+          "combo",
+          "countered"
+        ]
+      },
+      "turbo": {
+        "data": "turbo",
+        "quick": [
+          "build",
+          "counter",
+          "skills",
+          "combo",
+          "countered"
+        ],
+        "tips": {
+          "deadMinRespawn": 3,
+          "deadGapSec": 12,
+          "cooldownSec": 40,
+          "buyCooldownSec": 15,
+          "buyGapSec": 10,
+          "cycleCooldownSec": 120,
+          "buyMinClock": 15,
+          "buyNearGold": 600
+        }
+      },
+      "demo": {
+        "data": "ranked",
+        "quick": [
+          "combo",
+          "skills",
+          "build",
+          "counter"
+        ],
+        "tips": {
+          "off": true
+        }
+      },
+      "event": {
+        "data": "ranked",
+        "quick": [
+          "pick3",
+          "build",
+          "skills",
+          "combo"
+        ],
+        "tips": {
+          "deadMinRespawn": 2,
+          "deadGapSec": 10,
+          "cooldownSec": 45,
+          "buyMinClock": 10
+        }
+      }
+    },
+    "intents": [
+      {
+        "id": "pick3",
+        "words": [
+          "chọn 1 trong 3",
+          "1 trong 3",
+          "một trong ba",
+          "chọn một trong ba",
+          "augment",
+          "chọn augment",
+          "chọn skill nào",
+          "chọn cái nào",
+          "pick 1 of 3",
+          "one of three",
+          "which augment",
+          "which one to pick"
+        ]
+      },
+      {
+        "id": "countered",
+        "words": [
+          "khắc chế tôi",
+          "khắc chế mình",
+          "khắc chế em",
+          "sợ ai",
+          "sợ hero nào",
+          "sợ gì",
+          "ai khắc chế",
+          "bị khắc chế",
+          "bị ai khắc",
+          "who counters me",
+          "counters me",
+          "what counters me",
+          "afraid of",
+          "i fear"
+        ]
+      },
+      {
+        "id": "build",
+        "words": [
+          "lên đồ",
+          "lên gì",
+          "len do",
+          "build",
+          "item",
+          "items",
+          "đồ gì",
+          "mua gì",
+          "mua đồ",
+          "mua món",
+          "món gì",
+          "trang bị",
+          "làm đồ",
+          "what to buy",
+          "itemization",
+          "buy next",
+          "đồ nào"
+        ]
+      },
+      {
+        "id": "skills",
+        "words": [
+          "skill",
+          "kỹ năng",
+          "kĩ năng",
+          "nâng skill",
+          "cộng điểm",
+          "cộng skill",
+          "thứ tự skill",
+          "lên skill",
+          "max skill",
+          "skill order",
+          "skill build",
+          "talent",
+          "nâng gì trước",
+          "nâng cái nào",
+          "tăng skill",
+          "ability order"
+        ]
+      },
+      {
+        "id": "combo",
+        "words": [
+          "combo",
+          "dùng skill thế nào",
+          "dùng chiêu",
+          "xài thế nào",
+          "xài sao",
+          "chơi thế nào",
+          "chơi sao",
+          "chơi kiểu gì",
+          "cách chơi",
+          "how to play",
+          "rotation",
+          "tung chiêu"
+        ]
+      },
+      {
+        "id": "lane",
+        "words": [
+          "đi lane",
+          "đường nào",
+          "lane nào",
+          "đi đường",
+          "vị trí nào",
+          "chơi vị trí",
+          "pos mấy",
+          "which lane",
+          "laning",
+          "đi với ai",
+          "ghép với ai",
+          "cặp với ai",
+          "hợp với ai",
+          "synergy"
+        ]
+      },
+      {
+        "id": "draft",
+        "words": [
+          "nên pick",
+          "pick gì",
+          "pick ai",
+          "nên chọn hero",
+          "chọn hero nào",
+          "what to pick",
+          "draft",
+          "nên cầm",
+          "cầm hero gì"
+        ]
+      },
+      {
+        "id": "counter",
+        "words": [
+          "khắc chế",
+          "counter",
+          "counters",
+          "chống",
+          "đối phó",
+          "đối đầu",
+          "đánh",
+          "giết",
+          "kill",
+          "beat",
+          "against",
+          "vs",
+          "versus",
+          "deal with",
+          "điểm yếu",
+          "yếu gì",
+          "weak",
+          "weakness",
+          "play against",
+          "gặp"
+        ]
+      },
+      {
+        "id": "me",
+        "words": [
+          "là hero gì",
+          "đang chọn là",
+          "đang chơi hero gì",
+          "đang chơi gì",
+          "đang cầm hero gì",
+          "chơi hero nào",
+          "hero của tôi là",
+          "hero của mình là",
+          "what hero am i",
+          "which hero am i",
+          "my hero",
+          "hero hiện tại"
+        ]
+      },
+      {
+        "id": "help",
+        "words": [
+          "giúp",
+          "help",
+          "hỏi được gì",
+          "làm được gì",
+          "hướng dẫn",
+          "trợ lý làm gì"
+        ]
+      }
+    ],
+    "selfFix": {
+      "silence": [
+        "manta",
+        "lotus_orb",
+        "black_king_bar"
+      ],
+      "hex_mute": [
+        "black_king_bar",
+        "lotus_orb",
+        "sphere"
+      ],
+      "stun": [
+        "black_king_bar",
+        "sphere"
+      ],
+      "root": [
+        "manta",
+        "black_king_bar"
+      ],
+      "slow_kite": [
+        "force_staff",
+        "manta",
+        "black_king_bar"
+      ],
+      "disarm": [
+        "manta",
+        "black_king_bar"
+      ],
+      "burst_phys": [
+        "ghost",
+        "blade_mail",
+        "crimson_guard",
+        "shivas_guard"
+      ],
+      "burst_magic": [
+        "black_king_bar",
+        "pipe",
+        "glimmer_cape",
+        "eternal_shroud"
+      ],
+      "no_escape": [
+        "force_staff",
+        "blink",
+        "glimmer_cape"
+      ],
+      "channel_interrupt": [
+        "black_king_bar"
+      ],
+      "early_weak": [
+        "magic_wand",
+        "bracer"
+      ],
+      "break": [
+        "black_king_bar"
+      ],
+      "evasion": [
+        "butterfly"
+      ],
+      "mana_burn": [
+        "black_king_bar"
+      ]
+    },
+    "examples": {
+      "ranked": [
+        "lên đồ gì",
+        "khắc chế Sniper",
+        "thứ tự skill",
+        "combo",
+        "ai khắc chế tôi"
+      ],
+      "turbo": [
+        "lên đồ gì",
+        "khắc chế PA",
+        "thứ tự skill",
+        "combo"
+      ],
+      "demo": [
+        "combo",
+        "thứ tự skill",
+        "lên đồ gì",
+        "khắc chế Medusa"
+      ],
+      "event": [
+        "chọn 1 trong 3",
+        "lên đồ gì",
+        "thứ tự skill"
+      ]
+    },
+    "system": {
+      "vi": "Bạn là huấn luyện viên Dota 2. Viết lại DỮ KIỆN thành 2 đến 3 câu tiếng Việt ngắn trả lời đúng CÂU HỎI. Chỉ dùng hero và đồ có trong DỮ KIỆN. Không nói về câu hỏi hay về bản thân, không chào hỏi, không đánh số.",
+      "en": "You are a Dota 2 coach. Rewrite the FACTS as 2 to 3 short English sentences that answer the QUESTION. Only use heroes and items present in the FACTS. Do not talk about the question or yourself, no greetings, no numbering."
+    }
   }
 }

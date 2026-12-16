@@ -1,0 +1,1106 @@
+{
+ "_note": "Lớp tiếng Việt cho mô tả item (đồ shop, đồ tiêu hao, đồ rừng, ngọc) — core item-text đọc file này. Giữ nguyên %biến% của game: số luôn lấy từ data/game/<build>/items.json, KHÔNG ghi số cứng. Tên item và tên kỹ năng của item giữ tiếng Anh như trong game. Thiếu mục nào thì app hiện bản tiếng Anh của game. Kiểm: node tools/items-vi-check.js (mỗi bản game mới phải bổ sung mục còn thiếu).",
+ "schema": 1,
+ "build": 6980,
+ "heads": {
+  "Active": "Chủ động",
+  "Passive": "Bị động",
+  "Toggle": "Bật/tắt",
+  "Use": "Sử dụng",
+  "Upgrade": "Nâng cấp"
+ },
+ "glossary": {
+  "_note": "Thuật ngữ thống nhất khi dịch thêm item (chỉ để người dịch tra, app không đọc).",
+  "armor": "giáp",
+  "magic resistance": "kháng phép",
+  "status resistance": "kháng trạng thái",
+  "slow resistance": "kháng làm chậm",
+  "attack speed": "tốc độ đánh",
+  "movement speed": "tốc độ di chuyển",
+  "cast range": "tầm thi triển",
+  "attack range": "tầm đánh",
+  "cooldown": "hồi chiêu",
+  "mana cost": "mana",
+  "health": "máu",
+  "health regeneration": "hồi máu",
+  "health restoration": "hồi máu",
+  "mana regeneration": "hồi mana",
+  "damage": "sát thương",
+  "physical damage": "sát thương vật lý",
+  "magical damage": "sát thương phép",
+  "pure damage": "sát thương thuần",
+  "reflected damage": "sát thương phản lại",
+  "spell amplification": "khuếch đại phép",
+  "lifesteal": "hút máu",
+  "spell lifesteal": "hút máu phép",
+  "evasion": "né tránh",
+  "true strike": "luôn trúng (True Strike)",
+  "stun": "làm choáng",
+  "silence": "làm câm",
+  "root": "trói chân",
+  "disarm": "không đánh được",
+  "hex": "Hex",
+  "slow": "làm chậm",
+  "bash": "Bash",
+  "cleave": "Cleave",
+  "critical strike": "chí mạng",
+  "basic dispel": "giải hiệu ứng cơ bản",
+  "strong dispel": "giải hiệu ứng mạnh",
+  "debuff": "hiệu ứng xấu",
+  "buff": "hiệu ứng tốt",
+  "debuff immunity": "miễn nhiễm hiệu ứng xấu",
+  "spell immunity": "miễn nhiễm phép",
+  "illusion": "ảo ảnh",
+  "creep": "lính",
+  "neutral creep": "lính rừng",
+  "unit": "đơn vị",
+  "building": "công trình",
+  "aura": "hào quang",
+  "barrier": "lá chắn",
+  "radius": "bán kính",
+  "AoE": "diện tích",
+  "invisible": "tàng hình",
+  "true sight": "tầm nhìn xuyên tàng hình",
+  "fountain": "giếng nhà",
+  "channel": "vận",
+  "charge": "lượt",
+  "backpack": "ba lô",
+  "inventory": "túi đồ",
+  "Strength": "Sức mạnh",
+  "Agility": "Nhanh nhẹn",
+  "Intelligence": "Trí tuệ",
+  "Universal": "toàn năng",
+  "enchantment": "ngọc",
+  "neutral item": "đồ rừng",
+  "artifact": "cổ vật"
+ },
+ "stats": {
+  "+ {value} Strength": "+ {value} Sức mạnh",
+  "+ {value} Agility": "+ {value} Nhanh nhẹn",
+  "+ {value} Intelligence": "+ {value} Trí tuệ",
+  "+ {value} Damage": "+ {value} Sát thương",
+  "+ {value} Armor": "+ {value} Giáp",
+  "+ {value} Health Regeneration": "+ {value} Hồi máu",
+  "+ {value} Attack Speed": "+ {value} Tốc độ đánh",
+  "+ {value} Mana Regeneration": "+ {value} Hồi mana",
+  "+ {value} Movement Speed": "+ {value} Tốc độ di chuyển",
+  "+ {value} Bonus Night Vision": "+ {value} Tầm nhìn ban đêm",
+  "+ {value} All Attributes": "+ {value} Mọi thuộc tính",
+  "+ {value}% Lifesteal": "+ {value}% Hút máu",
+  "+ {value}% Spell Lifesteal": "+ {value}% Hút máu phép",
+  "+ {value}% Magic Resistance": "+ {value}% Kháng phép",
+  "+ {value}% Evasion": "+ {value}% Né tránh",
+  "+ {value} Health": "+ {value} Máu",
+  "OBSERVER VISION RANGE: {value}": "TẦM NHÌN OBSERVER: {value}",
+  "OBSERVER DURATION (MINUTES): {value}": "THỜI GIAN OBSERVER (PHÚT): {value}",
+  "SENTRY DURATION (MINUTES): {value}": "THỜI GIAN SENTRY (PHÚT): {value}",
+  "SENTRY TRUE SIGHT RANGE: {value}": "TẦM NHÌN XUYÊN TÀNG HÌNH CỦA SENTRY: {value}",
+  "TOWN PORTAL SCROLL COOLDOWN: {value}": "HỒI CHIÊU TOWN PORTAL SCROLL: {value}",
+  "TOWN PORTAL SCROLL CHANNEL TIME: {value}": "THỜI GIAN VẬN TOWN PORTAL SCROLL: {value}",
+  "+ {value} Move Speed (Ranged Heroes)": "+ {value} Tốc độ di chuyển (hero đánh xa)",
+  "+ {value} Move Speed (Melee Heroes)": "+ {value} Tốc độ di chuyển (hero cận chiến)",
+  "+ {value} Mana": "+ {value} Mana",
+  "+ {value} Selected Attribute": "+ {value} Thuộc tính đang chọn",
+  "+ {value} Projectile Speed": "+ {value} Tốc độ đạn",
+  "COOLDOWN: {value}": "HỒI CHIÊU: {value}",
+  "+ {value} Cast Range": "+ {value} Tầm thi triển",
+  "+ {value} Attack Range (Ranged Only)": "+ {value} Tầm đánh (chỉ đánh xa)",
+  "+ {value}% Max Health Regen": "+ {value}% Hồi máu theo máu tối đa",
+  "+ {value} Area of Effect": "+ {value} Diện tích",
+  "+ {value}% Spell Amplification": "+ {value}% Khuếch đại phép",
+  "+ {value}% Mana Regen Amplification": "+ {value}% Khuếch đại hồi mana",
+  "MOVEMENT SLOW: {value}%": "LÀM CHẬM DI CHUYỂN: {value}%",
+  "FORCED MOVEMENT REDUCTION: {value}%": "GIẢM DI CHUYỂN CƯỠNG BỨC: {value}%",
+  "+ {value}% Status Resistance": "+ {value}% Kháng trạng thái",
+  "+ {value}% Movement Speed": "+ {value}% Tốc độ di chuyển",
+  "+ {value}% Health Regen and Lifesteal Amp": "+ {value}% Khuếch đại hồi máu và hút máu",
+  "+ {value} Magic Damage Attack": "+ {value} Sát thương phép mỗi đòn",
+  "+ {value} Attack Range (Melee Only)": "+ {value} Tầm đánh (chỉ cận chiến)",
+  "+ {value}% Health Restoration": "+ {value}% Hồi máu",
+  "+ {value}% Slow Resistance": "+ {value}% Kháng làm chậm",
+  "+ {value}% Mana Cost/Mana Loss Reduction": "+ {value}% Giảm tốn mana / mất mana",
+  "+ {value}% Cast Speed Bonus": "+ {value}% Tốc độ thi triển",
+  "+ {value}% Cooldown Reduction": "+ {value}% Giảm hồi chiêu",
+  "FADE TIME: {value}": "THỜI GIAN CHUYỂN TÀNG HÌNH: {value}",
+  "+GPM BONUS {value}": "+ VÀNG MỖI PHÚT {value}",
+  "- {value} Attack Damage": "- {value} Sát thương đánh",
+  "+ {value} Bonus Vision": "+ {value} Tầm nhìn",
+  "+ {value}% Debuff Duration": "+ {value}% Thời gian hiệu ứng xấu",
+  "+SECONDARY STATS {value}": "+ CHỈ SỐ PHỤ {value}",
+  "+BONUS VISION {value}": "+ TẦM NHÌN {value}",
+  "+ {value}% Attack Projectile Speed": "+ {value}% Tốc độ đạn đánh thường",
+  "+ {value} Max Health Increase": "+ {value} Máu tối đa",
+  "- {value} Max Mana": "- {value} Mana tối đa",
+  "SCAN COOLDOWN REDUCTION: {value}%": "GIẢM HỒI CHIÊU QUÉT: {value}%",
+  "AURA BONUS ATTACK RANGE (RANGED ONLY): {value}": "HÀO QUANG TẦM ĐÁNH (CHỈ ĐÁNH XA): {value}",
+  "AURA BONUS CAST RANGE: {value}": "HÀO QUANG TẦM THI TRIỂN: {value}",
+  "- {value} Armor": "- {value} Giáp",
+  "IMAGE DURATION: {value}": "THỜI GIAN ẢO ẢNH: {value}",
+  "IMAGE DAMAGE: {value}%": "SÁT THƯƠNG ẢO ẢNH: {value}%",
+  "IMAGE DAMAGE TAKEN: {value}%": "SÁT THƯƠNG ẢO ẢNH NHẬN: {value}%",
+  "+ {value} Primary Attribute": "+ {value} Thuộc tính chính",
+  "ARMOR REDUCTION: {value}": "GIẢM GIÁP: {value}",
+  "SLOW (MELEE): {value}%": "LÀM CHẬM (CẬN CHIẾN): {value}%",
+  "SLOW (RANGE): {value}%": "LÀM CHẬM (ĐÁNH XA): {value}%",
+  "DURATION: {value}": "THỜI GIAN: {value}",
+  "+ {value}% Base Attack Damage": "+ {value}% Sát thương đánh cơ bản",
+  "+ {value}% Attack Animation Speed": "+ {value}% Tốc độ ra đòn",
+  "+ {value}% Model Scale": "+ {value}% Kích thước",
+  "+ {value}% Manacost Reduction": "+ {value}% Giảm tốn mana",
+  "- {value}% Max Mana": "- {value}% Mana tối đa",
+  "BONUS CAST RANGE {value}%": "TẦM THI TRIỂN THÊM {value}%",
+  "SPELL AMPLIFICATION {value}%": "KHUẾCH ĐẠI PHÉP {value}%",
+  "{value}% HEALTH PENALTY": "{value}% GIẢM MÁU",
+  "EFFECT RADIUS: {value}": "BÁN KÍNH HIỆU ỨNG: {value}",
+  "PIP HEALTH: {value}": "MÁU MỖI NẤC: {value}",
+  "+ {value} Attack Range (Melee & Ranged)": "+ {value} Tầm đánh (cận chiến và đánh xa)",
+  "+ {value} Magic Attack Damage": "+ {value} Sát thương phép khi đánh",
+  "+ {value}% Incoming Damage": "+ {value}% Sát thương phải nhận",
+  "+ {value}% Knockback Resistance": "+ {value}% Kháng bị đẩy",
+  "- {value}% Base Attack Time": "- {value}% Thời gian đánh cơ bản",
+  "- {value}% Intelligence": "- {value}% Trí tuệ",
+  "+ {value}% Max Mana": "+ {value}% Mana tối đa",
+  "+ {value} Night Vision": "+ {value} Tầm nhìn ban đêm",
+  "+ {value}% Item Potency": "+ {value}% Hiệu lực đồ",
+  "- {value}% Attack Speed": "- {value}% Tốc độ đánh",
+  "BONUS DAMAGE (HEROES): {value}": "SÁT THƯƠNG THÊM (HERO): {value}",
+  "BONUS DAMAGE (CREEPS): {value}": "SÁT THƯƠNG THÊM (LÍNH): {value}",
+  "+ {value}% Heal Amplification": "+ {value}% Khuếch đại hồi máu",
+  "+ {value}% Artifact Potency": "+ {value}% Hiệu lực cổ vật",
+  "+ {value}% Health": "+ {value}% Máu",
+  "- {value}% Vision": "- {value}% Tầm nhìn",
+  "- {value} Health Regeneration": "- {value} Hồi máu"
+ },
+ "items": {
+  "abyssal_blade": {
+   "desc": "<h1>Chủ động: Overwhelm</h1> Làm choáng 1 đơn vị địch trong %stun_duration% giây. <br><br>Xuyên miễn nhiễm hiệu ứng xấu.\n\n<h1>Bị động: Bash</h1> Hero cận chiến có %bash_chance_melee%%% cơ hội mỗi đòn đánh làm choáng mục tiêu %bash_duration% giây và gây thêm %bonus_chance_damage% sát thương vật lý. Hero đánh xa có %bash_chance_ranged%%% cơ hội.",
+   "notes": [
+    "Đòn choáng chủ động chỉ dùng ở tầm cận chiến.",
+    "Không cộng dồn với các nguồn Bash khác, và không cho Bash với phân thân, ảo ảnh hay Tempest Double.",
+    "Các hero sau không kích hoạt được Bash của món này: Spirit Breaker, Faceless Void, Slardar, và Kez khi ở thế Sai.",
+    "Tầm đánh cộng thêm từ Dragon Lance và các món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "aeon_disk": {
+   "desc": "<h1>Bị động: Combo Breaker</h1> Khi nhận sát thương và máu tụt dưới %health_threshold_pct%%%, bạn được giải hiệu ứng mạnh và nhận hiệu ứng %buff_duration% giây: +%status_resistance%%% kháng trạng thái, mọi sát thương bạn gây ra và phải nhận đều về 0. Chỉ kích hoạt bởi sát thương từ người chơi. Hồi chiêu tăng thêm sau mỗi lần kích hoạt.<br/><br/>Kiểu giải: Giải hiệu ứng mạnh"
+  },
+  "aether_lens": {
+   "notes": [
+    "Tầm thi triển cộng thêm từ Aether Lens và Dagon không cộng dồn."
+   ]
+  },
+  "aghanims_shard": {
+   "desc": "<h1>Bị động: Nâng cấp kỹ năng</h1>Nâng cấp một kỹ năng sẵn có hoặc thêm kỹ năng mới cho hero."
+  },
+  "ancient_janggo": {
+   "desc": "<h1>Chủ động: Endurance</h1> Cho đồng minh gần đó +%bonus_attack_speed_pct% tốc độ đánh và +%bonus_movement_speed_pct%%% tốc độ di chuyển trong %duration% giây.<br><br>Bán kính: %radius%\n\n<h1>Bị động: Swiftness Aura</h1>Cho đồng minh %aura_movement_speed% tốc độ di chuyển và %aura_health_regen% hồi máu.<br><br>Bán kính: %radius%"
+  },
+  "arcane_blink": {
+   "desc": "<h1>Chủ động: Arcane Blink</h1> Dịch chuyển tới điểm chọn, xa tối đa %blink_range%. <br><br>Sau khi dịch chuyển, hồi %heal_amount% máu và %mana_amount% mana.<br><br>Không dùng được trong %blink_damage_cooldown% giây sau khi nhận sát thương từ hero địch hoặc Roshan.",
+   "notes": [
+    "Tự bấm lên bản thân sẽ dịch chuyển về hướng giếng nhà."
+   ]
+  },
+  "arcane_boots": {
+   "desc": "<h1>Chủ động: Replenish</h1>Hồi %replenish_amount% mana cho mọi đồng minh gần đó.<br><br>Bán kính: %replenish_radius%\n\n<h1>Bị động: Basilius Aura</h1>Cho đồng minh %aura_mana_regen% hồi mana.<br><br>Bán kính: %aura_radius%\nTốc độ di chuyển từ nhiều đôi giày không cộng dồn.",
+   "notes": [
+    "Không có tác dụng với phân thân của Meepo."
+   ]
+  },
+  "armlet": {
+   "desc": "<h1>Bật/tắt: Unholy Strength</h1>Khi bật, cho +%unholy_bonus_damage% sát thương, +%unholy_bonus_strength% Sức mạnh và +%unholy_bonus_armor% giáp, nhưng mất %unholy_health_drain_per_second% máu mỗi giây.<br><br>Không thể chết vì mất máu khi bật, hay vì mất Sức mạnh khi tắt.",
+   "notes": [
+    "Thay đổi Sức mạnh ảnh hưởng cả máu tối đa lẫn máu hiện tại, nhưng không thể chết vì thay đổi này.",
+    "Sức mạnh thay đổi dần trong 0.6 giây.",
+    "Bật hay tắt Unholy Strength không làm ngắt kỹ năng đang vận."
+   ]
+  },
+  "ash_legion_shield": {
+   "desc": "<h1>Chủ động: Shield Wall</h1>Giảm %slow% tốc độ di chuyển của bản thân để tạo lá chắn chặn %block_amount% sát thương vật lý cho các đơn vị đồng minh do người chơi điều khiển trong bán kính %block_radius%. Kéo dài %duration% giây."
+  },
+  "assault": {
+   "desc": "<h1>Bị động: Assault Aura</h1> Cho đơn vị và công trình đồng minh gần đó %aura_attack_speed% tốc độ đánh và %aura_positive_armor% giáp, đồng thời giảm %aura_negative_armor% giáp của đơn vị và công trình địch gần đó.<br><br>Bán kính: %aura_radius%"
+  },
+  "balmhook": {
+   "desc": "<h1>Bị động: Shepherd's Protection</h1>Dùng phép lên đơn vị đồng minh sẽ tăng %bonus_health_regen% hồi máu cho họ trong %buff_duration% giây."
+  },
+  "basher": {
+   "desc": "<h1>Bị động: Bash</h1> Hero cận chiến có %bash_chance_melee%%% cơ hội mỗi đòn đánh làm choáng mục tiêu %bash_duration% giây và gây thêm %bonus_chance_damage% sát thương vật lý. Hero đánh xa có %bash_chance_ranged%%% cơ hội.",
+   "notes": [
+    "Không cộng dồn với các nguồn Bash khác.",
+    "Các hero sau không kích hoạt được Bash của món này: Spirit Breaker, Faceless Void, Slardar, và Kez khi ở thế Sai.",
+    "Không cho Bash với phân thân, ảo ảnh hay Tempest Double."
+   ]
+  },
+  "berserkers_sabatons": {
+   "desc": "<h1>Bật/tắt: Mordiggian's Oath</h1> Khi bật, cho +%unholy_bonus_damage% sát thương, +%unholy_bonus_strength% Sức mạnh và +%unholy_bonus_armor% giáp, đi xuyên đơn vị, xoay người nhanh hơn, tăng %phase_movement_speed%%% tốc độ di chuyển với hero cận chiến và %phase_movement_speed_range%%% với hero đánh xa. Cho tối đa %unholy_bonus_slow_resistance%%% kháng làm chậm, giảm dần theo % máu hiện tại. Mất %unholy_health_drain_per_second% máu mỗi giây.\n\nKhông thể chết vì mất máu, hay vì mất Sức mạnh khi tắt. Tốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "bfury": {
+   "desc": "<h1>Chủ động: Chặt cây</h1> Phá 1 cây được chọn. \n\n<h1>Bị động: Quell</h1> Tăng sát thương đánh lên đơn vị không phải hero thêm %quelling_bonus% với hero cận chiến, %quelling_bonus_ranged% với hero đánh xa. \n\n<h1>Bị động: Cleave</h1> Gây %cleave_damage_percent%%% sát thương đánh dưới dạng sát thương vật lý theo hình nón dài tới %cleave_distance% quanh mục tiêu. Gây %cleave_damage_percent_creep%%% với lính. (Chỉ cận chiến)",
+   "notes": [
+    "Sát thương Cleave xuyên miễn nhiễm phép.",
+    "Có nhiều nguồn Cleave thì sát thương của từng nguồn tính riêng."
+   ]
+  },
+  "black_king_bar": {
+   "desc": "<h1>Chủ động: Avatar</h1> Giải hiệu ứng cơ bản. Cho %spell_reduce%%% kháng phép và miễn nhiễm sát thương phản lại và sát thương thuần. Trong thời gian hiệu lực, mọi hiệu ứng xấu từ phép của địch đều vô tác dụng. <br><br>Thời gian: %duration% giây <br>Kiểu giải: Giải hiệu ứng cơ bản",
+   "notes": [
+    "Mua thêm Black King Bar không làm mới thời gian miễn nhiễm.",
+    "Thời gian Avatar không bị ảnh hưởng bởi các nguồn tăng thời gian hiệu ứng tốt."
+   ]
+  },
+  "blade_mail": {
+   "desc": "<h1>Chủ động: Damage Return</h1>Trong %duration% giây, phản lại toàn bộ sát thương phải nhận, tăng tỉ lệ thêm %active_reflection_pct%%%.\n\n<h1>Bị động: Damage Return</h1>Mỗi lần bị đánh, phản lại %passive_reflection_constant% sát thương cộng %passive_reflection_pct%%% sát thương đòn đánh vừa nhận.",
+   "notes": [
+    "Sát thương phản lại tính trước mọi kiểu giảm sát thương.",
+    "Sát thương phản lại có cùng loại với sát thương đã nhận.",
+    "Sát thương từ món này là sát thương phản lại: không hút máu được và không bị phản lại tiếp."
+   ]
+  },
+  "blight_stone": {
+   "desc": "<h1>Bị động: Lesser Corruption</h1> Đòn đánh giảm %corruption_armor% giáp của mục tiêu trong %corruption_duration% giây.",
+   "notes": [
+    "Không cộng dồn với món nâng cấp của nó, Desolator hay Stygian Desolator."
+   ]
+  },
+  "blink": {
+   "desc": "<h1>Chủ động: Blink</h1> Dịch chuyển tới điểm chọn, xa tối đa %blink_range%. <br><br>Không dùng được trong %blink_damage_cooldown% giây sau khi nhận sát thương từ hero địch hoặc Roshan.",
+   "notes": [
+    "Tự bấm lên bản thân sẽ dịch chuyển về hướng giếng nhà."
+   ]
+  },
+  "blood_grenade": {
+   "desc": "<h1>Sử dụng: Ném lựu đạn</h1> Ném lựu đạn vào vùng chọn. Địch trong vùng nhận %impact_damage% sát thương khi trúng, bị làm chậm %movespeed_slow%%% và nhận %damage_over_time% sát thương mỗi %tick_rate% giây trong %debuff_duration% giây. Bán kính %radius%."
+  },
+  "bloodslinger": {
+   "desc": "<h1>Chủ động: Sling Grenade</h1> Phóng lựu đạn vào vùng chọn. Địch trong vùng nhận %impact_damage% sát thương khi trúng, bị làm chậm %movespeed_slow_max%%% và nhận %damage_over_time% sát thương mỗi %tick_rate% giây trong %debuff_duration% giây. Làm chậm giảm dần còn %movespeed_slow_min%%%. Bán kính %radius%.",
+   "notes": [
+    "Dùng chung hồi chiêu với Blood Grenade."
+   ]
+  },
+  "bloodstone": {
+   "desc": "<h1>Chủ động: Bloodpact</h1> Tăng hút máu phép của Bloodstone lên %spell_lifesteal_while_active%%%. Kéo dài %buff_duration% giây. \n\n<h1>Bị động: Spell Weakness Aura</h1> Đơn vị địch nhận thêm %aura_spell_vulnerability%%% sát thương phép. <br><br>Bán kính: %aura_radius%",
+   "notes": [
+    "Spell Weakness Aura không cộng dồn với Spell Weakness của Veil of Discord."
+   ]
+  },
+  "bloodthorn": {
+   "desc": "<h1>Chủ động: Soul Rend</h1> Làm câm mục tiêu %silence_duration% giây. Khi hết câm, gây thêm %silence_damage_percent%%% tổng sát thương mục tiêu đã nhận trong lúc bị câm, dưới dạng sát thương phép.<br><br>Mọi đòn đánh lên mục tiêu đang bị câm gây thêm %proc_damage_heroes% sát thương nếu người đánh là hero, và %proc_damage_creeps% nếu là lính. Đòn đánh của bạn và đơn vị bạn điều khiển lên mục tiêu bị câm luôn trúng (True Strike)."
+  },
+  "boots": {
+   "desc": "Tốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "boots_of_bearing": {
+   "desc": "<h1>Chủ động: Endurance</h1> Cho đồng minh gần đó +%bonus_attack_speed_pct% tốc độ đánh và +%bonus_movement_speed_pct%%% tốc độ di chuyển trong %duration% giây. Trong %bonus_ms_duration% giây đầu, đồng minh miễn nhiễm làm chậm.<br><br>Bán kính: %radius%\n\n<h1>Bị động: Swiftness Aura</h1>Cho đồng minh %aura_movement_speed% tốc độ di chuyển và %aura_health_regen% hồi máu.<br><br>Bán kính: %radius%\nTốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "bottle": {
+   "desc": "<h1>Chủ động: Regenerate</h1>Dùng 1 lượt để hồi %health_restore% máu và %mana_restore% mana trong %restore_time% giây. Bị hero địch hoặc Roshan đánh thì mất hiệu ứng.<br><br>Bottle tự đầy lại ở giếng nhà.<br><br>Giữ Ctrl để dùng cho hero đồng minh.\n\n<h1>Bị động: Store Rune</h1>Chuột phải vào rune để cất vào Bottle dùng sau. Rune chưa dùng tự kích hoạt sau 90 giây.<br><br>Dùng rune đã cất sẽ làm đầy Bottle.",
+   "notes": [
+    "Bottle cho đồng đội dùng chung được. Rune đã cất thì không.",
+    "Dùng rune Bounty hoặc Water đã cất sẽ làm đầy Bottle nếu lúc cất Bottle đang đầy; nếu không thì chỉ thêm 2 lượt."
+   ]
+  },
+  "branches": {
+   "desc": "<h1>Sử dụng: Trồng cây</h1> Chọn mặt đất để trồng 1 cây nhỏ tồn tại %tree_duration% giây."
+  },
+  "brick": {
+   "desc": "<h1>Chủ động: Brick</h1>Ném gạch vào 1 địch, phá %barrier_damage% lá chắn đang có và gây %damage% sát thương vật lý.",
+   "notes": [
+    "Sát thương phá lá chắn bỏ qua mọi kiểu giảm và đánh vào mọi loại lá chắn theo thứ tự: lá chắn phép, lá chắn vật lý, lá chắn mọi sát thương.",
+    "Phá hết 1 loại lá chắn thì phần còn lại đánh tiếp vào lá chắn kế. Phần dư không gây sát thương lên người chơi."
+   ]
+  },
+  "buckler": {
+   "desc": "<h1>Bị động: Buckler Aura</h1> Cho các đơn vị của người chơi đồng minh %bonus_aoe_armor% giáp.<br><br>Bán kính: %bonus_aoe_radius%"
+  },
+  "butterfly": {
+   "notes": [
+    "Cộng dồn giảm dần với các nguồn né tránh khác."
+   ]
+  },
+  "caduceus": {
+   "desc": "<h1>Chủ động: Force</h1>Đẩy 1 đơn vị đi %push_length% theo hướng nó đang nhìn, và áp 1 lần Empower Spell lên nó.\n<h1>Bị động: Empower Spell</h1>Phép chọn mục tiêu kế tiếp bạn dùng lên địch gây thêm %bonus_spell_damage% sát thương riêng và làm chậm %slow%%% trong %slow_duration% giây.<br><br>Phép chọn mục tiêu kế tiếp bạn dùng lên đồng minh hồi %bonus_heal% máu và tăng %haste%%% tốc độ di chuyển trong %haste_duration% giây.",
+   "notes": [
+    "Phần cho địch và phần cho đồng minh của Empower Spell có hồi chiêu riêng: %enemy_proc_cooldown% giây và %ally_proc_cooldown% giây.",
+    "Force luôn áp Empower Spell lên mục tiêu dù phần đó đang hồi chiêu, và không làm nó bị tính hồi chiêu.",
+    "Force không ngắt hành động của mục tiêu.",
+    "Force có tầm %enemy_cast_range% khi dùng lên địch."
+   ]
+  },
+  "ceremonial_robe": {
+   "desc": "<h1>Bị động: Ceremonial Aura</h1>Giảm %status_resistance%%% kháng trạng thái và %magic_resistance%%% kháng phép của địch.<br><br>Bán kính: %aura_radius%"
+  },
+  "chasm_stone": {
+   "notes": [
+    "Diện tích cộng thêm từ nhiều Chasm Stone hoặc món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "chipped_vest": {
+   "desc": "<h1>Bị động: Chipper</h1>Mỗi lần bị đánh, phản lại %damage_return_hero% sát thương lên hero và %damage_return_creep% sát thương lên lính.",
+   "notes": [
+    "Sát thương từ món này là sát thương phản lại: không hút máu được và không bị phản lại tiếp."
+   ]
+  },
+  "clarity": {
+   "desc": "<h1>Sử dụng: Replenish</h1> Cho mục tiêu %mana_regen% hồi mana trong %buff_duration% giây.<br><br>Bị hero địch hoặc Roshan đánh thì mất hiệu ứng."
+  },
+  "cloak": {
+   "notes": [
+    "Cộng dồn theo kiểu nhân với các nguồn kháng phép khác."
+   ]
+  },
+  "conjurers_catalyst": {
+   "desc": "<h1>Bị động: Spellover</h1> Gây đủ %damage_threshold% sát thương phép lên 1 địch sẽ làm nó quá tải và gây sát thương lên đồng đội của nó trong bán kính %damage_aoe%. Mục tiêu là hero gây %damage% sát thương, mục tiêu khác gây %damage_creep%.",
+   "notes": [
+    "Spellover có hồi chiêu %cooldown% giây giữa các lần quá tải.",
+    "Sát thương tích luỹ bị xoá nếu không gây sát thương lên mục tiêu trong %duration% giây."
+   ]
+  },
+  "consecrated_wraps": {
+   "desc": "<h1>Bị động: Hallowed</h1> Mỗi %AbilityChargeRestoreTime% giây nhận 1 lượt, tối đa %AbilityCharges% lượt. Khi nhận lượt, tăng %movement_speed_pct_on_stack_gain%%% tốc độ di chuyển trong %duration% giây.<br><br>Khi nhận sát thương từ nguồn do người chơi điều khiển hoặc Roshan, dùng hết lượt để nhận lá chắn mọi sát thương trong %duration% giây, chặn %barrier_per_stack% sát thương mỗi lượt (tối đa %max_barrier_tooltip%).",
+   "notes": [
+    "Không nhận thêm lượt trong %AbilityChargeRestoreTime% giây sau khi nhận sát thương từ nguồn do người chơi điều khiển hoặc Roshan.",
+    "Tự gây sát thương và mất máu không làm mất lượt.",
+    "Hiệu ứng tăng tốc độ di chuyển không cộng dồn."
+   ]
+  },
+  "crellas_crozier": {
+   "desc": "<h1>Chủ động: Rite of Rumusque</h1> Vào dạng hồn ma trong %duration% giây: miễn nhiễm sát thương vật lý, nhưng không đánh được và nhận thêm %extra_spell_damage_percent%%% sát thương phép.<br><br>Mỗi giây hút %movespeed_steal_pct%%% tốc độ di chuyển của hero địch trong tầm %active_radius%. Phần hút kéo dài %stack_duration% giây.<br><br>Hiệu ứng Putrefaction Aura tăng lên %active_health_steal%%%. Toàn bộ phần hồi máu bị giảm được chuyển sang bạn mỗi giây.\n\n<h1>Bị động: Putrefaction Aura</h1>Giảm %health_steal%%% hồi máu của hero địch gần đó.<br><br>Bán kính: %radius%",
+   "notes": [
+    "Dạng hồn ma kết thúc nếu bạn được miễn nhiễm hiệu ứng xấu, và vô tác dụng nếu bạn đang miễn nhiễm sẵn.",
+    "Dùng chung hồi chiêu với Ghost Scepter và các món nâng cấp của nó.",
+    "Putrefaction Aura không lấy hồi máu từ hero địch đang đầy máu."
+   ]
+  },
+  "crimson_guard": {
+   "desc": "<h1>Chủ động: Guard</h1> Trong %duration% giây, cho hero và công trình đồng minh gần đó %block_chance_active%%% cơ hội chặn mỗi đòn đánh một lượng sát thương bằng %block_damage_active% cộng %max_hp_pct%%% máu tối đa của người dùng.<br><br>Bán kính: %bonus_aoe_radius%\n\n<h1>Bị động: Damage Block</h1> %block_chance%%% cơ hội chặn %block_damage_melee% sát thương đòn đánh với hero cận chiến, %block_damage_ranged% với hero đánh xa.\n\n<h1>Bị động: Buckler Aura</h1> Cho các đơn vị của người chơi đồng minh %bonus_aoe_armor% giáp.<br><br>Bán kính: %aura_radius%",
+   "notes": [
+    "Nhiều nguồn chặn sát thương không cộng dồn.",
+    "Khi Guard áp lên hero đánh xa, lượng chặn giảm %block_penalty_ranged%.",
+    "Guard không tác dụng lên đơn vị đã nhận Guard trong thời gian hồi chiêu của Crimson Guard."
+   ]
+  },
+  "crippling_crossbow": {
+   "desc": "<h1>Chủ động: Hobble</h1>Bắn 1 địch gây %damage% sát thương, rồi làm chậm %slow_pct%%% và giảm %heal_reduce%%% hồi máu trong %duration% giây. Làm chậm giảm dần đến hết thời gian."
+  },
+  "cyclone": {
+   "desc": "<h1>Chủ động: Cyclone</h1> Thổi 1 đơn vị lên lốc xoáy, bất tử trong %cyclone_duration% giây. Chỉ dùng được lên địch hoặc bản thân.<br><br>Địch nhận %tooltip_drop_damage% sát thương phép khi rơi xuống.<br>Kiểu giải: Giải hiệu ứng cơ bản",
+   "notes": [
+    "Không dùng được lên đồng minh.",
+    "Dùng lên bản thân thì xuyên miễn nhiễm phép.",
+    "Cyclone giải được một số hiệu ứng tốt và xấu.",
+    "Thời gian Cyclone không bị kháng trạng thái làm giảm."
+   ]
+  },
+  "dagon": {
+   "desc": "<h1>Chủ động: Energy Burst</h1> Bắn 1 luồng sát thương phép mạnh vào 1 đơn vị địch. Nâng cấp được.<br><br>Sát thương: %damage%<br> Mana: %mana_cost_tooltip%",
+   "notes": [
+    "Giết ảo ảnh ngay lập tức.",
+    "Tầm thi triển cộng thêm từ Aether Lens và Dagon không cộng dồn."
+   ]
+  },
+  "dagon_2": {
+   "desc": "<h1>Chủ động: Energy Burst</h1> Bắn 1 luồng sát thương phép mạnh vào 1 đơn vị địch. Nâng cấp được.<br><br>Sát thương: %damage%<br> Mana: %mana_cost_tooltip%",
+   "notes": [
+    "Giết ảo ảnh ngay lập tức.",
+    "Tầm thi triển cộng thêm từ Aether Lens và Dagon không cộng dồn."
+   ]
+  },
+  "dagon_3": {
+   "desc": "<h1>Chủ động: Energy Burst</h1> Bắn 1 luồng sát thương phép mạnh vào 1 đơn vị địch. Nâng cấp được.<br><br>Sát thương: %damage%<br> Mana: %mana_cost_tooltip%",
+   "notes": [
+    "Giết ảo ảnh ngay lập tức.",
+    "Tầm thi triển cộng thêm từ Aether Lens và Dagon không cộng dồn."
+   ]
+  },
+  "dagon_4": {
+   "desc": "<h1>Chủ động: Energy Burst</h1> Bắn 1 luồng sát thương phép mạnh vào 1 đơn vị địch. Nâng cấp được.<br><br>Sát thương: %damage%<br> Mana: %mana_cost_tooltip%",
+   "notes": [
+    "Giết ảo ảnh ngay lập tức.",
+    "Tầm thi triển cộng thêm từ Aether Lens và Dagon không cộng dồn."
+   ]
+  },
+  "dagon_5": {
+   "desc": "<h1>Chủ động: Energy Burst</h1> Bắn 1 luồng sát thương phép mạnh vào 1 đơn vị địch.<br><br>Sát thương: %damage%<br> Mana: %mana_cost_tooltip%",
+   "notes": [
+    "Giết ảo ảnh ngay lập tức.",
+    "Tầm thi triển cộng thêm từ Aether Lens và Dagon không cộng dồn."
+   ]
+  },
+  "dandelion_amulet": {
+   "desc": "<h1>Bị động: Magical Damage Block</h1> Mỗi %AbilityCooldown% giây, chặn tối đa %magic_block% sát thương phép từ lần gây sát thương lớn hơn %min_damage%."
+  },
+  "defiant_shell": {
+   "desc": "<h1>Bị động: Reciprocity</h1> Khi bị đánh, hero đánh trả 1 mục tiêu trong tầm đánh với %counter_damage%%% sát thương đánh thường."
+  },
+  "demonicon": {
+   "desc": "<h1>Chủ động: Greater Demonic Summoning</h1> Triệu hồi 2 chiến binh quỷ và 2 cung thủ quỷ tồn tại %summon_duration% giây. <font color='#c04048'>Chiến binh</font> đốt mana mỗi đòn đánh và gây sát thương phép lên kẻ giết nó. <font color='#0078d7'>Cung thủ</font> có kỹ năng giải hiệu ứng cơ bản kèm làm chậm và hào quang tăng tốc độ di chuyển.",
+   "notes": [
+    "Chiến binh quỷ có 1600 máu, 4 giáp, 40% kháng phép, 380 tốc độ di chuyển, 134 sát thương, đốt 50 mana mỗi đòn và gây 800 sát thương khi chết.",
+    "Cung thủ quỷ có 1300 máu, 4 giáp, 40% kháng phép, 425 tốc độ di chuyển, 131 sát thương, kỹ năng giải hiệu ứng cơ bản kèm làm chậm (hồi chiêu 15 giây) và hào quang +9% tốc độ di chuyển."
+   ]
+  },
+  "desolator": {
+   "desc": "<h1>Bị động: Corruption</h1> Đòn đánh giảm %corruption_armor% giáp của mục tiêu trong %corruption_duration% giây.\n\n<h1>Bị động: Soul Stealer</h1> Desolator tăng +%bonus_damage_per_kill% sát thương mỗi khi 1 hero địch chết lúc đang dính Corruption, tối đa %max_damage%.",
+   "notes": [
+    "Giảm giáp có tác dụng lên công trình."
+   ]
+  },
+  "devastator": {
+   "desc": "<h1>Bị động: Witch Blade</h1> Đòn đánh kế tiếp gây độc trong %slow_duration% giây, làm chậm %slow%%% và mỗi giây gây sát thương bằng %int_damage_multiplier% lần Trí tuệ của bạn. Đòn này luôn trúng (True Strike) và có tác dụng với công trình, gây %building_effectiveness_pct%%% sát thương lên công trình. \n\n<h1>Bị động: Magic Corruption</h1> Đòn đánh giảm %active_mres_reduction%%% kháng phép của địch trong %reduction_duration% giây.",
+   "notes": [
+    "Ảo ảnh không gây Witch Blade, nhưng gây được Magic Corruption."
+   ]
+  },
+  "dezun_bloodrite": {
+   "desc": "<h1>Bị động: Blood Invocation</h1> Phép có diện tích rộng hơn %aoe_pct%%%, nhưng tốn thêm máu bằng %health_pct%%% lượng mana của phép."
+  },
+  "diffusal_blade": {
+   "desc": "<h1>Chủ động: Inhibit</h1> Chọn 1 địch, làm chậm nó trong %purge_slow_duration% giây.\n\n<h1>Bị động: Manabreak</h1>Mỗi đòn đánh đốt %feedback_mana_burn% mana của mục tiêu và gây %damage_per_burn% sát thương vật lý cho mỗi điểm mana bị đốt.",
+   "notes": [
+    "Không cộng dồn với Diffusal Blade khác."
+   ]
+  },
+  "disperser": {
+   "desc": "<h1>Chủ động: Suppress</h1> Giải hiệu ứng cho cả người dùng lẫn mục tiêu. Mục tiêu là địch bị làm chậm trong %enemy_effect_duration% giây. Mục tiêu là đồng minh được tăng tốc độ di chuyển và %slow_resist%%% kháng làm chậm trong %ally_effect_duration% giây. Người dùng luôn nhận phần lợi của đồng minh.<br><br>Mức làm chậm và tăng tốc đều bắt đầu từ %phase_movement_speed%%% rồi giảm dần về 0% đến hết thời gian.<br>Kiểu giải: Giải hiệu ứng cơ bản\n\n<h1>Bị động: Manabreak</h1>Mỗi đòn đánh đốt %feedback_mana_burn% mana của mục tiêu và gây %damage_per_burn% sát thương vật lý cho mỗi điểm mana bị đốt."
+  },
+  "divine_regalia": {
+   "desc": "<h1>Bị động: Exalted</h1> Tăng %outgoing_damage%%% sát thương gây ra. Chết thì món đồ rừng này bị vô hiệu vĩnh viễn và mất ngọc đang gắn."
+  },
+  "dormant_curio": {
+   "desc": "<h1>Bị động: Hidden Potential</h1>Đồ rừng bạn chế tạo khi đang cầm Dormant Curio được tăng %item_potency%%% hiệu lực.",
+   "notes": [
+    "Một số chỉ số của món kế tiếp được khuếch đại. Không khuếch đại hồi chiêu, mana hay tầm thi triển."
+   ]
+  },
+  "dragon_lance": {
+   "notes": [
+    "Tầm đánh cộng thêm từ Dragon Lance và các món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "dust": {
+   "desc": "<h1>Sử dụng: Reveal</h1>Trong %duration% giây, tạo vùng bán kính %radius% tại chỗ người dùng đứng, làm lộ và làm chậm %movespeed%%% hero tàng hình. Đơn vị tàng hình bị lộ nhận %damage% sát thương.<br><br>Hiệu ứng trên địch còn %linger_duration% giây sau khi rời vùng.",
+   "notes": [
+    "Gắn hiệu ứng xấu lên địch trong vùng, làm lộ chúng khi tàng hình."
+   ]
+  },
+  "echo_sabre": {
+   "desc": "<h1>Bị động: Echo Strike</h1> Đòn đánh cận chiến đánh 2 lần liên tiếp. Đòn đầu làm chậm %movement_slow%%% trong %slow_duration% giây."
+  },
+  "enchanted_mango": {
+   "desc": "<h1>Sử dụng: Ăn Mango</h1> Hồi ngay %replenish_amount% mana.",
+   "notes": [
+    "Giữ Ctrl để dùng cho hero đồng minh gần đó."
+   ]
+  },
+  "enchanters_bauble": {
+   "desc": "<h1>Bị động: Enchant</h1> Tăng %enchantment_bonus_base%%% chỉ số của ngọc đang gắn. Mỗi lần chế tạo lại món này, mức tăng thêm %enchantment_bonus_growth%%%."
+  },
+  "enhancement_evolved": {
+   "notes": [
+    "Hero toàn năng (Universal) được +%primary_stat_universal% mỗi thuộc tính."
+   ]
+  },
+  "enhancement_fleetfooted": {
+   "notes": [
+    "Không cộng dồn với tốc độ di chuyển từ giày."
+   ]
+  },
+  "essence_distiller": {
+   "desc": "<h1>Chủ động: Soul Release</h1> Dùng lên đồng minh cho %soul_heal_amount% hồi máu.<br><br>Có thể đặt xuống đất, nằm chờ tối đa %ground_duration% giây và bám vào địch đầu tiên đi vào bán kính %latch_range%. Khi bám vào địch: gây %soul_damage_amount% sát thương mỗi giây, cho tầm nhìn xuyên tàng hình lên nó và chia sẻ tầm nhìn của nó cho đội người dùng.<br><br>Kéo dài %duration% giây.<br><br>Nhận thêm lượt mỗi khi 1 hero địch chết trong bán kính %soul_radius%.",
+   "notes": [
+    "Distiller rỗng nhận 2 lượt.",
+    "Chỉ Essence Distiller gần hero chết nhất được nhận lượt.",
+    "Đồng minh bị hero địch hoặc Roshan đánh thì mất hiệu ứng.",
+    "Không kích hoạt chặn phép hay phản phép.",
+    "Khi nằm chờ, cho tầm nhìn bán kính %latch_vision%. Tầm nhìn còn %linger_after_latch_duration% giây sau khi bám."
+   ]
+  },
+  "ethereal_blade": {
+   "desc": "<h1>Chủ động: Ether Blast</h1>Biến mục tiêu thành dạng hư ảnh: miễn nhiễm sát thương vật lý, nhưng không đánh được và nhận thêm %ethereal_damage_bonus%%% sát thương phép.<br><br>Mục tiêu là địch còn bị làm chậm %blast_movement_slow%%% và nhận sát thương phép bằng %blast_stat_multiplier% lần tổng thuộc tính của bạn + %blast_damage_base%.<br>Thời gian: %duration% giây",
+   "notes": [
+    "Dùng chung hồi chiêu với Ghost Scepter và các món nâng cấp của nó.",
+    "Đơn vị dạng hư ảnh nhận thêm %ethereal_damage_bonus%%% sát thương phép."
+   ]
+  },
+  "faerie_fire": {
+   "desc": "<h1>Sử dụng: Imbue</h1> Hồi ngay %hp_restore% máu."
+  },
+  "fallen_sky": {
+   "desc": "<h1>Chủ động: Fallen Sky</h1> Hoá thành thiên thạch rơi xuống vùng chọn sau %land_time% giây, bán kính %impact_radius%, làm choáng địch %stun_duration% giây và gây sát thương khi va chạm. Sau đó mỗi %burn_interval% giây gây sát thương lên đơn vị và công trình địch trong %burn_duration% giây.<BR><BR>Sát thương va chạm lên công trình: %impact_damage_buildings% <BR>Sát thương theo thời gian lên công trình: %burn_dps_buildings% <BR><BR>Sát thương va chạm lên đơn vị: %impact_damage_units% <BR>Sát thương theo thời gian lên đơn vị: %burn_dps_units%<br><br>Không dùng được trong %blink_damage_cooldown% giây sau khi nhận sát thương từ hero địch hoặc Roshan."
+  },
+  "flask": {
+   "desc": "<h1>Sử dụng: Salve</h1> Cho mục tiêu %health_regen% hồi máu trong %buff_duration% giây.<br><br>Bị hero địch hoặc Roshan đánh thì mất hiệu ứng.<br><br>Dùng cho đồng minh thì hồi một nửa mỗi giây."
+  },
+  "flicker": {
+   "desc": "<h1>Chủ động: Flicker</h1> Giải hiệu ứng xấu và dịch chuyển bạn về phía trước theo hướng ngẫu nhiên, quãng ngẫu nhiên từ %min_range% đến %max_range%. Nếu dùng trong vòng 3 giây sau khi nhận sát thương từ người chơi thì dịch chuyển tại chỗ.<br><br>Kiểu giải: Giải hiệu ứng cơ bản"
+  },
+  "foragers_kit": {
+   "desc": "<h1>Bị động: Forage</h1>Khi hết hồi chiêu, các cây kiếm được đồ gần đó sẽ hiện ra. Đứng cạnh cây %AbilityChannelTime% giây để tìm cây cỏ, nấm hoặc túi %gold_amount% vàng."
+  },
+  "force_staff": {
+   "desc": "<h1>Chủ động: Force</h1>Đẩy 1 đơn vị đi %push_length% theo hướng nó đang nhìn.",
+   "notes": [
+    "Force Staff không ngắt hành động của mục tiêu.",
+    "Không có tác dụng với đơn vị trong Chronosphere, Duel hay Black Hole.",
+    "Force Staff có tầm %enemy_cast_range% khi dùng lên địch."
+   ]
+  },
+  "gem": {
+   "desc": "<h1>Chủ động: Reveal</h1> Cho tầm nhìn xuyên tàng hình bán kính %active_radius%, lộ cả ward và đơn vị trong sương mù.\n<h1>Bị động: True Sight</h1> Cho mọi tầm nhìn của đồng minh trong bán kính %radius% quanh người mang thấy được đơn vị tàng hình và ward. \n\n<h1>Bị động: Everlasting</h1><font color='#e03e2e'>Rơi ra khi chết, và không thể bị phá huỷ.</font>",
+   "notes": [
+    "Vô hiệu khi để trên courier."
+   ]
+  },
+  "ghost": {
+   "desc": "<h1>Chủ động: Ghost Form</h1> Vào dạng hồn ma trong %duration% giây: miễn nhiễm sát thương vật lý, nhưng không đánh được và nhận thêm %extra_spell_damage_percent%%% sát thương phép.",
+   "notes": [
+    "Kết thúc nếu bạn được miễn nhiễm hiệu ứng xấu, và vô tác dụng nếu bạn đang miễn nhiễm sẵn.",
+    "Dùng chung hồi chiêu với mọi món nâng cấp của Ghost Scepter."
+   ]
+  },
+  "giants_ring": {
+   "desc": "<h1>Bị động: Giant's Foot</h1>Đi được qua mọi địa hình và mỗi giây gây sát thương bằng %pct_str_damage_per_second%%% Sức mạnh của bạn lên các đơn vị bạn đang đứng đè lên."
+  },
+  "glimmer_cape": {
+   "desc": "<h1>Chủ động: Glimmer</h1> Sau %initial_fade_delay% giây, cho bạn hoặc 1 đơn vị đồng minh tàng hình, %active_movement_speed% tốc độ di chuyển và lá chắn chặn tối đa %barrier_block% sát thương phép trong %duration% giây.<br><br>Dùng được khi đang vận kỹ năng."
+  },
+  "greater_crit": {
+   "desc": "<h1>Bị động: Critical Strike</h1>Mỗi đòn đánh có %crit_chance%%% cơ hội gây %crit_multiplier%%% sát thương.",
+   "notes": [
+    "Chí mạng không có tác dụng với công trình."
+   ]
+  },
+  "guardian_greaves": {
+   "desc": "<h1>Chủ động: Mend</h1>Hồi %replenish_health% máu và %replenish_mana% mana cho đồng minh gần đó, và xoá hầu hết hiệu ứng xấu trên người dùng.<br><br>Bán kính: %replenish_radius%<br>Kiểu giải: Giải hiệu ứng cơ bản\n\n<h1>Bị động: Guardian Aura</h1> Cho đơn vị đồng minh %aura_health_regen% hồi máu và %aura_mana_regen% hồi mana.<br><br>Bán kính: %aura_radius% \nTốc độ di chuyển từ nhiều đôi giày không cộng dồn.",
+   "notes": [
+    "Mend không tác dụng lên đơn vị đã nhận Mend hoặc Restore của Mekansm trong thời gian hồi chiêu của Guardian Greaves."
+   ]
+  },
+  "gungir": {
+   "desc": "<h1>Chủ động: Eternal Chains</h1>Trói chân mọi địch trong vùng chọn %duration% giây.<br><br>Bán kính: %radius_tooltip%",
+   "notes": [
+    "Diện tích cộng thêm từ nhiều Chasm Stone hoặc món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "gunpowder_gauntlets": {
+   "desc": "<h1>Bị động: Beat the Crowd</h1> Đòn đánh kế tiếp gây thêm %bonus_damage% sát thương phép và lan sang đơn vị trong bán kính %splash_radius% với %splash_pct%%% sát thương đòn gốc cộng phần sát thương phép thêm."
+  },
+  "hand_of_midas": {
+   "desc": "<h1>Chủ động: Transmute</h1> Giết 1 mục tiêu không phải hero để nhận %bonus_gold% vàng. Giết lính rừng còn được thêm 1 bó madstone. <br><br> Không dùng được lên lính rừng Ancient.",
+   "notes": [
+    "Vàng nhận được là vàng thường (không được tiền thưởng giết lính như bình thường).",
+    "Kinh nghiệm từ Transmute không chia cho đồng đội."
+   ]
+  },
+  "harmonizer": {
+   "desc": "<h1>Bị động: Balance</h1> Mỗi kỹ năng đang sẵn sàng giảm %manacost_reduction%%% mana của phép, và mỗi kỹ năng đang hồi chiêu cho %spell_lifesteal%%% hút máu phép.",
+   "notes": [
+    "Chỉ tính các kỹ năng đang hiện và có hồi chiêu."
+   ]
+  },
+  "harpoon": {
+   "desc": "<h1>Chủ động: Draw Forth</h1> Phóng móc vào 1 địch, kéo bạn và mục tiêu lại gần nhau, tối đa %pull_distance_pct%%% khoảng cách giữa hai bên. Nếu người dùng là cận chiến, hai bên luôn được kéo vào tầm cận chiến. Móc vào cây thì luôn kéo bạn tới tận cây đó.\n\n<h1>Bị động: Echo Strike</h1> Đòn đánh cận chiến đánh 2 lần liên tiếp. Đòn đầu làm chậm %movement_slow%%% trong %slow_duration% giây. Hồi chiêu Echo Strike: %passive_cooldown% giây",
+   "notes": [
+    "Tầm đánh cộng thêm từ Dragon Lance và các món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "headdress": {
+   "desc": "<h1>Bị động: Regeneration Aura</h1>Cho các đơn vị của người chơi đồng minh %aura_health_regen% hồi máu.<br><br>Bán kính: %aura_radius%"
+  },
+  "heart": {
+   "desc": "<h1>Bị động: Behemoth's Blood</h1>Tăng hồi máu thêm %missing_health_regen%%% lượng máu đã mất.",
+   "notes": [
+    "Nhiều Behemoth's Blood không cộng dồn."
+   ]
+  },
+  "heavens_halberd": {
+   "desc": "<h1>Chủ động: Disarm</h1>Khiến mục tiêu không đánh được trong %disarm_melee% giây."
+  },
+  "heavy_blade": {
+   "desc": "<h1>Chủ động: Cleanse</h1>Giải hiệu ứng cho mọi địch và đồng minh trong bán kính %radius%.<br><br>Kiểu giải: Giải hiệu ứng cơ bản\n\n<h1>Bị động: Subjugate</h1>Đòn đánh gây thêm sát thương phép bằng %damage%%% mana tối đa của mục tiêu."
+  },
+  "helm_of_the_dominator": {
+   "desc": "<h1>Chủ động: Dominate</h1>Điều khiển 1 lính rừng không phải Ancient, đặt tốc độ di chuyển của nó là %speed_base% và máu tối đa tối thiểu %health_min%. Cho nó thêm +%creep_bonus_damage% sát thương cơ bản, +%creep_bonus_hp_regen% hồi máu, +%creep_bonus_mp_regen% hồi mana và +%creep_bonus_armor% giáp. <br><br>Lính có máu tối đa lớn hơn %health_min% giữ nguyên máu gốc. Người dùng nhận %bounty_pct%%% tiền thưởng vàng và kinh nghiệm của lính bị điều khiển. Tiền thưởng của lính bị điều khiển đặt thành %bounty_gold% vàng và nó không còn bị các kỹ năng giết lính ngay lập tức giết được.<br><br>Không dùng được trong %creep_damage_taken_cooldown% giây sau khi lính bị điều khiển nhận sát thương từ hero địch hoặc Roshan.",
+   "notes": [
+    "Mỗi lúc chỉ điều khiển được 1 đơn vị. Điều khiển đơn vị mới thì đơn vị cũ chết.",
+    "Điều khiển được cả lính đường của địch và đơn vị triệu hồi.",
+    "Bán Helm of the Dominator thì đơn vị đang bị điều khiển chết."
+   ]
+  },
+  "helm_of_the_hivemind": {
+   "desc": "<h1>Bị động: Brood Awakening</h1>Hợp nhất ý thức với một quân vương bí ẩn, nhận %cast_range% tầm thi triển. Mỗi hero đã bị đồng hoá ở cả hai đội tăng thêm %bonus_cast_range% tầm thi triển và giảm %hp_loss_pct%%% máu tối đa."
+  },
+  "holy_locket": {
+   "desc": "<h1>Chủ động: Energy Charge</h1>Chọn 1 đơn vị đồng minh để tăng %incoming_heal_increase_active%%% lượng hồi máu họ nhận trong %active_buff_duration% giây, đồng thời hồi ngay %health_restore_per_charge% máu và %mana_restore_per_charge% mana cho mỗi lượt đang tích. <br><br>Tự nhận 1 lượt mỗi %AbilityChargeRestoreTime% giây và mỗi khi 1 địch nhìn thấy được trong tầm %charge_radius% dùng kỹ năng.\n\n<h1>Bị động: Holy Blessing</h1>Tăng %heal_increase_passive%%% lượng hồi máu bạn tạo ra."
+  },
+  "hurricane_pike": {
+   "desc": "<h1>Chủ động: Hurricane Thrust</h1> Đẩy bạn và 1 địch ra xa nhau %enemy_length%, và trong %range_duration% giây cho bạn đánh mục tiêu %max_attacks% lần không giới hạn tầm với +%bonus_attack_speed% tốc độ đánh.<br><br>Dùng lên bản thân hoặc đồng minh thì đẩy mục tiêu đi %push_length% theo hướng nó đang nhìn.<br>Tầm lên địch: %cast_range_enemy%",
+   "notes": [
+    "Tự bấm sẽ dùng Hurricane Pike lên bản thân.",
+    "Hurricane Pike không ngắt hành động của mục tiêu.",
+    "Không có tác dụng với đơn vị trong Chronosphere, Duel hay Black Hole.",
+    "Tầm đánh cộng thêm từ Dragon Lance và các món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "hydras_breath": {
+   "desc": "<h1>Bị động: Miasma</h1>Đòn đánh làm địch trúng độc, mỗi giây gây sát thương phép bằng %poison_damage_per_second%%% máu tối đa của mục tiêu trong %poison_duration% giây.\n\n<h1>Bị động: Polycephaly</h1>Đòn đánh xa có %proc_chance%%% cơ hội bắn thêm đạn vào tối đa %count% địch gần đó, tầm thêm %secondary_target_range_bonus% và trong góc %secondary_target_angle% độ phía trước. Đạn thêm gây %base_proc_dmg% + %proc_dmg_pct%%% sát thương đòn thường và không kích hoạt hiệu ứng khi trúng, trừ Miasma. Đòn chính gây %base_proc_dmg% + %proc_dmg_pct_primary_tooltip%%% sát thương đòn thường.",
+   "notes": [
+    "Tầm đánh cộng thêm từ Dragon Lance và các món nâng cấp của nó không cộng dồn.",
+    "Không kích hoạt với đòn đánh của ảo ảnh."
+   ]
+  },
+  "idol_of_screeauk": {
+   "desc": "<h1>Chủ động: False Flight</h1> Nhận %slow_resist%%% kháng làm chậm, đi xuyên đơn vị và %evasion%%% né tránh trong %duration% giây."
+  },
+  "imp_claw": {
+   "desc": "<h1>Bị động: Critical Strike</h1> Cường hoá đòn đánh kế tiếp thành đòn chí mạng gây %crit_multiplier%%% sát thương."
+  },
+  "infused_raindrop": {
+   "desc": "<h1>Bị động: Magical Damage Block</h1> Dùng 1 lượt để chặn %magic_damage_block% sát thương phép từ lần gây sát thương lớn hơn %min_damage%. <br><br>Có sẵn %initial_charges% lượt. Hết lượt thì món đồ biến mất.",
+   "notes": [
+    "Mỗi lần nhận sát thương chỉ dùng tối đa 1 lượt."
+   ]
+  },
+  "invis_sword": {
+   "desc": "<h1>Chủ động: Shadow Walk</h1>Tàng hình trong %windwalk_duration% giây, hoặc đến khi bạn đánh hay dùng phép. Trong lúc Shadow Walk, bạn đi nhanh hơn %windwalk_movement_speed%%% và đi xuyên đơn vị. <br><br>Nếu đánh để thoát tàng hình, đòn đó gây thêm %windwalk_bonus_damage% sát thương vật lý.",
+   "notes": [
+    "Mất %windwalk_fade_time% giây để chuyển sang tàng hình.",
+    "Thoát tàng hình mà không đánh thì mất phần sát thương thêm."
+   ]
+  },
+  "jidi_pollen_bag": {
+   "desc": "<h1>Chủ động: Pollinate</h1>Rải phấn lên mọi đơn vị địch trong bán kính %debuff_radius% trong %debuff_duration% giây, giảm %health_regen_loss%%% hồi máu của chúng và gây sát thương mỗi giây, tổng bằng %hp_damage%%% máu tối đa.",
+   "notes": [
+    "Sát thương không thể giết và được tính là mất máu."
+   ]
+  },
+  "kobold_cup": {
+   "desc": "<h1>Chủ động: One for the Road</h1>Tăng %movespeed_pct%%% tốc độ di chuyển cho mọi đơn vị đồng minh trong bán kính %buff_radius% quanh người dùng trong %buff_duration% giây."
+  },
+  "lesser_crit": {
+   "desc": "<h1>Bị động: Critical Strike</h1>Mỗi đòn đánh có %crit_chance%%% cơ hội gây %crit_multiplier%%% sát thương.",
+   "notes": [
+    "Chí mạng không có tác dụng với công trình."
+   ]
+  },
+  "lifesteal": {
+   "desc": "<h1>Bị động: Lifesteal</h1>Hồi máu cho người đánh theo % sát thương vật lý gây ra."
+  },
+  "lotus_orb": {
+   "desc": "<h1>Chủ động: Echo Shell</h1>Tạo khiên lên mục tiêu trong %active_duration% giây, phản lại hầu hết phép chọn mục tiêu về người dùng phép.<br><br>Đơn vị có khiên vẫn nhận sát thương từ phép đó.<br>Kiểu giải: Giải hiệu ứng cơ bản",
+   "notes": [
+    "Kỹ năng chọn mục tiêu của đồ rừng không kích hoạt Echo Shell."
+   ]
+  },
+  "maelstrom": {
+   "desc": "<h1>Bị động: Chain Lightning</h1>Mỗi đòn đánh có %chain_chance%%% cơ hội phóng tia sét nảy qua %chain_strikes% mục tiêu trong bán kính %chain_radius%, mỗi mục tiêu nhận %chain_damage% sát thương phép. Tia sét xuyên né tránh.",
+   "notes": [
+    "Chain Lightning không kích hoạt với đòn đánh của ảo ảnh."
+   ]
+  },
+  "mage_slayer": {
+   "desc": "<h1>Bị động: Mage Slayer</h1>Đòn đánh gắn hiệu ứng xấu lên địch, gây %dps% sát thương vật lý mỗi giây và làm chúng gây ít hơn %spell_amp_debuff%%% sát thương phép trong %duration% giây."
+  },
+  "magic_stick": {
+   "desc": "<h1>Chủ động: Energy Charge</h1> Hồi ngay %restore_per_charge% máu và mana cho mỗi lượt đang tích.<br><br> Tối đa %max_charges% lượt. Nhận 1 lượt mỗi khi 1 địch nhìn thấy được trong tầm %charge_radius% dùng kỹ năng.",
+   "notes": [
+    "Nhận lượt từ phép của địch nhìn thấy được trong tầm 1200.",
+    "Một số kỹ năng và kỹ năng của đồ không cộng lượt."
+   ]
+  },
+  "magic_wand": {
+   "desc": "<h1>Chủ động: Energy Charge</h1>Hồi ngay %restore_per_charge% máu và mana cho mỗi lượt đang tích. <br><br>Tối đa %max_charges% lượt. Nhận 1 lượt mỗi khi 1 địch nhìn thấy được trong tầm %charge_radius% dùng kỹ năng.",
+   "notes": [
+    "Nhận lượt từ phép của địch nhìn thấy được trong tầm 1200.",
+    "Một số kỹ năng và kỹ năng của đồ không cộng lượt."
+   ]
+  },
+  "mana_draught": {
+   "desc": "<h1>Chủ động: Bottoms Up</h1>Hồi %mana_restore% + %mana_restore_pct%%% mana tối đa của người dùng trong %heal_duration% giây. Bị hero địch hoặc Roshan đánh thì mất hiệu ứng.<br><br>Giữ Ctrl để dùng cho hero đồng minh.\n\n<h1>Bị động: Fill Up</h1>Khi đứng trong nước, Mana Draught hồi chiêu nhanh hơn %water_acceleration%%%."
+  },
+  "manta": {
+   "desc": "<h1>Chủ động: Mirror Image</h1>Tạo %images_count% ảo ảnh của hero, tồn tại %illusion_duration% giây. <br><br>Ảo ảnh cận chiến gây %tooltip_damage_outgoing_melee%%% sát thương, ảo ảnh đánh xa gây %tooltip_damage_outgoing_ranged%%%. Ảo ảnh nhận %tooltip_damage_incoming_total_pct%%% sát thương và có %illusion_effectiveness%%% hiệu lực đồ. <br><br>Kiểu giải: Giải hiệu ứng cơ bản",
+   "notes": [
+    "Có %invuln_duration% giây thi triển, trong lúc đó bạn bất tử.",
+    "Nhiều hiệu ứng bị xoá khi dùng Manta.",
+    "Tốc độ di chuyển từ nhiều món có gốc Yasha không cộng dồn."
+   ]
+  },
+  "mask_of_madness": {
+   "desc": "<h1>Chủ động: Berserk</h1>Cho %berserk_bonus_attack_speed% tốc độ đánh, %berserk_bonus_movement_speed%%% / %berserk_bonus_movement_speed_melee%%% tốc độ di chuyển (đánh xa/cận chiến), và %berserk_slow_resist%%%/%berserk_slow_resist_melee%%% kháng làm chậm (đánh xa/cận chiến), nhưng giảm %berserk_armor_reduction% giáp và làm bạn bị câm. Kéo dài %berserk_duration% giây.\n\n<h1>Bị động: Lifesteal</h1>Hồi máu cho người đánh theo % sát thương vật lý gây ra."
+  },
+  "mekansm": {
+   "desc": "<h1>Chủ động: Restore</h1>Hồi %heal_amount% máu cho đơn vị đồng minh trong bán kính %heal_radius%.\n\n<h1>Bị động: Mekansm Aura</h1>Cho đơn vị đồng minh trong bán kính %aura_radius% %aura_health_regen% hồi máu.",
+   "notes": [
+    "Restore không tác dụng lên đơn vị đã nhận Restore hoặc Mend của Guardian Greaves trong thời gian hồi chiêu của Mekansm.",
+    "Nhiều Mekansm Aura không cộng dồn."
+   ]
+  },
+  "metamorphic_mandible": {
+   "desc": "<h1>Chủ động: Pupate</h1> Hoá dạng côn trùng trong %duration% giây, tăng %bonus_magic_resistance%%% kháng phép và %bonus_movespeed%%% tốc độ di chuyển. Ở dạng côn trùng, bạn nhỏ lại và giảm %armor_decrease%%% giáp."
+  },
+  "meteor_hammer": {
+   "desc": "<h1>Chủ động: Meteor Hammer</h1> VẬN - Sau %max_duration% giây vận, gọi thiên thạch rơi sau %land_time% giây xuống vùng bán kính %impact_radius%, làm choáng địch %stun_duration% giây và gây %impact_damage_units% sát thương va chạm. Sau đó gây %burn_dps_units% sát thương mỗi giây trong %burn_duration% giây.<br><br>Đơn vị không phải công trình còn bị làm chậm %burn_slow%%% trong %burn_duration% giây.<br><br>Gây %building_damage_pct%%% sát thương lên công trình."
+  },
+  "mind_breaker": {
+   "desc": "<h1>Bị động: Silence Strike</h1> Đòn đánh kế tiếp làm câm địch trúng đòn trong %duration% giây."
+  },
+  "minotaur_horn": {
+   "desc": "<h1>Chủ động: Lesser Avatar</h1>Giải hiệu ứng cơ bản. Cho %magic_resist%%% kháng phép và miễn nhiễm sát thương phản lại và sát thương thuần trong %duration% giây. Trong thời gian hiệu lực, mọi hiệu ứng xấu từ phép của địch đều vô tác dụng.<br><br>Kiểu giải: Giải hiệu ứng cơ bản"
+  },
+  "mjollnir": {
+   "desc": "<h1>Chủ động: Static Charge</h1>Tạo khiên tích điện lên mục tiêu trong %static_duration% giây, có %static_chance%%% cơ hội phóng tia sét %static_damage% sát thương phép vào kẻ đánh gần đó và %static_strikes% địch khác.\n\n<h1>Bị động: Chain Lightning</h1>Mỗi đòn đánh có %chain_chance%%% cơ hội phóng tia sét nảy qua %chain_strikes% mục tiêu trong bán kính %chain_radius%, mỗi mục tiêu nhận %chain_damage% sát thương phép. Tia sét xuyên né tránh.",
+   "notes": [
+    "Static Charge kích hoạt tối đa 1 lần mỗi giây.",
+    "Tia sét của Static Charge gây sát thương phép lấy hero mang khiên làm tâm. Mục tiêu không xa quá %static_seconary_radius%.",
+    "Static Charge không nảy sang hero đang tàng hình hoặc khuất trong sương mù.",
+    "Chain Lightning không kích hoạt với đòn đánh của ảo ảnh."
+   ]
+  },
+  "monkey_king_bar": {
+   "desc": "<h1>Bị động: Pierce</h1>Mỗi đòn đánh có %bonus_chance%%% cơ hội xuyên né tránh và gây thêm %bonus_chance_damage% sát thương phép nếu người đánh là hero, hoặc %bonus_chance_damage_illu% nếu là ảo ảnh."
+  },
+  "moon_shard": {
+   "desc": "<h1>Sử dụng: Consume</h1> Ăn Moon Shard để nhận vĩnh viễn %consumed_bonus% tốc độ đánh và %consumed_bonus_night_vision% tầm nhìn ban đêm. Chỉ dùng 1 lần.\n\n<h1>Bị động: Shade Sight</h1>Tăng tầm nhìn ban đêm."
+  },
+  "nullifier": {
+   "desc": "<h1>Chủ động: Nullify</h1> Giải hiệu ứng cho mục tiêu và gắn hiệu ứng xấu trong %mute_duration% giây. Liên tục giải hiệu ứng và làm chậm mục tiêu, và mục tiêu ít bị ảnh hưởng hơn bởi hiệu ứng di chuyển cưỡng bức do đồng đội của nó gây ra.<br><br>Kiểu giải: Giải hiệu ứng cơ bản"
+  },
+  "orb_of_corrosion": {
+   "desc": "<h1>Bị động: Corrosion</h1> Đòn đánh giảm %corruption_armor% giáp của mục tiêu, làm chậm %slow_ranged%%% (%slow_melee%%% với mục tiêu cận chiến), và giảm %heal_reduction%%% hồi máu. Kéo dài %duration% giây.",
+   "notes": [
+    "Giảm giáp không cộng dồn với món thành phần, Desolator hay Stygian Desolator.",
+    "Làm chậm và giảm hồi máu không cộng dồn với món thành phần hay Eye of Skadi."
+   ]
+  },
+  "orb_of_frost": {
+   "desc": "<h1>Bị động: Frost</h1>Đòn đánh làm chậm %slow_ranged%%% tốc độ di chuyển của mục tiêu (%slow_melee%%% với mục tiêu cận chiến), và giảm %heal_reduction%%% hồi máu. Kéo dài %duration% giây."
+  },
+  "orb_of_venom": {
+   "desc": "<h1>Bị động: Poison Attack</h1>Làm hero mục tiêu trúng độc, gây %damage% sát thương phép mỗi giây. Kéo dài %poison_duration% giây.",
+   "notes": [
+    "Không cộng dồn với món nâng cấp của nó.",
+    "Không kích hoạt với đòn đánh của ảo ảnh."
+   ]
+  },
+  "orchid": {
+   "desc": "<h1>Chủ động: Soul Burn</h1>Làm câm mục tiêu %silence_duration% giây. Khi hết câm, gây thêm sát thương phép bằng %silence_damage_percent%%% sát thương đã nhận trong lúc bị câm."
+  },
+  "overwhelming_blink": {
+   "desc": "<h1>Chủ động: Overwhelming Blink</h1> Dịch chuyển tới điểm chọn, xa tối đa %blink_range%.<br><br>Sau khi dịch chuyển, mọi địch trong bán kính %radius% nhận sát thương bằng %damage_base% + %damage_pct_instant%%% Sức mạnh của bạn, thêm %damage_pct_over_time%%% theo thời gian, và bị làm chậm %movement_slow%%% tốc độ di chuyển và %attack_slow% tốc độ đánh trong %duration% giây. <br><br>Không dùng được trong %blink_damage_cooldown% giây sau khi nhận sát thương từ hero địch hoặc Roshan.",
+   "notes": [
+    "Tự bấm lên bản thân sẽ dịch chuyển về hướng giếng nhà."
+   ]
+  },
+  "partisans_brand": {
+   "desc": "<h1>Bị động: Brand</h1> Tăng %bonus_damage_pct%%% sát thương phép lên mục tiêu do người chơi điều khiển.",
+   "notes": [
+    "Mục tiêu do người chơi điều khiển gồm hero và mọi lính do họ triệu hồi hoặc chiêu mộ."
+   ]
+  },
+  "pavise": {
+   "desc": "<h1>Chủ động: Protect</h1> Dùng lên đồng minh để tạo lá chắn chặn %absorb_amount% sát thương vật lý. Thời gian: %duration% giây."
+  },
+  "phase_boots": {
+   "desc": "<h1>Chủ động: Phase</h1> Tăng %phase_movement_speed%%% tốc độ di chuyển với hero cận chiến, %phase_movement_speed_range%%% với hero đánh xa, đi xuyên đơn vị và xoay người nhanh hơn trong %phase_duration% giây.\nTốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "phylactery": {
+   "desc": "<h1>Bị động: Empower Spell</h1>Phép chọn mục tiêu kế tiếp bạn dùng lên địch gây thêm %bonus_spell_damage% sát thương riêng và làm chậm %slow%%% trong %slow_duration% giây."
+  },
+  "pipe": {
+   "desc": "<h1>Chủ động: Barrier</h1>Tạo lá chắn chặn %barrier_block% sát thương phép cho mọi đồng minh gần đó. Kéo dài %barrier_duration% giây.<br><br>Bán kính: %barrier_radius%\n\n<h1>Bị động: Insight Aura</h1> Cho đơn vị đồng minh %magic_resistance_aura%%% kháng phép.<br><br>Bán kính: %aura_radius%",
+   "notes": [
+    "Barrier không tác dụng lên đơn vị đã nhận Barrier trong thời gian hồi chiêu của Pipe of Insight.",
+    "Cộng dồn theo kiểu nhân với các nguồn kháng phép khác."
+   ]
+  },
+  "pogo_stick": {
+   "desc": "<h1>Chủ động: Vault</h1>Bật hero về phía trước %leap_distance%. Tumbler's Toy bị vô hiệu 3 giây nếu người mang nhận sát thương từ người chơi."
+  },
+  "polliwog_charm": {
+   "desc": "<h1>Chủ động: Ribbit</h1> Tăng %regen_boost% hồi máu cho 1 đồng minh trong %duration% giây. Khi đứng trong nước, đơn vị đó còn đi nhanh hơn %water_movespeed%%%."
+  },
+  "possessed_mask": {
+   "desc": "<h1>Bị động: Lifesteal</h1>Mỗi đòn đánh hồi %lifesteal% máu cho người đánh.",
+   "notes": [
+    "Hero toàn năng (Universal) nhận 1/3 giá trị cho mỗi thuộc tính."
+   ]
+  },
+  "power_treads": {
+   "desc": "<h1>Chủ động: Đổi thuộc tính</h1>Đổi qua lại giữa +%bonus_stat% Sức mạnh, +%bonus_stat% Nhanh nhẹn hoặc +%bonus_stat% Trí tuệ.\nTốc độ di chuyển từ nhiều đôi giày không cộng dồn.",
+   "notes": [
+    "Ghép Power Treads được bằng Belt of Strength, Band of Elvenskin hoặc Robe of the Magi."
+   ]
+  },
+  "prophets_pendulum": {
+   "desc": "<h1>Bị động: Linger</h1> %delay_pct%%% sát thương phải nhận được dàn ra trong %delay_time% giây."
+  },
+  "psychic_headband": {
+   "desc": "<h1>Chủ động: Psychic Push</h1>Đẩy mục tiêu ra xa bạn %push_length%.",
+   "notes": [
+    "Không kích hoạt chặn phép hay phản phép."
+   ]
+  },
+  "quelling_blade": {
+   "desc": "<h1>Chủ động: Chặt cây</h1> Phá 1 cây được chọn. \n\n<h1>Bị động: Quell</h1> Tăng sát thương đánh lên đơn vị không phải hero thêm %damage_bonus% với hero cận chiến, %damage_bonus_ranged% với hero đánh xa.",
+   "notes": [
+    "Nhiều Quelling Blade không cộng dồn."
+   ]
+  },
+  "radiance": {
+   "desc": "<h1>Bật/tắt: Burn</h1> Khi bật, đốt địch %aura_damage% sát thương phép mỗi giây. Ảo ảnh gây %aura_damage_illusions% sát thương phép mỗi giây.<br><br>Bán kính: %aura_radius%"
+  },
+  "rapier": {
+   "desc": "<h1>Bật/tắt: Transmute</h1> Đổi qua lại giữa +%bonus_spell_amp%%% khuếch đại phép hoặc +%bonus_damage% sát thương đánh.\n\n<h1>Bị động: Everlasting</h1> <font color='#e03e2e'>Rơi ra khi chết, và không thể bị phá huỷ.</font> <br><br>Đồng đội của chủ nhặt được thì không dùng được cho tới khi trả lại cho chủ. Địch của chủ nhặt rồi bị giết thì ai nhặt cũng dùng được ngay. Courier không nhặt được Rapier rơi.",
+   "notes": [
+    "Nếu Divine Rapier rơi và bị địch của chủ cũ nhặt, nó chỉ rơi lại khi người đó chết.",
+    "Khuếch đại phép từ nhiều Rapier không cộng dồn."
+   ]
+  },
+  "rattlecage": {
+   "desc": "<h1>Bị động: Reverberate</h1> Sau khi nhận đủ %damage_threshold% sát thương từ bất kỳ nguồn nào, người mang bắn đạn vào tối đa %target_count% địch ngẫu nhiên trong bán kính %radius%, ưu tiên hero, gây %projectile_damage% sát thương vật lý và làm chậm %slow%%% tốc độ di chuyển và tốc độ đánh trong %slow_duration% giây.",
+   "notes": [
+    "Sát thương từ món này là sát thương phản lại: không hút máu được và không bị phản lại tiếp."
+   ]
+  },
+  "red_ledger": {
+   "desc": "<h1>Chủ động: Most Wanted</h1>Tạo danh sách truy nã hero. Giết hero trong danh sách được %base_gold% vàng, cộng %gold_per_level_difference% cho mỗi cấp mục tiêu cao hơn bạn. Hỗ trợ được %assist_gold_pct%%% tiền thưởng.",
+   "notes": [
+    "Tự tạo danh sách mới khi đã nhận hết tiền thưởng.",
+    "Khi hết hồi chiêu có thể bấm để thay danh sách hiện tại."
+   ]
+  },
+  "refresher": {
+   "desc": "<h1>Chủ động: Reset Cooldowns</h1>Làm mới hồi chiêu mọi kỹ năng của bạn. Dùng chung hồi chiêu với Refresher Shard. Hồi chiêu của món này chỉ chạy khi nằm trong túi đồ chính của hero."
+  },
+  "revenants_brooch": {
+   "desc": "<h1>Bị động: Ghastly Strike</h1>Mỗi đòn đánh có %crit_chance%%% cơ hội gây thêm %crit_multiplier%%% sát thương đòn đánh dưới dạng sát thương phép.",
+   "notes": [
+    "Được tính là chí mạng nên không cộng dồn với các nguồn chí mạng khác.",
+    "Không có tác dụng với công trình."
+   ]
+  },
+  "riftshadow_prism": {
+   "desc": "<h1>Chủ động: Refract</h1> Tốn %health_cost%%% máu hiện tại để tạo 1 ảo ảnh mạnh đầy máu, tồn tại 20 giây. Ảo ảnh gây %outgoing_damage%%% sát thương, nhận %incoming_damage%%% sát thương và có %illusion_effectiveness%%% hiệu lực đồ."
+  },
+  "ring_of_basilius": {
+   "desc": "<h1>Bị động: Basilius Aura</h1>Cho đồng minh %aura_mana_regen% hồi mana.<br><br>Bán kính: %aura_radius%"
+  },
+  "ristuls_devotion": {
+   "desc": "<h1>Bị động: Ristul's Aura</h1>Cho đồng minh gần đó %lifesteal_aura%%% hút máu, %spell_lifesteal_aura%%% hút máu phép, %damage_aura%%% sát thương, %mana_regen_aura% hồi mana và %armor_aura% giáp.<br><br>Bán kính: %aura_radius%",
+   "notes": [
+    "Hút máu khi đánh lính giảm còn %lifesteal_creeps_tooltip%%%."
+   ]
+  },
+  "rod_of_atos": {
+   "desc": "<h1>Chủ động: Cripple</h1>Trói chân mục tiêu %duration% giây."
+  },
+  "safety_bubble": {
+   "desc": "<h1>Bị động: Bubbled Up</h1> Hero mang có lá chắn %shield% máu chặn sát thương của địch. Lá chắn hồi đầy sau %restore_time% giây không nhận sát thương. Sát thương tự gây bỏ qua lá chắn."
+  },
+  "sange_and_yasha": {
+   "notes": [
+    "Tốc độ di chuyển từ nhiều món có gốc Yasha không cộng dồn."
+   ]
+  },
+  "satanic": {
+   "desc": "<h1>Chủ động: Unholy Rage</h1>Tăng hút máu lên %unholy_lifesteal_total_tooltip%%% trong %unholy_duration% giây. <br><br>Kiểu giải: Giải hiệu ứng cơ bản \n\n<h1>Bị động: Lifesteal</h1>Hồi máu cho người đánh theo % sát thương vật lý gây ra."
+  },
+  "seeds_of_serenity": {
+   "desc": "<h1>Chủ động: Verdurous Dale</h1> Chọn mặt đất, bán kính %radius%. Đồng minh đứng trong vùng được hồi máu bằng %aura_health_regen% + %aura_health_regen_pct%%% hồi máu của người dùng lúc thi triển. Kéo dài %duration% giây."
+  },
+  "serrated_shiv": {
+   "desc": "<h1>Bị động: Gut 'Em</h1> Đòn đánh có %proc_chance%%% cơ hội luôn trúng (True Strike) và gây thêm sát thương vật lý bằng %hp_dmg%%% máu hiện tại của mục tiêu. Với Roshan gây thêm cố định %hp_dmg_rosh%."
+  },
+  "shadow_amulet": {
+   "desc": "<h1>Chủ động: Fade</h1>Cho bạn hoặc 1 hero đồng minh tàng hình trong %fade_duration% giây. Tốc độ di chuyển trong lúc tàng hình giảm %movement_speed_reduction%%%.",
+   "notes": [
+    "Mất %fade_time% giây trong %fade_duration% giây để hero tàng hình hoàn toàn."
+   ]
+  },
+  "shawl": {
+   "notes": [
+    "Cộng dồn theo kiểu nhân với các nguồn kháng phép khác."
+   ]
+  },
+  "sheepstick": {
+   "desc": "<h1>Chủ động: Hex</h1>Biến mục tiêu thành con vật vô hại trong %sheep_duration% giây. Mục tiêu có tốc độ di chuyển cơ bản %sheep_movement_speed% và bị câm, khoá đồ và không đánh được.<br>Phá huỷ ảo ảnh ngay lập tức.",
+   "notes": [
+    "Mục tiêu có tốc độ di chuyển cơ bản %sheep_movement_speed%, nhưng hiệu ứng cho tốc độ di chuyển tối đa không bị vô hiệu."
+   ]
+  },
+  "shivas_guard": {
+   "desc": "<h1>Chủ động: Arctic Blast</h1> Phóng sóng băng gây %blast_damage% sát thương phép lên địch và làm chậm %blast_movement_speed%%% trong %blast_debuff_duration% giây.<br><br>Bán kính: %blast_radius%\n\n<h1>Bị động: Freezing Aura</h1> Giảm %aura_attack_speed% tốc độ đánh của mọi địch. <br><br>Bán kính: %aura_radius%",
+   "notes": [
+    "Sóng lan với tốc độ %blast_speed% tới tối đa %blast_radius%.",
+    "Arctic Blast di chuyển theo người dùng.",
+    "Nhiều Freezing Aura không cộng dồn.",
+    "Diện tích cộng thêm từ nhiều Chasm Stone hoặc món nâng cấp của nó không cộng dồn."
+   ]
+  },
+  "silver_edge": {
+   "desc": "<h1>Chủ động: Shadow Walk</h1>Tàng hình trong %windwalk_duration% giây, hoặc đến khi bạn đánh hay dùng phép. Khi tàng hình, bạn đi nhanh hơn %windwalk_movement_speed%%% và đi xuyên đơn vị. <br><br>Đánh để thoát tàng hình sẽ gây thêm %windwalk_bonus_damage% sát thương vật lý, vô hiệu kỹ năng bị động của mục tiêu trong %backstab_duration% giây, và giới hạn tốc độ di chuyển của nó ở %max_movement_speed%."
+  },
+  "skadi": {
+   "desc": "<h1>Bị động: Cold Attack</h1> Đòn đánh làm chậm %cold_slow_melee%%% tốc độ di chuyển nếu địch cận chiến và %cold_slow_ranged%%% nếu đánh xa. Đòn đánh còn giảm %cold_attack_slow_melee%%% tốc độ đánh và %restoration_reduction%%% hồi máu của địch. Kéo dài %cold_duration% giây."
+  },
+  "skypiercer": {
+   "desc": "<h1>Chủ động: Disarm</h1>Khiến mục tiêu không đánh được trong %disarm_duration% giây.\n\n<h1>Bị động: Riposte</h1> Khi bạn ở trong tầm %close_radius% của hero địch, Disarm hồi chiêu nhanh hơn %buff_cooldown_acceleration_pct%%%.",
+   "notes": [
+    "Ảo ảnh gần đó và hero gần đó trong sương mù vẫn kích hoạt Riposte.",
+    "Hero tàng hình gần đó không kích hoạt Riposte."
+   ]
+  },
+  "smoke_of_deceit": {
+   "desc": "<h1>Sử dụng: Disguise</h1> Cho người dùng và mọi đơn vị đồng minh do người chơi điều khiển trong bán kính %application_radius% tàng hình và +%bonus_movement_speed%%% tốc độ di chuyển trong %duration% giây. <br><br>Khi người dùng còn đang ẩn, đồng minh nào đi vào tầm %secondary_application_radius% cũng nhận hiệu ứng. Mỗi Smoke chỉ áp lên mỗi đồng minh 1 lần. <br><br>Đánh hoặc đi vào tầm %visibility_radius% của hero hay trụ địch sẽ phá tàng hình. <br><br>Tàng hình của Disguise không bị lộ bởi tầm nhìn xuyên tàng hình. <br><br>Smoke of Deceit dùng được từ ba lô và không bị hồi chiêu khi đổi vào túi đồ chính."
+  },
+  "solar_crest": {
+   "desc": "<h1>Chủ động: Shine</h1>Dùng lên đồng minh để cho họ %target_armor% giáp, %target_attack_speed% tốc độ đánh, %target_movement_speed%%% tốc độ di chuyển và lá chắn chặn %absorb_amount% sát thương vật lý. <br><br>Dùng lên bản thân thì giáp, tốc độ di chuyển và tốc độ đánh chỉ còn %self_efficacy%%% hiệu quả. <br><br>Thời gian: %duration%",
+   "notes": [
+    "Dùng chung hồi chiêu với Pavise."
+   ]
+  },
+  "soul_ring": {
+   "desc": "<h1>Chủ động: Sacrifice</h1> Tốn %AbilityHealthCost% máu để nhận tạm %mana_gain% mana. Kéo dài %duration% giây.<br><br>Nếu mana nhận được vượt quá thanh mana, phần dư thành mana đệm và được dùng trước.",
+   "notes": [
+    "Mana này không dùng hết trước khi hết thời gian thì phần dư mất."
+   ]
+  },
+  "specialists_array": {
+   "desc": "<h1>Bị động: Splitshot</h1>Đòn đánh xa có %proc_chance%%% cơ hội bắn thêm đạn vào tối đa %count% địch gần đó, tầm thêm %secondary_target_range_bonus% và trong góc %secondary_target_angle% độ phía trước. Đạn thêm gây %base_proc_dmg% + %proc_dmg_pct%%% sát thương đòn thường và không kích hoạt hiệu ứng khi trúng. Đòn chính gây %base_proc_dmg% + %proc_dmg_pct_primary_tooltip%%% sát thương đòn thường."
+  },
+  "spellslinger": {
+   "desc": "<h1>Bị động: Salvo</h1>Hoàn lại %mana_pct%%% mana đã dùng cho kỹ năng trong %duration% giây."
+  },
+  "sphere": {
+   "desc": "<h1>Bị động: Spellblock</h1>Chặn hầu hết phép chọn mục tiêu, mỗi %block_cooldown% giây 1 lần.\n\n<h1>Chủ động: Transfer Spellblock</h1>Tạm lấy Spellblock của người mang chuyển cho 1 đơn vị đồng minh trong %block_cooldown% giây.",
+   "notes": [
+    "Kỹ năng chọn mục tiêu của đồ rừng không kích hoạt Spellblock."
+   ]
+  },
+  "spirit_vessel": {
+   "desc": "<h1>Chủ động: Soul Release</h1> Dùng lên địch: mỗi giây làm mất %enemy_hp_drain%%% máu hiện tại, giảm %restoration_reduction_enemy%%% hồi máu, và gây %soul_damage_amount% sát thương mỗi giây. <br><br>Dùng lên đồng minh: cho %soul_heal_amount% hồi máu mỗi giây. <br><br>Kéo dài %duration% giây.<br><br>Nhận thêm lượt mỗi khi 1 hero địch chết trong bán kính %soul_radius% hoặc khi người dùng chết.",
+   "notes": [
+    "Vessel rỗng nhận 2 lượt.",
+    "Chỉ Spirit Vessel gần hero chết nhất được nhận lượt.",
+    "Đồng minh bị hero địch hoặc Roshan đánh thì mất hiệu ứng.",
+    "Không kích hoạt chặn phép hay phản phép."
+   ]
+  },
+  "starforge": {
+   "desc": "<h1>Chủ động: Meteor Hammer</h1> VẬN - Sau %max_duration% giây vận, gọi thiên thạch rơi sau %land_time% giây xuống vùng bán kính %impact_radius%, làm choáng địch %stun_duration% giây và gây %impact_damage_units% sát thương va chạm. Sau đó gây %burn_dps_units% sát thương mỗi giây trong %burn_duration% giây.<br><br>Đơn vị không phải công trình nhận thêm sát thương va chạm bằng %impact_damage_units_pct_health%%% máu tối đa và bị làm chậm %burn_slow%%% trong %burn_duration% giây.<br><br>Gây %building_damage_pct%%% sát thương lên công trình.\n\n<h1>Bị động: Celestial Flare</h1>Khi bất kỳ hiệu ứng khống chế nào của bạn trên địch kết thúc, địch bị đốt %burn_per_second% sát thương mỗi giây và chậm hơn %slow_pct%%% trong %passive_debuff_duration% giây.<br>Celestial Flare kích hoạt từ mọi kỹ năng và đồ của bạn.<br>Celestial Flare cộng dồn với hiệu ứng đốt của Meteor Hammer.",
+   "notes": [
+    "Celestial Flare kích hoạt sau các khống chế: choáng, Hex, thôi miên, Cyclone, khiêu khích, sợ hãi, ngủ và Banish."
+   ]
+  },
+  "stonefeather_satchel": {
+   "desc": "<h1>Bật/tắt: Transmogrify</h1> Đổi đồ trong túi giữa 1 cân Lông vũ hoặc Đá.<br><br><b>Lông vũ:</b> tăng %feather_movespeed% tốc độ di chuyển và tăng %knockback_resistance%%% quãng đường các hiệu ứng di chuyển cưỡng bức đẩy người mang.<br><br><b>Đá:</b> tăng %rocks_armor% giáp và giảm %knockback_resistance%%% quãng đường các hiệu ứng di chuyển cưỡng bức đẩy người mang."
+  },
+  "stormcrafter": {
+   "desc": "<h1>Bị động: Bottled Lightning</h1> Giật điện %max_targets% địch trong tầm %range%, gây %damage% sát thương và làm chậm %slow%%% trong %slow_duration% giây."
+  },
+  "swift_blink": {
+   "desc": "<h1>Chủ động: Swift Blink</h1> Dịch chuyển tới điểm chọn, xa tối đa %blink_range%.<br><br>Sau khi dịch chuyển, nhận %bonus_movement%%% tốc độ di chuyển (đi xuyên đơn vị) và +%bonus_agi_active% Nhanh nhẹn trong %duration% giây. <br><br>Không dùng được trong %blink_damage_cooldown% giây sau khi nhận sát thương từ hero địch hoặc Roshan.",
+   "notes": [
+    "Tự bấm lên bản thân sẽ dịch chuyển về hướng giếng nhà."
+   ]
+  },
+  "talisman_of_evasion": {
+   "notes": [
+    "Cộng dồn giảm dần với các nguồn né tránh khác."
+   ]
+  },
+  "tango": {
+   "desc": "<h1>Sử dụng: Devour</h1> Ăn 1 cây để nhận %health_regen% hồi máu trong %buff_duration% giây. Ăn cây Ironwood thì thời gian hồi gấp đôi.<br><br>Có sẵn %tooltip_charges% lượt. Dùng lên hero đồng minh để cho họ 1 Tango.<br><br>Tầm tới cây: %abilitycastrange%"
+  },
+  "tpscroll": {
+   "desc": "<h1>Sử dụng: Teleport</h1>Sau %tooltip_channel_time% giây vận, dịch chuyển bạn tới 1 công trình đồng minh được chọn. <br><br>Bấm đúp để về giếng nhà.",
+   "notes": [
+    "Nhiều hero liên tiếp dịch chuyển tới cùng chỗ thì thời gian vận của mỗi người sau tăng dần.",
+    "Kỹ năng trói chân chặn được hoặc huỷ được dịch chuyển."
+   ]
+  },
+  "tranquil_boots": {
+   "desc": "<h1>Bị động: Respite</h1> Mỗi khi bạn đánh hero hoặc bị bất kỳ đơn vị nào đánh, hồi máu cộng thêm giảm còn %broken_health_regen% và tốc độ di chuyển cộng thêm giảm còn %broken_movement_speed% trong %break_time% giây.\nTốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "travel_boots": {
+   "desc": "<h1>Nâng cấp: Town Portal Scroll</h1>Nâng cấp Town Portal Scroll: dịch chuyển tới được đơn vị, giảm hồi chiêu và không tốn lượt khi dùng. \nTốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "travel_boots_2": {
+   "desc": "<h1>Nâng cấp: Town Portal Scroll</h1>Nâng cấp Town Portal Scroll: dịch chuyển tới được đơn vị và hero, giảm hồi chiêu và thời gian vận, không tốn lượt khi dùng. \nTốc độ di chuyển từ nhiều đôi giày không cộng dồn."
+  },
+  "ultimate_scepter": {
+   "desc": "<h1>Bị động: Nâng cấp kỹ năng</h1>Nâng cấp kỹ năng tối thượng, và một số kỹ năng khác, của mọi hero."
+  },
+  "ultimate_scepter_2": {
+   "desc": "<h1>Bị động: Nâng cấp kỹ năng</h1>Nâng cấp kỹ năng tối thượng, và một số kỹ năng khác, của mọi hero."
+  },
+  "urn_of_shadows": {
+   "desc": "<h1>Chủ động: Soul Release</h1> Dùng lên đồng minh cho %soul_heal_amount% hồi máu, dùng lên địch gây %soul_damage_amount% sát thương mỗi giây.<br><br>Kéo dài %duration% giây.<br><br>Nhận thêm lượt mỗi khi 1 hero địch chết trong bán kính %soul_radius%.",
+   "notes": [
+    "Urn rỗng nhận 2 lượt.",
+    "Đồng minh bị hero địch hoặc Roshan đánh thì mất hiệu ứng.",
+    "Không kích hoạt chặn phép hay phản phép."
+   ]
+  },
+  "vanguard": {
+   "desc": "<h1>Bị động: Damage Block</h1> %block_chance%%% cơ hội chặn %block_damage_melee% sát thương đòn đánh với hero cận chiến, %block_damage_ranged% với hero đánh xa.",
+   "notes": [
+    "Nhiều nguồn chặn sát thương không cộng dồn."
+   ]
+  },
+  "veil_of_discord": {
+   "desc": "<h1>Chủ động: Spell Weakness</h1> Tung vụ nổ bán kính %debuff_radius% làm hero địch nhận thêm %spell_amp%%% sát thương phép.<br><br>Dùng được khi đang vận kỹ năng.<br><br>Thời gian: %resist_debuff_duration% giây.",
+   "notes": [
+    "Spell Weakness không cộng dồn với Spell Weakness Aura của Bloodstone."
+   ]
+  },
+  "vile_phial": {
+   "desc": "<h1>Bị động: Toxic Tincture</h1>Đánh cùng 1 địch %required_hits% lần trong %counter_duration% giây sẽ làm nó trúng độc %poison_duration% giây, giảm %heal_reduce%%% hồi máu và gây %damage_per_second% sát thương mỗi giây."
+  },
+  "vladmir": {
+   "desc": "<h1>Bị động: Vladmir's Aura</h1>Cho đồng minh gần đó %lifesteal_aura%%% hút máu, %damage_aura%%% sát thương, %mana_regen_aura% hồi mana và %armor_aura% giáp.<br><br>Bán kính: %aura_radius%",
+   "notes": [
+    "Hút máu khi đánh lính giảm còn %lifesteal_creeps_tooltip%%%."
+   ]
+  },
+  "voodoo_mask": {
+   "desc": "<h1>Bị động: Spell Lifesteal</h1>Hồi máu cho người mang theo % sát thương phép gây lên địch.",
+   "notes": [
+    "Không hồi máu từ sát thương thuần hay sát thương phản lại."
+   ]
+  },
+  "ward_observer": {
+   "desc": "<h1>Sử dụng: Cắm ward</h1>Cắm Observer Ward, một mắt tàng hình cho đội bạn tầm nhìn mặt đất bán kính %vision_range_tooltip%. Tồn tại %duration_minutes_tooltip% phút.<br><br>Giữ Ctrl để đưa 1 Observer Ward cho hero đồng minh."
+  },
+  "ward_sentry": {
+   "desc": "<h1>Sử dụng: Cắm ward</h1> Cắm Sentry Ward, một mắt tàng hình cho mọi tầm nhìn của đồng minh trong bán kính %true_sight_range% thấy được đơn vị và ward tàng hình của địch.<br>Tồn tại %duration_minutes_tooltip% phút.<br><br>Không cho tầm nhìn mặt đất.<br>Giữ Ctrl để đưa 1 Sentry Ward cho hero đồng minh."
+  },
+  "weighted_dice": {
+   "desc": "<h1>Bị động: Loaded</h1>Tăng sát thương cơ bản tối đa thêm %bonus_max_damage%. Khi tính sát thương cơ bản hoặc tiền thưởng last hit lính, giá trị được tung %roll_count% lần và lấy kết quả cao nhất."
+  },
+  "wind_lace": {
+   "desc": "Chỉ số từ nhiều Wind Lace không cộng dồn."
+  },
+  "wind_waker": {
+   "desc": "<h1>Chủ động: Cyclone</h1> Thổi 1 đơn vị lên lốc xoáy, bất tử trong %cyclone_duration% giây. Dùng được lên bản thân, địch hoặc đồng minh. Dùng lên bản thân thì có thể điều khiển lốc xoáy di chuyển với tốc độ %tornado_speed%.<br><br>Địch nhận %tooltip_drop_damage% sát thương phép khi rơi xuống.<br>Kiểu giải: Giải hiệu ứng cơ bản",
+   "notes": [
+    "Cyclone giải được một số hiệu ứng tốt và xấu.",
+    "Dùng lên bản thân thì lốc xoáy di chuyển được tới bất kỳ đâu với tốc độ 360.",
+    "Thời gian Cyclone không bị kháng trạng thái làm giảm."
+   ]
+  },
+  "witch_blade": {
+   "desc": "<h1>Bị động: Witch Blade</h1>Đòn đánh kế tiếp gây độc trong %slow_duration% giây, làm chậm %slow%%% và mỗi giây gây sát thương bằng %int_damage_multiplier% lần Trí tuệ của bạn. Đòn này luôn trúng (True Strike).",
+   "notes": [
+    "Ảo ảnh không gây Witch Blade."
+   ]
+  },
+  "yasha": {
+   "notes": [
+    "Tốc độ di chuyển từ nhiều món có gốc Yasha không cộng dồn."
+   ]
+  }
+ }
+}
