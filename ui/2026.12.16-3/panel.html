@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <!-- SỬA CHO TAURI: thêm http://ipc.localhost + http://dota-asset.localhost -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' ipc: http://ipc.localhost http://dota-asset.localhost; script-src 'self' http://dota-asset.localhost; img-src 'self' file: data: blob: http://dota-asset.localhost; media-src 'self' blob: data: http://dota-asset.localhost; style-src 'self' 'unsafe-inline' http://dota-asset.localhost; font-src 'self' http://dota-asset.localhost; object-src 'none'">
+    <!-- Gói giao diện: chạy ĐẦU TIÊN, nạp bản đã ký trong storage nếu có (ui-boot.js / ui_pack.rs) -->
+    <script src="ui-boot.js"></script>
+    <title>Dota 2 Panel</title>
+    <link rel="stylesheet" href="assets/fonts/be-vietnam-pro.css">
+    <link rel="stylesheet" href="app.css">
+    <style>
+        /* cửa sổ trong suốt: không để color-scheme tối tô nền canvas */
+        :root { color-scheme: normal; background: transparent; }
+        /* Sắp xếp vị trí: bảng TRONG SUỐT — chỉ viền nét đứt màu nhấn + nhãn tên bảng + tay nắm.
+           Độ mờ nền chỉnh được (--edit-bg = 0…0.6, Cài đặt → HUD hoặc thanh sắp xếp ở khối góc). */
+        body.overlay-body.layout-edit { background: rgb(0 0 0 / var(--edit-bg, 0)) !important; outline: 2px dashed var(--accent); outline-offset: -2px; border-radius: 12px; }
+        body.layout-edit .panel-edit-tag { background: transparent; color: var(--accent); padding: 4px 6px; text-shadow: 0 1px 3px rgb(0 0 0 / .95), 0 0 2px rgb(0 0 0 / .9);
+            /* 13/12 review: nhãn 3 bảng cùng một chỗ (góc trên-trái, cùng lề) — không theo căn giữa/đáy của bảng */
+            position: fixed; top: 8px; left: 10px; right: 28px; text-align: left; z-index: 5; }
+        /* cỡ chữ nhãn CỐ ĐỊNH (không theo cỡ chữ riêng của từng bảng) và không xuống dòng */
+        body.layout-edit .panel-edit-tag { font-size: 12px !important; line-height: 1.4; }
+        body.layout-edit .panel-edit-tag > div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        body.layout-edit .panel-edit-tag .font-semibold { font-size: 13px; }
+        body.layout-edit::after { content: ''; position: fixed; right: 6px; bottom: 6px; width: 16px; height: 16px; pointer-events: none;
+            background: radial-gradient(circle, var(--accent) 1.6px, transparent 2px) 0 0 / 5.3px 5.3px; opacity: .9; }
+        /* Nền tip (Cài đặt → HUD → Hub trong trận: settings.hubTipBg[top|bottom|left], 0–1): chỉ đổi độ trong của NỀN, chữ giữ nguyên.
+           Không đặt --tip-bg = giữ nền mặc định. Cảnh báo nguy hiểm giữ nền tối thiểu .45 để vẫn nổi. */
+        body.overlay-body.has-tipbg .toast, body.overlay-body.has-tipbg .note-card { background: rgb(6 10 20 / var(--tip-bg)); }
+        body.overlay-body.has-tipbg .toast.toast-danger { background: rgb(190 30 40 / max(var(--tip-bg), .45)); }
+        body.overlay-body.has-tipbg .sk-row { background: rgb(15 23 42 / var(--tip-bg)); }
+        body.overlay-body.has-tipbg.tipbg-clear .toast, body.overlay-body.has-tipbg.tipbg-clear .note-card { backdrop-filter: none; -webkit-backdrop-filter: none; }
+        /* Bảng trái (14/12): danh sách skill (chọn ở IRP) — icon + tên + phím / orb + hồi chiêu đếm tại chỗ */
+        /* 1920 (14/12): bảng đủ rộng (≥ ~340px, vd 384px ở 100%) thì xếp 2 cột — Invoker 10 skill không còn chiếm nửa bảng, chừa chỗ cho tip / ghi chú */
+        .sk-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 1px 4px; }
+        .sk-list[hidden] { display: none; }
+        .sk-row { display: flex; align-items: center; gap: 4px; padding: 1px 4px 1px 1px; border-radius: 5px; line-height: 1.15; background: rgb(15 23 42 / .72); font-size: calc(12px * var(--fs, 1)); color: #fff; }
+        .sk-name { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .sk-cd { min-width: 18px; text-align: right; font-variant-numeric: tabular-nums; color: var(--warn, #f59e0b); }
+        .sk-row.on-cd .spell-icon { filter: grayscale(1) brightness(.6); }
+        .sk-row.on-cd .sk-name { opacity: .6; }
+        .sk-row.locked { opacity: .35; } /* chưa nâng / thiếu orb (Invoker) */
+        /* Nhắc chừng realtime khi tập combo (irp.rs cue): bước đúng → hình bước kế nhấp nháy 1 lần; sai / chậm → rung nhẹ */
+        /* đếm ngược trong ghi chú: thanh chạy + số giây, không vẽ lại cả bảng */
+        /* tip / ghi chú dài hơn chỗ còn lại (bảng nhỏ, Windows 125–150%): co tối đa tới 90% rồi CẮT DƯỚI + mờ dần — chữ vẫn đọc được, không co xuống 7px */
+        #note.is-cut, #toasts.is-cut { overflow: hidden; -webkit-mask-image: linear-gradient(#000 calc(100% - 28px), transparent); mask-image: linear-gradient(#000 calc(100% - 28px), transparent); }
+        .note-cd { margin-top: 6px; }
+        .note-cd-row { display: flex; align-items: baseline; gap: 6px; font-size: .85em; opacity: .9; }
+        .note-cd-s { font-variant-numeric: tabular-nums; color: var(--accent); }
+        .note-cd-bar { height: 4px; border-radius: 9999px; background: color-mix(in srgb, var(--text, #fff) 18%, transparent); overflow: hidden; margin-top: 3px; }
+        .note-cd-bar > i { display: block; height: 100%; width: 100%; background: var(--accent); }
+        .note-cd.is-low .note-cd-s { color: var(--warn, #f59e0b); }
+        .note-cd.is-low .note-cd-bar > i { background: var(--warn, #f59e0b); }
+        @keyframes cue-pop { 0% { transform: scale(1); filter: brightness(1); } 40% { transform: scale(1.18); filter: brightness(1.6); } 100% { transform: scale(1); filter: brightness(1); } }
+        @keyframes cue-shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-5px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(3px); } }
+        .note-card.cue-step .note-step-ic.is-cur, .note-card.cue-done .note-steps { animation: cue-pop .35s ease-out 1; }
+        .note-card.cue-wrong .note-steps, .note-card.cue-slow .note-steps { animation: cue-shake .4s ease-in-out 1; }
+        @media (prefers-reduced-motion: reduce) { .note-card[class*="cue-"] * { animation: none !important; } }
+    </style>
+</head>
+<body class="overlay-body">
+    <!-- Bảng chữ trong suốt (trên / dưới / trái), không nhận chuột. Vị trí do tiến trình chính đặt. -->
+    <div id="panel" class="panel-root">
+        <div id="toasts" class="flex flex-col gap-2"></div>
+        <div id="note"></div>
+    </div>
+    <script src="i18n.js"></script>
+    <script src="shared.js"></script>
+    <script src="panel.js"></script>
+</body>
+</html>

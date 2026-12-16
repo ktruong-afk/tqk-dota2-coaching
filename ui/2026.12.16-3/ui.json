@@ -1,0 +1,544 @@
+{
+ "schema": 1,
+ "version": "2026.12.16-3",
+ "minCore": 1,
+ "apiCaps": [
+  "abilitiesList",
+  "aghs",
+  "aiCounter",
+  "aiDetect",
+  "aiGet",
+  "aiSetBackend",
+  "aiTest",
+  "bgClear",
+  "bgPick",
+  "captureOpen",
+  "captureStatus",
+  "coachAdvise",
+  "coachChat",
+  "coachEnemyPlan",
+  "coachSituations",
+  "comboDraft",
+  "comboDraftDiscard",
+  "comboUserDelete",
+  "comboUserExport",
+  "comboUserList",
+  "comboUserSave",
+  "comboUserSubmit",
+  "combosGet",
+  "combosItems",
+  "combosSave",
+  "communityAuth",
+  "communityBase",
+  "communityConfig",
+  "communityLogin",
+  "communityLogout",
+  "communityMine",
+  "communityPing",
+  "communityRegister",
+  "communityUpload",
+  "configRefresh",
+  "contentSize",
+  "copy",
+  "coreCall",
+  "corePluginAction",
+  "corePluginSet",
+  "corePlugins",
+  "coresCheck",
+  "coresStatus",
+  "damageProfiles",
+  "dataEnsure",
+  "dataLazyRefresh",
+  "dataSyncApply",
+  "dataSyncCheck",
+  "dataSyncDownload",
+  "dataSyncGet",
+  "dataSyncReset",
+  "dataSyncRestart",
+  "dataSyncRestartApp",
+  "detectFile",
+  "detectTest",
+  "dotaCfgRemove",
+  "dotaCfgRestore",
+  "dotaCfgSave",
+  "dotaCfgStatus",
+  "dotaLaunch",
+  "draftCounters",
+  "draftPositions",
+  "draftSuggest",
+  "editLayout",
+  "eventsAll",
+  "eventsHeroes",
+  "eventsRankChoice",
+  "exportProfile",
+  "fitMini",
+  "getContact",
+  "getSession",
+  "getSettings",
+  "gsiSetup",
+  "guideCardState",
+  "guideDraft",
+  "guideNote",
+  "guidePending",
+  "guideSaveMatch",
+  "guidesDelete",
+  "guidesExport",
+  "guidesForHero",
+  "guidesImport",
+  "guidesMine",
+  "guidesSave",
+  "guidesSetActive",
+  "guidesTemplate",
+  "heroBuild",
+  "heroCacheClear",
+  "heroPrefetch",
+  "historyCombo",
+  "historyDelete",
+  "historyGet",
+  "historyHeroStats",
+  "historyList",
+  "hotPicks",
+  "hubFocus",
+  "hubMemoryAdd",
+  "hubMemoryGet",
+  "hubOpenMain",
+  "hubTips",
+  "hubToast",
+  "hubbarFit",
+  "hubtipHide",
+  "hubtipKeep",
+  "hubtipShow",
+  "hudLayout",
+  "i18n",
+  "i18nMissing",
+  "imagesMiss",
+  "imagesMissing",
+  "importProfile",
+  "irpGet",
+  "irpSet",
+  "itemGet",
+  "itemTips",
+  "itemsList",
+  "killCalc",
+  "knowledge",
+  "loadCore",
+  "logBundle",
+  "logOpenFolder",
+  "logUpload",
+  "mcpNewToken",
+  "mcpSet",
+  "neutral",
+  "neutralPlan",
+  "nextItem",
+  "nextSkill",
+  "onAccent",
+  "onCoachSituation",
+  "onComboDraft",
+  "onComboUserChanged",
+  "onCombosChanged",
+  "onCommunityAuth",
+  "onConfigChanged",
+  "onConfigNotice",
+  "onCorePluginsUi",
+  "onDanger",
+  "onDataApplied",
+  "onDataSync",
+  "onDataUpdated",
+  "onDetectTest",
+  "onGsiGameState",
+  "onGsiHero",
+  "onGsiState",
+  "onGsiStatus",
+  "onGuideCard",
+  "onGuidesChanged",
+  "onHistoryChanged",
+  "onHubCfg",
+  "onHubKey",
+  "onHubtip",
+  "onHubtipHidden",
+  "onHudClear",
+  "onHudNote",
+  "onHudSkills",
+  "onHudToast",
+  "onI18n",
+  "onImagesDone",
+  "onIrp",
+  "onLayoutEdit",
+  "onLayoutState",
+  "onNavGo",
+  "onNotesHidden",
+  "onPanelOpacity",
+  "onPerfMode",
+  "onProfilesChanged",
+  "onServerChanged",
+  "onSession",
+  "onTrainingProgress",
+  "onUpdate",
+  "onVision",
+  "onVoiceConfig",
+  "onVoiceSay",
+  "onWinResized",
+  "openExternal",
+  "openSamples",
+  "openScreen",
+  "panelDragEnd",
+  "panelDragStart",
+  "panelState",
+  "panelTipLog",
+  "patchChanges",
+  "pluginsList",
+  "profilesCreate",
+  "profilesGet",
+  "profilesRemove",
+  "profilesSwitch",
+  "profilesUpdate",
+  "remoteConfig",
+  "resetHudPositions",
+  "rosterConfirm",
+  "rulesGet",
+  "saveHudLayout",
+  "saveSettings",
+  "serversCheck",
+  "serversStatus",
+  "setNotes",
+  "setWindowMode",
+  "setZoom",
+  "skillsCatalog",
+  "skillsSelect",
+  "skillsState",
+  "steamApply",
+  "steamStatus",
+  "testHud",
+  "tips",
+  "tipsReload",
+  "tipsStatus",
+  "toggleNotes",
+  "trainingDrillManual",
+  "trainingLesson",
+  "trainingProgress",
+  "trainingQuizSave",
+  "uiApply",
+  "uiCheck",
+  "uiNoticeClear",
+  "uiReset",
+  "uiStatus",
+  "updateCheck",
+  "updateDownload",
+  "updateGet",
+  "updateInstall",
+  "updateSession",
+  "voiceContribProgress",
+  "voiceContribRenderMissing",
+  "voiceContribStatus",
+  "voiceContribStop",
+  "voiceContribUpload",
+  "voiceGet",
+  "voiceLexicon",
+  "voiceNormalize",
+  "voicePackStatus",
+  "voiceSave",
+  "voiceTest",
+  "voiceTts",
+  "voiceVieneuStatus",
+  "voiceVoices"
+ ],
+ "createdAt": "2026-12-16T15:46:18.029Z",
+ "files": {
+  "ai-counter.css": {
+   "sha256": "77137df055ba142b5864de2f0119347d1b24cc3d1d6b5ffcc703665801a4e365",
+   "size": 9129
+  },
+  "ai-counter.js": {
+   "sha256": "980cf2c0c38064d8606685718a2c2b725efd51303bccebd6a69140cece555b19",
+   "size": 38983
+  },
+  "ai-settings.js": {
+   "sha256": "428a64c0914881cd14a2b05fb637c9cdc708481ec56f89364070ceaeba1ff250",
+   "size": 7273
+  },
+  "anim.css": {
+   "sha256": "3db7ab61a81466df46fe972300e3bb448bdab430077870e288e6137d963db43f",
+   "size": 4704
+  },
+  "app.css": {
+   "sha256": "03930f751d0d3292e0c49c45f52e94e6b101a17dc4e49b575883c3b05b935c1b",
+   "size": 75473
+  },
+  "assets/bg/default.jpg": {
+   "sha256": "d39334210cc79bd8dd840ddea7e5282c6f03092f8c8e41790f86ff278336c2e8",
+   "size": 162784
+  },
+  "assets/fonts/be-vietnam-pro.css": {
+   "sha256": "60851538a3e2fba01ed293926b5291a80f95019d44e19b99308cc7f606432674",
+   "size": 5126
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-400-normal.woff2": {
+   "sha256": "cefd95a324be2eaf3e23aff008a33cb029872f266d785204fd2f2eaac2abb0d3",
+   "size": 21276
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-500-normal.woff2": {
+   "sha256": "b40e4c8545842cf1f409821bba82666eb9f98589e206082e7a94c61608be2e93",
+   "size": 21976
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-600-normal.woff2": {
+   "sha256": "136998431df364d059b40ec4ed821fd193437096011f88c8676b5a27274a34ed",
+   "size": 22052
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-700-normal.woff2": {
+   "sha256": "6ed20761ae0472f8f1ce186f64739c41787db04c881d5ba0530027dc4eddf4b6",
+   "size": 22216
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-ext-400-normal.woff2": {
+   "sha256": "c481d1798fd5d657632f9e32c5489b729653d141f33570e4bbc2cfcb7c4cf5ea",
+   "size": 12928
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-ext-500-normal.woff2": {
+   "sha256": "584c50c34e0b6ff98b7614a7d4248720c57865329469f3e27f8186252da11b88",
+   "size": 13528
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-ext-600-normal.woff2": {
+   "sha256": "1d37ca4a523cdd1e35b14adbaa0b0d238dc6a057ac3c4aa77ecb9ce534bae475",
+   "size": 13612
+  },
+  "assets/fonts/files/be-vietnam-pro-latin-ext-700-normal.woff2": {
+   "sha256": "2a11d0d40a69fb7d3865463ad254fa393840b7d25c8207d60af3dc61f2235304",
+   "size": 13776
+  },
+  "assets/fonts/files/be-vietnam-pro-vietnamese-400-normal.woff2": {
+   "sha256": "a1a7de622e4266ff7d5fdef40712c3aa9fa0a7b1213219b4b172b41c62e9fd5a",
+   "size": 11484
+  },
+  "assets/fonts/files/be-vietnam-pro-vietnamese-500-normal.woff2": {
+   "sha256": "2ddb42e4f4368ac852f8b70f35ab0d07df9243f26112ced3e9baada0519adee3",
+   "size": 12140
+  },
+  "assets/fonts/files/be-vietnam-pro-vietnamese-600-normal.woff2": {
+   "sha256": "86dbbb4b20a5ae31c479f1aff09532034340c87239ac2bb183b152c697755227",
+   "size": 12160
+  },
+  "assets/fonts/files/be-vietnam-pro-vietnamese-700-normal.woff2": {
+   "sha256": "390d020c9aa37584d7b389dde664d6d8e202013d0d5b13ba6d2297d6f1865f6b",
+   "size": 12428
+  },
+  "assets/fonts/files/open-sans-vietnamese-400-normal.woff2": {
+   "sha256": "0b81cc8358f236821ada286c94726c7febc9cad8bd4f59fb39c515956b644e99",
+   "size": 8572
+  },
+  "assets/fonts/files/open-sans-vietnamese-500-normal.woff2": {
+   "sha256": "78a72c4b4fa2700e87f34311c302b8ecd6818878ceac716c7fd96db388ffcae0",
+   "size": 8596
+  },
+  "assets/fonts/files/open-sans-vietnamese-600-normal.woff2": {
+   "sha256": "7113476b5745202c9f6612fa35b66a677c25df7a262b0f4c399431f9b08b1e14",
+   "size": 8596
+  },
+  "assets/fonts/files/open-sans-vietnamese-700-normal.woff2": {
+   "sha256": "63a00812a85a33f0583806e47c4add3dc16901756f7e7963d6865225a0a504c4",
+   "size": 8496
+  },
+  "assets/fonts/files/roboto-vietnamese-400-normal.woff2": {
+   "sha256": "666d5c2b0e7ef0cc2c46675b88b5867ccb5cc6ec89a52b8da94caa68a6bf8d13",
+   "size": 5796
+  },
+  "assets/fonts/files/roboto-vietnamese-500-normal.woff2": {
+   "sha256": "9b2da7c38d34ace18801291959a5fc03c369f5bd2aea33cb488da61d9f39ff2f",
+   "size": 5864
+  },
+  "assets/fonts/files/roboto-vietnamese-700-normal.woff2": {
+   "sha256": "da86283c34030c89397605c7e7e43c3e9a649287087b5afed839332c87be3761",
+   "size": 5708
+  },
+  "assets/gsap.min.js": {
+   "sha256": "28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087",
+   "size": 72214
+  },
+  "assets/logo/logo-1024.png": {
+   "sha256": "b30d84e6a7606ba73bea68dc44cb7fa0b3f83c26f56681ff7b7832fe63977e43",
+   "size": 350731
+  },
+  "assets/logo/logo-128.png": {
+   "sha256": "6f0b3e189646529d9c38ca6701e75bfb859f575a40583fdac5eaa47878a139b7",
+   "size": 15605
+  },
+  "assets/logo/logo-16.png": {
+   "sha256": "6a25643461bab2209848b4964dd567a36d7aef31a841c5d88e79b225d8e77198",
+   "size": 813
+  },
+  "assets/logo/logo-24.png": {
+   "sha256": "b69a7a8ea3535aa1ab8b4bc67e58fffce8880b5b8738050daa216ae1f2e844c9",
+   "size": 1445
+  },
+  "assets/logo/logo-256.png": {
+   "sha256": "e9de480eb73268c1eb92ac0921d4ef45f27271ec0b02d479fedf322013848046",
+   "size": 46270
+  },
+  "assets/logo/logo-32.png": {
+   "sha256": "e7e34338049f777197afc3887e50031e83d38426f334af21e659858f334f2406",
+   "size": 2195
+  },
+  "assets/logo/logo-48.png": {
+   "sha256": "625b73f72d32529fb5093b2734f18f241d7c4ea62f709e9044f93c1d177fc6e4",
+   "size": 3762
+  },
+  "assets/logo/logo-512.png": {
+   "sha256": "0d7743a9e12a4f7d0a52166eaac30e3aa8020be1002801d170630e0fe9c8b65a",
+   "size": 149446
+  },
+  "assets/logo/logo-64.png": {
+   "sha256": "15fb92ac16f758a5ca5840378937c8fb8e47fb137d5d2a6eec05e64a716ab979",
+   "size": 5790
+  },
+  "assets/logo/logo.ico": {
+   "sha256": "7a74b1c4e88f0d1ffb5c576ca29d6dd13d0d4b143895b4d1473fe78c5cc5f212",
+   "size": 75998
+  },
+  "assets/logo/logo.svg": {
+   "sha256": "8b60c42e203e17b2c99d43e5fca3b2aab970f4071c69ea837cfa8fce2e204de0",
+   "size": 1599
+  },
+  "bg.js": {
+   "sha256": "080dfa4c772c35f3ac3f8638d3abd49413403b22b1d0eff288f6fab56ae4d072",
+   "size": 10498
+  },
+  "combo-history.js": {
+   "sha256": "696629a602df4a0f7a662eacc35a1a8723efbb9fd5c3fd49204960cb1ddd3134",
+   "size": 33310
+  },
+  "combo-rec.js": {
+   "sha256": "652b10f2ee58f0a5ea70892ce0597d9f379d6e9d436cdfdaf97ee9e07c5d95f2",
+   "size": 14778
+  },
+  "fx.js": {
+   "sha256": "3523c9ec321de6ae4a3a7a85d8ee93d840c67a0ec6b66b221bbf3afc44ce85fa",
+   "size": 5991
+  },
+  "guides.js": {
+   "sha256": "c769a7c6221dbf1680d944b9a228500bdea7ccb45f84f03aa05a2fe07d0e4bef",
+   "size": 44503
+  },
+  "hub-icons.js": {
+   "sha256": "03a2dbcf59ff3404952946b628341d527f318603c166dcc93e436607d2685fed",
+   "size": 6608
+  },
+  "hub-settings.js": {
+   "sha256": "ab58069f55874eaa64d1df8a9cdf383059c94228ded1286b2f395a7023f8c4d9",
+   "size": 18374
+  },
+  "hubbar.html": {
+   "sha256": "9d01bf1a61205b2cbdbf57eefe12dacbc9637dd5f27b49df99232038b50d5e69",
+   "size": 7417
+  },
+  "hubbar.js": {
+   "sha256": "49e3aa075addee217166b9d0ffe068338ad50694ef7ad7c5797298c5143f7303",
+   "size": 12709
+  },
+  "hubtip.html": {
+   "sha256": "307039566de2e7eac377901beb4bd9ee8cc47da6f6ad773d138a118ea9163e5d",
+   "size": 2910
+  },
+  "hubtip.js": {
+   "sha256": "4b9cb79387df4c60b49f6f2518bcc13a4947434c6fbc9d2eb5a99869e23b0d54",
+   "size": 3226
+  },
+  "i18n.js": {
+   "sha256": "8fd50a5438e6662b00ad86f172f7539870358c20811379676c8f90bd8a9a7b44",
+   "size": 3610
+  },
+  "icons.js": {
+   "sha256": "a7cd8f77a6de542cf52b7958ad3edcf4714cfe7f70838244cc45aa7b49f791b1",
+   "size": 16357
+  },
+  "index.html": {
+   "sha256": "dbd3085002655747b2b5deb825622f400befffdaaaa3534b7ae3b0fcdc978d64",
+   "size": 67844
+  },
+  "item-vi.js": {
+   "sha256": "9a80e61c4f06ea1857a98c5567141909b1c4629360997416d60ad13e371480ee",
+   "size": 1998
+  },
+  "items.js": {
+   "sha256": "41c2296e41b0fc0a4e551c5dbfcaf144d154267e90db5ffffca8a71a610122c3",
+   "size": 12824
+  },
+  "itemtip.js": {
+   "sha256": "9f64ae1c612b2b845d8353ec24f08735090cfa0b2d60e75e22ea9cacb56d0fd1",
+   "size": 20148
+  },
+  "locales/en.json": {
+   "sha256": "eebee176dfcd321ddeb9c246efe73433cf85f6df30a715e44447a10333a0e18c",
+   "size": 98383
+  },
+  "locales/vi.json": {
+   "sha256": "2533da8030bd1eab3b48fab2e7616581d2bc38094cd19e5c23f867af01c4a2c2",
+   "size": 109953
+  },
+  "mini.html": {
+   "sha256": "18e4ec57b3f7171cd5e735e5d4b18a2ffde1681b4ce341b3fc92f062e26795fc",
+   "size": 27324
+  },
+  "mini.js": {
+   "sha256": "c2606a42fe8c8aea197c32c5ba002f6262965f81b184b4eb665552e60bc2182a",
+   "size": 83285
+  },
+  "netpanel.js": {
+   "sha256": "b609f6c454ffe50cb4b3cb7388c19eb562954f96a24c2d984069b7e1aa3b3d03",
+   "size": 7168
+  },
+  "onboarding.js": {
+   "sha256": "eac76c086579cfa6b37b1fb48bc8ad41aa5be0017356e127c84d684a12c58a63",
+   "size": 15973
+  },
+  "panel.html": {
+   "sha256": "c6dc0342204487c62aac47a4aa1f8cbdcd0640aa82a5a26944360085fd69ccd8",
+   "size": 7012
+  },
+  "panel.js": {
+   "sha256": "062f1385884c0f7a40a6ea8e044bc6ab9fc7c2a67862cba4f0d24051b4e4a22f",
+   "size": 18909
+  },
+  "patch.js": {
+   "sha256": "f93e532ccaa0f546254b8cd94d5dbe5282afc3fd894bd0aa47bacbc3600be910",
+   "size": 5954
+  },
+  "plugins-settings.js": {
+   "sha256": "9f7aeb69d9a1e135ccc95f8386018bf5ef8c45f44109b833413b0576f80c05a1",
+   "size": 4754
+  },
+  "prompt.js": {
+   "sha256": "6814c381b111504d860d3d0109dbbcd28bfc124d1a9c72bb84177661128e61f7",
+   "size": 35694
+  },
+  "renderer.js": {
+   "sha256": "914ec222182d7f8e7a13eb5be928c6fcd104f96b0b038d13490a9772a9ea2689",
+   "size": 237995
+  },
+  "shared.js": {
+   "sha256": "e10c9e73de51a932543e54fc5f0cf5fa2f99946b7fb429690650cd14e3cc445d",
+   "size": 21349
+  },
+  "tips-settings.js": {
+   "sha256": "caa5412e80425b4264071687f14d7a4bae39df0ad7c6f2ae23cd309b188138d0",
+   "size": 7319
+  },
+  "training.js": {
+   "sha256": "5bd02e931e2a7c096d9accc3c7c8f2ff0696f4638d76a72180fa937ac9d1b997",
+   "size": 33037
+  },
+  "ui-boot.js": {
+   "sha256": "203445e6576dc47c3a469f2dc0128d6a1df3c8f99172d31c2818ca26d95afc68",
+   "size": 3893
+  },
+  "update-all.js": {
+   "sha256": "6d6c974817e04392cbb2f734334713e2775427c967e755cd76cc95fde36c2829",
+   "size": 19243
+  },
+  "ux.css": {
+   "sha256": "11ed819fabe5da2a9fce7607969e89d91bb31720f120fe86b503fb6e919373ab",
+   "size": 41429
+  },
+  "voice.js": {
+   "sha256": "5c685ee3ecf8a7b96538cdda6de7bda22150fb466f3dfa127f7d9e31cd740ccd",
+   "size": 4937
+  }
+ }
+}
