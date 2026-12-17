@@ -1,0 +1,15 @@
+{
+  "t.title": "Aghanim's Scepter / Shard: how to use",
+  "s.tips": "Explain the upgrade when you get Scepter / Shard",
+  "s.remind": "Remind when a new skill hasn't been used",
+  "s.voice": "Read reminders aloud",
+  "k.scepter": "Scepter",
+  "k.shard": "Shard",
+  "k.blessing": "Scepter (Blessing)",
+  "tip.new": "{kind}: new skill {name}{key}",
+  "tip.newMany": "{kind}: new skill {name}{key} (+{n})",
+  "tip.up": "{kind} upgrades {name}{key}",
+  "tip.upMany": "{kind} upgrades {name}{key} (+{n})",
+  "tip.remind": "{name}{key} not used yet — new skill from {kind}",
+  "tip.unknownNew": "{kind}: new skill {name}{key}"
+}

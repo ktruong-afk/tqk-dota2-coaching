@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "id": "agha-tips",
+ "version": "1.0.0",
+ "minHost": 2,
+ "load": [
+  "main.js"
+ ],
+ "hotSwap": true,
+ "createdAt": "2026-12-17T04:19:17.602Z",
+ "files": {
+  "main.js": {
+   "sha256": "33dcc291861b6dacae6fa38ec370378de065e55536046ba6ca5d56dfadfe2480",
+   "size": 17623
+  },
+  "locale-vi.json": {
+   "sha256": "5d5f4ed9abdbdf3bb216e76484cb8a3c9b8191e519075056bc4944b96fbc87ca",
+   "size": 645
+  },
+  "locale-en.json": {
+   "sha256": "04723b22449f0523606cfb471f2c5a2d49d5a5f08fc494acb88983ba189ec28a",
+   "size": 625
+  }
+ },
+ "title": "t.title",
+ "subscribe": [
+  "gsi",
+  "matchStart",
+  "matchEnd"
+ ],
+ "settings": [
+  {
+   "key": "tips",
+   "type": "bool",
+   "label": "s.tips",
+   "default": true
+  },
+  {
+   "key": "remind",
+   "type": "bool",
+   "label": "s.remind",
+   "default": true
+  },
+  {
+   "key": "voice",
+   "type": "bool",
+   "label": "s.voice",
+   "default": false
+  }
+ ],
+ "gsiEveryMs": 1000
+}

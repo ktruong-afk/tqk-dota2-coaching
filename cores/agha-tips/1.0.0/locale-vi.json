@@ -1,0 +1,15 @@
+{
+  "t.title": "Gậy xanh / Shard: cách dùng",
+  "s.tips": "Nhắc cách dùng khi vừa có gậy xanh / Shard",
+  "s.remind": "Nhắc khi có skill mới mà chưa dùng",
+  "s.voice": "Đọc to lời nhắc",
+  "k.scepter": "Gậy xanh",
+  "k.shard": "Shard",
+  "k.blessing": "Gậy xanh (Blessing)",
+  "tip.new": "{kind}: có skill mới {name}{key}",
+  "tip.newMany": "{kind}: có skill mới {name}{key} (+{n})",
+  "tip.up": "{kind} nâng {name}{key}",
+  "tip.upMany": "{kind} nâng {name}{key} (+{n})",
+  "tip.remind": "Chưa dùng {name}{key} — skill mới từ {kind}",
+  "tip.unknownNew": "{kind}: có skill mới {name}{key}"
+}

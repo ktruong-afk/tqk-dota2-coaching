@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "match-analytics",
+ "version": "1.0.0",
+ "minHost": 2,
+ "load": [
+  "analyze.js",
+  "main.js"
+ ],
+ "hotSwap": false,
+ "createdAt": "2026-12-17T04:19:18.367Z",
+ "files": {
+  "analyze.js": {
+   "sha256": "4e42072cf8103aef673a654d7537cff22ec68ebf93473bb9a1cd9c4a198db737",
+   "size": 21172
+  },
+  "main.js": {
+   "sha256": "53e6708bcdbeb6b5c1f11fb9be661bf14ebb649543268850ab833cb97cc48cb0",
+   "size": 13795
+  }
+ },
+ "title": "Xem lại trận: skill / đồ đã dùng, combo, mỗi lần chết, farm",
+ "subscribe": [
+  "gsi",
+  "matchEnd"
+ ],
+ "gsiEveryMs": 200
+}
