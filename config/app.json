@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "app": {
     "version": "0.4.0",
-    "sha256": "5e41639e211b7e74412a3b6a7de0ccceaa2cf86b0d187081ff949b0ef21baf6b"
+    "sha256": "dfcb83cbca989a8777eafd8163dd75a5a3f229aaacd79c0db149d7d64c60cdf8"
   },
   "community": {
     "base": "https://dota2coach.site",
@@ -17,7 +17,7 @@
     ]
   },
   "links": {
-    "download": "https://github.com/ktruong-afk/tqk-dota2-coaching/releases/download/app-v0.4.0/Dota2Coaching-0.4.0-2026-12-16.zip",
+    "download": "https://github.com/ktruong-afk/tqk-dota2-coaching/releases/download/app-v0.4.0/Dota2Coaching-0.4.0-2026-12-17.zip",
     "downloadAi": "https://github.com/ktruong-afk/tqk-dota2-coaching/releases/download/app-v0.4.0/DotaCoachAI-0.1.0.zip",
     "website": "https://dota2coach.site",
     "account": "https://dota2coach.site/account.html",
