@@ -3,7 +3,7 @@
 Dữ liệu soạn sẵn mà app **Dota 2 Coaching** tự kiểm và tải về (Cài đặt → Dữ liệu & cập nhật).
 App chỉ tải file có mã SHA-256 khác bản đang dùng, kiểm mã băm từng file và áp dụng khi mở lại app.
 
-- Phiên bản dữ liệu: **2026.12.16-4** · patch Dota **7.42**
+- Phiên bản dữ liệu: **2026.12.17-1** · patch Dota **7.42**
 - Danh sách file + mã băm: [`manifest.json`](manifest.json) (do `tools/publish-data.js` trong mã nguồn app tạo — **không sửa tay**)
 - Cấu hình từ xa của app: [`config/app.json`](config/app.json) (xem `config/README.md`)
 
@@ -11,7 +11,7 @@ App chỉ tải file có mã SHA-256 khác bản đang dùng, kiểm mã băm t�
 |---|---|---|
 | `hero-bundles/` | 128 | Dữ liệu từng hero gộp sẵn (crawl, tips, bài luyện, kiến thức, ghi chú tay, matchup, đồ, mốc giờ, patch) — nguồn duy nhất cho dữ liệu theo hero |
 | `game/` | 9 | Dữ liệu game theo build (hero, skill, đồ, neutral, convars) từ GameTracking-Dota2 |
-| `knowledge/` | 151 | Kiến thức tự soạn dùng chung: luật đồ, đồ rừng/ngọc, mốc giờ, lane, thay đổi patch, tips chung |
+| `knowledge/` | 155 | Kiến thức tự soạn dùng chung: luật đồ, đồ rừng/ngọc, mốc giờ, lane, thay đổi patch, tips chung |
 | `coach/` | 6 | Dữ liệu engine coach dùng chung (data_v2) |
 | `crawl/` | 17 | Số liệu tổng hợp dùng chung (meta theo bậc/patch, role inference) |
 | `patches/` | 35 | Ghi chú từng patch (OpenDota) |

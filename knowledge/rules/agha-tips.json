@@ -1,0 +1,28 @@
+{
+  "_note": "Core agha-tips (gậy xanh / Shard): remindAfterSec = số giây kỹ năng MỚI đã sẵn sàng (đủ mana, hết hồi, còn sống, không bị khống chế) mà chưa dùng thì nhắc; repeatSec = giãn cách giữa 2 lần nhắc; maxReminders = tối đa số lần nhắc / kỹ năng / trận; waitPackets = số gói GSI chờ kỹ năng mới hiện trên thanh (để biết phím); lowHpPct = máu dưới mức này không nhắc; ttl = giây hiện tip; lineMax = độ dài tối đa 1 dòng. modes.demo / modes.event ghi đè cho Hero Demo / event. panelCaptionSec = bảng skill trái hiện dòng cách dùng dưới kỹ năng gậy xanh / Shard bao lâu sau khi có.",
+  "schema": 1,
+  "remindAfterSec": 60,
+  "repeatSec": 180,
+  "maxReminders": 2,
+  "waitPackets": 3,
+  "lowHpPct": 25,
+  "ttl": 14,
+  "lineMax": 90,
+  "panelCaptionSec": 180,
+  "demoCustomContains": [
+    "hero_demo"
+  ],
+  "eventCustomContains": [
+    "dark_carnival"
+  ],
+  "modes": {
+    "demo": {
+      "remindAfterSec": 30,
+      "repeatSec": 90
+    },
+    "event": {
+      "remindAfterSec": 45,
+      "repeatSec": 120
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2026.12.16-4",
+  "version": "2026.12.17-1",
   "patch": "7.42",
-  "createdAt": "2026-12-16T17:39:41.182Z",
+  "createdAt": "2026-12-17T04:19:28.304Z",
   "packs": {
     "hero-bundles": {
       "files": {
@@ -562,6 +562,14 @@
     },
     "knowledge": {
       "files": {
+        "aghanim-use-overrides.json": {
+          "sha256": "9c4583d22d40b0d7a1357a56a92da04580b4a6bede94b7e9dea949775f5356fb",
+          "size": 14443
+        },
+        "aghanim-use.json": {
+          "sha256": "4618af4e5fe1a2140ae8f2003c660cc78da6a1e245496de147c81a62a6a69a48",
+          "size": 135592
+        },
         "aghanim-vi.json": {
           "sha256": "6d8aae677bea1210e1d007a0e6b262d7b7c5a28e08050f049dafdd80c24cfb7e",
           "size": 150225
@@ -1046,6 +1054,10 @@
           "sha256": "454e8f13ed585ef1c22a26610d7e295a23a8672a44eef7a164d063b6d36b760c",
           "size": 44164
         },
+        "rules/agha-tips.json": {
+          "sha256": "528fafd3b284883fcbe4849a0f96ffca5296fca92d0caeeb7d2c638f229a849b",
+          "size": 1143
+        },
         "rules/ai-counter.json": {
           "sha256": "7f31454b07fe043cfc5ca955a2a1d60e01c1c0c1bd73be38d2533229d21d75a4",
           "size": 20437
@@ -1081,6 +1093,10 @@
         "rules/manual-timers.json": {
           "sha256": "1f24f899aa427e969db5460e4ad72f1e9a869e2f346ea418c64dac629bd0c187",
           "size": 473
+        },
+        "rules/match-analytics.json": {
+          "sha256": "0fa4667c425780b50f7aeffe4b0a498ba6aa24168047515f6d61dae71ddfcb61",
+          "size": 4292
         },
         "rules/modes.json": {
           "sha256": "9e53a64fba68a7e1e1131b4d438606cfee16847c8ad9c01573c7eae8b6e5aca4",
@@ -1535,12 +1551,12 @@
     "locales": {
       "files": {
         "en.json": {
-          "sha256": "26c007a971c4e1e973d832dedd46dac38977841aad925244199891b3a2a2a8e9",
-          "size": 97182
+          "sha256": "faae8b245c9264db1c6b7ef767e1eaa2c1b08081c9441aeb81b1d2a9af7422ec",
+          "size": 100718
         },
         "vi.json": {
-          "sha256": "925974c750054584bcbb593f169da17477cb0aa11fd4dfac4e2e6cfd2cc5bd4d",
-          "size": 108822
+          "sha256": "b68e6a35429eff97af57bc2c8a1ea8c2e34149e8621efee5b1384e99e5dcea3d",
+          "size": 112889
         }
       }
     },

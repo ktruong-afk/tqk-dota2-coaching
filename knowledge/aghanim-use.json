@@ -1,0 +1,5988 @@
+{
+ "_note": "Sinh bởi tools/crawl/aghanim-use.js từ knowledge/aghanim.json + abilities.json + aghanim-use-overrides.json. vi/en = chú thích cách dùng ngắn (dùng lên ai · hiệu ứng chính · khi nào). heroes.<hero>.<kind>.tip = câu soạn tay thay cho câu tự sinh (hero đặc biệt). remind = nhắc nếu có mà chưa dùng.",
+ "schema": 1,
+ "build": 6980,
+ "patch": "7.42",
+ "abilities": {
+  "abaddon_death_coil": {
+   "hero": "abaddon",
+   "name": "Mist Coil",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy or ally · damage · fights and farming",
+   "remind": false
+  },
+  "abaddon_aphotic_shield": {
+   "hero": "abaddon",
+   "name": "Aphotic Shield",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · khiên chặn sát thương, gây sát thương · cứu mình / đồng đội",
+   "en": "Cast on an ally · shield, damage · save yourself or allies",
+   "remind": false
+  },
+  "abyssal_underlord_dark_portal": {
+   "hero": "abyssal_underlord",
+   "name": "Fiend's Gate",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · đẩy lùi · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · knockback · catch or start fights",
+   "remind": false
+  },
+  "abyssal_underlord_firestorm": {
+   "hero": "abyssal_underlord",
+   "name": "Firestorm",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "alchemist_goblins_greed": {
+   "hero": "alchemist",
+   "name": "Greevil's Greed",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "alchemist_berserk_potion": {
+   "hero": "alchemist",
+   "name": "Berserk Potion",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Ném lên đồng minh · giải hiệu ứng, hồi máu, tăng tốc · cứu đồng đội bị khống chế",
+   "en": "Cast on an ally · heal, dispel · save yourself or allies",
+   "remind": true
+  },
+  "ancient_apparition_bone_chill": {
+   "hero": "ancient_apparition",
+   "name": "Bone Chill",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "ancient_apparition_chilling_touch": {
+   "hero": "ancient_apparition",
+   "name": "Chilling Touch",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "ancient_apparition_ice_blast": {
+   "hero": "ancient_apparition",
+   "name": "Ice Blast",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "antimage_blink": {
+   "hero": "antimage",
+   "name": "Blink",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · giải hiệu ứng · cứu mình / đồng đội",
+   "en": "Target an area with enemies · dispel · save yourself or allies",
+   "remind": false
+  },
+  "antimage_mana_break": {
+   "hero": "antimage",
+   "name": "Mana Break",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "antimage_counterspell": {
+   "hero": "antimage",
+   "name": "Counterspell",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "arc_warden_flux": {
+   "hero": "arc_warden",
+   "name": "Flux",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · câm lặng, gây sát thương · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · silence, damage · catch or start fights",
+   "remind": false
+  },
+  "arc_warden_tempest_double": {
+   "hero": "arc_warden",
+   "name": "Tempest Double",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "axe_counter_helix": {
+   "hero": "axe",
+   "name": "Counter Helix",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "axe_battle_hunger": {
+   "hero": "axe",
+   "name": "Battle Hunger",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "axe_berserkers_call": {
+   "hero": "axe",
+   "name": "Berserker's Call",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "bane_fiends_grip": {
+   "hero": "bane",
+   "name": "Fiend's Grip",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch (vận, đứng yên) · tạo ảo ảnh, gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero (channelled) · illusions, damage · fights and farming",
+   "remind": false
+  },
+  "bane_brain_sap": {
+   "hero": "bane",
+   "name": "Brain Sap",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "batrider_flaming_lasso": {
+   "hero": "batrider",
+   "name": "Flaming Lasso",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · kéo địch, đẩy lùi · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · pull, knockback · catch or start fights",
+   "remind": false
+  },
+  "batrider_sticky_napalm": {
+   "hero": "batrider",
+   "name": "Sticky Napalm",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "beastmaster_drums_of_slom": {
+   "hero": "beastmaster",
+   "name": "Drums of Slom",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu, đẩy lùi",
+   "en": "Passive, works on its own · heal, knockback",
+   "remind": false
+  },
+  "beastmaster_summon_thunderhide": {
+   "hero": "beastmaster",
+   "name": "Summon Ancient Thunderhide",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm gọi Thunderhide · đập đất làm chậm, tăng sát thương cả đội · giao tranh, đẩy trụ",
+   "en": "Press to cast · slow, summon · catch or start fights",
+   "remind": true
+  },
+  "beastmaster_summon_raptor": {
+   "hero": "beastmaster",
+   "name": "Summon Raptors",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gọi đơn vị · giao tranh, dọn lính",
+   "en": "Press to cast · summon · fights and farming",
+   "remind": false
+  },
+  "beastmaster_wild_axes": {
+   "hero": "beastmaster",
+   "name": "Wild Axes",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "bloodseeker_rupture": {
+   "hero": "bloodseeker",
+   "name": "Rupture",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · damage · fights and farming",
+   "remind": false
+  },
+  "bloodseeker_blood_mist": {
+   "hero": "bloodseeker",
+   "name": "Blood Mist",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bật lúc giao tranh · tự mất máu, làm chậm và đốt địch quanh mình · tắt khi đi farm",
+   "en": "Toggle · slow, heal · catch or start fights",
+   "remind": true
+  },
+  "bloodseeker_bloodrage": {
+   "hero": "bloodseeker",
+   "name": "Bloodrage",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "bounty_hunter_shuriken_toss": {
+   "hero": "bounty_hunter",
+   "name": "Shuriken Toss",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "bounty_hunter_wind_walk_ally": {
+   "hero": "bounty_hunter",
+   "name": "Friendly Shadow",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · cho tàng hình · cứu đồng đội đang bị đuổi, áp sát bất ngờ",
+   "en": "Cast on an ally · invisibility · engage or escape",
+   "remind": true
+  },
+  "brewmaster_primal_split": {
+   "hero": "brewmaster",
+   "name": "Primal Split",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "brewmaster_primal_split_cancel": {
+   "hero": "brewmaster",
+   "name": "Primal Split Cancel",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": true,
+   "vi": "Huỷ Primal Split sớm khi cần quay về dạng gốc",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "brewmaster_liquid_courage": {
+   "hero": "brewmaster",
+   "name": "Liquid Courage",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "bristleback_bristleback": {
+   "hero": "bristleback",
+   "name": "Bristleback",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · cấm đánh, di chuyển nhanh",
+   "en": "Passive, works on its own · disarm, mobility",
+   "remind": false
+  },
+  "bristleback_hairball": {
+   "hero": "bristleback",
+   "name": "Hairball",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · cộng tầng Nasal Goo + Quill Spray · cấu máu, dứt điểm từ xa",
+   "en": "Target an area with enemies",
+   "remind": true
+  },
+  "broodmother_sticky_snare": {
+   "hero": "broodmother",
+   "name": "Spinner's Snare",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Giăng tơ tàng hình ở đường địch đi · trói chân, lộ vị trí · bắt người, chặn đường chạy",
+   "en": "Aim a direction (channelled) · root, invisibility · catch or start fights",
+   "remind": true
+  },
+  "broodmother_insatiable_hunger": {
+   "hero": "broodmother",
+   "name": "Insatiable Hunger",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "centaur_work_horse": {
+   "hero": "centaur",
+   "name": "Work Horse",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm kéo xe · cả đội chạy nhanh (Stampede), chở 1 đồng minh · mở giao tranh, rút lui",
+   "en": "Press to cast",
+   "remind": true
+  },
+  "centaur_double_edge": {
+   "hero": "centaur",
+   "name": "Double Edge",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · làm chậm · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · slow · catch or start fights",
+   "remind": false
+  },
+  "chaos_knight_phantasm": {
+   "hero": "chaos_knight",
+   "name": "Phantasm",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · tạo ảo ảnh · giao tranh, dọn lính",
+   "en": "Press to cast · illusions · fights and farming",
+   "remind": false
+  },
+  "chaos_knight_chaos_bolt": {
+   "hero": "chaos_knight",
+   "name": "Chaos Bolt",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · tạo ảo ảnh, gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · illusions, damage · fights and farming",
+   "remind": false
+  },
+  "chaos_knight_reality_rift": {
+   "hero": "chaos_knight",
+   "name": "Reality Rift",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · di chuyển nhanh, tạo ảo ảnh · áp sát hoặc chạy thoát",
+   "en": "Cast on an enemy hero · mobility, illusions · engage or escape",
+   "remind": false
+  },
+  "chen_hand_of_god": {
+   "hero": "chen",
+   "name": "Hand of God",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · hồi máu, miễn nhiễm · cứu mình / đồng đội",
+   "en": "Press to cast · heal, immunity · save yourself or allies",
+   "remind": false
+  },
+  "chen_holy_persuasion": {
+   "hero": "chen",
+   "name": "Holy Persuasion",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh",
+   "en": "Cast on an enemy or ally",
+   "remind": false
+  },
+  "clinkz_burning_army": {
+   "hero": "clinkz",
+   "name": "Burning Army",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · gọi hàng cung thủ lửa bắn địch · giao tranh, đẩy trụ",
+   "en": "Aim a direction · summon · fights and farming",
+   "remind": true
+  },
+  "clinkz_burning_barrage": {
+   "hero": "clinkz",
+   "name": "Burning Barrage",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng, đứng vận · bắn loạt tên xuyên kèm hiệu ứng đòn đánh · dọn lính, giao tranh",
+   "en": "Aim a direction (channelled) · damage · fights and farming",
+   "remind": true
+  },
+  "crystal_maiden_freezing_field": {
+   "hero": "crystal_maiden",
+   "name": "Freezing Field",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay (vận, đứng yên)",
+   "en": "Press to cast (channelled)",
+   "remind": false
+  },
+  "crystal_maiden_crystal_clone": {
+   "hero": "crystal_maiden",
+   "name": "Crystal Clone",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Trượt về một hướng, để bản sao nổ Frostbite · né đạn, thoát thân, giữ chân địch",
+   "en": "Target an area with enemies · mobility, illusions · engage or escape",
+   "remind": true
+  },
+  "dark_seer_normal_punch": {
+   "hero": "dark_seer",
+   "name": "Normal Punch",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại · cú đánh kế lên hero gây choáng theo quãng chạy · chạy dài rồi đánh để choáng lâu",
+   "en": "Passive, works on its own · stun, knockback",
+   "remind": false
+  },
+  "dark_seer_surge": {
+   "hero": "dark_seer",
+   "name": "Surge",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · làm chậm, gây sát thương · bắt người, mở giao tranh",
+   "en": "Cast on an ally · slow, damage · catch or start fights",
+   "remind": false
+  },
+  "dark_willow_shadow_realm": {
+   "hero": "dark_willow",
+   "name": "Shadow Realm",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "dark_willow_cursed_crown": {
+   "hero": "dark_willow",
+   "name": "Cursed Crown",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · giải hiệu ứng · cứu mình / đồng đội",
+   "en": "Cast on an enemy hero · dispel · save yourself or allies",
+   "remind": false
+  },
+  "dawnbreaker_break_of_dawn": {
+   "hero": "dawnbreaker",
+   "name": "Break of Dawn",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu, gây sát thương",
+   "en": "Passive, works on its own · heal, damage",
+   "remind": false
+  },
+  "dawnbreaker_luminosity": {
+   "hero": "dawnbreaker",
+   "name": "Luminosity",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "dawnbreaker_solar_guardian": {
+   "hero": "dawnbreaker",
+   "name": "Solar Guardian",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí (gần đồng minh) (vận, đứng yên)",
+   "en": "Target a spot near allies (channelled)",
+   "remind": false
+  },
+  "dawnbreaker_fire_wreath": {
+   "hero": "dawnbreaker",
+   "name": "Starbreaker",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · miễn nhiễm, đẩy lùi · cứu mình / đồng đội",
+   "en": "Target an area with enemies · immunity, knockback · save yourself or allies",
+   "remind": false
+  },
+  "dazzle_shadow_wave": {
+   "hero": "dazzle",
+   "name": "Shadow Wave",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an ally · damage · fights and farming",
+   "remind": false
+  },
+  "dazzle_innate_weave": {
+   "hero": "dazzle",
+   "name": "Weave",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu",
+   "en": "Passive, works on its own · heal",
+   "remind": false
+  },
+  "dazzle_nothl_projection": {
+   "hero": "dazzle",
+   "name": "Nothl Projection",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "dazzle_through_the_realm": {
+   "hero": "dazzle",
+   "name": "Through the Realm",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chỉ dùng trong Nothl Projection · kéo thân xác tới chỗ linh hồn · đổi vị trí, chạy thoát",
+   "en": "Press to cast · root, pull · catch or start fights",
+   "remind": true
+  },
+  "death_prophet_spirit_siphon": {
+   "hero": "death_prophet",
+   "name": "Spirit Siphon",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "death_prophet_carrion_swarm": {
+   "hero": "death_prophet",
+   "name": "Crypt Swarm",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · làm chậm · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · slow · catch or start fights",
+   "remind": false
+  },
+  "disruptor_static_storm": {
+   "hero": "disruptor",
+   "name": "Static Storm",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "disruptor_kinetic_field": {
+   "hero": "disruptor",
+   "name": "Kinetic Field",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "disruptor_thunder_strike": {
+   "hero": "disruptor",
+   "name": "Thunder Strike",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "disruptor_kinetic_fence": {
+   "hero": "disruptor",
+   "name": "Kinetic Fence",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · dựng hàng rào chặn địch đi qua · nhốt địch, chặn đường chạy",
+   "en": "Aim a direction",
+   "remind": true
+  },
+  "doom_bringer_doom": {
+   "hero": "doom_bringer",
+   "name": "Doom",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh",
+   "en": "Cast on an enemy or ally",
+   "remind": false
+  },
+  "doom_bringer_devour": {
+   "hero": "doom_bringer",
+   "name": "Devour",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh",
+   "en": "Cast on an enemy or ally",
+   "remind": false
+  },
+  "dragon_knight_elder_dragon_form": {
+   "hero": "dragon_knight",
+   "name": "Elder Dragon Form",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "dragon_knight_fireball": {
+   "hero": "dragon_knight",
+   "name": "Fireball",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · để vùng lửa đốt liên tục · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": true
+  },
+  "drow_ranger_frost_arrows": {
+   "hero": "drow_ranger",
+   "name": "Frost Arrows",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · làm chậm, hồi máu · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · slow, heal · catch or start fights",
+   "remind": false
+  },
+  "drow_ranger_glacier": {
+   "hero": "drow_ranger",
+   "name": "Glacier",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm tạo đồi băng dưới chân · bắn xa hơn, khó bị đánh trúng · giữ vị trí trong giao tranh",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": true
+  },
+  "earth_spirit_petrify": {
+   "hero": "earth_spirit",
+   "name": "Enchant Remnant",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Yểm 1 hero thành Stone Remnant · đá, kéo họ đi · cứu đồng đội hoặc bắt người",
+   "en": "Cast on an enemy or ally · knockback, damage · catch or start fights",
+   "remind": true
+  },
+  "earth_spirit_geomagnetic_grip": {
+   "hero": "earth_spirit",
+   "name": "Geomagnetic Grip",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh",
+   "en": "Cast on an ally",
+   "remind": false
+  },
+  "earthshaker_enchant_totem": {
+   "hero": "earthshaker",
+   "name": "Enchant Totem",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "earthshaker_fissure": {
+   "hero": "earthshaker",
+   "name": "Fissure",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · choáng · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · stun · catch or start fights",
+   "remind": false
+  },
+  "elder_titan_ancestral_spirit": {
+   "hero": "elder_titan",
+   "name": "Astral Spirit",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · miễn nhiễm · cứu mình / đồng đội",
+   "en": "Target an area with enemies · immunity · save yourself or allies",
+   "remind": false
+  },
+  "elder_titan_echo_stomp": {
+   "hero": "elder_titan",
+   "name": "Echo Stomp",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay (vận, đứng yên)",
+   "en": "Press to cast (channelled)",
+   "remind": false
+  },
+  "elder_titan_natural_order": {
+   "hero": "elder_titan",
+   "name": "Natural Order",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "ember_spirit_fire_remnant": {
+   "hero": "ember_spirit",
+   "name": "Fire Remnant",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "ember_spirit_immolation": {
+   "hero": "ember_spirit",
+   "name": "Immolation",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "enchantress_enchant": {
+   "hero": "enchantress",
+   "name": "Enchant",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "enchantress_little_friends": {
+   "hero": "enchantress",
+   "name": "Little Friends",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · lính rừng quanh đó lao vào đánh nó · bắt người, dồn sát thương",
+   "en": "Cast on an enemy hero · root, mobility · catch or start fights",
+   "remind": true
+  },
+  "enchantress_bunny_hop": {
+   "hero": "enchantress",
+   "name": "Sproink",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm để nhảy lùi và bắn vào địch · thoát thân khi bị áp sát",
+   "en": "Press to cast · mobility, knockback · engage or escape",
+   "remind": true
+  },
+  "enigma_black_hole": {
+   "hero": "enigma",
+   "name": "Black Hole",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch (vận, đứng yên) · kéo địch, gây sát thương · bắt người, mở giao tranh",
+   "en": "Target an area with enemies (channelled) · pull, damage · catch or start fights",
+   "remind": false
+  },
+  "enigma_malefice": {
+   "hero": "enigma",
+   "name": "Malefice",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · choáng · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · stun · catch or start fights",
+   "remind": false
+  },
+  "faceless_void_time_walk": {
+   "hero": "faceless_void",
+   "name": "Time Walk",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng",
+   "en": "Aim a direction",
+   "remind": false
+  },
+  "faceless_void_time_walk_reverse": {
+   "hero": "faceless_void",
+   "name": "Reverse Time Walk",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm sau Time Walk · quay về chỗ cũ · vào cắn rồi rút ra an toàn",
+   "en": "Press to cast",
+   "remind": true
+  },
+  "faceless_void_time_dilation": {
+   "hero": "faceless_void",
+   "name": "Time Dilation",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · làm chậm, di chuyển nhanh · bắt người, mở giao tranh",
+   "en": "Press to cast · slow, mobility · catch or start fights",
+   "remind": false
+  },
+  "furion_wrath_of_nature": {
+   "hero": "furion",
+   "name": "Wrath of Nature",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · trói chân · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · root · catch or start fights",
+   "remind": false
+  },
+  "furion_curse_of_the_forest": {
+   "hero": "furion",
+   "name": "Curse of the Oldgrowth",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại · địch đứng gần cây bị làm chậm, mất máu · ép giao tranh ở rừng",
+   "en": "Passive, works on its own · slow, damage",
+   "remind": false
+  },
+  "grimstroke_dark_portrait": {
+   "hero": "grimstroke",
+   "name": "Dark Portrait",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · tạo ảo ảnh của nó đánh cho phe mình · mở giao tranh với carry địch",
+   "en": "Cast on an enemy hero · immunity, mobility · save yourself or allies",
+   "remind": true
+  },
+  "grimstroke_spirit_walk": {
+   "hero": "grimstroke",
+   "name": "Ink Swell",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · hồi máu, giải hiệu ứng · cứu mình / đồng đội",
+   "en": "Cast on an ally · heal, dispel · save yourself or allies",
+   "remind": false
+  },
+  "gyrocopter_side_gunner_spawn_ability": {
+   "hero": "gyrocopter",
+   "name": "Side Gunner",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại · súng phụ tự bắn hero địch gần nhất · đứng gần giao tranh",
+   "en": "Passive, works on its own · knockback",
+   "remind": false
+  },
+  "gyrocopter_homing_missile": {
+   "hero": "gyrocopter",
+   "name": "Homing Missile",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "hoodwink_sharpshooter": {
+   "hero": "hoodwink",
+   "name": "Sharpshooter",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · làm chậm, di chuyển nhanh · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · slow, mobility · catch or start fights",
+   "remind": false
+  },
+  "hoodwink_decoy": {
+   "hero": "hoodwink",
+   "name": "Decoy",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm để tàng hình và để lại mồi nhử · thoát thân, đánh lừa địch",
+   "en": "Press to cast · invisibility, mobility · engage or escape",
+   "remind": true
+  },
+  "hoodwink_hunters_boomerang": {
+   "hero": "hoodwink",
+   "name": "Hunter's Boomerang",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Ném vào hero địch · làm chậm, khuếch đại sát thương phép · mở combo dồn sát thương",
+   "en": "Cast on an enemy or ally · slow, damage · catch or start fights",
+   "remind": true
+  },
+  "huskar_burning_spear": {
+   "hero": "huskar",
+   "name": "Burning Spear",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "huskar_life_break": {
+   "hero": "huskar",
+   "name": "Life Break",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "huskar_berserkers_blood": {
+   "hero": "huskar",
+   "name": "Berserker's Blood",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · giải hiệu ứng",
+   "en": "Passive, works on its own · dispel",
+   "remind": false
+  },
+  "invoker_exort": {
+   "hero": "invoker",
+   "name": "Exort",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Exort +1 cấp · phép dựa trên Exort mạnh hơn",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "invoker_ice_wall": {
+   "hero": "invoker",
+   "name": "Ice Wall",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Ice Wall thành Ice Floe · kéo chọn hướng, tường băng chặn địch",
+   "en": "Press to cast · root · catch or start fights",
+   "remind": false
+  },
+  "invoker_quas": {
+   "hero": "invoker",
+   "name": "Quas",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Quas +1 cấp · phép dựa trên Quas mạnh hơn",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "invoker_sun_strike": {
+   "hero": "invoker",
+   "name": "Sun Strike",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm đúp Sun Strike = Cataclysm · 2 Sun Strike quanh mỗi hero địch",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "invoker_tornado": {
+   "hero": "invoker",
+   "name": "Tornado",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Tornado để lại lốc nhỏ dọc đường · khống chế nhiều địch hơn",
+   "en": "Target an area with enemies · summon, damage · fights and farming",
+   "remind": false
+  },
+  "invoker_wex": {
+   "hero": "invoker",
+   "name": "Wex",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Wex +1 cấp · phép dựa trên Wex mạnh hơn",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "invoker_emp": {
+   "hero": "invoker",
+   "name": "E.M.P.",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "EMP hút địch về tâm và gây thêm sát thương theo mana đốt",
+   "en": "Target an area with enemies · pull, damage · catch or start fights",
+   "remind": false
+  },
+  "invoker_ghost_walk": {
+   "hero": "invoker",
+   "name": "Ghost Walk",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Ghost Walk gây thêm sát thương theo Ice Wall lên địch quanh mình",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "jakiro_macropyre": {
+   "hero": "jakiro",
+   "name": "Macropyre",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · làm chậm, gây sát thương · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · slow, damage · catch or start fights",
+   "remind": false
+  },
+  "jakiro_liquid_fire": {
+   "hero": "jakiro",
+   "name": "Liquid Fire",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "jakiro_liquid_ice": {
+   "hero": "jakiro",
+   "name": "Liquid Frost",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "juggernaut_blade_fury": {
+   "hero": "juggernaut",
+   "name": "Blade Fury",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "juggernaut_healing_ward": {
+   "hero": "juggernaut",
+   "name": "Healing Ward",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí gần đồng đội · trụ hồi máu cả đội · giữ đội sống trong giao tranh",
+   "en": "Target an area with enemies · heal · save yourself or allies",
+   "remind": false
+  },
+  "keeper_of_the_light_will_o_wisp": {
+   "hero": "keeper_of_the_light",
+   "name": "Will-O-Wisp",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · đèn hút và mê hoặc địch lại gần · mở giao tranh tổng",
+   "en": "Target an area with enemies · pull, summon · catch or start fights",
+   "remind": true
+  },
+  "keeper_of_the_light_radiant_bind": {
+   "hero": "keeper_of_the_light",
+   "name": "Solar Bind",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "keeper_of_the_light_spirit_form": {
+   "hero": "keeper_of_the_light",
+   "name": "Spirit Form",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · hồi máu · cứu mình / đồng đội",
+   "en": "Press to cast · heal · save yourself or allies",
+   "remind": false
+  },
+  "kez_switch_weapons": {
+   "hero": "kez",
+   "name": "Switch Discipline",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "kez_kazurai_katana": {
+   "hero": "kez",
+   "name": "Kazurai Katana",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · choáng · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · stun · catch or start fights",
+   "remind": false
+  },
+  "kez_shodo_sai": {
+   "hero": "kez",
+   "name": "Shodo Sai",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · choáng, gây sát thương · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · stun, damage · catch or start fights",
+   "remind": false
+  },
+  "kunkka_ghostship": {
+   "hero": "kunkka",
+   "name": "Ghostship",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · gây sát thương · giao tranh, dọn lính",
+   "en": "Aim a direction · damage · fights and farming",
+   "remind": false
+  },
+  "kunkka_tidal_wave": {
+   "hero": "kunkka",
+   "name": "Tidal Wave",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn hướng có địch · sóng cuốn địch, gây sát thương · gom địch cho Ghostship",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": true
+  },
+  "largo_amphibian_rhapsody": {
+   "hero": "largo",
+   "name": "Amphibian Rhapsody",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bật / tắt",
+   "en": "Toggle",
+   "remind": false
+  },
+  "largo_song_fight_song": {
+   "hero": "largo",
+   "name": "Bullbelly Blitz",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "largo_encore": {
+   "hero": "largo",
+   "name": "Encore",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · đẩy lùi",
+   "en": "Passive, works on its own · knockback",
+   "remind": false
+  },
+  "legion_commander_duel": {
+   "hero": "legion_commander",
+   "name": "Duel",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "legion_commander_press_the_attack": {
+   "hero": "legion_commander",
+   "name": "Press The Attack",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Cast on an ally · mobility · engage or escape",
+   "remind": false
+  },
+  "legion_commander_overwhelming_odds": {
+   "hero": "legion_commander",
+   "name": "Overwhelming Odds",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay, tác dụng quanh mình · khiên chặn sát thương, gây sát thương",
+   "en": "Press to cast around you · shield, damage · save yourself or allies",
+   "remind": false
+  },
+  "leshrac_greater_lightning_storm": {
+   "hero": "leshrac",
+   "name": "Nihilism",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm tạo vùng sét quanh mình · địch trong vùng bị đánh liên tục · giao tranh, đẩy trụ",
+   "en": "Press to cast · disarm, dispel · catch or start fights",
+   "remind": true
+  },
+  "leshrac_split_earth": {
+   "hero": "leshrac",
+   "name": "Split Earth",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "lich_sinister_gaze": {
+   "hero": "lich",
+   "name": "Sinister Gaze",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch (vận, đứng yên)",
+   "en": "Cast on an enemy hero (channelled)",
+   "remind": false
+  },
+  "lich_ice_spire": {
+   "hero": "lich",
+   "name": "Ice Spire",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí · dựng cột băng làm chậm, Chain Frost nảy thêm · giao tranh tổng",
+   "en": "Target an area with enemies · slow · catch or start fights",
+   "remind": true
+  },
+  "life_stealer_infest": {
+   "hero": "life_stealer",
+   "name": "Infest",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh · hồi máu · cứu mình / đồng đội",
+   "en": "Cast on an enemy or ally · heal · save yourself or allies",
+   "remind": false
+  },
+  "lina_flame_cloak": {
+   "hero": "lina",
+   "name": "Flame Cloak",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm trước khi combo · bay qua địa hình, tăng sát thương phép · dồn sát thương, chạy thoát",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": true
+  },
+  "lina_laguna_blade": {
+   "hero": "lina",
+   "name": "Laguna Blade",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "lion_finger_of_death": {
+   "hero": "lion",
+   "name": "Finger of Death",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · damage · fights and farming",
+   "remind": false
+  },
+  "lion_mana_drain": {
+   "hero": "lion",
+   "name": "Mana Drain",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch, đứng vận · hút mana, được giải hiệu ứng / miễn nhiễm · giữ khoảng cách",
+   "en": "Cast on an enemy hero (channelled) · immunity · save yourself or allies",
+   "remind": false
+  },
+  "lone_druid_entangle": {
+   "hero": "lone_druid",
+   "name": "Entangle",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "lone_druid_spirit_link": {
+   "hero": "lone_druid",
+   "name": "Spirit Link",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu, gây sát thương",
+   "en": "Passive, works on its own · heal, damage",
+   "remind": false
+  },
+  "lone_druid_spirit_bear_summon_druid": {
+   "hero": "lone_druid",
+   "name": "Summon Lone Druid",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Khi Lone Druid chết gần Gấu · hồn trú trong Gấu, gọi lại thân · không cần bấm ngay",
+   "en": "Press to cast · summon · fights and farming",
+   "remind": false
+  },
+  "lone_druid_savage_roar": {
+   "hero": "lone_druid",
+   "name": "Savage Roar",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · giải hiệu ứng, di chuyển nhanh · cứu mình / đồng đội",
+   "en": "Press to cast · dispel, mobility · save yourself or allies",
+   "remind": false
+  },
+  "lone_druid_spirit_bear_fetch": {
+   "hero": "lone_druid",
+   "name": "Fetch",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Gấu tóm đồng minh, địch hoặc rune · kéo về phía Lone Druid · bắt người, cứu đồng đội",
+   "en": "Cast on an ally · root, pull · catch or start fights",
+   "remind": false
+  },
+  "luna_eclipse": {
+   "hero": "luna",
+   "name": "Eclipse",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "luna_lucent_beam": {
+   "hero": "luna",
+   "name": "Lucent Beam",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · damage · fights and farming",
+   "remind": false
+  },
+  "luna_lunar_orbit": {
+   "hero": "luna",
+   "name": "Lunar Orbit",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh, gây sát thương · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility, damage · engage or escape",
+   "remind": false
+  },
+  "lycan_wolf_bite": {
+   "hero": "lycan",
+   "name": "Wolf Bite",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Cắn 1 đồng minh · họ có Shapeshift như Lycan · cả đội chạy nhanh khi mở giao tranh",
+   "en": "Cast on an ally · knockback · catch or start fights",
+   "remind": true
+  },
+  "lycan_summon_wolves": {
+   "hero": "lycan",
+   "name": "Summon Wolves",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "magnataur_greater_shockwave": {
+   "hero": "magnataur",
+   "name": "magnataur_greater_shockwave",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · sóng xung kéo địch theo · gom địch cho Reverse Polarity",
+   "en": "Aim a direction",
+   "remind": true
+  },
+  "magnataur_horn_toss": {
+   "hero": "magnataur",
+   "name": "Horn Toss",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · hất địch trước mặt ra sau lưng và choáng · kéo địch về phía đội mình",
+   "en": "Press to cast · stun, knockback · catch or start fights",
+   "remind": true
+  },
+  "magnataur_skewer": {
+   "hero": "magnataur",
+   "name": "Skewer",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "marci_unleash": {
+   "hero": "marci",
+   "name": "Unleash",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · câm lặng, giải hiệu ứng · bắt người, mở giao tranh",
+   "en": "Press to cast · silence, dispel · catch or start fights",
+   "remind": false
+  },
+  "marci_companion_run": {
+   "hero": "marci",
+   "name": "Rebound",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an ally · damage · fights and farming",
+   "remind": false
+  },
+  "mars_arena_of_blood": {
+   "hero": "mars",
+   "name": "Arena Of Blood",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "mars_bulwark": {
+   "hero": "mars",
+   "name": "Bulwark",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · làm chậm, di chuyển nhanh · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · slow, mobility · catch or start fights",
+   "remind": false
+  },
+  "mars_spear": {
+   "hero": "mars",
+   "name": "Spear of Mars",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · làm chậm, di chuyển nhanh · bắt người, mở giao tranh",
+   "en": "Aim a direction · slow, mobility · catch or start fights",
+   "remind": false
+  },
+  "medusa_split_shot": {
+   "hero": "medusa",
+   "name": "Split Shot",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bật / tắt",
+   "en": "Toggle",
+   "remind": false
+  },
+  "medusa_cold_blooded": {
+   "hero": "medusa",
+   "name": "Cold Blooded",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại · phản phép chỉ định mục tiêu bằng Mystic Snake · đứng vững giao tranh",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "meepo_megameepo_fling": {
+   "hero": "meepo",
+   "name": "MegaMeepo Fling",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch khi đang Megameepo · ném Meepo vào mục tiêu · áp sát bắt người",
+   "en": "Cast on an enemy hero · slow, mobility · catch or start fights",
+   "remind": true
+  },
+  "meepo_petrify": {
+   "hero": "meepo",
+   "name": "Dig",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · hoá đá miễn nhiễm, giải hiệu ứng, hồi máu · cứu một Meepo sắp chết",
+   "en": "Press to cast · dispel · save yourself or allies",
+   "remind": true
+  },
+  "meepo_divided_we_stand": {
+   "hero": "meepo",
+   "name": "Divided We Stand",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · cấm đánh, làm chậm",
+   "en": "Passive, works on its own · disarm, slow",
+   "remind": false
+  },
+  "meepo_fling_release": {
+   "hero": "meepo",
+   "name": "Fling",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": true,
+   "vi": "Thả Meepo đang được ném",
+   "en": "Cast on an enemy or ally · slow, damage · catch or start fights",
+   "remind": false
+  },
+  "mirana_arrow": {
+   "hero": "mirana",
+   "name": "Sacred Arrow",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · gây sát thương · giao tranh, dọn lính",
+   "en": "Aim a direction · damage · fights and farming",
+   "remind": false
+  },
+  "mirana_celestial_quiver": {
+   "hero": "mirana",
+   "name": "Celestial Quiver",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "mirana_leap": {
+   "hero": "mirana",
+   "name": "Leap",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "monkey_king_wukongs_command": {
+   "hero": "monkey_king",
+   "name": "Wukong's Command",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · tàng hình, gọi đơn vị · áp sát hoặc chạy thoát",
+   "en": "Target an area with enemies · invisibility, summon · engage or escape",
+   "remind": false
+  },
+  "monkey_king_boundless_strike": {
+   "hero": "monkey_king",
+   "name": "Boundless Strike",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · di chuyển nhanh, gây sát thương · áp sát hoặc chạy thoát",
+   "en": "Target an area with enemies · mobility, damage · engage or escape",
+   "remind": false
+  },
+  "morphling_replicate": {
+   "hero": "morphling",
+   "name": "Morph",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Khi đang Morph · mỗi phép chỉ định có 2 bản sao dùng lại · Morph hero có phép mạnh",
+   "en": "Cast on an enemy or ally · illusions, damage · fights and farming",
+   "remind": false
+  },
+  "morphling_morph_agi": {
+   "hero": "morphling",
+   "name": "Attribute Shift (Agility Gain)",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Đổi chỉ số được cả khi bị choáng · bật Sức mạnh để sống sót khi bị khống chế",
+   "en": "Toggle · stun · catch or start fights",
+   "remind": false
+  },
+  "morphling_morph_str": {
+   "hero": "morphling",
+   "name": "Attribute Shift (Strength Gain)",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Đổi chỉ số được cả khi bị choáng · bật Sức mạnh để sống sót khi bị khống chế",
+   "en": "Toggle · stun · catch or start fights",
+   "remind": false
+  },
+  "muerta_dead_shot": {
+   "hero": "muerta",
+   "name": "Dead Shot",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · damage · fights and farming",
+   "remind": false
+  },
+  "muerta_pierce_the_veil": {
+   "hero": "muerta",
+   "name": "Pierce the Veil",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "muerta_spectral_slug": {
+   "hero": "muerta",
+   "name": "Spectral Slug",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bắn vào hero địch · làm chậm, đẩy lùi · giữ khoảng cách, bồi sát thương",
+   "en": "Cast on an enemy hero · slow, knockback · catch or start fights",
+   "remind": true
+  },
+  "naga_siren_ensnare": {
+   "hero": "naga_siren",
+   "name": "Ensnare",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · miễn nhiễm · cứu mình / đồng đội",
+   "en": "Cast on an enemy hero · immunity · save yourself or allies",
+   "remind": false
+  },
+  "naga_siren_reel_in": {
+   "hero": "naga_siren",
+   "name": "Reel In",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay (vận, đứng yên) · miễn nhiễm · cứu mình / đồng đội",
+   "en": "Press to cast (channelled) · immunity · save yourself or allies",
+   "remind": false
+  },
+  "naga_siren_song_of_the_siren": {
+   "hero": "naga_siren",
+   "name": "Song of the Siren",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "necrolyte_heartstopper_aura": {
+   "hero": "necrolyte",
+   "name": "Heartstopper Aura",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu",
+   "en": "Passive, works on its own · heal",
+   "remind": false
+  },
+  "necrolyte_death_seeker": {
+   "hero": "necrolyte",
+   "name": "Death Seeker",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh hoặc địch · lao tới mục tiêu kèm Death Pulse · hồi máu đội, dứt điểm",
+   "en": "Cast on an ally · mobility · engage or escape",
+   "remind": true
+  },
+  "nevermore_necromastery": {
+   "hero": "nevermore",
+   "name": "Necromastery",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "nevermore_requiem": {
+   "hero": "nevermore",
+   "name": "Requiem of Souls",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · hồi máu, gây sát thương · cứu mình / đồng đội",
+   "en": "Press to cast · heal, damage · save yourself or allies",
+   "remind": false
+  },
+  "nevermore_shadowraze1": {
+   "hero": "nevermore",
+   "name": "Shadowraze",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "nevermore_shadowraze2": {
+   "hero": "nevermore",
+   "name": "Shadowraze",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "nevermore_shadowraze3": {
+   "hero": "nevermore",
+   "name": "Shadowraze",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "night_stalker_hunter_in_the_night": {
+   "hero": "night_stalker",
+   "name": "Hunter in the Night",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · di chuyển nhanh",
+   "en": "Passive, works on its own · mobility",
+   "remind": false
+  },
+  "night_stalker_heart_of_darkness": {
+   "hero": "night_stalker",
+   "name": "Heart of Darkness",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu",
+   "en": "Passive, works on its own · heal",
+   "remind": false
+  },
+  "night_stalker_void": {
+   "hero": "night_stalker",
+   "name": "Void",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "nyx_assassin_burrow": {
+   "hero": "nyx_assassin",
+   "name": "Burrow",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm để đào đất · Impale và Spiked Carapace mạnh hơn, khó bị đánh · giữ vị trí giao tranh",
+   "en": "Press to cast · stun, invisibility · catch or start fights",
+   "remind": true
+  },
+  "nyx_assassin_vendetta": {
+   "hero": "nyx_assassin",
+   "name": "Vendetta",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "obsidian_destroyer_arcane_orb": {
+   "hero": "obsidian_destroyer",
+   "name": "Arcane Orb",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · damage · fights and farming",
+   "remind": false
+  },
+  "obsidian_destroyer_objurgation": {
+   "hero": "obsidian_destroyer",
+   "name": "Objurgation",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · giải hiệu ứng, khiên chặn sát thương · cứu mình / đồng đội",
+   "en": "Press to cast · dispel, shield · save yourself or allies",
+   "remind": false
+  },
+  "obsidian_destroyer_astral_imprisonment": {
+   "hero": "obsidian_destroyer",
+   "name": "Astral Imprisonment",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · di chuyển nhanh, gây sát thương · áp sát hoặc chạy thoát",
+   "en": "Cast on an ally · mobility, damage · engage or escape",
+   "remind": false
+  },
+  "ogre_magi_fireblast": {
+   "hero": "ogre_magi",
+   "name": "Fireblast",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "ogre_magi_unrefined_fireblast": {
+   "hero": "ogre_magi",
+   "name": "Unrefined Fireblast",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · choáng + sát thương, tốn % mana · khống chế thêm 1 lần",
+   "en": "Cast on an enemy hero · stun, damage · catch or start fights",
+   "remind": true
+  },
+  "ogre_magi_smash": {
+   "hero": "ogre_magi",
+   "name": "Fire Shield",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh (hoặc mình) · khiên chặn 3 đòn đánh của hero địch · bảo vệ carry",
+   "en": "Cast on an ally · shield, damage · save yourself or allies",
+   "remind": true
+  },
+  "omniknight_guardian_angel": {
+   "hero": "omniknight",
+   "name": "Guardian Angel",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · hồi máu · cứu mình / đồng đội",
+   "en": "Press to cast · heal · save yourself or allies",
+   "remind": false
+  },
+  "omniknight_purification": {
+   "hero": "omniknight",
+   "name": "Purification",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh",
+   "en": "Cast on an ally",
+   "remind": false
+  },
+  "oracle_diviners_deck": {
+   "hero": "oracle",
+   "name": "Diviner's Deck",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "oracle_rain_of_destiny": {
+   "hero": "oracle",
+   "name": "Rain of Destiny",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí · mưa hồi máu đồng minh, đốt địch · cứu đội trong giao tranh",
+   "en": "Target an area with enemies · heal, summon · save yourself or allies",
+   "remind": true
+  },
+  "pangolier_shield_crash": {
+   "hero": "pangolier",
+   "name": "Shield Crash",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "pangolier_rollup": {
+   "hero": "pangolier",
+   "name": "Roll Up",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm cuộn tròn · miễn nhiễm phép, lăn đâm choáng địch · mở giao tranh, thoát thân",
+   "en": "Press to cast · stun, immunity · catch or start fights",
+   "remind": true
+  },
+  "phantom_assassin_fan_of_knives": {
+   "hero": "phantom_assassin",
+   "name": "Fan of Knives",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · phóng dao quanh mình, tắt nội tại (Break) địch · đầu giao tranh",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": true
+  },
+  "phantom_assassin_blur": {
+   "hero": "phantom_assassin",
+   "name": "Blur",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "phantom_lancer_phantom_edge": {
+   "hero": "phantom_lancer",
+   "name": "Phantom Rush",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bật / tắt · di chuyển nhanh, tạo ảo ảnh · áp sát hoặc chạy thoát",
+   "en": "Toggle · mobility, illusions · engage or escape",
+   "remind": false
+  },
+  "phantom_lancer_spirit_lance": {
+   "hero": "phantom_lancer",
+   "name": "Spirit Lance",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · tạo ảo ảnh, gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · illusions, damage · fights and farming",
+   "remind": false
+  },
+  "phantom_lancer_juxtapose": {
+   "hero": "phantom_lancer",
+   "name": "Juxtapose",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · tàng hình, di chuyển nhanh",
+   "en": "Passive, works on its own · invisibility, mobility",
+   "remind": false
+  },
+  "phoenix_supernova": {
+   "hero": "phoenix",
+   "name": "Supernova",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "phoenix_fire_spirits": {
+   "hero": "phoenix",
+   "name": "Fire Spirits",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "phoenix_sun_ray": {
+   "hero": "phoenix",
+   "name": "Sun Ray",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "primal_beast_uproar": {
+   "hero": "primal_beast",
+   "name": "Uproar",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "primal_beast_rock_throw": {
+   "hero": "primal_beast",
+   "name": "Rock Throw",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · ném đá gây choáng, sát thương · bắt người từ xa",
+   "en": "Target an area with enemies · stun, damage · catch or start fights",
+   "remind": true
+  },
+  "puck_dream_coil": {
+   "hero": "puck",
+   "name": "Dream Coil",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · choáng · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · stun · catch or start fights",
+   "remind": false
+  },
+  "puck_phase_shift": {
+   "hero": "puck",
+   "name": "Phase Shift",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay (vận, đứng yên) · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast (channelled) · damage · fights and farming",
+   "remind": false
+  },
+  "pudge_rot": {
+   "hero": "pudge",
+   "name": "Rot",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bật / tắt · hồi máu, gây sát thương · cứu mình / đồng đội",
+   "en": "Toggle · heal, damage · save yourself or allies",
+   "remind": false
+  },
+  "pudge_meat_hook": {
+   "hero": "pudge",
+   "name": "Meat Hook",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · móc kéo địch về · bắt người; xem mô tả nâng cấp",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "pugna_oblivion_savant": {
+   "hero": "pugna",
+   "name": "Oblivion Savant",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "pugna_life_drain": {
+   "hero": "pugna",
+   "name": "Life Drain",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh (vận, đứng yên)",
+   "en": "Cast on an enemy or ally (channelled)",
+   "remind": false
+  },
+  "pugna_nether_ward": {
+   "hero": "pugna",
+   "name": "Nether Ward",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "queenofpain_shadow_strike": {
+   "hero": "queenofpain",
+   "name": "Shadow Strike",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "queenofpain_blink": {
+   "hero": "queenofpain",
+   "name": "Blink",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · câm lặng, gây sát thương · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · silence, damage · catch or start fights",
+   "remind": false
+  },
+  "rattletrap_overclocking": {
+   "hero": "rattletrap",
+   "name": "Overclocking",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · tăng sức mạnh mọi kỹ năng, xong bị choáng ngắn · dồn khống chế đầu giao tranh",
+   "en": "Press to cast · stun, slow · catch or start fights",
+   "remind": true
+  },
+  "rattletrap_jetpack": {
+   "hero": "rattletrap",
+   "name": "Jetpack",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · bay qua địa hình, chạy nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": true
+  },
+  "razor_eye_of_the_storm": {
+   "hero": "razor",
+   "name": "Eye of the Storm",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "razor_static_link": {
+   "hero": "razor",
+   "name": "Static Link",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · làm chậm, di chuyển nhanh · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · slow, mobility · catch or start fights",
+   "remind": false
+  },
+  "razor_storm_surge": {
+   "hero": "razor",
+   "name": "Storm Surge",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "riki_tricks_of_the_trade": {
+   "hero": "riki",
+   "name": "Tricks of the Trade",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí (gần đồng minh) (vận, đứng yên) · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Target a spot near allies (channelled) · mobility · engage or escape",
+   "remind": false
+  },
+  "riki_smoke_screen": {
+   "hero": "riki",
+   "name": "Smoke Screen",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "ringmaster_the_box": {
+   "hero": "ringmaster",
+   "name": "Escape Act",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh",
+   "en": "Cast on an ally",
+   "remind": false
+  },
+  "ringmaster_spotlight": {
+   "hero": "ringmaster",
+   "name": "Spotlight",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí · rọi đèn làm lộ và làm chậm địch trong vùng · bắt người, chặn đường chạy",
+   "en": "Target an area with enemies · invisibility, mobility · engage or escape",
+   "remind": true
+  },
+  "rubick_spell_steal": {
+   "hero": "rubick",
+   "name": "Spell Steal",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "rubick_telekinesis": {
+   "hero": "rubick",
+   "name": "Telekinesis",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "sandking_burrowstrike": {
+   "hero": "sand_king",
+   "name": "Burrowstrike",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "sandking_epicenter": {
+   "hero": "sand_king",
+   "name": "Epicenter",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "sandking_scorpion_strike": {
+   "hero": "sand_king",
+   "name": "Stinger",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "shadow_demon_demonic_purge": {
+   "hero": "shadow_demon",
+   "name": "Demonic Purge",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "shadow_demon_demonic_cleanse": {
+   "hero": "shadow_demon",
+   "name": "Demonic Cleanse",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · giải hiệu ứng, hồi máu · cứu đồng đội bị khống chế",
+   "en": "Cast on an ally · heal, dispel · save yourself or allies",
+   "remind": true
+  },
+  "shadow_shaman_shackles": {
+   "hero": "shadow_shaman",
+   "name": "Shackles",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch (vận, đứng yên) · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero (channelled) · damage · fights and farming",
+   "remind": false
+  },
+  "shadow_shaman_fowl_play": {
+   "hero": "shadow_shaman",
+   "name": "Fowl Play",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "shadow_shaman_mass_serpent_ward": {
+   "hero": "shadow_shaman",
+   "name": "Mass Serpent Ward",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "shadow_shaman_urnaconda": {
+   "hero": "shadow_shaman",
+   "name": "Urnaconda",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí · thả rắn đánh địch và công trình · đẩy trụ, giao tranh",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": true
+  },
+  "shredder_reactive_armor": {
+   "hero": "shredder",
+   "name": "Reactive Armor",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · khiên chặn sát thương, gây sát thương",
+   "en": "Passive, works on its own · shield, damage",
+   "remind": false
+  },
+  "shredder_flamethrower": {
+   "hero": "shredder",
+   "name": "Flamethrower",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · phun lửa phía trước, làm chậm, đốt địch · đuổi theo, dọn lính",
+   "en": "Press to cast · slow, mobility · catch or start fights",
+   "remind": true
+  },
+  "silencer_global_silence": {
+   "hero": "silencer",
+   "name": "Global Silence",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "silencer_brain_drain": {
+   "hero": "silencer",
+   "name": "Suffer In Silence",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "silencer_glaives_of_wisdom": {
+   "hero": "silencer",
+   "name": "Glaives of Wisdom",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "skeleton_king_reincarnation": {
+   "hero": "skeleton_king",
+   "name": "Reincarnation",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh / bản thân",
+   "en": "Cast on an ally or yourself",
+   "remind": false
+  },
+  "skeleton_king_vampiric_spirit": {
+   "hero": "skeleton_king",
+   "name": "Vampiric Spirit",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "skeleton_king_mortal_strike": {
+   "hero": "skeleton_king",
+   "name": "Mortal Strike",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "skywrath_mage_ancient_seal": {
+   "hero": "skywrath_mage",
+   "name": "Ancient Seal",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "skywrath_mage_concussive_shot": {
+   "hero": "skywrath_mage",
+   "name": "Concussive Shot",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "skywrath_mage_mystic_flare": {
+   "hero": "skywrath_mage",
+   "name": "Mystic Flare",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "skywrath_mage_arcane_bolt": {
+   "hero": "skywrath_mage",
+   "name": "Arcane Bolt",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "slardar_seaborn_sentinel": {
+   "hero": "slardar",
+   "name": "Seaborn Sentinel",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · hồi máu",
+   "en": "Passive, works on its own · heal",
+   "remind": false
+  },
+  "slardar_slithereen_crush": {
+   "hero": "slardar",
+   "name": "Slithereen Crush",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "slark_pounce": {
+   "hero": "slark",
+   "name": "Pounce",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "slark_depth_shroud": {
+   "hero": "slark",
+   "name": "Depth Shroud",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí đồng minh · tạo màn che tàng hình + Shadow Dance · cứu đồng đội, giao tranh",
+   "en": "Target an area with enemies",
+   "remind": true
+  },
+  "snapfire_gobble_up": {
+   "hero": "snapfire",
+   "name": "Gobble Up",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Nuốt 1 đồng minh hoặc lính · nhổ ra vị trí chọn · cứu đồng đội, kéo đồng minh vào",
+   "en": "Cast on an enemy or ally",
+   "remind": true
+  },
+  "snapfire_spit_creep": {
+   "hero": "snapfire",
+   "name": "Spit Out",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": true,
+   "vi": "Nhổ đơn vị đang nuốt vào vùng địch · choáng, làm chậm khi rơi xuống",
+   "en": "Target an area with enemies · stun, slow · catch or start fights",
+   "remind": false
+  },
+  "snapfire_firesnap_cookie": {
+   "hero": "snapfire",
+   "name": "Firesnap Cookie",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · hồi máu, gây sát thương · cứu mình / đồng đội",
+   "en": "Cast on an ally · heal, damage · save yourself or allies",
+   "remind": false
+  },
+  "sniper_assassinate": {
+   "hero": "sniper",
+   "name": "Assassinate",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · choáng · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · stun · catch or start fights",
+   "remind": false
+  },
+  "sniper_concussive_grenade": {
+   "hero": "sniper",
+   "name": "Concussive Grenade",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Ném vào chân địch · đẩy lùi, cấm đánh ngắn · giữ khoảng cách khi bị áp sát",
+   "en": "Target an area with enemies · knockback, damage · catch or start fights",
+   "remind": false
+  },
+  "spectre_haunt": {
+   "hero": "spectre",
+   "name": "Haunt",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh, tạo ảo ảnh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility, illusions · engage or escape",
+   "remind": false
+  },
+  "spectre_dispersion": {
+   "hero": "spectre",
+   "name": "Dispersion",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · khiên chặn sát thương, gây sát thương",
+   "en": "Passive, works on its own · shield, damage",
+   "remind": false
+  },
+  "spectre_reality": {
+   "hero": "spectre",
+   "name": "Reality",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · tạo ảo ảnh · giao tranh, dọn lính",
+   "en": "Target an area with enemies · illusions · fights and farming",
+   "remind": false
+  },
+  "spirit_breaker_greater_bash": {
+   "hero": "spirit_breaker",
+   "name": "Greater Bash",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · đẩy lùi, gây sát thương",
+   "en": "Passive, works on its own · knockback, damage",
+   "remind": false
+  },
+  "spirit_breaker_nether_strike": {
+   "hero": "spirit_breaker",
+   "name": "Nether Strike",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · đẩy lùi · bắt người, mở giao tranh",
+   "en": "Cast on an enemy hero · knockback · catch or start fights",
+   "remind": false
+  },
+  "spirit_breaker_charge_of_darkness": {
+   "hero": "spirit_breaker",
+   "name": "Charge of Darkness",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Cast on an enemy hero · mobility · engage or escape",
+   "remind": false
+  },
+  "spirit_breaker_planar_pocket": {
+   "hero": "spirit_breaker",
+   "name": "Planar Pocket",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · hút phép chỉ định mục tiêu nhắm vào đồng minh gần về mình · bảo vệ đồng đội",
+   "en": "Cast on an enemy or ally",
+   "remind": true
+  },
+  "storm_spirit_electric_vortex": {
+   "hero": "storm_spirit",
+   "name": "Electric Vortex",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "storm_spirit_overload": {
+   "hero": "storm_spirit",
+   "name": "Overload",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "storm_spirit_electric_rave": {
+   "hero": "storm_spirit",
+   "name": "Electric Rave",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · Storm và đồng minh gần đánh nhanh hơn · trước khi dồn sát thương",
+   "en": "Press to cast",
+   "remind": true
+  },
+  "sven_storm_bolt": {
+   "hero": "sven",
+   "name": "Storm Hammer",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · giải hiệu ứng, gây sát thương · cứu mình / đồng đội",
+   "en": "Cast on an enemy hero · dispel, damage · save yourself or allies",
+   "remind": false
+  },
+  "sven_warcry": {
+   "hero": "sven",
+   "name": "Warcry",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · giải hiệu ứng, khiên chặn sát thương · cứu mình / đồng đội",
+   "en": "Press to cast · dispel, shield · save yourself or allies",
+   "remind": false
+  },
+  "techies_remote_mines": {
+   "hero": "techies",
+   "name": "Remote Mines",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": false
+  },
+  "techies_stasis_trap": {
+   "hero": "techies",
+   "name": "Stasis Trap",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "techies_minefield_sign": {
+   "hero": "techies",
+   "name": "Minefield Sign",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí · cắm biển, mìn trong vùng được giấu · gom mìn chặn đường",
+   "en": "Target an area with enemies · damage · fights and farming",
+   "remind": true
+  },
+  "techies_mutually_assured_destruction": {
+   "hero": "techies",
+   "name": "M.A.D.",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "techies_squees_scope": {
+   "hero": "techies",
+   "name": "Squee's Scope",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại · mở rộng tầm nhìn quanh mìn · cắm mìn canh đường địch đi",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "templar_assassin_psionic_trap": {
+   "hero": "templar_assassin",
+   "name": "Psionic Trap",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · câm lặng · bắt người, mở giao tranh",
+   "en": "Target an area with enemies · silence · catch or start fights",
+   "remind": false
+  },
+  "templar_assassin_trap_teleport": {
+   "hero": "templar_assassin",
+   "name": "Psionic Projection",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Đứng vận rồi dịch chuyển tới bẫy Psionic Trap · áp sát hoặc chạy thoát",
+   "en": "Target an area with enemies (channelled) · mobility, damage · engage or escape",
+   "remind": true
+  },
+  "templar_assassin_refraction": {
+   "hero": "templar_assassin",
+   "name": "Refraction",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "terrorblade_terror_wave": {
+   "hero": "terrorblade",
+   "name": "Terror Wave",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · sóng lan ra làm địch sợ chạy · mở giao tranh, thoát thân",
+   "en": "Press to cast",
+   "remind": true
+  },
+  "terrorblade_demon_zeal": {
+   "hero": "terrorblade",
+   "name": "Demon Zeal",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · đổi máu lấy hồi máu + tốc đánh, chạy · farm nhanh, đuổi theo",
+   "en": "Press to cast · heal, mobility · save yourself or allies",
+   "remind": true
+  },
+  "tidehunter_gush": {
+   "hero": "tidehunter",
+   "name": "Gush",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "tidehunter_dead_in_the_water": {
+   "hero": "tidehunter",
+   "name": "Dead in the Water",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · neo trói chân, kéo về Tidehunter · bắt người trước Ravage",
+   "en": "Cast on an enemy hero · root, mobility · catch or start fights",
+   "remind": true
+  },
+  "tinker_deploy_turrets": {
+   "hero": "tinker",
+   "name": "Deploy Turrets",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "tinker_laser": {
+   "hero": "tinker",
+   "name": "Laser",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · miễn nhiễm · cứu mình / đồng đội",
+   "en": "Cast on an enemy hero · immunity · save yourself or allies",
+   "remind": false
+  },
+  "tinker_march_of_the_machines": {
+   "hero": "tinker",
+   "name": "March of the Machines",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · hồi máu · cứu mình / đồng đội",
+   "en": "Target an area with enemies · heal · save yourself or allies",
+   "remind": false
+  },
+  "tinker_warp_grenade": {
+   "hero": "tinker",
+   "name": "Warp Flare",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Ném vào hero địch · đẩy địch lùi, giảm tầm đánh / dùng phép · tự bảo vệ",
+   "en": "Cast on an enemy hero · slow, mobility · catch or start fights",
+   "remind": true
+  },
+  "tiny_tree_channel": {
+   "hero": "tiny",
+   "name": "Tree Volley",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch, đứng vận · ném liên tục cây xung quanh · dồn sát thương giao tranh",
+   "en": "Target an area with enemies (channelled) · damage · fights and farming",
+   "remind": true
+  },
+  "tiny_grow": {
+   "hero": "tiny",
+   "name": "Grow",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · làm chậm, gây sát thương",
+   "en": "Passive, works on its own · slow, damage",
+   "remind": false
+  },
+  "treant_overgrowth": {
+   "hero": "treant",
+   "name": "Overgrowth",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh, gây sát thương · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility, damage · engage or escape",
+   "remind": false
+  },
+  "treant_super_bloom": {
+   "hero": "treant",
+   "name": "Super Bloom",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · rễ mọc khắp vùng trói và đốt địch · giao tranh tổng",
+   "en": "Press to cast · mobility, damage · engage or escape",
+   "remind": true
+  },
+  "treant_living_armor": {
+   "hero": "treant",
+   "name": "Living Armor",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an ally · damage · fights and farming",
+   "remind": false
+  },
+  "treant_eyes_in_the_forest": {
+   "hero": "treant",
+   "name": "Eyes In The Forest",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên cây · cắm mắt trên cây, Overgrowth phát từ đó · giữ tầm nhìn, bẫy địch",
+   "en": "Cast on an enemy hero · invisibility · engage or escape",
+   "remind": true
+  },
+  "troll_warlord_whirling_axes_melee": {
+   "hero": "troll_warlord",
+   "name": "Whirling Axes (Melee)",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · giải hiệu ứng · cứu mình / đồng đội",
+   "en": "Press to cast · dispel · save yourself or allies",
+   "remind": false
+  },
+  "troll_warlord_whirling_axes_ranged": {
+   "hero": "troll_warlord",
+   "name": "Whirling Axes (Ranged)",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · giải hiệu ứng · cứu mình / đồng đội",
+   "en": "Cast on an enemy hero · dispel · save yourself or allies",
+   "remind": false
+  },
+  "troll_warlord_fervor": {
+   "hero": "troll_warlord",
+   "name": "Fervor",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng",
+   "en": "Passive, works on its own",
+   "remind": false
+  },
+  "tusk_walrus_kick": {
+   "hero": "tusk",
+   "name": "Walrus Kick",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · đá văng địch, làm chậm · đá địch về phía đội mình",
+   "en": "Cast on an enemy hero · stun, slow · catch or start fights",
+   "remind": true
+  },
+  "tusk_drinking_buddies": {
+   "hero": "tusk",
+   "name": "Drinking Buddies",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · hai người lao về nhau, tăng sát thương · áp sát cùng đồng đội",
+   "en": "Cast on an ally · mobility · engage or escape",
+   "remind": true
+  },
+  "undying_decay": {
+   "hero": "undying",
+   "name": "Decay",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "undying_tombstone": {
+   "hero": "undying",
+   "name": "Tombstone",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí (gần đồng minh) · choáng 2s · bắt người, mở giao tranh",
+   "en": "Target a spot near allies · stun 2s · catch or start fights",
+   "remind": false
+  },
+  "undying_bite": {
+   "hero": "undying",
+   "name": "Zombie Bite",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · cắn hút máu, câm lặng ngắn · giao tranh, ngắt phép",
+   "en": "Cast on an enemy hero · silence, heal · catch or start fights",
+   "remind": true
+  },
+  "ursa_enrage": {
+   "hero": "ursa",
+   "name": "Enrage",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "ursa_earthshock": {
+   "hero": "ursa",
+   "name": "Earthshock",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "vengefulspirit_command_aura": {
+   "hero": "vengefulspirit",
+   "name": "Vengeance Aura",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · tạo ảo ảnh, gây sát thương",
+   "en": "Passive, works on its own · illusions, damage",
+   "remind": false
+  },
+  "vengefulspirit_magic_missile": {
+   "hero": "vengefulspirit",
+   "name": "Magic Missile",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "venomancer_noxious_plague": {
+   "hero": "venomancer",
+   "name": "Noxious Plague",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · damage · fights and farming",
+   "remind": false
+  },
+  "venomancer_sepsis": {
+   "hero": "venomancer",
+   "name": "Septic Shock",
+   "kind": [
+    "scepter",
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "venomancer_poison_sting": {
+   "hero": "venomancer",
+   "name": "Poison Sting",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "venomancer_venomous_gale": {
+   "hero": "venomancer",
+   "name": "Venomous Gale",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch",
+   "en": "Target an area with enemies",
+   "remind": false
+  },
+  "viper_corrosive_skin": {
+   "hero": "viper",
+   "name": "Corrosive Skin",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · làm chậm, gây sát thương",
+   "en": "Passive, works on its own · slow, damage",
+   "remind": false
+  },
+  "viper_nose_dive": {
+   "hero": "viper",
+   "name": "Nosedive",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · lao xuống rải Nethertoxin, Corrosive Skin vùng 500 · mở giao tranh",
+   "en": "Target an area with enemies",
+   "remind": true
+  },
+  "viper_poison_attack": {
+   "hero": "viper",
+   "name": "Poison Attack",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch · giảm giáp, gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an enemy hero · armor reduction, damage · fights and farming",
+   "remind": false
+  },
+  "visage_silent_as_the_grave": {
+   "hero": "visage",
+   "name": "Silent as the Grave",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · tàng hình, di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · invisibility, mobility · engage or escape",
+   "remind": false
+  },
+  "visage_gravekeepers_cloak": {
+   "hero": "visage",
+   "name": "Gravekeeper's Cloak",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · choáng, gây sát thương",
+   "en": "Passive, works on its own · stun, damage",
+   "remind": false
+  },
+  "void_spirit_resonant_pulse": {
+   "hero": "void_spirit",
+   "name": "Resonant Pulse",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · câm lặng · bắt người, mở giao tranh",
+   "en": "Press to cast · silence · catch or start fights",
+   "remind": false
+  },
+  "void_spirit_aether_remnant": {
+   "hero": "void_spirit",
+   "name": "Aether Remnant",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · gây sát thương · giao tranh, dọn lính",
+   "en": "Aim a direction · damage · fights and farming",
+   "remind": false
+  },
+  "warlock_rain_of_chaos": {
+   "hero": "warlock",
+   "name": "Chaotic Offering",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch · gọi đơn vị · giao tranh, dọn lính",
+   "en": "Target an area with enemies · summon · fights and farming",
+   "remind": false
+  },
+  "warlock_shadow_word": {
+   "hero": "warlock",
+   "name": "Shadow Word",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên địch hoặc đồng minh · hồi máu, gây sát thương · cứu mình / đồng đội",
+   "en": "Cast on an enemy or ally · heal, damage · save yourself or allies",
+   "remind": false
+  },
+  "warlock_eldritch_summoning": {
+   "hero": "warlock",
+   "name": "Eldritch Summoning",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · gây sát thương",
+   "en": "Passive, works on its own · damage",
+   "remind": false
+  },
+  "warlock_upheaval": {
+   "hero": "warlock",
+   "name": "Upheaval",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch (vận, đứng yên) · gây sát thương · giao tranh, dọn lính",
+   "en": "Target an area with enemies (channelled) · damage · fights and farming",
+   "remind": false
+  },
+  "weaver_time_lapse": {
+   "hero": "weaver",
+   "name": "Time Lapse",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "weaver_time_lapse_ally": {
+   "hero": "weaver",
+   "name": "Time Lapse (Ally)",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · đưa họ về vị trí, máu 5 giây trước · cứu đồng đội sắp chết",
+   "en": "Cast on an ally · pull, dispel · catch or start fights",
+   "remind": true
+  },
+  "weaver_geminate_attack": {
+   "hero": "weaver",
+   "name": "Geminate Attack",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên hero địch",
+   "en": "Cast on an enemy hero",
+   "remind": false
+  },
+  "weaver_shukuchi": {
+   "hero": "weaver",
+   "name": "Shukuchi",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · gây sát thương · giao tranh, dọn lính",
+   "en": "Press to cast · damage · fights and farming",
+   "remind": false
+  },
+  "windrunner_tailwind": {
+   "hero": "windrunner",
+   "name": "Tailwind",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": false,
+   "sub": false,
+   "vi": "Nội tại, tự có tác dụng · giải hiệu ứng",
+   "en": "Passive, works on its own · dispel",
+   "remind": false
+  },
+  "windrunner_gale_force": {
+   "hero": "windrunner",
+   "name": "Gale Force",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Kéo chọn hướng · gió thổi địch dạt đi · tách địch, giữ khoảng cách",
+   "en": "Aim a direction · summon · fights and farming",
+   "remind": true
+  },
+  "winter_wyvern_arctic_burn": {
+   "hero": "winter_wyvern",
+   "name": "Arctic Burn",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay · di chuyển nhanh · áp sát hoặc chạy thoát",
+   "en": "Press to cast · mobility · engage or escape",
+   "remind": false
+  },
+  "winter_wyvern_cold_embrace": {
+   "hero": "winter_wyvern",
+   "name": "Cold Embrace",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · gây sát thương · giao tranh, dọn lính",
+   "en": "Cast on an ally · damage · fights and farming",
+   "remind": false
+  },
+  "wisp_spirits": {
+   "hero": "wisp",
+   "name": "Spirits",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm dùng ngay",
+   "en": "Press to cast",
+   "remind": false
+  },
+  "wisp_tether": {
+   "hero": "wisp",
+   "name": "Tether",
+   "kind": [
+    "shard"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Dùng lên đồng minh · hồi máu, gây sát thương · cứu mình / đồng đội",
+   "en": "Cast on an ally · heal, damage · save yourself or allies",
+   "remind": false
+  },
+  "witch_doctor_death_ward": {
+   "hero": "witch_doctor",
+   "name": "Death Ward",
+   "kind": [
+    "scepter"
+   ],
+   "type": "upgrade",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vùng có địch (vận, đứng yên)",
+   "en": "Target an area with enemies (channelled)",
+   "remind": false
+  },
+  "witch_doctor_voodoo_switcheroo": {
+   "hero": "witch_doctor",
+   "name": "Voodoo Switcheroo",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bấm · hoá thành Death Ward tạm thời, khó bị đánh · né sát thương khi bị dồn",
+   "en": "Press to cast",
+   "remind": true
+  },
+  "zuus_cloud": {
+   "hero": "zuus",
+   "name": "Nimbus",
+   "kind": [
+    "scepter"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Chọn vị trí · đám mây giật sét (Lightning Bolt) địch trong vùng · giao tranh, canh đường",
+   "en": "Target an area with enemies",
+   "remind": true
+  },
+  "zuus_lightning_hands": {
+   "hero": "zuus",
+   "name": "Lightning Hands",
+   "kind": [
+    "shard"
+   ],
+   "type": "new",
+   "active": true,
+   "sub": false,
+   "vi": "Bật / tắt · đòn đánh bắn Arc Lightning · farm và cấu máu bằng đánh tay",
+   "en": "Toggle · damage · fights and farming",
+   "remind": true
+  }
+ },
+ "heroes": {
+  "abaddon": {
+   "scepter": {
+    "abilities": [
+     "abaddon_death_coil"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "abaddon_aphotic_shield"
+    ]
+   }
+  },
+  "abyssal_underlord": {
+   "scepter": {
+    "abilities": [
+     "abyssal_underlord_dark_portal"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "abyssal_underlord_firestorm"
+    ]
+   }
+  },
+  "alchemist": {
+   "scepter": {
+    "abilities": [
+     "alchemist_goblins_greed"
+    ],
+    "tip": [
+     "Gậy xanh: dùng món lên 1 đồng minh để trao toàn bộ nâng cấp gậy xanh",
+     "Mỗi gậy trao đi: Alchemist +sát thương và +vàng Greevil's Greed"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "alchemist_berserk_potion"
+    ]
+   }
+  },
+  "ancient_apparition": {
+   "scepter": {
+    "abilities": [
+     "ancient_apparition_bone_chill",
+     "ancient_apparition_chilling_touch"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "ancient_apparition_ice_blast"
+    ]
+   }
+  },
+  "antimage": {
+   "scepter": {
+    "abilities": [
+     "antimage_blink",
+     "antimage_mana_break"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "antimage_counterspell"
+    ]
+   }
+  },
+  "arc_warden": {
+   "scepter": {
+    "abilities": [
+     "arc_warden_flux"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "arc_warden_tempest_double"
+    ]
+   }
+  },
+  "axe": {
+   "scepter": {
+    "abilities": [
+     "axe_counter_helix"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "axe_battle_hunger",
+     "axe_berserkers_call"
+    ]
+   }
+  },
+  "bane": {
+   "scepter": {
+    "abilities": [
+     "bane_fiends_grip"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "bane_brain_sap"
+    ]
+   }
+  },
+  "batrider": {
+   "scepter": {
+    "abilities": [
+     "batrider_flaming_lasso"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "batrider_sticky_napalm"
+    ]
+   }
+  },
+  "beastmaster": {
+   "scepter": {
+    "abilities": [
+     "beastmaster_drums_of_slom",
+     "beastmaster_summon_thunderhide"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "beastmaster_summon_raptor",
+     "beastmaster_wild_axes"
+    ]
+   }
+  },
+  "bloodseeker": {
+   "scepter": {
+    "abilities": [
+     "bloodseeker_rupture",
+     "bloodseeker_blood_mist"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "bloodseeker_bloodrage"
+    ]
+   }
+  },
+  "bounty_hunter": {
+   "scepter": {
+    "abilities": [
+     "bounty_hunter_shuriken_toss"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "bounty_hunter_wind_walk_ally"
+    ]
+   }
+  },
+  "brewmaster": {
+   "scepter": {
+    "abilities": [
+     "brewmaster_primal_split",
+     "brewmaster_primal_split_cancel"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "brewmaster_liquid_courage"
+    ]
+   }
+  },
+  "bristleback": {
+   "scepter": {
+    "abilities": [
+     "bristleback_bristleback"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "bristleback_hairball"
+    ]
+   }
+  },
+  "broodmother": {
+   "scepter": {
+    "abilities": [
+     "broodmother_sticky_snare"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "broodmother_insatiable_hunger"
+    ]
+   }
+  },
+  "centaur": {
+   "scepter": {
+    "abilities": [
+     "centaur_work_horse"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "centaur_double_edge"
+    ]
+   }
+  },
+  "chaos_knight": {
+   "scepter": {
+    "abilities": [
+     "chaos_knight_phantasm"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "chaos_knight_chaos_bolt",
+     "chaos_knight_reality_rift"
+    ]
+   }
+  },
+  "chen": {
+   "scepter": {
+    "abilities": [
+     "chen_hand_of_god"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "chen_holy_persuasion"
+    ]
+   }
+  },
+  "clinkz": {
+   "scepter": {
+    "abilities": [
+     "clinkz_burning_army"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "clinkz_burning_barrage"
+    ]
+   }
+  },
+  "crystal_maiden": {
+   "scepter": {
+    "abilities": [
+     "crystal_maiden_freezing_field"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "crystal_maiden_crystal_clone"
+    ]
+   }
+  },
+  "dark_seer": {
+   "scepter": {
+    "abilities": [
+     "dark_seer_normal_punch"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "dark_seer_surge"
+    ]
+   }
+  },
+  "dark_willow": {
+   "scepter": {
+    "abilities": [
+     "dark_willow_shadow_realm"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "dark_willow_cursed_crown"
+    ]
+   }
+  },
+  "dawnbreaker": {
+   "scepter": {
+    "abilities": [
+     "dawnbreaker_break_of_dawn",
+     "dawnbreaker_luminosity",
+     "dawnbreaker_solar_guardian"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "dawnbreaker_fire_wreath"
+    ]
+   }
+  },
+  "dazzle": {
+   "scepter": {
+    "abilities": [
+     "dazzle_shadow_wave"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "dazzle_innate_weave",
+     "dazzle_nothl_projection",
+     "dazzle_through_the_realm"
+    ]
+   }
+  },
+  "death_prophet": {
+   "scepter": {
+    "abilities": [
+     "death_prophet_spirit_siphon"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "death_prophet_carrion_swarm"
+    ]
+   }
+  },
+  "disruptor": {
+   "scepter": {
+    "abilities": [
+     "disruptor_static_storm"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "disruptor_kinetic_field",
+     "disruptor_thunder_strike",
+     "disruptor_kinetic_fence"
+    ]
+   }
+  },
+  "doom_bringer": {
+   "scepter": {
+    "abilities": [
+     "doom_bringer_doom"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "doom_bringer_devour"
+    ]
+   }
+  },
+  "dragon_knight": {
+   "scepter": {
+    "abilities": [
+     "dragon_knight_elder_dragon_form"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "dragon_knight_fireball"
+    ]
+   }
+  },
+  "drow_ranger": {
+   "scepter": {
+    "abilities": [
+     "drow_ranger_frost_arrows"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "drow_ranger_glacier"
+    ]
+   }
+  },
+  "earth_spirit": {
+   "scepter": {
+    "abilities": [
+     "earth_spirit_petrify"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "earth_spirit_geomagnetic_grip"
+    ]
+   }
+  },
+  "earthshaker": {
+   "scepter": {
+    "abilities": [
+     "earthshaker_enchant_totem"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "earthshaker_fissure"
+    ]
+   }
+  },
+  "elder_titan": {
+   "scepter": {
+    "abilities": [
+     "elder_titan_ancestral_spirit"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "elder_titan_echo_stomp",
+     "elder_titan_natural_order"
+    ]
+   }
+  },
+  "ember_spirit": {
+   "scepter": {
+    "abilities": [
+     "ember_spirit_fire_remnant"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "ember_spirit_fire_remnant",
+     "ember_spirit_immolation"
+    ]
+   }
+  },
+  "enchantress": {
+   "scepter": {
+    "abilities": [
+     "enchantress_enchant",
+     "enchantress_little_friends"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "enchantress_bunny_hop"
+    ]
+   }
+  },
+  "enigma": {
+   "scepter": {
+    "abilities": [
+     "enigma_black_hole"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "enigma_malefice"
+    ]
+   }
+  },
+  "faceless_void": {
+   "scepter": {
+    "abilities": [
+     "faceless_void_time_walk",
+     "faceless_void_time_walk_reverse"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "faceless_void_time_dilation"
+    ]
+   }
+  },
+  "furion": {
+   "scepter": {
+    "abilities": [
+     "furion_wrath_of_nature"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "furion_curse_of_the_forest"
+    ]
+   }
+  },
+  "grimstroke": {
+   "scepter": {
+    "abilities": [
+     "grimstroke_dark_portrait"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "grimstroke_spirit_walk"
+    ]
+   }
+  },
+  "gyrocopter": {
+   "scepter": {
+    "abilities": [
+     "gyrocopter_side_gunner_spawn_ability"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "gyrocopter_homing_missile"
+    ]
+   }
+  },
+  "hoodwink": {
+   "scepter": {
+    "abilities": [
+     "hoodwink_sharpshooter",
+     "hoodwink_decoy"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "hoodwink_hunters_boomerang"
+    ]
+   }
+  },
+  "huskar": {
+   "scepter": {
+    "abilities": [
+     "huskar_burning_spear",
+     "huskar_life_break"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "huskar_berserkers_blood"
+    ]
+   }
+  },
+  "invoker": {
+   "scepter": {
+    "abilities": [
+     "invoker_exort",
+     "invoker_ice_wall",
+     "invoker_quas",
+     "invoker_sun_strike",
+     "invoker_tornado",
+     "invoker_wex"
+    ],
+    "tip": [
+     "Gậy xanh: Quas, Wex, Exort +1 cấp; Tornado, Ice Wall, Sun Strike mạnh hơn",
+     "Bấm đúp Sun Strike = Cataclysm: 2 Sun Strike quanh mỗi hero địch"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "invoker_emp",
+     "invoker_ghost_walk",
+     "invoker_sun_strike"
+    ],
+    "tip": [
+     "Shard: EMP hút địch về tâm; Sun Strike trúng hero tạo Forge Spirit",
+     "Ghost Walk gây thêm sát thương lên địch quanh mình"
+    ]
+   }
+  },
+  "jakiro": {
+   "scepter": {
+    "abilities": [
+     "jakiro_macropyre"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "jakiro_liquid_fire",
+     "jakiro_liquid_ice"
+    ]
+   }
+  },
+  "juggernaut": {
+   "scepter": {
+    "abilities": [
+     "juggernaut_blade_fury"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "juggernaut_healing_ward"
+    ]
+   }
+  },
+  "keeper_of_the_light": {
+   "scepter": {
+    "abilities": [
+     "keeper_of_the_light_will_o_wisp"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "keeper_of_the_light_radiant_bind",
+     "keeper_of_the_light_spirit_form"
+    ]
+   }
+  },
+  "kez": {
+   "scepter": {
+    "abilities": [
+     "kez_switch_weapons"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "kez_kazurai_katana",
+     "kez_shodo_sai"
+    ]
+   }
+  },
+  "kunkka": {
+   "scepter": {
+    "abilities": [
+     "kunkka_ghostship"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "kunkka_tidal_wave"
+    ]
+   }
+  },
+  "largo": {
+   "scepter": {
+    "abilities": [
+     "largo_amphibian_rhapsody",
+     "largo_song_fight_song"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "largo_encore"
+    ]
+   }
+  },
+  "legion_commander": {
+   "scepter": {
+    "abilities": [
+     "legion_commander_duel",
+     "legion_commander_press_the_attack"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "legion_commander_overwhelming_odds"
+    ]
+   }
+  },
+  "leshrac": {
+   "scepter": {
+    "abilities": [
+     "leshrac_greater_lightning_storm"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "leshrac_split_earth"
+    ]
+   }
+  },
+  "lich": {
+   "scepter": {
+    "abilities": [
+     "lich_sinister_gaze"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "lich_ice_spire"
+    ]
+   }
+  },
+  "life_stealer": {
+   "scepter": {
+    "abilities": [
+     "life_stealer_infest"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "life_stealer_infest"
+    ]
+   }
+  },
+  "lina": {
+   "scepter": {
+    "abilities": [
+     "lina_flame_cloak"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "lina_laguna_blade"
+    ]
+   }
+  },
+  "lion": {
+   "scepter": {
+    "abilities": [
+     "lion_finger_of_death"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "lion_mana_drain"
+    ]
+   }
+  },
+  "lone_druid": {
+   "scepter": {
+    "abilities": [
+     "lone_druid_entangle",
+     "lone_druid_spirit_link",
+     "lone_druid_spirit_bear_summon_druid"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "lone_druid_savage_roar",
+     "lone_druid_spirit_bear_fetch"
+    ]
+   }
+  },
+  "luna": {
+   "scepter": {
+    "abilities": [
+     "luna_eclipse"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "luna_lucent_beam",
+     "luna_lunar_orbit"
+    ]
+   }
+  },
+  "lycan": {
+   "scepter": {
+    "abilities": [
+     "lycan_wolf_bite"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "lycan_summon_wolves"
+    ]
+   }
+  },
+  "magnataur": {
+   "scepter": {
+    "abilities": [
+     "magnataur_greater_shockwave",
+     "magnataur_horn_toss"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "magnataur_skewer"
+    ]
+   }
+  },
+  "marci": {
+   "scepter": {
+    "abilities": [
+     "marci_unleash"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "marci_companion_run"
+    ]
+   }
+  },
+  "mars": {
+   "scepter": {
+    "abilities": [
+     "mars_arena_of_blood",
+     "mars_bulwark"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "mars_spear"
+    ]
+   }
+  },
+  "medusa": {
+   "scepter": {
+    "abilities": [
+     "medusa_split_shot"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "medusa_cold_blooded"
+    ]
+   }
+  },
+  "meepo": {
+   "scepter": {
+    "abilities": [
+     "meepo_megameepo_fling",
+     "meepo_petrify"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "meepo_divided_we_stand",
+     "meepo_fling_release"
+    ]
+   }
+  },
+  "mirana": {
+   "scepter": {
+    "abilities": [
+     "mirana_arrow"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "mirana_celestial_quiver",
+     "mirana_leap"
+    ]
+   }
+  },
+  "monkey_king": {
+   "scepter": {
+    "abilities": [
+     "monkey_king_wukongs_command"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "monkey_king_boundless_strike"
+    ]
+   }
+  },
+  "morphling": {
+   "scepter": {
+    "abilities": [
+     "morphling_replicate"
+    ],
+    "tip": [
+     "Gậy xanh nâng Morph: phép chỉ định mục tiêu có 2 bản sao dùng lại",
+     "Morph vào hero có phép chỉ định mạnh (Lion, Lina…) để dùng tốt nhất"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "morphling_morph_agi",
+     "morphling_morph_str"
+    ]
+   }
+  },
+  "muerta": {
+   "scepter": {
+    "abilities": [
+     "muerta_dead_shot"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "muerta_pierce_the_veil",
+     "muerta_spectral_slug"
+    ]
+   }
+  },
+  "naga_siren": {
+   "scepter": {
+    "abilities": [
+     "naga_siren_ensnare",
+     "naga_siren_reel_in"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "naga_siren_song_of_the_siren"
+    ]
+   }
+  },
+  "necrolyte": {
+   "scepter": {
+    "abilities": [
+     "necrolyte_heartstopper_aura"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "necrolyte_death_seeker"
+    ]
+   }
+  },
+  "nevermore": {
+   "scepter": {
+    "abilities": [
+     "nevermore_necromastery",
+     "nevermore_requiem"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "nevermore_shadowraze1",
+     "nevermore_shadowraze2",
+     "nevermore_shadowraze3"
+    ]
+   }
+  },
+  "night_stalker": {
+   "scepter": {
+    "abilities": [
+     "night_stalker_hunter_in_the_night"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "night_stalker_heart_of_darkness",
+     "night_stalker_hunter_in_the_night",
+     "night_stalker_void"
+    ]
+   }
+  },
+  "nyx_assassin": {
+   "scepter": {
+    "abilities": [
+     "nyx_assassin_burrow"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "nyx_assassin_vendetta"
+    ]
+   }
+  },
+  "obsidian_destroyer": {
+   "scepter": {
+    "abilities": [
+     "obsidian_destroyer_arcane_orb",
+     "obsidian_destroyer_objurgation"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "obsidian_destroyer_astral_imprisonment"
+    ]
+   }
+  },
+  "ogre_magi": {
+   "scepter": {
+    "abilities": [
+     "ogre_magi_fireblast",
+     "ogre_magi_unrefined_fireblast"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "ogre_magi_smash"
+    ]
+   }
+  },
+  "omniknight": {
+   "scepter": {
+    "abilities": [
+     "omniknight_guardian_angel"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "omniknight_purification"
+    ]
+   }
+  },
+  "oracle": {
+   "scepter": {
+    "abilities": [
+     "oracle_diviners_deck"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "oracle_rain_of_destiny"
+    ]
+   }
+  },
+  "pangolier": {
+   "scepter": {
+    "abilities": [
+     "pangolier_shield_crash"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "pangolier_rollup"
+    ]
+   }
+  },
+  "phantom_assassin": {
+   "scepter": {
+    "abilities": [
+     "phantom_assassin_fan_of_knives"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "phantom_assassin_blur"
+    ]
+   }
+  },
+  "phantom_lancer": {
+   "scepter": {
+    "abilities": [
+     "phantom_lancer_phantom_edge",
+     "phantom_lancer_spirit_lance"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "phantom_lancer_juxtapose"
+    ]
+   }
+  },
+  "phoenix": {
+   "scepter": {
+    "abilities": [
+     "phoenix_supernova"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "phoenix_fire_spirits",
+     "phoenix_sun_ray"
+    ]
+   }
+  },
+  "primal_beast": {
+   "scepter": {
+    "abilities": [
+     "primal_beast_uproar"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "primal_beast_rock_throw"
+    ]
+   }
+  },
+  "puck": {
+   "scepter": {
+    "abilities": [
+     "puck_dream_coil"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "puck_phase_shift"
+    ]
+   }
+  },
+  "pudge": {
+   "scepter": {
+    "abilities": [
+     "pudge_rot"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "pudge_meat_hook"
+    ]
+   }
+  },
+  "pugna": {
+   "scepter": {
+    "abilities": [
+     "pugna_oblivion_savant"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "pugna_life_drain",
+     "pugna_nether_ward"
+    ]
+   }
+  },
+  "queenofpain": {
+   "scepter": {
+    "abilities": [
+     "queenofpain_shadow_strike"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "queenofpain_blink"
+    ]
+   }
+  },
+  "rattletrap": {
+   "scepter": {
+    "abilities": [
+     "rattletrap_overclocking"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "rattletrap_jetpack"
+    ]
+   }
+  },
+  "razor": {
+   "scepter": {
+    "abilities": [
+     "razor_eye_of_the_storm"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "razor_static_link",
+     "razor_storm_surge"
+    ]
+   }
+  },
+  "riki": {
+   "scepter": {
+    "abilities": [
+     "riki_tricks_of_the_trade"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "riki_smoke_screen"
+    ]
+   }
+  },
+  "ringmaster": {
+   "scepter": {
+    "abilities": [
+     "ringmaster_the_box"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "ringmaster_spotlight"
+    ]
+   }
+  },
+  "rubick": {
+   "scepter": {
+    "abilities": [
+     "rubick_spell_steal"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "rubick_spell_steal",
+     "rubick_telekinesis"
+    ]
+   }
+  },
+  "sand_king": {
+   "scepter": {
+    "abilities": [
+     "sandking_burrowstrike",
+     "sandking_epicenter"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "sandking_epicenter",
+     "sandking_scorpion_strike"
+    ]
+   }
+  },
+  "shadow_demon": {
+   "scepter": {
+    "abilities": [
+     "shadow_demon_demonic_purge"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "shadow_demon_demonic_cleanse"
+    ]
+   }
+  },
+  "shadow_shaman": {
+   "scepter": {
+    "abilities": [
+     "shadow_shaman_shackles"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "shadow_shaman_fowl_play",
+     "shadow_shaman_mass_serpent_ward",
+     "shadow_shaman_urnaconda"
+    ]
+   }
+  },
+  "shredder": {
+   "scepter": {
+    "abilities": [
+     "shredder_reactive_armor"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "shredder_flamethrower"
+    ]
+   }
+  },
+  "silencer": {
+   "scepter": {
+    "abilities": [
+     "silencer_global_silence"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "silencer_brain_drain",
+     "silencer_glaives_of_wisdom"
+    ]
+   }
+  },
+  "skeleton_king": {
+   "scepter": {
+    "abilities": [
+     "skeleton_king_reincarnation",
+     "skeleton_king_vampiric_spirit"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "skeleton_king_mortal_strike"
+    ]
+   }
+  },
+  "skywrath_mage": {
+   "scepter": {
+    "abilities": [
+     "skywrath_mage_ancient_seal",
+     "skywrath_mage_concussive_shot",
+     "skywrath_mage_mystic_flare"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "skywrath_mage_arcane_bolt"
+    ]
+   }
+  },
+  "slardar": {
+   "scepter": {
+    "abilities": [
+     "slardar_seaborn_sentinel",
+     "slardar_slithereen_crush"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "slardar_slithereen_crush"
+    ]
+   }
+  },
+  "slark": {
+   "scepter": {
+    "abilities": [
+     "slark_pounce"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "slark_depth_shroud"
+    ]
+   }
+  },
+  "snapfire": {
+   "scepter": {
+    "abilities": [
+     "snapfire_gobble_up",
+     "snapfire_spit_creep"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "snapfire_firesnap_cookie"
+    ]
+   }
+  },
+  "sniper": {
+   "scepter": {
+    "abilities": [
+     "sniper_assassinate"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "sniper_concussive_grenade"
+    ]
+   }
+  },
+  "spectre": {
+   "scepter": {
+    "abilities": [
+     "spectre_haunt"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "spectre_dispersion",
+     "spectre_reality"
+    ]
+   }
+  },
+  "spirit_breaker": {
+   "scepter": {
+    "abilities": [
+     "spirit_breaker_greater_bash",
+     "spirit_breaker_nether_strike"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "spirit_breaker_charge_of_darkness",
+     "spirit_breaker_planar_pocket"
+    ]
+   }
+  },
+  "storm_spirit": {
+   "scepter": {
+    "abilities": [
+     "storm_spirit_electric_vortex"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "storm_spirit_overload",
+     "storm_spirit_electric_rave"
+    ]
+   }
+  },
+  "sven": {
+   "scepter": {
+    "abilities": [
+     "sven_storm_bolt"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "sven_warcry"
+    ]
+   }
+  },
+  "techies": {
+   "scepter": {
+    "abilities": [
+     "techies_remote_mines",
+     "techies_stasis_trap",
+     "techies_minefield_sign"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "techies_mutually_assured_destruction",
+     "techies_squees_scope"
+    ]
+   }
+  },
+  "templar_assassin": {
+   "scepter": {
+    "abilities": [
+     "templar_assassin_psionic_trap",
+     "templar_assassin_trap_teleport"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "templar_assassin_refraction"
+    ]
+   }
+  },
+  "terrorblade": {
+   "scepter": {
+    "abilities": [
+     "terrorblade_terror_wave"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "terrorblade_demon_zeal"
+    ]
+   }
+  },
+  "tidehunter": {
+   "scepter": {
+    "abilities": [
+     "tidehunter_gush"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "tidehunter_dead_in_the_water"
+    ]
+   }
+  },
+  "tinker": {
+   "scepter": {
+    "abilities": [
+     "tinker_deploy_turrets",
+     "tinker_laser",
+     "tinker_march_of_the_machines"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "tinker_warp_grenade"
+    ]
+   }
+  },
+  "tiny": {
+   "scepter": {
+    "abilities": [
+     "tiny_tree_channel"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "tiny_grow"
+    ]
+   }
+  },
+  "treant": {
+   "scepter": {
+    "abilities": [
+     "treant_overgrowth",
+     "treant_super_bloom"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "treant_living_armor",
+     "treant_eyes_in_the_forest"
+    ]
+   }
+  },
+  "troll_warlord": {
+   "scepter": {
+    "abilities": [
+     "troll_warlord_whirling_axes_melee",
+     "troll_warlord_whirling_axes_ranged"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "troll_warlord_fervor"
+    ]
+   }
+  },
+  "tusk": {
+   "scepter": {
+    "abilities": [
+     "tusk_walrus_kick"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "tusk_drinking_buddies"
+    ]
+   }
+  },
+  "undying": {
+   "scepter": {
+    "abilities": [
+     "undying_decay"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "undying_tombstone",
+     "undying_bite"
+    ]
+   }
+  },
+  "ursa": {
+   "scepter": {
+    "abilities": [
+     "ursa_enrage"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "ursa_earthshock"
+    ]
+   }
+  },
+  "vengefulspirit": {
+   "scepter": {
+    "abilities": [
+     "vengefulspirit_command_aura"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "vengefulspirit_magic_missile"
+    ]
+   }
+  },
+  "venomancer": {
+   "scepter": {
+    "abilities": [
+     "venomancer_noxious_plague",
+     "venomancer_sepsis"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "venomancer_poison_sting",
+     "venomancer_sepsis",
+     "venomancer_venomous_gale"
+    ]
+   }
+  },
+  "viper": {
+   "scepter": {
+    "abilities": [
+     "viper_corrosive_skin",
+     "viper_nose_dive"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "viper_poison_attack"
+    ]
+   }
+  },
+  "visage": {
+   "scepter": {
+    "abilities": [
+     "visage_silent_as_the_grave"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "visage_gravekeepers_cloak"
+    ]
+   }
+  },
+  "void_spirit": {
+   "scepter": {
+    "abilities": [
+     "void_spirit_resonant_pulse"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "void_spirit_aether_remnant"
+    ]
+   }
+  },
+  "warlock": {
+   "scepter": {
+    "abilities": [
+     "warlock_rain_of_chaos",
+     "warlock_shadow_word"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "warlock_eldritch_summoning",
+     "warlock_upheaval"
+    ]
+   }
+  },
+  "weaver": {
+   "scepter": {
+    "abilities": [
+     "weaver_time_lapse",
+     "weaver_time_lapse_ally"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "weaver_geminate_attack",
+     "weaver_shukuchi"
+    ]
+   }
+  },
+  "windrunner": {
+   "scepter": {
+    "abilities": [
+     "windrunner_tailwind"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "windrunner_gale_force"
+    ]
+   }
+  },
+  "winter_wyvern": {
+   "scepter": {
+    "abilities": [
+     "winter_wyvern_arctic_burn"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "winter_wyvern_cold_embrace"
+    ]
+   }
+  },
+  "wisp": {
+   "scepter": {
+    "abilities": [
+     "wisp_spirits"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "wisp_tether"
+    ]
+   }
+  },
+  "witch_doctor": {
+   "scepter": {
+    "abilities": [
+     "witch_doctor_death_ward"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "witch_doctor_voodoo_switcheroo"
+    ]
+   }
+  },
+  "zuus": {
+   "scepter": {
+    "abilities": [
+     "zuus_cloud"
+    ]
+   },
+   "shard": {
+    "abilities": [
+     "zuus_lightning_hands"
+    ]
+   }
+  }
+ }
+}
